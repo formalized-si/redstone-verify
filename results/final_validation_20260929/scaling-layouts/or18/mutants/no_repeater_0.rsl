@@ -1,0 +1,6 @@
+name: or18_no_repeater_0
+% MUTANT: repeater at x=13 replaced by wire; far inputs no longer reach the lamp alone
+layer
+L:i0 . L:i2 . L:i4 . L:i6 . L:i8 . L:i10 . L:i12 . L:i14 . L:i16 . . .
+w w w w w w w w w w w w w w w w w w w O:y
+L:i1 . L:i3 . L:i5 . L:i7 . L:i9 . L:i11 . L:i13 . L:i15 . L:i17 . . .

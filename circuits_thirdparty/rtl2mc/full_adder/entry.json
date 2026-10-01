@@ -1,0 +1,9 @@
+{
+ "tool": "rtl2mc",
+ "kind": "compiled",
+ "spec": "circuits/full_adder/spec.v",
+ "top": "full_adder",
+ "circuit": "full_adder",
+ "tool_input": "circuits_thirdparty/rtl2mc/full_adder/tool_input.v",
+ "io": "tool source/output positions"
+}

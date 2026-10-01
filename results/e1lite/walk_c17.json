@@ -1,0 +1,3195 @@
+{
+ "circuit": "c17",
+ "J0": [
+  {
+   "judge": "J0",
+   "run_seed": 1,
+   "start_blocks": 162,
+   "moves": [
+    {
+     "probe": 1,
+     "cell": [
+      0,
+      1,
+      12
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 5,
+     "cell": [
+      0,
+      1,
+      10
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 46,
+     "cell": [
+      0,
+      7,
+      8
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 82,
+     "cell": [
+      0,
+      3,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 83,
+     "cell": [
+      0,
+      2,
+      20
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 127,
+     "cell": [
+      0,
+      5,
+      15
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 162,
+     "cell": [
+      0,
+      1,
+      11
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 175,
+     "cell": [
+      0,
+      4,
+      2
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 219,
+     "cell": [
+      0,
+      6,
+      1
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 235,
+     "cell": [
+      0,
+      6,
+      20
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 248,
+     "cell": [
+      0,
+      1,
+      9
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 256,
+     "cell": [
+      0,
+      0,
+      2
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 272,
+     "cell": [
+      0,
+      6,
+      20
+     ],
+     "from": "sE",
+     "to": "w",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 290,
+     "cell": [
+      0,
+      1,
+      11
+     ],
+     "from": "sE",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 303,
+     "cell": [
+      0,
+      1,
+      12
+     ],
+     "from": "r1E",
+     "to": "#",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 312,
+     "cell": [
+      0,
+      1,
+      16
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 344,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 350,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 390,
+     "cell": [
+      0,
+      9,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    }
+   ],
+   "bad_states": [],
+   "first_bad_probe": null,
+   "probes": 402,
+   "cpu_s": 170.8,
+   "end_blocks": 161,
+   "end_layout": "name: c17_seed\nlayer\nL:N1 w sE # tE w . . . . . . . . . . . . . . . .\n. . . . . w w w w cE cE r1E # w sE w r1E # tE w . .\n. w w # tE w . . . . . . . . . . . . . w sE O:N22\nL:N3 w . . . . . . L:N2 r1E # tE w . w w w # tE w . .\n. w sE # tE w . . . . . . w w w . . . . . . .\n. . . . . w w w w w # tE w . w sE w # tE w . .\nL:N6 cE w # tE w . w . . . . . . . . . . . w w O:N23\n. . . . . . . w cE w # tE w . w cE w # tE w . .\n. . . . . . . . . . . . w w w . . . . . . .\n. . . . . . . . L:N7 r1E # tE w . . . . . . . . .\n",
+   "end_j1_verdict": "ACCEPT"
+  },
+  {
+   "judge": "J0",
+   "run_seed": 2,
+   "start_blocks": 162,
+   "moves": [
+    {
+     "probe": 11,
+     "cell": [
+      0,
+      6,
+      7
+     ],
+     "from": "w",
+     "to": "r1S",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 37,
+     "cell": [
+      0,
+      3,
+      16
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 43,
+     "cell": [
+      0,
+      1,
+      15
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 49,
+     "cell": [
+      0,
+      1,
+      16
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 64,
+     "cell": [
+      0,
+      7,
+      16
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 91,
+     "cell": [
+      0,
+      3,
+      15
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 92,
+     "cell": [
+      0,
+      7,
+      8
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 100,
+     "cell": [
+      0,
+      1,
+      15
+     ],
+     "from": "cE",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 107,
+     "cell": [
+      0,
+      3,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 112,
+     "cell": [
+      0,
+      5,
+      8
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 125,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 126,
+     "cell": [
+      0,
+      0,
+      1
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 129,
+     "cell": [
+      0,
+      5,
+      15
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 139,
+     "cell": [
+      0,
+      1,
+      12
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 151,
+     "cell": [
+      0,
+      3,
+      16
+     ],
+     "from": "sE",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 153,
+     "cell": [
+      0,
+      1,
+      16
+     ],
+     "from": "cE",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 155,
+     "cell": [
+      0,
+      1,
+      6
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 164,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 198,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "sE",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 212,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "sE",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 215,
+     "cell": [
+      0,
+      1,
+      13
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 222,
+     "cell": [
+      0,
+      0,
+      2
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 224,
+     "cell": [
+      0,
+      1,
+      13
+     ],
+     "from": "r1E",
+     "to": "w",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 247,
+     "cell": [
+      0,
+      7,
+      16
+     ],
+     "from": "r1E",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 321,
+     "cell": [
+      0,
+      1,
+      8
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 340,
+     "cell": [
+      0,
+      0,
+      1
+     ],
+     "from": "sE",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 350,
+     "cell": [
+      0,
+      1,
+      10
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 354,
+     "cell": [
+      0,
+      1,
+      13
+     ],
+     "from": "w",
+     "to": "#",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 376,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "r1E",
+     "to": "w",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 391,
+     "cell": [
+      0,
+      7,
+      8
+     ],
+     "from": "cE",
+     "to": "sE",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    }
+   ],
+   "bad_states": [],
+   "first_bad_probe": null,
+   "probes": 403,
+   "cpu_s": 174.0,
+   "end_blocks": 161,
+   "end_layout": "name: c17_seed\nlayer\nL:N1 r1E sE # tE w . . . . . . . . . . . . . . . .\n. . . . . w sE w sE w r1E w cE # r1E sE r1E # tE w . .\n. w w # tE w . . . . . . . . . . . . . w w O:N22\nL:N3 w . . . . . . L:N2 r1E # tE w . w r1E cE # tE w . .\n. w w # tE w . . . . . . w w w . . . . . . .\n. . . . . w w w r1E w # tE w . w r1E w # tE w . .\nL:N6 w w # tE w . r1S . . . . . . . . . . . w w O:N23\n. . . . . . . w sE w # tE w . w w cE # tE w . .\n. . . . . . . . . . . . w w w . . . . . . .\n. . . . . . . . L:N7 w # tE w . . . . . . . . .\n",
+   "end_j1_verdict": "ACCEPT"
+  },
+  {
+   "judge": "J0",
+   "run_seed": 3,
+   "start_blocks": 162,
+   "moves": [
+    {
+     "probe": 37,
+     "cell": [
+      0,
+      6,
+      7
+     ],
+     "from": "w",
+     "to": "cS",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 63,
+     "cell": [
+      0,
+      1,
+      8
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 70,
+     "cell": [
+      0,
+      6,
+      1
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 77,
+     "cell": [
+      0,
+      3,
+      15
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 91,
+     "cell": [
+      0,
+      6,
+      20
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 157,
+     "cell": [
+      0,
+      3,
+      16
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 170,
+     "cell": [
+      0,
+      1,
+      9
+     ],
+     "from": "w",
+     "to": "#",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 193,
+     "cell": [
+      0,
+      6,
+      2
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 199,
+     "cell": [
+      0,
+      3,
+      15
+     ],
+     "from": "r1E",
+     "to": "cE",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 219,
+     "cell": [
+      0,
+      3,
+      16
+     ],
+     "from": "r1E",
+     "to": "sE",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 236,
+     "cell": [
+      0,
+      7,
+      9
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 269,
+     "cell": [
+      0,
+      2,
+      2
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 286,
+     "cell": [
+      0,
+      6,
+      1
+     ],
+     "from": "sE",
+     "to": "w",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 290,
+     "cell": [
+      0,
+      7,
+      16
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 295,
+     "cell": [
+      0,
+      6,
+      2
+     ],
+     "from": "r1E",
+     "to": "cE",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 297,
+     "cell": [
+      0,
+      4,
+      2
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 300,
+     "cell": [
+      0,
+      0,
+      1
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 303,
+     "cell": [
+      0,
+      6,
+      1
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 326,
+     "cell": [
+      0,
+      1,
+      10
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 344,
+     "cell": [
+      0,
+      1,
+      16
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 355,
+     "cell": [
+      0,
+      1,
+      11
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 360,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 377,
+     "cell": [
+      0,
+      6,
+      2
+     ],
+     "from": "cE",
+     "to": "w",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 384,
+     "cell": [
+      0,
+      5,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    }
+   ],
+   "bad_states": [],
+   "first_bad_probe": null,
+   "probes": 400,
+   "cpu_s": 171.6,
+   "end_blocks": 161,
+   "end_layout": "name: c17_seed\nlayer\nL:N1 r1E w # tE w . . . . . . . . . . . . . . . .\n. . . . . w w w r1E # sE r1E w w w w r1E # tE w . .\n. w sE # tE w . . . . . . . . . . . . . w w O:N22\nL:N3 w . . . . . . L:N2 w # tE w . w cE sE # tE w . .\n. w r1E # tE w . . . . . . w w w . . . . . . .\n. . . . . w w w w r1E # tE w . w w w # tE w . .\nL:N6 r1E w # tE w . cS . . . . . . . . . . . w r1E O:N23\n. . . . . . . w w cE # tE w . w cE sE # tE w . .\n. . . . . . . . . . . . w w w . . . . . . .\n. . . . . . . . L:N7 w # tE w . . . . . . . . .\n",
+   "end_j1_verdict": "ACCEPT"
+  },
+  {
+   "judge": "J0",
+   "run_seed": 4,
+   "start_blocks": 162,
+   "moves": [
+    {
+     "probe": 2,
+     "cell": [
+      0,
+      3,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 5,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 17,
+     "cell": [
+      0,
+      3,
+      16
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 37,
+     "cell": [
+      0,
+      9,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 44,
+     "cell": [
+      0,
+      8,
+      13
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 46,
+     "cell": [
+      0,
+      6,
+      7
+     ],
+     "from": "w",
+     "to": "cS",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 51,
+     "cell": [
+      0,
+      2,
+      20
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 54,
+     "cell": [
+      0,
+      3,
+      9
+     ],
+     "from": "r1E",
+     "to": "w",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 89,
+     "cell": [
+      0,
+      6,
+      7
+     ],
+     "from": "cS",
+     "to": "sS",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 108,
+     "cell": [
+      0,
+      8,
+      13
+     ],
+     "from": "cE",
+     "to": "w",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 126,
+     "cell": [
+      0,
+      1,
+      6
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 127,
+     "cell": [
+      0,
+      7,
+      9
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 136,
+     "cell": [
+      0,
+      9,
+      9
+     ],
+     "from": "r1E",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 144,
+     "cell": [
+      0,
+      1,
+      12
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 171,
+     "cell": [
+      0,
+      7,
+      9
+     ],
+     "from": "cE",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 174,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "cE",
+     "to": "w",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 184,
+     "cell": [
+      0,
+      5,
+      9
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 185,
+     "cell": [
+      0,
+      4,
+      2
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 291,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 294,
+     "cell": [
+      0,
+      1,
+      10
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 313,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 393,
+     "cell": [
+      0,
+      0,
+      1
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 394,
+     "cell": [
+      0,
+      7,
+      7
+     ],
+     "from": "w",
+     "to": "#",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 398,
+     "cell": [
+      0,
+      1,
+      9
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    }
+   ],
+   "bad_states": [],
+   "first_bad_probe": null,
+   "probes": 402,
+   "cpu_s": 180.4,
+   "end_blocks": 161,
+   "end_layout": "name: c17_seed\nlayer\nL:N1 r1E w # tE w . . . . . . . . . . . . . . . .\n. . . . . w sE w w sE r1E w cE w sE w w # tE w . .\n. w w # tE w . . . . . . . . . . . . . w r1E O:N22\nL:N3 w . . . . . . L:N2 w # tE w . w w r1E # tE w . .\n. w r1E # tE w . . . . . . w w w . . . . . . .\n. . . . . w w w w cE # tE w . w w w # tE w . .\nL:N6 w w # tE w . sS . . . . . . . . . . . w w O:N23\n. . . . . . . # w sE # tE w . w sE w # tE w . .\n. . . . . . . . . . . . w w w . . . . . . .\n. . . . . . . . L:N7 cE # tE w . . . . . . . . .\n",
+   "end_j1_verdict": "ACCEPT"
+  },
+  {
+   "judge": "J0",
+   "run_seed": 5,
+   "start_blocks": 162,
+   "moves": [
+    {
+     "probe": 1,
+     "cell": [
+      0,
+      6,
+      1
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 10,
+     "cell": [
+      0,
+      4,
+      13
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 13,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 29,
+     "cell": [
+      0,
+      9,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 43,
+     "cell": [
+      0,
+      9,
+      9
+     ],
+     "from": "r1E",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 48,
+     "cell": [
+      0,
+      1,
+      15
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 64,
+     "cell": [
+      0,
+      1,
+      13
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 95,
+     "cell": [
+      0,
+      8,
+      13
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 102,
+     "cell": [
+      0,
+      5,
+      15
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 114,
+     "cell": [
+      0,
+      4,
+      13
+     ],
+     "from": "sE",
+     "to": "r1E",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 117,
+     "cell": [
+      0,
+      3,
+      15
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 141,
+     "cell": [
+      0,
+      6,
+      20
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 143,
+     "cell": [
+      0,
+      1,
+      7
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 149,
+     "cell": [
+      0,
+      6,
+      1
+     ],
+     "from": "r1E",
+     "to": "sE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 156,
+     "cell": [
+      0,
+      1,
+      6
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 178,
+     "cell": [
+      0,
+      1,
+      12
+     ],
+     "from": "w",
+     "to": "#",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 184,
+     "cell": [
+      0,
+      1,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 186,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "sE",
+     "to": "#",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 212,
+     "cell": [
+      0,
+      5,
+      6
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 229,
+     "cell": [
+      0,
+      5,
+      16
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 254,
+     "cell": [
+      0,
+      6,
+      7
+     ],
+     "from": "w",
+     "to": "cS",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 258,
+     "cell": [
+      0,
+      6,
+      7
+     ],
+     "from": "cS",
+     "to": "sS",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 271,
+     "cell": [
+      0,
+      9,
+      9
+     ],
+     "from": "sE",
+     "to": "cE",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 280,
+     "cell": [
+      0,
+      3,
+      16
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 287,
+     "cell": [
+      0,
+      1,
+      16
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 288,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 319,
+     "cell": [
+      0,
+      1,
+      9
+     ],
+     "from": "r1E",
+     "to": "sE",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 327,
+     "cell": [
+      0,
+      3,
+      15
+     ],
+     "from": "sE",
+     "to": "r1E",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 362,
+     "cell": [
+      0,
+      1,
+      11
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    },
+    {
+     "probe": 363,
+     "cell": [
+      0,
+      4,
+      2
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 160,
+     "j1_verdict": "ACCEPT",
+     "j1_first_fail": null
+    }
+   ],
+   "bad_states": [],
+   "first_bad_probe": null,
+   "probes": 403,
+   "cpu_s": 180.4,
+   "end_blocks": 160,
+   "end_layout": "name: c17_seed\nlayer\nL:N1 w w # tE w . . . . . . . . . . . . . . . .\n. . . . . w cE sE w sE w sE # cE # sE r1E # tE w . .\n. w w # tE w . . . . . . . . . . . . . w w O:N22\nL:N3 w . . . . . . L:N2 w # tE w . w r1E cE # tE w . .\n. w r1E # tE w . . . . . . w r1E w . . . . . . .\n. . . . . w r1E w w w # tE w . w sE sE # tE w . .\nL:N6 sE w # tE w . sS . . . . . . . . . . . w sE O:N23\n. . . . . . . w w w # tE w . w r1E w # tE w . .\n. . . . . . . . . . . . w cE w . . . . . . .\n. . . . . . . . L:N7 cE # tE w . . . . . . . . .\n",
+   "end_j1_verdict": "ACCEPT"
+  }
+ ],
+ "J1": [
+  {
+   "judge": "J1",
+   "run_seed": 1,
+   "start_blocks": 162,
+   "moves": [
+    {
+     "probe": 1,
+     "cell": [
+      0,
+      1,
+      12
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 5,
+     "cell": [
+      0,
+      1,
+      10
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 46,
+     "cell": [
+      0,
+      7,
+      8
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 82,
+     "cell": [
+      0,
+      3,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 83,
+     "cell": [
+      0,
+      2,
+      20
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 127,
+     "cell": [
+      0,
+      5,
+      15
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 162,
+     "cell": [
+      0,
+      1,
+      11
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 175,
+     "cell": [
+      0,
+      4,
+      2
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 219,
+     "cell": [
+      0,
+      6,
+      1
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 235,
+     "cell": [
+      0,
+      6,
+      20
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 248,
+     "cell": [
+      0,
+      1,
+      9
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 256,
+     "cell": [
+      0,
+      0,
+      2
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 272,
+     "cell": [
+      0,
+      6,
+      20
+     ],
+     "from": "sE",
+     "to": "w",
+     "blocks": 162
+    },
+    {
+     "probe": 290,
+     "cell": [
+      0,
+      1,
+      11
+     ],
+     "from": "sE",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 303,
+     "cell": [
+      0,
+      1,
+      12
+     ],
+     "from": "r1E",
+     "to": "#",
+     "blocks": 161
+    },
+    {
+     "probe": 312,
+     "cell": [
+      0,
+      1,
+      16
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161
+    },
+    {
+     "probe": 344,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 161
+    },
+    {
+     "probe": 350,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 161
+    },
+    {
+     "probe": 390,
+     "cell": [
+      0,
+      9,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161
+    }
+   ],
+   "bad_states": [],
+   "first_bad_probe": null,
+   "probes": 402,
+   "cpu_s": 368.9,
+   "end_blocks": 161,
+   "end_layout": "name: c17_seed\nlayer\nL:N1 w sE # tE w . . . . . . . . . . . . . . . .\n. . . . . w w w w cE cE r1E # w sE w r1E # tE w . .\n. w w # tE w . . . . . . . . . . . . . w sE O:N22\nL:N3 w . . . . . . L:N2 r1E # tE w . w w w # tE w . .\n. w sE # tE w . . . . . . w w w . . . . . . .\n. . . . . w w w w w # tE w . w sE w # tE w . .\nL:N6 cE w # tE w . w . . . . . . . . . . . w w O:N23\n. . . . . . . w cE w # tE w . w cE w # tE w . .\n. . . . . . . . . . . . w w w . . . . . . .\n. . . . . . . . L:N7 r1E # tE w . . . . . . . . .\n",
+   "end_j1_verdict": "ACCEPT"
+  },
+  {
+   "judge": "J1",
+   "run_seed": 2,
+   "start_blocks": 162,
+   "moves": [
+    {
+     "probe": 11,
+     "cell": [
+      0,
+      6,
+      7
+     ],
+     "from": "w",
+     "to": "r1S",
+     "blocks": 162
+    },
+    {
+     "probe": 37,
+     "cell": [
+      0,
+      3,
+      16
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 43,
+     "cell": [
+      0,
+      1,
+      15
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 49,
+     "cell": [
+      0,
+      1,
+      16
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 64,
+     "cell": [
+      0,
+      7,
+      16
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 91,
+     "cell": [
+      0,
+      3,
+      15
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 92,
+     "cell": [
+      0,
+      7,
+      8
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 100,
+     "cell": [
+      0,
+      1,
+      15
+     ],
+     "from": "cE",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 107,
+     "cell": [
+      0,
+      3,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 112,
+     "cell": [
+      0,
+      5,
+      8
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 125,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 126,
+     "cell": [
+      0,
+      0,
+      1
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 129,
+     "cell": [
+      0,
+      5,
+      15
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 139,
+     "cell": [
+      0,
+      1,
+      12
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 151,
+     "cell": [
+      0,
+      3,
+      16
+     ],
+     "from": "sE",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 153,
+     "cell": [
+      0,
+      1,
+      16
+     ],
+     "from": "cE",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 155,
+     "cell": [
+      0,
+      1,
+      6
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 164,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 198,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "sE",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 212,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "sE",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 215,
+     "cell": [
+      0,
+      1,
+      13
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 222,
+     "cell": [
+      0,
+      0,
+      2
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 224,
+     "cell": [
+      0,
+      1,
+      13
+     ],
+     "from": "r1E",
+     "to": "w",
+     "blocks": 162
+    },
+    {
+     "probe": 247,
+     "cell": [
+      0,
+      7,
+      16
+     ],
+     "from": "r1E",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 321,
+     "cell": [
+      0,
+      1,
+      8
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 340,
+     "cell": [
+      0,
+      0,
+      1
+     ],
+     "from": "sE",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 350,
+     "cell": [
+      0,
+      1,
+      10
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 354,
+     "cell": [
+      0,
+      1,
+      13
+     ],
+     "from": "w",
+     "to": "#",
+     "blocks": 161
+    },
+    {
+     "probe": 376,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "r1E",
+     "to": "w",
+     "blocks": 161
+    },
+    {
+     "probe": 391,
+     "cell": [
+      0,
+      7,
+      8
+     ],
+     "from": "cE",
+     "to": "sE",
+     "blocks": 161
+    }
+   ],
+   "bad_states": [],
+   "first_bad_probe": null,
+   "probes": 403,
+   "cpu_s": 378.6,
+   "end_blocks": 161,
+   "end_layout": "name: c17_seed\nlayer\nL:N1 r1E sE # tE w . . . . . . . . . . . . . . . .\n. . . . . w sE w sE w r1E w cE # r1E sE r1E # tE w . .\n. w w # tE w . . . . . . . . . . . . . w w O:N22\nL:N3 w . . . . . . L:N2 r1E # tE w . w r1E cE # tE w . .\n. w w # tE w . . . . . . w w w . . . . . . .\n. . . . . w w w r1E w # tE w . w r1E w # tE w . .\nL:N6 w w # tE w . r1S . . . . . . . . . . . w w O:N23\n. . . . . . . w sE w # tE w . w w cE # tE w . .\n. . . . . . . . . . . . w w w . . . . . . .\n. . . . . . . . L:N7 w # tE w . . . . . . . . .\n",
+   "end_j1_verdict": "ACCEPT"
+  },
+  {
+   "judge": "J1",
+   "run_seed": 3,
+   "start_blocks": 162,
+   "moves": [
+    {
+     "probe": 37,
+     "cell": [
+      0,
+      6,
+      7
+     ],
+     "from": "w",
+     "to": "cS",
+     "blocks": 162
+    },
+    {
+     "probe": 63,
+     "cell": [
+      0,
+      1,
+      8
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 70,
+     "cell": [
+      0,
+      6,
+      1
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 77,
+     "cell": [
+      0,
+      3,
+      15
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 91,
+     "cell": [
+      0,
+      6,
+      20
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 157,
+     "cell": [
+      0,
+      3,
+      16
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 170,
+     "cell": [
+      0,
+      1,
+      9
+     ],
+     "from": "w",
+     "to": "#",
+     "blocks": 161
+    },
+    {
+     "probe": 193,
+     "cell": [
+      0,
+      6,
+      2
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161
+    },
+    {
+     "probe": 199,
+     "cell": [
+      0,
+      3,
+      15
+     ],
+     "from": "r1E",
+     "to": "cE",
+     "blocks": 161
+    },
+    {
+     "probe": 219,
+     "cell": [
+      0,
+      3,
+      16
+     ],
+     "from": "r1E",
+     "to": "sE",
+     "blocks": 161
+    },
+    {
+     "probe": 236,
+     "cell": [
+      0,
+      7,
+      9
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 161
+    },
+    {
+     "probe": 269,
+     "cell": [
+      0,
+      2,
+      2
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 161
+    },
+    {
+     "probe": 286,
+     "cell": [
+      0,
+      6,
+      1
+     ],
+     "from": "sE",
+     "to": "w",
+     "blocks": 161
+    },
+    {
+     "probe": 290,
+     "cell": [
+      0,
+      7,
+      16
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 161
+    },
+    {
+     "probe": 295,
+     "cell": [
+      0,
+      6,
+      2
+     ],
+     "from": "r1E",
+     "to": "cE",
+     "blocks": 161
+    },
+    {
+     "probe": 297,
+     "cell": [
+      0,
+      4,
+      2
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161
+    },
+    {
+     "probe": 300,
+     "cell": [
+      0,
+      0,
+      1
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161
+    },
+    {
+     "probe": 303,
+     "cell": [
+      0,
+      6,
+      1
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161
+    },
+    {
+     "probe": 326,
+     "cell": [
+      0,
+      1,
+      10
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 161
+    },
+    {
+     "probe": 344,
+     "cell": [
+      0,
+      1,
+      16
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161
+    },
+    {
+     "probe": 355,
+     "cell": [
+      0,
+      1,
+      11
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161
+    },
+    {
+     "probe": 360,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 161
+    },
+    {
+     "probe": 377,
+     "cell": [
+      0,
+      6,
+      2
+     ],
+     "from": "cE",
+     "to": "w",
+     "blocks": 161
+    },
+    {
+     "probe": 384,
+     "cell": [
+      0,
+      5,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161
+    }
+   ],
+   "bad_states": [],
+   "first_bad_probe": null,
+   "probes": 400,
+   "cpu_s": 362.1,
+   "end_blocks": 161,
+   "end_layout": "name: c17_seed\nlayer\nL:N1 r1E w # tE w . . . . . . . . . . . . . . . .\n. . . . . w w w r1E # sE r1E w w w w r1E # tE w . .\n. w sE # tE w . . . . . . . . . . . . . w w O:N22\nL:N3 w . . . . . . L:N2 w # tE w . w cE sE # tE w . .\n. w r1E # tE w . . . . . . w w w . . . . . . .\n. . . . . w w w w r1E # tE w . w w w # tE w . .\nL:N6 r1E w # tE w . cS . . . . . . . . . . . w r1E O:N23\n. . . . . . . w w cE # tE w . w cE sE # tE w . .\n. . . . . . . . . . . . w w w . . . . . . .\n. . . . . . . . L:N7 w # tE w . . . . . . . . .\n",
+   "end_j1_verdict": "ACCEPT"
+  },
+  {
+   "judge": "J1",
+   "run_seed": 4,
+   "start_blocks": 162,
+   "moves": [
+    {
+     "probe": 2,
+     "cell": [
+      0,
+      3,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 5,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 17,
+     "cell": [
+      0,
+      3,
+      16
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 37,
+     "cell": [
+      0,
+      9,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 44,
+     "cell": [
+      0,
+      8,
+      13
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 46,
+     "cell": [
+      0,
+      6,
+      7
+     ],
+     "from": "w",
+     "to": "cS",
+     "blocks": 162
+    },
+    {
+     "probe": 51,
+     "cell": [
+      0,
+      2,
+      20
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 54,
+     "cell": [
+      0,
+      3,
+      9
+     ],
+     "from": "r1E",
+     "to": "w",
+     "blocks": 162
+    },
+    {
+     "probe": 89,
+     "cell": [
+      0,
+      6,
+      7
+     ],
+     "from": "cS",
+     "to": "sS",
+     "blocks": 162
+    },
+    {
+     "probe": 108,
+     "cell": [
+      0,
+      8,
+      13
+     ],
+     "from": "cE",
+     "to": "w",
+     "blocks": 162
+    },
+    {
+     "probe": 126,
+     "cell": [
+      0,
+      1,
+      6
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 127,
+     "cell": [
+      0,
+      7,
+      9
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 136,
+     "cell": [
+      0,
+      9,
+      9
+     ],
+     "from": "r1E",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 144,
+     "cell": [
+      0,
+      1,
+      12
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 171,
+     "cell": [
+      0,
+      7,
+      9
+     ],
+     "from": "cE",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 174,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "cE",
+     "to": "w",
+     "blocks": 162
+    },
+    {
+     "probe": 184,
+     "cell": [
+      0,
+      5,
+      9
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 185,
+     "cell": [
+      0,
+      4,
+      2
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 291,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 294,
+     "cell": [
+      0,
+      1,
+      10
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 313,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 393,
+     "cell": [
+      0,
+      0,
+      1
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 394,
+     "cell": [
+      0,
+      7,
+      7
+     ],
+     "from": "w",
+     "to": "#",
+     "blocks": 161
+    },
+    {
+     "probe": 398,
+     "cell": [
+      0,
+      1,
+      9
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 161
+    }
+   ],
+   "bad_states": [],
+   "first_bad_probe": null,
+   "probes": 402,
+   "cpu_s": 393.9,
+   "end_blocks": 161,
+   "end_layout": "name: c17_seed\nlayer\nL:N1 r1E w # tE w . . . . . . . . . . . . . . . .\n. . . . . w sE w w sE r1E w cE w sE w w # tE w . .\n. w w # tE w . . . . . . . . . . . . . w r1E O:N22\nL:N3 w . . . . . . L:N2 w # tE w . w w r1E # tE w . .\n. w r1E # tE w . . . . . . w w w . . . . . . .\n. . . . . w w w w cE # tE w . w w w # tE w . .\nL:N6 w w # tE w . sS . . . . . . . . . . . w w O:N23\n. . . . . . . # w sE # tE w . w sE w # tE w . .\n. . . . . . . . . . . . w w w . . . . . . .\n. . . . . . . . L:N7 cE # tE w . . . . . . . . .\n",
+   "end_j1_verdict": "ACCEPT"
+  },
+  {
+   "judge": "J1",
+   "run_seed": 5,
+   "start_blocks": 162,
+   "moves": [
+    {
+     "probe": 1,
+     "cell": [
+      0,
+      6,
+      1
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 10,
+     "cell": [
+      0,
+      4,
+      13
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 13,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 29,
+     "cell": [
+      0,
+      9,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 43,
+     "cell": [
+      0,
+      9,
+      9
+     ],
+     "from": "r1E",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 48,
+     "cell": [
+      0,
+      1,
+      15
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 64,
+     "cell": [
+      0,
+      1,
+      13
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 95,
+     "cell": [
+      0,
+      8,
+      13
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 102,
+     "cell": [
+      0,
+      5,
+      15
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 114,
+     "cell": [
+      0,
+      4,
+      13
+     ],
+     "from": "sE",
+     "to": "r1E",
+     "blocks": 162
+    },
+    {
+     "probe": 117,
+     "cell": [
+      0,
+      3,
+      15
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 141,
+     "cell": [
+      0,
+      6,
+      20
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 143,
+     "cell": [
+      0,
+      1,
+      7
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 149,
+     "cell": [
+      0,
+      6,
+      1
+     ],
+     "from": "r1E",
+     "to": "sE",
+     "blocks": 162
+    },
+    {
+     "probe": 156,
+     "cell": [
+      0,
+      1,
+      6
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 162
+    },
+    {
+     "probe": 178,
+     "cell": [
+      0,
+      1,
+      12
+     ],
+     "from": "w",
+     "to": "#",
+     "blocks": 161
+    },
+    {
+     "probe": 184,
+     "cell": [
+      0,
+      1,
+      9
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 161
+    },
+    {
+     "probe": 186,
+     "cell": [
+      0,
+      1,
+      14
+     ],
+     "from": "sE",
+     "to": "#",
+     "blocks": 160
+    },
+    {
+     "probe": 212,
+     "cell": [
+      0,
+      5,
+      6
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 160
+    },
+    {
+     "probe": 229,
+     "cell": [
+      0,
+      5,
+      16
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 160
+    },
+    {
+     "probe": 254,
+     "cell": [
+      0,
+      6,
+      7
+     ],
+     "from": "w",
+     "to": "cS",
+     "blocks": 160
+    },
+    {
+     "probe": 258,
+     "cell": [
+      0,
+      6,
+      7
+     ],
+     "from": "cS",
+     "to": "sS",
+     "blocks": 160
+    },
+    {
+     "probe": 271,
+     "cell": [
+      0,
+      9,
+      9
+     ],
+     "from": "sE",
+     "to": "cE",
+     "blocks": 160
+    },
+    {
+     "probe": 280,
+     "cell": [
+      0,
+      3,
+      16
+     ],
+     "from": "w",
+     "to": "cE",
+     "blocks": 160
+    },
+    {
+     "probe": 287,
+     "cell": [
+      0,
+      1,
+      16
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 160
+    },
+    {
+     "probe": 288,
+     "cell": [
+      0,
+      7,
+      15
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 160
+    },
+    {
+     "probe": 319,
+     "cell": [
+      0,
+      1,
+      9
+     ],
+     "from": "r1E",
+     "to": "sE",
+     "blocks": 160
+    },
+    {
+     "probe": 327,
+     "cell": [
+      0,
+      3,
+      15
+     ],
+     "from": "sE",
+     "to": "r1E",
+     "blocks": 160
+    },
+    {
+     "probe": 362,
+     "cell": [
+      0,
+      1,
+      11
+     ],
+     "from": "w",
+     "to": "sE",
+     "blocks": 160
+    },
+    {
+     "probe": 363,
+     "cell": [
+      0,
+      4,
+      2
+     ],
+     "from": "w",
+     "to": "r1E",
+     "blocks": 160
+    }
+   ],
+   "bad_states": [],
+   "first_bad_probe": null,
+   "probes": 403,
+   "cpu_s": 383.6,
+   "end_blocks": 160,
+   "end_layout": "name: c17_seed\nlayer\nL:N1 w w # tE w . . . . . . . . . . . . . . . .\n. . . . . w cE sE w sE w sE # cE # sE r1E # tE w . .\n. w w # tE w . . . . . . . . . . . . . w w O:N22\nL:N3 w . . . . . . L:N2 w # tE w . w r1E cE # tE w . .\n. w r1E # tE w . . . . . . w r1E w . . . . . . .\n. . . . . w r1E w w w # tE w . w sE sE # tE w . .\nL:N6 sE w # tE w . sS . . . . . . . . . . . w sE O:N23\n. . . . . . . w w w # tE w . w r1E w # tE w . .\n. . . . . . . . . . . . w cE w . . . . . . .\n. . . . . . . . L:N7 cE # tE w . . . . . . . . .\n",
+   "end_j1_verdict": "ACCEPT"
+  }
+ ]
+}

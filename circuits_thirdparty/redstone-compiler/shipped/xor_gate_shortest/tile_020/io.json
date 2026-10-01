@@ -1,0 +1,23 @@
+{
+ "name": "rc__shipped__xor_gate_shortest__tile_020",
+ "inputs": {
+  "a": [
+   6,
+   2,
+   0
+  ],
+  "b": [
+   8,
+   2,
+   0
+  ]
+ },
+ "outputs": {
+  "y": [
+   7,
+   2,
+   3
+  ]
+ },
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d test/xor-gate-shortest.nbt, sample 20 (NBT x 10..19, z 90..99), cut out unchanged. Outputs found by probe search (the tool records none): y: 1 matching positions (chosen [7, 2, 3] redstone_wire; all: [7, 2, 3])"
+}

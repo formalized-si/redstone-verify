@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/and2/spec.v",
+ "top": "and2",
+ "circuit": "and2",
+ "tool_input": "circuits_thirdparty/reda/and2/tool_input.v",
+ "io": "tool pinout"
+}

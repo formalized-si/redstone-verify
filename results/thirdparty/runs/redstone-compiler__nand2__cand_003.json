@@ -1,0 +1,142 @@
+{
+ "layout": "circuits_thirdparty/redstone-compiler/nand2/cand_003/layout.rsi",
+ "spec": "circuits/nand2/spec.v",
+ "stages": {
+  "extract": {
+   "ok": true,
+   "msg": "15 graph nodes",
+   "time_s": 0.004
+  },
+  "subset": {
+   "ok": false,
+   "msg": "SEQUENTIAL: feedback loop through nodes torch[8, 2, 2] -> torch[8, 2, 2]",
+   "time_s": 0.0206
+  }
+ },
+ "verdict": "REJECT",
+ "import_stats": {
+  "bbox": [
+   6,
+   6,
+   4
+  ],
+  "blocks": 31,
+  "by_type": {
+   "lever": 2,
+   "solid": 16,
+   "torch": 2,
+   "wire": 11
+  },
+  "floor_blocks": 0,
+  "import": {
+   "added_blocks": 4,
+   "format": "structure",
+   "mapped_to_sandstone": {
+    "minecraft:sandstone": 2,
+    "minecraft:stone_bricks": 14
+   },
+   "name": "rc__nand2__cand_003",
+   "observer_outputs": {
+    "y": [
+     8,
+     4,
+     2
+    ]
+   },
+   "shift": [
+    0,
+    0,
+    1
+   ],
+   "source": {
+    "bytes": 353,
+    "file": "candidate-003.nbt",
+    "sha256": "87e260545bf7172775142376ba81a398115e8064d504673d8c6f3e2a087e8ca0"
+   },
+   "structure_blocks": 27,
+   "wire_shapes": {
+    "connectivity_differs": 2,
+    "differ_from_file": 5,
+    "examples": [
+     {
+      "file": "n=none,e=side,s=side,w=none",
+      "placed": "n=none,e=side,s=up,w=side",
+      "pos": [
+       8,
+       3,
+       1
+      ]
+     },
+     {
+      "file": "n=none,e=side,s=none,w=side",
+      "placed": "n=side,e=none,s=none,w=side",
+      "pos": [
+       6,
+       4,
+       1
+      ]
+     },
+     {
+      "file": "n=none,e=side,s=none,w=side",
+      "placed": "n=none,e=up,s=none,w=side",
+      "pos": [
+       9,
+       1,
+       2
+      ]
+     },
+     {
+      "file": "n=side,e=none,s=none,w=side",
+      "placed": "n=up,e=none,s=none,w=side",
+      "pos": [
+       10,
+       2,
+       2
+      ]
+     },
+     {
+      "file": "n=side,e=none,s=side,w=none",
+      "placed": "n=up,e=none,s=up,w=none",
+      "pos": [
+       5,
+       3,
+       2
+      ]
+     },
+     {
+      "file": "n=none,e=side,s=side,w=none",
+      "placed": "n=none,e=side,s=up,w=side",
+      "pos": [
+       8,
+       3,
+       1
+      ]
+     },
+     {
+      "file": "n=none,e=side,s=none,w=side",
+      "placed": "n=side,e=none,s=none,w=side",
+      "pos": [
+       6,
+       4,
+       1
+      ]
+     }
+    ],
+    "file_has_shapes": true,
+    "wires": 11
+   }
+  },
+  "name": "rc__nand2__cand_003",
+  "volume": 144
+ },
+ "entry": {
+  "tool": "redstone-compiler",
+  "kind": "compiled-candidate",
+  "spec": "circuits/nand2/spec.v",
+  "top": "nand2",
+  "circuit": "nand2",
+  "tool_input": "circuits_thirdparty/redstone-compiler/nand2/tool_input.v",
+  "io": "tool ports (candidate json) + test-bench levers"
+ },
+ "wall_s": 0.07
+}

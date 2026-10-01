@@ -1,0 +1,22 @@
+[package]
+name = "rsv"
+version = "0.1.0"
+edition = "2024"
+description = "Redstone verification helper: layout -> world/schematic, redpiler graph export, cosimulation"
+publish = false
+
+# MCHPRS pinned to the commit the semantics and cosim were validated against.
+# Bumping it = new epoch (re-run `make suite`, re-check docs/SEMANTICS.md).
+[dependencies]
+mchprs_world = { git = "https://github.com/MCHPR/MCHPRS", rev = "a056d7f3bc372db6894cf70574cfedd59db6900a", features = ["testing"] }
+mchprs_blocks = { git = "https://github.com/MCHPR/MCHPRS", rev = "a056d7f3bc372db6894cf70574cfedd59db6900a" }
+mchprs_redpiler = { git = "https://github.com/MCHPR/MCHPRS", rev = "a056d7f3bc372db6894cf70574cfedd59db6900a" }
+mchprs_redstone = { git = "https://github.com/MCHPR/MCHPRS", rev = "a056d7f3bc372db6894cf70574cfedd59db6900a" }
+mchprs_schematic = { git = "https://github.com/MCHPR/MCHPRS", rev = "a056d7f3bc372db6894cf70574cfedd59db6900a" }
+serde_json = "1.0"
+anyhow = "1.0"
+# NBT reader for imported structures (epoch 1): the source MCHPRS itself uses, pinned by Cargo.lock
+hematite-nbt = { git = "https://github.com/StackDoubleFlow/hematite_nbt" }
+
+[profile.release]
+opt-level = 3

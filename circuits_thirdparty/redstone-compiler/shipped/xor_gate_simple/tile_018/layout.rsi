@@ -1,0 +1,30 @@
+{
+ "format": "rsv-import/1",
+ "name": "rc__shipped__xor_gate_simple__tile_018",
+ "source": {
+  "file": "tile.nbt",
+  "sha256": "11bd8c9c4c3d0bb8e0bb2ad21d50e23eb18b54b5d1a4da6d3e8df1402f0e636a",
+  "bytes": 400
+ },
+ "inputs": {
+  "a": [
+   1,
+   3,
+   0
+  ],
+  "b": [
+   0,
+   3,
+   4
+  ]
+ },
+ "outputs": {
+  "y": [
+   2,
+   1,
+   1
+  ]
+ },
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d test/xor-gate-simple.nbt, sample 18 (NBT x 10..19, z 70..79), cut out unchanged. Outputs found by probe search (the tool records none): y: 5 matching positions (chosen [2, 1, 1] redstone_wire; all: [2, 1, 1], [3, 2, 1], [4, 2, 1], [4, 2, 2], [4, 2, 3])",
+ "data_base64": "H4sIAAAAAAAC/62UPU/DMBCGLzmnTcLQDSYWfgEzMzNiYq3c9Eot3LiyDZX49diNoiLLToxKpET5ePT4te+cFgDh5plb/kbaCNUDrEwDzIhvQvAfAarxbGB55JKspdY9NjWwF34gWB1ET53mO/sk6Yt0C+2rVkfSVpBx0I53BOzEpaxh4R5E/w6MuLG186kTadpCtePSEMBVzhNNOu8vTvfZWNXT2hvWVuluH4wQBEUp7P8IK6M+7T5hvIsZhaZw+j6UL9KWaqjO84XisR5WYHj/Z2fVK233EekQ+L+tV0WNh0tIby/SwbjRovsw0MBiI5W788380AAelRlb3h+FP9GNYLl1OueLM2UGgxkMm2HKIE+VYMoMBjMYNsPgcJnMjEFmTDC/xyoCpojUoowwYR5IMFPrXI71mGHCPCzClDPrU0bqlWJwhgnnvkwwRYZnqn9GBjMYNlGvc3/N9DNm7EGM7AuWYHAiD8sYi2Xsd5ax31kk8zLBTNWCRea1cExNvRX+Rzm08g+RTVDx4gcAAA=="
+}

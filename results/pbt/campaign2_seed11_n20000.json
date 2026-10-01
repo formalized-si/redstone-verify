@@ -1,0 +1,19 @@
+{
+ "n": 20000,
+ "seed": 11,
+ "counts": {
+  "ok": 16873,
+  "sequential": 1172,
+  "unsupported": 1800,
+  "extract": 155
+ },
+ "ok_live": 8828,
+ "ok_live_with_components": 7975,
+ "max_nodes": 39,
+ "mean_nodes": 13.357494221537367,
+ "mismatches": 0,
+ "note": "second campaign: support-aware generator (tools/pbt.py legalize), rsv placement check; 2026-09-28, Apple M4, 9 jobs, 6m44s; the 155 extract failures were re-generated from their seeds and all fail with \"layout does not settle\" (oscillators)",
+ "extract_reasons": {
+  "oscillates": 155
+ }
+}

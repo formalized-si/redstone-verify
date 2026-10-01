@@ -1,0 +1,4 @@
+name: probe_lamp_conducts
+% does a comparator-powered lamp power adjacent dust? z lit only if lamp y conducts
+layer
+L:a sE O:y w w O:z

@@ -1,0 +1,14 @@
+ok  unmodified                                 test_random says PASS
+ok  third_clause_dropped                       test_random says FAIL
+ok  second_clause_dropped                      test_random says FAIL
+ok  wrong_sign_in_second_clause                test_random says FAIL
+ok  third_clause_forgets_negation_of_rhs1      test_random says FAIL
+ok  goal_clause_negated                        test_random says FAIL
+ok  constants_swapped                          test_random says FAIL
+ok  constant_output_true_asserts_false         test_random says FAIL
+ok  constant_output_false_asserts_nothing      test_random says FAIL
+ok  variables_renumbered_off_by_one            test_random says FAIL
+ok  goal_clause_missing                        test_random says FAIL
+ok  first_clause_ignores_rhs0_polarity         test_random says FAIL
+broken encoders detected: 11 of 11
+PASS: test_random_power

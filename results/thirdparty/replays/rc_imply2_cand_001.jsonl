@@ -1,0 +1,4 @@
+{"in": {"a": 0, "b": 0}, "spec": {"y": 1}, "rc_simulator": {"y": 0}, "mchprs_settled": false, "mchprs_oscillating": [["wire", [1, 4, 9]], ["wire", [3, 4, 9]], ["wire", [1, 4, 10]], ["wire", [3, 4, 10]], ["wire", [1, 4, 11]], ["torch", [2, 4, 11]], ["wire", [1, 4, 12]], ["wire", [2, 4, 12]], ["wire", [2, 5, 9]]]}
+{"in": {"a": 1, "b": 0}, "spec": {"y": 0}, "rc_simulator": {"y": 1}, "mchprs_settled": true, "mchprs_oscillating": []}
+{"in": {"a": 0, "b": 1}, "spec": {"y": 1}, "rc_simulator": {"y": 1}, "mchprs_settled": true, "mchprs_oscillating": []}
+{"in": {"a": 1, "b": 1}, "spec": {"y": 1}, "rc_simulator": {"y": 1}, "mchprs_settled": true, "mchprs_oscillating": []}

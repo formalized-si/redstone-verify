@@ -1,0 +1,273 @@
+{
+ "layout": "skip18_ok1",
+ "n": 18,
+ "family": "ok1",
+ "j": null,
+ "kind": "ok",
+ "pred_log2p": null,
+ "load_start": [
+  6.24,
+  8.83,
+  10.62
+ ],
+ "host": "ip-private",
+ "layout_sha256": "a58ff985c1e7a770f1e75945660487706f606188feb8fd387aa98c0c48d62c09",
+ "spec": "results/exp_weak/wide/specs/add18/spec.v",
+ "started": "2026-09-29 13:13:58",
+ "gate": {
+  "verdict": "REJECT",
+  "wall_s": 46.91,
+  "stage_ok": {
+   "extract": true,
+   "subset": true,
+   "ports": true,
+   "prove": true,
+   "certify": true,
+   "lean": true,
+   "cosim_redstone": false,
+   "cosim_redpiler": false
+  },
+  "stage_time_s": {
+   "extract": 0.0473,
+   "subset": 0.0299,
+   "ports": 0.0076,
+   "prove": 0.64,
+   "certify": 7.2114,
+   "lean": 38.9077,
+   "cosim_redstone": 0.0096,
+   "cosim_redpiler": 0.009
+  },
+  "first_fail": "cosim_redstone",
+  "prove": {
+   "ok": true,
+   "msg": "SAT: miter output unreachable for all inputs",
+   "counterexample": null,
+   "replay": null
+  },
+  "certify": {
+   "ok": true,
+   "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+   "step_time_s": {
+    "yosys": 3.098,
+    "aig2cnf": 0.3108,
+    "cadical": 0.7491,
+    "rup_check": 1.4106,
+    "lrat-check": 0.157,
+    "cake_lpr": 0.7935
+   },
+   "cnf": [
+    "76735",
+    "215717"
+   ],
+   "aig_ands": 71905,
+   "proof_bytes": 6954763,
+   "checkers": [
+    "cake_lpr",
+    "lrat-check",
+    "rup_check"
+   ]
+  },
+  "lean": {
+   "ok": true,
+   "msg": "PROVED (bv_decide route; axioms: propext, Classical.choice, Quot.sound, Generated.cert.steady_correct._native.bv_decide.ax_1_9)"
+  },
+  "cosim": {
+   "redstone": {
+    "ok": false,
+    "tests_vs_spec_pass": null,
+    "vectors": null,
+    "msg": "Error: 37 inputs: at most 32 supported"
+   },
+   "redpiler": {
+    "ok": false,
+    "tests_vs_spec_pass": null,
+    "vectors": null,
+    "msg": "Error: 37 inputs: at most 32 supported"
+   }
+  },
+  "metrics": {
+   "blocks": 3688,
+   "volume": 14400,
+   "components": 310,
+   "max_settle_ticks": null,
+   "glitches": 0
+  }
+ },
+ "n_inputs": 37,
+ "frontend_s": 0.0848,
+ "engine": false,
+ "aig": {
+  "inputs": 37,
+  "ands_cone": 5603,
+  "ands_raw": 71905,
+  "free_inputs": 0,
+  "build_s": 0.1268,
+  "yosys_aiger_s": 3.098,
+  "compile_s": 0.0057
+ },
+ "random": {
+  "100000": {
+   "seeds": [
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0093
+    },
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0093
+    },
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0092
+    },
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0092
+    },
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0093
+    }
+   ],
+   "time_s": 0.0093,
+   "hits_seed0": 0,
+   "detect_seed0": false
+  },
+  "1000000": {
+   "seeds": [
+    {
+     "vectors": 1000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.05
+    },
+    {
+     "vectors": 1000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0488
+    },
+    {
+     "vectors": 1000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0473
+    },
+    {
+     "vectors": 1000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.047
+    },
+    {
+     "vectors": 1000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0472
+    }
+   ],
+   "time_s": 0.0473,
+   "hits_seed0": 0,
+   "detect_seed0": false
+  },
+  "10000000": {
+   "seeds": [
+    {
+     "vectors": 10000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.4792
+    },
+    {
+     "vectors": 10000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.4682
+    },
+    {
+     "vectors": 10000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.4678
+    },
+    {
+     "vectors": 10000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.468
+    },
+    {
+     "vectors": 10000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.4719
+    }
+   ],
+   "time_s": 0.4682,
+   "hits_seed0": 0,
+   "detect_seed0": false
+  }
+ },
+ "enum_first": {
+  "verdict": "skipped",
+  "inputs": 37,
+  "time_s": 0.0
+ },
+ "enum_full": {
+  "verdict": "skipped",
+  "inputs": 37,
+  "time_s": 0.0
+ },
+ "abc_cec": {
+  "verdict": "pass",
+  "time_s": 0.3611,
+  "times": [
+   0.3616,
+   0.3611,
+   0.3602
+  ],
+  "verdicts": [
+   "pass"
+  ]
+ },
+ "abc_dcec": {
+  "verdict": "pass",
+  "time_s": 0.078,
+  "times": [
+   0.0787,
+   0.0779,
+   0.078
+  ],
+  "verdicts": [
+   "pass"
+  ]
+ },
+ "yosys_sat": {
+  "verdict": "pass",
+  "time_s": 0.6047,
+  "times": [
+   0.6033,
+   0.6047,
+   0.611
+  ],
+  "verdicts": [
+   "pass"
+  ]
+ },
+ "load_end": [
+  7.5,
+  8.79,
+  10.52
+ ],
+ "finished": "2026-09-29 13:14:51"
+}

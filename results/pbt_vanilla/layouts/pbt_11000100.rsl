@@ -1,0 +1,11 @@
+name: pbt_11000100
+layer
+L:i1 . L:i0
+r4N O:o0 #
+w L:i3 .
+L:i2 t #
+layer
+. tN .
+# # w
+. . .
+. . w

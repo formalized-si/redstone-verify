@@ -1,0 +1,16 @@
+{
+  "combined_score": 2.5,
+  "public": {
+    "verdict": "ACCEPT",
+    "blocks": 10,
+    "volume": 24,
+    "first_fail": null
+  },
+  "private": {
+    "j1_verdict": "ACCEPT",
+    "j1_first_fail": null,
+    "j1_why": null,
+    "gate_seconds": 1.547
+  },
+  "text_feedback": "J0 ACCEPT: 10 blocks (seed 25), volume 24. Score 2.500; fewer blocks is better."
+}

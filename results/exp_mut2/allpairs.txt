@@ -1,0 +1,5 @@
+mul2.seed.repeater_delay.6: repeater delay 1->2 at 0,22,5: engine trace differs False (0 of 19456 ticks), model differs False, settle bounds 15/15
+mul2.seed.repeater_delay.7: repeater delay 1->2 at 0,15,19: engine trace differs False (0 of 19456 ticks), model differs False, settle bounds 15/15
+mul2.seed.repeater_delay.8: repeater delay 1->2 at 0,15,15: engine trace differs False (0 of 19456 ticks), model differs False, settle bounds 15/15
+mul2.seed.repeater_delay.12: repeater delay 1->2 at 0,20,3: engine trace differs False (0 of 19456 ticks), model differs False, settle bounds 15/15
+mul2.seed.repeater_delay.0: repeater delay 1->2 at 0,0,9: engine trace differs True (352 of 20480 ticks), model differs True, settle bounds 15/16

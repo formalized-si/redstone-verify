@@ -1,0 +1,15 @@
+wrote output/xor2.blocks.txt
+wrote output/xor2.pinout.json
+circuit: xor2
+bounding box: 34 x 7 x 42
+non-air blocks: 193
+gate count: 5
+wrote output/xor2.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a            (23, 1, 38)
+    b            (26, 1, 39)
+  outputs (lamp, unless pinned):
+    y            (26, 0, 23)
+exit=0 seconds=11 top=xor2

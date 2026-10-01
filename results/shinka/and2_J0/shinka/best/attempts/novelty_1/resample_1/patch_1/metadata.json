@@ -1,0 +1,15 @@
+{
+  "generation": 4,
+  "novelty_attempt": 1,
+  "resample_attempt": 1,
+  "patch_attempt": 1,
+  "success": true,
+  "num_applied": 1,
+  "patch_name": "and2_sub_lever_on_block",
+  "patch_description": "I tested candidate layouts locally with the repo's `tools/shinka_redstone/evaluate.py`. The accepted layout scores 2.50 with 10 blocks, against 13 (1.92) for the current program.\n**What the test runs showed:**\n- A floor lever does not power a neighbouring solid block. A lever with a torch's support block directly beside it failed the proof.\n- A lever sitting on top of a sandstone block on layer 2 does power that block.\n- A wall torch hung on that block gives NOT b.\n- A torch next to a comparator side input does not work. A wire is needed between them.\n**The change:** the old chain was lever, wire, sandstone. I removed the wire and put lever b on layer 2, directly above the sandstone, which powers it. That saves the wire's block and its floor block.\n**Circuit:** the wall torch (tE) on the sandstone gives NOT b. A wire carries it to the side input of the subtract comparator. The comparator's rear input is lever a, so y = a \u2212 NOT b = a AND b. The gate accepted this layout, with 10 blocks.",
+  "error_msg": null,
+  "timestamp": "2026-09-30T12:23:29.335335",
+  "llm_cost": 0.29866119999999996,
+  "llm_model": "headless/claude@claude-sonnet-5-5",
+  "headless_prompt_path": "<scratch>"
+}

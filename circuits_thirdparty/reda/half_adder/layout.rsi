@@ -1,0 +1,35 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__half_adder",
+ "source": {
+  "file": "half_adder.litematic",
+  "sha256": "ad2595928d75eb447823f8111eea23596520d4aeb4988d390deb3c4f6ae35b13",
+  "bytes": 677
+ },
+ "inputs": {
+  "a": [
+   26,
+   1,
+   37
+  ],
+  "b": [
+   29,
+   1,
+   34
+  ]
+ },
+ "outputs": {
+  "c": [
+   29,
+   0,
+   28
+  ],
+  "s": [
+   29,
+   0,
+   23
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v half_adder` (tool_input.v = circuits/half_adder/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps).",
+ "data_base64": "H4sIAAAAAAAA/+1UwW7UMBAdJ9luSFuRLEhISEghEtAjXLmVtuJUtGpRxa1yN7PdCG+8cryU9sQn9FP4FD4JO93EzrLdQ9sLld8l45n3nmfsJBGAD88PixJHgo7lPpX0BEVV8BLg2Tsf+u0K+j5Ex/MzkyARhIcoaa5EIQRf6BQhmlA2PqV5jiKEjd25nHABwdHB/m4Im/tYjUQxk1qefMYSBZWYp2eXqSb4sHmE56q2x+el1P4q85VLyk44mytvePOryXxifPS9Upw/gcoUU9wTqL1ggQC2dPaQ58W4MOkItg/KEeNVUZ4fF1foA/mp0jvqeameG+p5pdea2b9pporsmdTEQ6XWEyy0sNDCQqulwVrvJ5DU7R9L1fGQMpQSI1XZas5we9pcx0daqC2joeAzFLJANXFDempIleQl3kJ7YWgC85p5elGILj2E3oxfoADy3igHtnKmT1csi3Jk9BLIB3XTYzpSZwq9kgs5CaFf+6mDD6SYozF9taodytip5GI0WfJvTAOklQzBZ4V8EL+myVWGd5p60eBtQ1tXxfDHP4aBckHojRnnYs1J9saUVffu9ALXdbrqbWF0Olsyrg9uuZ+7Xe1NPw92E72Kz1e9f1uwab459Xl438Dh8eLahEkSd0okMbFdUTEhxCY2BnFda3nXmtgsYqOJIbH3SUhiMnEMbRtx3VGHa0SGBiTWvZt9Y7vfmMSWqGOR2BOTpX0IODhAasK3O68774iXdWjEij3fM7XdJs7Sutby9MJrF96gjV9mMDT6bKCEmRGp1SLOdGh1ERtVZmjgpUPFHLT7zuyxfg9SS2QjyzLj0ZlWow8ODl0svyPdItwTaWdl/6/X/auTWx0cHB4vvDMrXsNb98k6ODg4ODj81/gLoXHPjrwXAAA="
+}

@@ -1,0 +1,36 @@
+{
+ "n": 20000,
+ "seed": 11,
+ "epoch1": true,
+ "counts": {
+  "sequential": 1227,
+  "ok": 16683,
+  "unsupported": 1905,
+  "extract": 154,
+  "no_outputs": 31
+ },
+ "ok_live": 10373,
+ "ok_live_with_components": 9541,
+ "max_nodes": 37,
+ "mean_nodes": 12.81466163160103,
+ "mismatches": 0,
+ "extract_reasons": {
+  "oscillates": 154
+ },
+ "observer_outputs_checked": {
+  "comparator/constant": 5138,
+  "comparator/toggles": 1048,
+  "repeater/constant": 4124,
+  "repeater/toggles": 937,
+  "torch/constant": 4636,
+  "torch/toggles": 198,
+  "wire/constant": 8948,
+  "wire/toggles": 7221
+ },
+ "wall_levers": {
+  "ok_layouts_with_wall_levers": 8273,
+  "wall_levers": 10682,
+  "of_them_with_a_toggling_output": 5669
+ },
+ "note": "epoch 1 validation (docs/DECISIONS.md): tools/pbt.py --epoch1 --n 20000 --seed 11 --jobs 4 with rsv 3296e88 (frozen copy); 2026-09-28, Apple M4 shared with other jobs. Every in-subset layout: model (graph2v with observer outputs) == MCHPRS vanilla-port == redpiler on all lever vectors. A first run of the same seed (8 jobs) gave identical records."
+}

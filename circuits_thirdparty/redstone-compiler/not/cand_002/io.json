@@ -1,0 +1,26 @@
+{
+ "name": "rc__not__cand_002",
+ "inputs": {
+  "a": [
+   1,
+   4,
+   12
+  ]
+ },
+ "outputs": {
+  "y": [
+   0,
+   5,
+   12
+  ]
+ },
+ "add_blocks": [
+  [
+   1,
+   4,
+   12,
+   "minecraft:lever[face=wall,facing=east,powered=false]"
+  ]
+ ],
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d: local-placement candidate 2 of `redstone-compiler tool_input.rcir` (tool_input.v lowered, combinational-samples 64). Ports from candidate-002.json; inputs are wires (or a block) driven by a test-bench lever (add_blocks). input a: block (stone_bricks; the tool expects the driver to power it) at [0, 4, 12], test-bench lever[face=wall,facing=east,powered=false] at [1, 4, 12]; output y at [0, 5, 12]: redstone_torch[lit=false]"
+}

@@ -1,0 +1,17 @@
+\begin{table}[t]
+\caption{AI-designed small layouts, by agent (A: the assistant; B--D: the design agents). Each logged its
+own evaluations; the agent that designed the adder cell kept no log. Blocks: range over the layouts, seeds
+included. First: median evaluations until the first \ACC{}.}
+\label{tab:llm}
+\centering\footnotesize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+agent & layouts & blocks & \ACC{} & first & evaluations \\
+\midrule
+A & 4 & 4--51 & 4 & 2 & 8 \\
+B & 4 & 34--236 & 4 & 2 & 17 \\
+C & 4 & 27--162 & 4 & 2 & 9 \\
+D & 10 & 5--89 & 10 & 2 & 22 \\
+\bottomrule
+\end{tabular}
+\end{table}

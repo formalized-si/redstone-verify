@@ -1,0 +1,4 @@
+name: dead_lamp
+% the lamp is never lit: y = 0
+layer
+L:a . O:y

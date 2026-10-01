@@ -1,0 +1,40 @@
+{
+ "top": "mul14_array",
+ "fam": "array",
+ "n": 14,
+ "date": "2026-09-29 13:01:06",
+ "repeat": 1,
+ "runs": [
+  {
+   "ok": true,
+   "vectors": 268435456,
+   "cone_inputs": 28,
+   "raw_inputs": 64272,
+   "ands_raw": 1026787,
+   "ands_strashed_cone": 58141,
+   "depth": 1336,
+   "buffer_rows": 123,
+   "failing_seen": 0,
+   "prep_s": 1.86,
+   "sim_s": 126.007,
+   "wall_s": 127.867,
+   "cpu_s": 127.853,
+   "cpu_sim_s": 125.993
+  }
+ ],
+ "min_cpu_s": 127.853,
+ "min_sim_s": 126.007,
+ "min_wall_s": 127.867,
+ "max_wall_s": 127.867,
+ "all_ok": true,
+ "cpu_affinity": [
+  2
+ ],
+ "words_per_chunk": 16384,
+ "load1_start": 12.73,
+ "load1_end": 13.49,
+ "load1_max": 13.54,
+ "load1_mean": 12.88,
+ "other_runnable_max": 18,
+ "other_runnable_mean": 13.14
+}

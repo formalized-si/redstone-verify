@@ -1,0 +1,2101 @@
+{
+  "started": 1790715079.9338248,
+  "pid": 1222880,
+  "state": "complete",
+  "steps": [
+    {
+      "name": "scaling-generate",
+      "command": [
+        "/usr/bin/python3",
+        "tools/gen_wide.py",
+        "--dir",
+        "<host-home>/wt/formalise-final-20260929/build/final-scaling-layouts",
+        "4",
+        "8",
+        "12",
+        "16",
+        "18",
+        "20",
+        "22",
+        "24",
+        "28",
+        "32"
+      ],
+      "started": 1790715079.989642,
+      "load": [
+        0.46826171875,
+        0.14697265625,
+        0.384765625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.02239060401916504
+    },
+    {
+      "name": "scaling-gate",
+      "command": [
+        "/usr/bin/python3",
+        "tools/scaling.py",
+        "<host-home>/wt/formalise-final-20260929/build/final-scaling-layouts",
+        "--exhaustive-max",
+        "20",
+        "--repeat",
+        "3"
+      ],
+      "started": 1790715080.0123599,
+      "load": [
+        0.46826171875,
+        0.14697265625,
+        0.384765625
+      ],
+      "returncode": 0,
+      "elapsed_s": 885.8909254074097
+    },
+    {
+      "name": "check",
+      "command": [
+        "make",
+        "check"
+      ],
+      "started": 1790716276.295033,
+      "load": [
+        1.0703125,
+        1.0595703125,
+        0.92431640625
+      ],
+      "returncode": 0,
+      "elapsed_s": 5758.044068574905
+    },
+    {
+      "name": "bundle-build",
+      "command": [
+        "make",
+        "bundle-suite",
+        "OUT=<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles"
+      ],
+      "started": 1790722034.4702363,
+      "load": [
+        25.0888671875,
+        25.0849609375,
+        23.4111328125
+      ],
+      "returncode": 0,
+      "elapsed_s": 198.82960629463196
+    },
+    {
+      "name": "bundle-check",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/check_all.sh"
+      ],
+      "started": 1790722233.301488,
+      "load": [
+        25.01025390625,
+        25.04931640625,
+        23.7255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 27.683605432510376
+    },
+    {
+      "name": "bundle-encoding-add12__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add12__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722260.9856868,
+      "load": [
+        25.0048828125,
+        25.04345703125,
+        23.76708984375
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.1700918674468994
+    },
+    {
+      "name": "bundle-derivation-add12__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add12__seed"
+      ],
+      "started": 1790722262.1563606,
+      "load": [
+        25.0048828125,
+        25.04345703125,
+        23.76708984375
+      ],
+      "returncode": 0,
+      "elapsed_s": 5.4064040184021
+    },
+    {
+      "name": "bundle-encoding-add12_cla__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add12_cla__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722267.5634127,
+      "load": [
+        25.00439453125,
+        25.04248046875,
+        23.77392578125
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.154625654220581
+    },
+    {
+      "name": "bundle-derivation-add12_cla__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add12_cla__seed"
+      ],
+      "started": 1790722268.7186415,
+      "load": [
+        25.00439453125,
+        25.04248046875,
+        23.77392578125
+      ],
+      "returncode": 0,
+      "elapsed_s": 5.422284126281738
+    },
+    {
+      "name": "bundle-encoding-add12_ks__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add12_ks__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722274.1416051,
+      "load": [
+        25.00390625,
+        25.04150390625,
+        23.78076171875
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.1484613418579102
+    },
+    {
+      "name": "bundle-derivation-add12_ks__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add12_ks__seed"
+      ],
+      "started": 1790722275.2907367,
+      "load": [
+        25.00341796875,
+        25.04052734375,
+        23.78759765625
+      ],
+      "returncode": 0,
+      "elapsed_s": 5.234915494918823
+    },
+    {
+      "name": "bundle-encoding-add15__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add15__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722280.5265079,
+      "load": [
+        25.0029296875,
+        25.03955078125,
+        23.79443359375
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.4523205757141113
+    },
+    {
+      "name": "bundle-derivation-add15__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add15__seed"
+      ],
+      "started": 1790722281.9795663,
+      "load": [
+        25.0029296875,
+        25.03955078125,
+        23.79443359375
+      ],
+      "returncode": 0,
+      "elapsed_s": 6.798648357391357
+    },
+    {
+      "name": "bundle-encoding-add15_cla__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add15_cla__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722288.778898,
+      "load": [
+        25.00244140625,
+        25.03857421875,
+        23.80126953125
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.41998291015625
+    },
+    {
+      "name": "bundle-derivation-add15_cla__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add15_cla__seed"
+      ],
+      "started": 1790722290.1996334,
+      "load": [
+        25.001953125,
+        25.03759765625,
+        23.80810546875
+      ],
+      "returncode": 0,
+      "elapsed_s": 6.979366302490234
+    },
+    {
+      "name": "bundle-encoding-add15_ks__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add15_ks__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722297.1798484,
+      "load": [
+        25.00146484375,
+        25.03662109375,
+        23.81494140625
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.5010967254638672
+    },
+    {
+      "name": "bundle-derivation-add15_ks__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add15_ks__seed"
+      ],
+      "started": 1790722298.6817453,
+      "load": [
+        25.00146484375,
+        25.03662109375,
+        23.81494140625
+      ],
+      "returncode": 0,
+      "elapsed_s": 7.221845388412476
+    },
+    {
+      "name": "bundle-encoding-add4__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add4__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722305.9044821,
+      "load": [
+        25.00048828125,
+        25.03466796875,
+        23.828125
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.4754462242126465
+    },
+    {
+      "name": "bundle-derivation-add4__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add4__seed"
+      ],
+      "started": 1790722306.3807685,
+      "load": [
+        25.00048828125,
+        25.03466796875,
+        23.828125
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.805680513381958
+    },
+    {
+      "name": "bundle-encoding-add4_cla__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add4_cla__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722308.187422,
+      "load": [
+        25.00048828125,
+        25.03466796875,
+        23.828125
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.4814014434814453
+    },
+    {
+      "name": "bundle-derivation-add4_cla__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add4_cla__seed"
+      ],
+      "started": 1790722308.669716,
+      "load": [
+        25.00048828125,
+        25.03466796875,
+        23.828125
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.8216917514801025
+    },
+    {
+      "name": "bundle-encoding-add4_ks__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add4_ks__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722310.4924412,
+      "load": [
+        25.0,
+        25.03369140625,
+        23.83447265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.4553952217102051
+    },
+    {
+      "name": "bundle-derivation-add4_ks__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add4_ks__seed"
+      ],
+      "started": 1790722310.948748,
+      "load": [
+        25.0,
+        25.03369140625,
+        23.83447265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.6650855541229248
+    },
+    {
+      "name": "bundle-encoding-add8__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add8__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722312.614822,
+      "load": [
+        25.0,
+        25.03369140625,
+        23.83447265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.8197708129882812
+    },
+    {
+      "name": "bundle-derivation-add8__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add8__seed"
+      ],
+      "started": 1790722313.435527,
+      "load": [
+        25.0,
+        25.03369140625,
+        23.83447265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 3.5564188957214355
+    },
+    {
+      "name": "bundle-encoding-add8_cla__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add8_cla__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722316.9929433,
+      "load": [
+        25.0,
+        25.03271484375,
+        23.8408203125
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.7958569526672363
+    },
+    {
+      "name": "bundle-derivation-add8_cla__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add8_cla__seed"
+      ],
+      "started": 1790722317.7897477,
+      "load": [
+        25.0,
+        25.03271484375,
+        23.8408203125
+      ],
+      "returncode": 0,
+      "elapsed_s": 3.387490749359131
+    },
+    {
+      "name": "bundle-encoding-add8_ks__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add8_ks__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722321.1782422,
+      "load": [
+        25.0,
+        25.03173828125,
+        23.84716796875
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.7862327098846436
+    },
+    {
+      "name": "bundle-derivation-add8_ks__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/add8_ks__seed"
+      ],
+      "started": 1790722321.9655101,
+      "load": [
+        25.0,
+        25.03173828125,
+        23.84716796875
+      ],
+      "returncode": 0,
+      "elapsed_s": 3.50571608543396
+    },
+    {
+      "name": "bundle-encoding-alu4__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/alu4__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722325.472303,
+      "load": [
+        25.0,
+        25.03076171875,
+        23.853515625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.8855953216552734
+    },
+    {
+      "name": "bundle-derivation-alu4__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/alu4__seed"
+      ],
+      "started": 1790722326.3589966,
+      "load": [
+        25.0,
+        25.03076171875,
+        23.853515625
+      ],
+      "returncode": 0,
+      "elapsed_s": 3.764246702194214
+    },
+    {
+      "name": "bundle-encoding-alu8__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/alu8__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722330.1243699,
+      "load": [
+        25.0,
+        25.02978515625,
+        23.85986328125
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.5981602668762207
+    },
+    {
+      "name": "bundle-derivation-alu8__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/alu8__seed"
+      ],
+      "started": 1790722331.7237039,
+      "load": [
+        25.0,
+        25.02978515625,
+        23.85986328125
+      ],
+      "returncode": 0,
+      "elapsed_s": 7.39130973815918
+    },
+    {
+      "name": "bundle-encoding-and24__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/and24__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722339.1161928,
+      "load": [
+        25.0,
+        25.02880859375,
+        23.8662109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.27219152450561523
+    },
+    {
+      "name": "bundle-derivation-and24__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/and24__seed"
+      ],
+      "started": 1790722339.3895326,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.779691219329834
+    },
+    {
+      "name": "bundle-encoding-and2__cand_comparator",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/and2__cand_comparator/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722340.17044,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.1658186912536621
+    },
+    {
+      "name": "bundle-derivation-and2__cand_comparator",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/and2__cand_comparator"
+      ],
+      "started": 1790722340.3374252,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2032468318939209
+    },
+    {
+      "name": "bundle-encoding-and2__cand_hillclimb",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/and2__cand_hillclimb/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722340.5419257,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.1689283847808838
+    },
+    {
+      "name": "bundle-derivation-and2__cand_hillclimb",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/and2__cand_hillclimb"
+      ],
+      "started": 1790722340.7121186,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2009437084197998
+    },
+    {
+      "name": "bundle-encoding-and2__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/and2__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722340.9143898,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.17204689979553223
+    },
+    {
+      "name": "bundle-derivation-and2__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/and2__seed"
+      ],
+      "started": 1790722341.087703,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2207169532775879
+    },
+    {
+      "name": "bundle-encoding-and32__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/and32__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722341.3097236,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.3319404125213623
+    },
+    {
+      "name": "bundle-derivation-and32__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/and32__seed"
+      ],
+      "started": 1790722341.6432273,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.0387721061706543
+    },
+    {
+      "name": "bundle-encoding-c17__cand_comparators",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/c17__cand_comparators/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722342.6835258,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.18756580352783203
+    },
+    {
+      "name": "bundle-derivation-c17__cand_comparators",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/c17__cand_comparators"
+      ],
+      "started": 1790722342.8726156,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2876465320587158
+    },
+    {
+      "name": "bundle-encoding-c17__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/c17__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722343.1616986,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2448441982269287
+    },
+    {
+      "name": "bundle-derivation-c17__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/c17__seed"
+      ],
+      "started": 1790722343.4079654,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.5578620433807373
+    },
+    {
+      "name": "bundle-encoding-dec2to4__cand_comparators",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/dec2to4__cand_comparators/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722343.967418,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.17900443077087402
+    },
+    {
+      "name": "bundle-derivation-dec2to4__cand_comparators",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/dec2to4__cand_comparators"
+      ],
+      "started": 1790722344.1480255,
+      "load": [
+        25.0,
+        25.0283203125,
+        23.87255859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2648885250091553
+    },
+    {
+      "name": "bundle-encoding-dec2to4__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/dec2to4__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722344.414459,
+      "load": [
+        25.0,
+        25.02783203125,
+        23.87890625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.20006704330444336
+    },
+    {
+      "name": "bundle-derivation-dec2to4__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/dec2to4__seed"
+      ],
+      "started": 1790722344.6160924,
+      "load": [
+        25.0,
+        25.02783203125,
+        23.87890625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.3556671142578125
+    },
+    {
+      "name": "bundle-encoding-eq12__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/eq12__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722344.973511,
+      "load": [
+        25.0,
+        25.02783203125,
+        23.87890625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.4644603729248047
+    },
+    {
+      "name": "bundle-derivation-eq12__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/eq12__seed"
+      ],
+      "started": 1790722345.4395874,
+      "load": [
+        25.0,
+        25.02783203125,
+        23.87890625
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.684851884841919
+    },
+    {
+      "name": "bundle-encoding-eq16__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/eq16__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722347.1262467,
+      "load": [
+        25.0,
+        25.02783203125,
+        23.87890625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.5728721618652344
+    },
+    {
+      "name": "bundle-derivation-eq16__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/eq16__seed"
+      ],
+      "started": 1790722347.700713,
+      "load": [
+        25.0,
+        25.02783203125,
+        23.87890625
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.310539960861206
+    },
+    {
+      "name": "bundle-encoding-eq8__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/eq8__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722350.0128565,
+      "load": [
+        25.0,
+        25.02734375,
+        23.88525390625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.36285924911499023
+    },
+    {
+      "name": "bundle-derivation-eq8__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/eq8__seed"
+      ],
+      "started": 1790722350.3773482,
+      "load": [
+        25.0,
+        25.02734375,
+        23.88525390625
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.1630051136016846
+    },
+    {
+      "name": "bundle-encoding-full_adder__cand_comparators",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/full_adder__cand_comparators/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722351.5418928,
+      "load": [
+        25.0,
+        25.02734375,
+        23.88525390625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.204756498336792
+    },
+    {
+      "name": "bundle-derivation-full_adder__cand_comparators",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/full_adder__cand_comparators"
+      ],
+      "started": 1790722351.748591,
+      "load": [
+        25.0,
+        25.02734375,
+        23.88525390625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.3513784408569336
+    },
+    {
+      "name": "bundle-encoding-full_adder__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/full_adder__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722352.1015582,
+      "load": [
+        25.0,
+        25.02734375,
+        23.88525390625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.27474069595336914
+    },
+    {
+      "name": "bundle-derivation-full_adder__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/full_adder__seed"
+      ],
+      "started": 1790722352.3779192,
+      "load": [
+        25.0,
+        25.02734375,
+        23.88525390625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.6654603481292725
+    },
+    {
+      "name": "bundle-encoding-half_adder__cand_comparators",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/half_adder__cand_comparators/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722353.0450332,
+      "load": [
+        25.0,
+        25.02734375,
+        23.88525390625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.1817643642425537
+    },
+    {
+      "name": "bundle-derivation-half_adder__cand_comparators",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/half_adder__cand_comparators"
+      ],
+      "started": 1790722353.2285323,
+      "load": [
+        25.0,
+        25.02734375,
+        23.88525390625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.26334118843078613
+    },
+    {
+      "name": "bundle-encoding-half_adder__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/half_adder__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722353.4935732,
+      "load": [
+        25.0,
+        25.02734375,
+        23.88525390625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.21009445190429688
+    },
+    {
+      "name": "bundle-derivation-half_adder__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/half_adder__seed"
+      ],
+      "started": 1790722353.7054753,
+      "load": [
+        25.0,
+        25.02734375,
+        23.88525390625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.3848445415496826
+    },
+    {
+      "name": "bundle-encoding-imply2__cand_levers_on_blocks",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/imply2__cand_levers_on_blocks/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722354.0921092,
+      "load": [
+        25.0,
+        25.02734375,
+        23.88525390625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.16929364204406738
+    },
+    {
+      "name": "bundle-derivation-imply2__cand_levers_on_blocks",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/imply2__cand_levers_on_blocks"
+      ],
+      "started": 1790722354.2636802,
+      "load": [
+        25.0,
+        25.02734375,
+        23.88525390625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.19433140754699707
+    },
+    {
+      "name": "bundle-encoding-imply2__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/imply2__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722354.4598005,
+      "load": [
+        25.080078125,
+        25.0439453125,
+        23.89697265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.17372608184814453
+    },
+    {
+      "name": "bundle-derivation-imply2__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/imply2__seed"
+      ],
+      "started": 1790722354.6353292,
+      "load": [
+        25.080078125,
+        25.0439453125,
+        23.89697265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.22323155403137207
+    },
+    {
+      "name": "bundle-encoding-maj3__cand_comparators",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/maj3__cand_comparators/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722354.8603761,
+      "load": [
+        25.080078125,
+        25.0439453125,
+        23.89697265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.18354129791259766
+    },
+    {
+      "name": "bundle-derivation-maj3__cand_comparators",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/maj3__cand_comparators"
+      ],
+      "started": 1790722355.046422,
+      "load": [
+        25.080078125,
+        25.0439453125,
+        23.89697265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2724339962005615
+    },
+    {
+      "name": "bundle-encoding-maj3__cand_hillclimb",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/maj3__cand_hillclimb/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722355.320713,
+      "load": [
+        25.080078125,
+        25.0439453125,
+        23.89697265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.18354105949401855
+    },
+    {
+      "name": "bundle-derivation-maj3__cand_hillclimb",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/maj3__cand_hillclimb"
+      ],
+      "started": 1790722355.5071723,
+      "load": [
+        25.080078125,
+        25.0439453125,
+        23.89697265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2667515277862549
+    },
+    {
+      "name": "bundle-encoding-maj3__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/maj3__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722355.7758956,
+      "load": [
+        25.080078125,
+        25.0439453125,
+        23.89697265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.19092273712158203
+    },
+    {
+      "name": "bundle-derivation-maj3__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/maj3__seed"
+      ],
+      "started": 1790722355.9687717,
+      "load": [
+        25.080078125,
+        25.0439453125,
+        23.89697265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.3091099262237549
+    },
+    {
+      "name": "bundle-encoding-mul2__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul2__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722356.279798,
+      "load": [
+        25.080078125,
+        25.0439453125,
+        23.89697265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.3581655025482178
+    },
+    {
+      "name": "bundle-derivation-mul2__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul2__seed"
+      ],
+      "started": 1790722356.6399574,
+      "load": [
+        25.080078125,
+        25.0439453125,
+        23.89697265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.1382849216461182
+    },
+    {
+      "name": "bundle-encoding-mul3__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul3__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722357.7802138,
+      "load": [
+        25.080078125,
+        25.0439453125,
+        23.89697265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.1463372707366943
+    },
+    {
+      "name": "bundle-derivation-mul3__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul3__seed"
+      ],
+      "started": 1790722358.9286146,
+      "load": [
+        25.080078125,
+        25.0439453125,
+        23.89697265625
+      ],
+      "returncode": 0,
+      "elapsed_s": 5.0676093101501465
+    },
+    {
+      "name": "bundle-encoding-mul3_array__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul3_array__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722363.9982703,
+      "load": [
+        25.0732421875,
+        25.04296875,
+        23.9033203125
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.1316380500793457
+    },
+    {
+      "name": "bundle-derivation-mul3_array__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul3_array__seed"
+      ],
+      "started": 1790722365.1320567,
+      "load": [
+        25.06689453125,
+        25.0419921875,
+        23.90966796875
+      ],
+      "returncode": 0,
+      "elapsed_s": 4.983418703079224
+    },
+    {
+      "name": "bundle-encoding-mul3_wallace__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul3_wallace__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722370.1175113,
+      "load": [
+        25.0615234375,
+        25.041015625,
+        23.91552734375
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.108091115951538
+    },
+    {
+      "name": "bundle-derivation-mul3_wallace__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul3_wallace__seed"
+      ],
+      "started": 1790722371.227674,
+      "load": [
+        25.0615234375,
+        25.041015625,
+        23.91552734375
+      ],
+      "returncode": 0,
+      "elapsed_s": 4.821403741836548
+    },
+    {
+      "name": "bundle-encoding-mul4__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul4__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722376.051263,
+      "load": [
+        25.05615234375,
+        25.0400390625,
+        23.92138671875
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.4418060779571533
+    },
+    {
+      "name": "bundle-derivation-mul4__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul4__seed"
+      ],
+      "started": 1790722378.4951992,
+      "load": [
+        25.05615234375,
+        25.0400390625,
+        23.92138671875
+      ],
+      "returncode": 0,
+      "elapsed_s": 11.765926122665405
+    },
+    {
+      "name": "bundle-encoding-mul4_array__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul4_array__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722390.2635086,
+      "load": [
+        25.04296875,
+        25.037109375,
+        23.93896484375
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.603846311569214
+    },
+    {
+      "name": "bundle-derivation-mul4_array__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul4_array__seed"
+      ],
+      "started": 1790722392.8694952,
+      "load": [
+        25.04296875,
+        25.037109375,
+        23.93896484375
+      ],
+      "returncode": 0,
+      "elapsed_s": 12.174565315246582
+    },
+    {
+      "name": "bundle-encoding-mul4_wallace__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul4_wallace__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722405.0459545,
+      "load": [
+        25.03271484375,
+        25.0341796875,
+        23.95654296875
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.5784530639648438
+    },
+    {
+      "name": "bundle-derivation-mul4_wallace__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mul4_wallace__seed"
+      ],
+      "started": 1790722407.6265383,
+      "load": [
+        25.03271484375,
+        25.0341796875,
+        23.95654296875
+      ],
+      "returncode": 0,
+      "elapsed_s": 12.26939868927002
+    },
+    {
+      "name": "bundle-encoding-mux2__cand_comparators",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mux2__cand_comparators/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722419.8982077,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.17460942268371582
+    },
+    {
+      "name": "bundle-derivation-mux2__cand_comparators",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mux2__cand_comparators"
+      ],
+      "started": 1790722420.0914125,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2238297462463379
+    },
+    {
+      "name": "bundle-encoding-mux2__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mux2__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722420.317527,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.1877424716949463
+    },
+    {
+      "name": "bundle-derivation-mux2__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/mux2__seed"
+      ],
+      "started": 1790722420.507638,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.27331995964050293
+    },
+    {
+      "name": "bundle-encoding-nand2__cand_levers_on_blocks",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/nand2__cand_levers_on_blocks/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722420.7833023,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.1648247241973877
+    },
+    {
+      "name": "bundle-derivation-nand2__cand_levers_on_blocks",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/nand2__cand_levers_on_blocks"
+      ],
+      "started": 1790722420.9506555,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.19474482536315918
+    },
+    {
+      "name": "bundle-encoding-nand2__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/nand2__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722421.1478064,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.17113065719604492
+    },
+    {
+      "name": "bundle-derivation-nand2__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/nand2__seed"
+      ],
+      "started": 1790722421.32137,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.21557402610778809
+    },
+    {
+      "name": "bundle-encoding-not__cand_lever_on_block",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/not__cand_lever_on_block/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722421.539304,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.16039323806762695
+    },
+    {
+      "name": "bundle-derivation-not__cand_lever_on_block",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/not__cand_lever_on_block"
+      ],
+      "started": 1790722421.7021718,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.18058061599731445
+    },
+    {
+      "name": "bundle-encoding-not__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/not__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722421.885329,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.1640322208404541
+    },
+    {
+      "name": "bundle-derivation-not__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/not__seed"
+      ],
+      "started": 1790722422.051841,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.17650270462036133
+    },
+    {
+      "name": "bundle-encoding-or17__cand_folded",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/or17__cand_folded/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722422.2309432,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.24639368057250977
+    },
+    {
+      "name": "bundle-derivation-or17__cand_folded",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/or17__cand_folded"
+      ],
+      "started": 1790722422.4799001,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.57122802734375
+    },
+    {
+      "name": "bundle-encoding-or17__cand_hillclimb",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/or17__cand_hillclimb/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722423.05377,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2471630573272705
+    },
+    {
+      "name": "bundle-derivation-or17__cand_hillclimb",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/or17__cand_hillclimb"
+      ],
+      "started": 1790722423.3035626,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.5843138694763184
+    },
+    {
+      "name": "bundle-encoding-or17__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/or17__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722423.8915555,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.24464726448059082
+    },
+    {
+      "name": "bundle-derivation-or17__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/or17__seed"
+      ],
+      "started": 1790722424.1388564,
+      "load": [
+        25.02490234375,
+        25.03125,
+        23.97412109375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.5524640083312988
+    },
+    {
+      "name": "bundle-encoding-or24__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/or24__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722424.693969,
+      "load": [
+        25.0224609375,
+        25.0302734375,
+        23.97998046875
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2800312042236328
+    },
+    {
+      "name": "bundle-derivation-or24__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/or24__seed"
+      ],
+      "started": 1790722424.9766862,
+      "load": [
+        25.0224609375,
+        25.0302734375,
+        23.97998046875
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.7180485725402832
+    },
+    {
+      "name": "bundle-encoding-or32__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/or32__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722425.6974561,
+      "load": [
+        25.0224609375,
+        25.0302734375,
+        23.97998046875
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.3165700435638428
+    },
+    {
+      "name": "bundle-derivation-or32__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/or32__seed"
+      ],
+      "started": 1790722426.016883,
+      "load": [
+        25.0224609375,
+        25.0302734375,
+        23.97998046875
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.9262800216674805
+    },
+    {
+      "name": "bundle-encoding-sevenseg2__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/sevenseg2__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722426.9459937,
+      "load": [
+        25.0224609375,
+        25.0302734375,
+        23.97998046875
+      ],
+      "returncode": 0,
+      "elapsed_s": 1.6435842514038086
+    },
+    {
+      "name": "bundle-derivation-sevenseg2__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/sevenseg2__seed"
+      ],
+      "started": 1790722428.5925252,
+      "load": [
+        25.0224609375,
+        25.0302734375,
+        23.97998046875
+      ],
+      "returncode": 0,
+      "elapsed_s": 7.751156806945801
+    },
+    {
+      "name": "bundle-encoding-sevenseg__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/sevenseg__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722436.3466628,
+      "load": [
+        25.0185546875,
+        25.02880859375,
+        23.99169921875
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.8836147785186768
+    },
+    {
+      "name": "bundle-derivation-sevenseg__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/sevenseg__seed"
+      ],
+      "started": 1790722437.2330852,
+      "load": [
+        25.0185546875,
+        25.02880859375,
+        23.99169921875
+      ],
+      "returncode": 0,
+      "elapsed_s": 3.6774730682373047
+    },
+    {
+      "name": "bundle-encoding-xnor2__cand_comparators",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xnor2__cand_comparators/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722440.9133115,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.18250274658203125
+    },
+    {
+      "name": "bundle-derivation-xnor2__cand_comparators",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xnor2__cand_comparators"
+      ],
+      "started": 1790722441.0987318,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.24530243873596191
+    },
+    {
+      "name": "bundle-encoding-xnor2__cand_hillclimb",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xnor2__cand_hillclimb/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722441.3468854,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.17972278594970703
+    },
+    {
+      "name": "bundle-derivation-xnor2__cand_hillclimb",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xnor2__cand_hillclimb"
+      ],
+      "started": 1790722441.5295203,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2498629093170166
+    },
+    {
+      "name": "bundle-encoding-xnor2__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xnor2__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722441.7823434,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.19025945663452148
+    },
+    {
+      "name": "bundle-derivation-xnor2__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xnor2__seed"
+      ],
+      "started": 1790722441.9758725,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.29718685150146484
+    },
+    {
+      "name": "bundle-encoding-xor2__cand_agent",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xor2__cand_agent/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722442.2761674,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.17954707145690918
+    },
+    {
+      "name": "bundle-derivation-xor2__cand_agent",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xor2__cand_agent"
+      ],
+      "started": 1790722442.4587371,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.25592780113220215
+    },
+    {
+      "name": "bundle-encoding-xor2__cand_comparators",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xor2__cand_comparators/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722442.717589,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.17849469184875488
+    },
+    {
+      "name": "bundle-derivation-xor2__cand_comparators",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xor2__cand_comparators"
+      ],
+      "started": 1790722442.898998,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2502102851867676
+    },
+    {
+      "name": "bundle-encoding-xor2__cand_hillclimb",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xor2__cand_hillclimb/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722443.152215,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.17780208587646484
+    },
+    {
+      "name": "bundle-derivation-xor2__cand_hillclimb",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xor2__cand_hillclimb"
+      ],
+      "started": 1790722443.3329961,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.2451167106628418
+    },
+    {
+      "name": "bundle-encoding-xor2__seed",
+      "command": [
+        "sh",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xor2__seed/check.sh",
+        "--encoding"
+      ],
+      "started": 1790722443.581196,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.19659996032714844
+    },
+    {
+      "name": "bundle-derivation-xor2__seed",
+      "command": [
+        "/usr/bin/python3",
+        "tools/check_cert.py",
+        "<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xor2__seed"
+      ],
+      "started": 1790722443.7807796,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 0.3018684387207031
+    },
+    {
+      "name": "bundle-tamper",
+      "command": [
+        "make",
+        "bundle-test",
+        "ARGS=--bundle <host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/not__seed"
+      ],
+      "started": 1790722444.0857928,
+      "load": [
+        25.0166015625,
+        25.0283203125,
+        23.99755859375
+      ],
+      "returncode": 0,
+      "elapsed_s": 2.1889708042144775
+    }
+  ],
+  "finished": 1790722446.281419
+}

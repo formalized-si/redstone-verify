@@ -1,0 +1,529 @@
+[
+  {
+    "spec": "add12",
+    "inputs": 25,
+    "outputs": 13,
+    "method": "structural (add12) + 9809 sampled vectors",
+    "structural": "add12",
+    "vectors": 9809,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "add12_cla",
+    "inputs": 25,
+    "outputs": 13,
+    "method": "gen_hard.py mirror (add12-word vectors) + 9809 sampled vectors",
+    "structural": "add12",
+    "mirror": true,
+    "vectors": 9809,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "add12_ks",
+    "inputs": 25,
+    "outputs": 13,
+    "method": "gen_hard.py mirror (add12-word vectors) + 9809 sampled vectors",
+    "structural": "add12",
+    "mirror": true,
+    "vectors": 9809,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "add15",
+    "inputs": 31,
+    "outputs": 16,
+    "method": "structural (add15) + 10243 sampled vectors",
+    "structural": "add15",
+    "vectors": 10243,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "add15_cla",
+    "inputs": 31,
+    "outputs": 16,
+    "method": "gen_hard.py mirror (add15-word vectors) + 10243 sampled vectors",
+    "structural": "add15",
+    "mirror": true,
+    "vectors": 10243,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "add15_ks",
+    "inputs": 31,
+    "outputs": 16,
+    "method": "gen_hard.py mirror (add15-word vectors) + 10243 sampled vectors",
+    "structural": "add15",
+    "mirror": true,
+    "vectors": 10243,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "add4",
+    "inputs": 9,
+    "outputs": 5,
+    "method": "exhaustive",
+    "vectors": 512,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "add4_cla",
+    "inputs": 9,
+    "outputs": 5,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 512,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "add4_ks",
+    "inputs": 9,
+    "outputs": 5,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 512,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "add8",
+    "inputs": 17,
+    "outputs": 9,
+    "method": "exhaustive",
+    "vectors": 131072,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "add8_cla",
+    "inputs": 17,
+    "outputs": 9,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 131072,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "add8_ks",
+    "inputs": 17,
+    "outputs": 9,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 131072,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "alu4",
+    "inputs": 10,
+    "outputs": 5,
+    "method": "exhaustive",
+    "vectors": 1024,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "alu8",
+    "inputs": 18,
+    "outputs": 9,
+    "method": "exhaustive",
+    "vectors": 262144,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "and2",
+    "inputs": 2,
+    "outputs": 1,
+    "method": "exhaustive",
+    "vectors": 4,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "and24",
+    "inputs": 24,
+    "outputs": 1,
+    "method": "structural (and) + 4146 sampled vectors",
+    "structural": "and",
+    "vectors": 4146,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "and32",
+    "inputs": 32,
+    "outputs": 1,
+    "method": "structural (and) + 4162 sampled vectors",
+    "structural": "and",
+    "vectors": 4162,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "c17",
+    "inputs": 5,
+    "outputs": 2,
+    "method": "exhaustive",
+    "vectors": 32,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "dec2to4",
+    "inputs": 2,
+    "outputs": 4,
+    "method": "exhaustive",
+    "vectors": 4,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "eq12",
+    "inputs": 24,
+    "outputs": 1,
+    "method": "structural (eq12) + 9805 sampled vectors",
+    "structural": "eq12",
+    "vectors": 9805,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "eq16",
+    "inputs": 32,
+    "outputs": 1,
+    "method": "structural (eq16) + 10275 sampled vectors",
+    "structural": "eq16",
+    "vectors": 10275,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "eq8",
+    "inputs": 16,
+    "outputs": 1,
+    "method": "exhaustive",
+    "vectors": 65536,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "full_adder",
+    "inputs": 3,
+    "outputs": 2,
+    "method": "exhaustive",
+    "vectors": 8,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "half_adder",
+    "inputs": 2,
+    "outputs": 2,
+    "method": "exhaustive",
+    "vectors": 4,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "imply2",
+    "inputs": 2,
+    "outputs": 1,
+    "method": "exhaustive",
+    "vectors": 4,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "maj3",
+    "inputs": 3,
+    "outputs": 1,
+    "method": "exhaustive",
+    "vectors": 8,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul2",
+    "inputs": 4,
+    "outputs": 4,
+    "method": "exhaustive",
+    "vectors": 16,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul3",
+    "inputs": 6,
+    "outputs": 6,
+    "method": "exhaustive",
+    "vectors": 64,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul3_array",
+    "inputs": 6,
+    "outputs": 6,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 64,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul3_wallace",
+    "inputs": 6,
+    "outputs": 6,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 64,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul4",
+    "inputs": 8,
+    "outputs": 8,
+    "method": "exhaustive",
+    "vectors": 256,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul4_array",
+    "inputs": 8,
+    "outputs": 8,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 256,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul4_wallace",
+    "inputs": 8,
+    "outputs": 8,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 256,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul5",
+    "inputs": 10,
+    "outputs": 10,
+    "method": "exhaustive",
+    "vectors": 1024,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul5_array",
+    "inputs": 10,
+    "outputs": 10,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 1024,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul5_wallace",
+    "inputs": 10,
+    "outputs": 10,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 1024,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul6",
+    "inputs": 12,
+    "outputs": 12,
+    "method": "exhaustive",
+    "vectors": 4096,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul6_array",
+    "inputs": 12,
+    "outputs": 12,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 4096,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul6_wallace",
+    "inputs": 12,
+    "outputs": 12,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 4096,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul7",
+    "inputs": 14,
+    "outputs": 14,
+    "method": "exhaustive",
+    "vectors": 16384,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul7_array",
+    "inputs": 14,
+    "outputs": 14,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 16384,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul7_wallace",
+    "inputs": 14,
+    "outputs": 14,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 16384,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul8",
+    "inputs": 16,
+    "outputs": 16,
+    "method": "exhaustive",
+    "vectors": 65536,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul8_array",
+    "inputs": 16,
+    "outputs": 16,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 65536,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mul8_wallace",
+    "inputs": 16,
+    "outputs": 16,
+    "method": "exhaustive",
+    "mirror": true,
+    "vectors": 65536,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "mux2",
+    "inputs": 3,
+    "outputs": 1,
+    "method": "exhaustive",
+    "vectors": 8,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "nand2",
+    "inputs": 2,
+    "outputs": 1,
+    "method": "exhaustive",
+    "vectors": 4,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "not1",
+    "inputs": 1,
+    "outputs": 1,
+    "method": "exhaustive",
+    "vectors": 2,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "or17",
+    "inputs": 17,
+    "outputs": 1,
+    "method": "exhaustive",
+    "vectors": 131072,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "or24",
+    "inputs": 24,
+    "outputs": 1,
+    "method": "structural (or) + 4146 sampled vectors",
+    "structural": "or",
+    "vectors": 4146,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "or32",
+    "inputs": 32,
+    "outputs": 1,
+    "method": "structural (or) + 4162 sampled vectors",
+    "structural": "or",
+    "vectors": 4162,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "sevenseg",
+    "inputs": 4,
+    "outputs": 7,
+    "method": "exhaustive",
+    "vectors": 16,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "sevenseg2",
+    "inputs": 8,
+    "outputs": 14,
+    "method": "exhaustive",
+    "vectors": 256,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "xnor2",
+    "inputs": 2,
+    "outputs": 1,
+    "method": "exhaustive",
+    "vectors": 4,
+    "ok": true,
+    "problems": []
+  },
+  {
+    "spec": "xor2",
+    "inputs": 2,
+    "outputs": 1,
+    "method": "exhaustive",
+    "vectors": 4,
+    "ok": true,
+    "problems": []
+  }
+]

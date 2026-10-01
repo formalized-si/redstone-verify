@@ -1,0 +1,77 @@
+{
+ "layout": "build/hardmiters_layouts/mul12/seed.rsl",
+ "spec": "circuits/mul12_array/spec.v",
+ "top": "mul12_array",
+ "cap_s": 600,
+ "load_start": [
+  17.0,
+  23.3,
+  26.0
+ ],
+ "date": "2026-09-28 20:43",
+ "extract_s": 1.034,
+ "blocks": 44858,
+ "volume": 425196,
+ "bbox": [
+  381,
+  4,
+  279
+ ],
+ "inputs": 24,
+ "outputs": 24,
+ "graph_nodes": 22398,
+ "components": 3526,
+ "nodes_non_wire": 3574,
+ "critical_path_rt": 159,
+ "layout_sha256": "3203718d04716d1f66b4674fd42018e2b9efa047d0398b1722796578ee1cda2d",
+ "spec_sha256": "536b4d39ff962b277480b1f643f411b3e781ce59a35cc7db821489bbdf538380",
+ "certify": {
+  "aig_inputs": 46644,
+  "aig_ands": 745667,
+  "cnf_vars": 792312,
+  "cnf_clauses": 2237003,
+  "cnf_bytes": 43664521,
+  "lrat_bytes": 184829403,
+  "lrat_lemmas": 2184006,
+  "checkers": {
+   "rup_check": "VERIFIED",
+   "lrat-check": "VERIFIED",
+   "cake_lpr": "VERIFIED"
+  },
+  "verdict": "proved",
+  "step_s": {
+   "yosys_aiger": 41.6,
+   "aig2cnf": 3.604,
+   "cadical": 10.747,
+   "rup_check": 27.47,
+   "lrat-check": 2.923,
+   "cake_lpr": 15.216
+  },
+  "step_cpu": {
+   "yosys_aiger": 49.382,
+   "aig2cnf": 3.602,
+   "cadical": 10.74,
+   "rup_check": 27.466,
+   "lrat-check": 2.921,
+   "cake_lpr": 15.213
+  },
+  "total_s": 101.56,
+  "total_cpu": 109.324
+ },
+ "abc": {
+  "verdict": "proved",
+  "s": 5.805,
+  "cpu": 5.802,
+  "abc_reported_s": 5.7,
+  "message": "Networks are equivalent.  Time =     5.70 sec"
+ },
+ "load_end": [
+  14.8,
+  20.5,
+  24.7
+ ],
+ "skipped": {
+  "prove": "timed out at mul9_array"
+ },
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

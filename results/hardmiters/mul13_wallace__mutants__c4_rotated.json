@@ -1,0 +1,65 @@
+{
+ "layout": "build/hardmiters_layouts/mul13/mutants/c4_rotated.rsl",
+ "spec": "circuits/mul13_wallace/spec.v",
+ "top": "mul13_wallace",
+ "cap_s": 600,
+ "load_start": [
+  10.0,
+  11.3,
+  13.1
+ ],
+ "date": "2026-09-28 21:20",
+ "extract_s": 1.204,
+ "blocks": 52878,
+ "volume": 497252,
+ "bbox": [
+  413,
+  4,
+  301
+ ],
+ "inputs": 26,
+ "outputs": 26,
+ "graph_nodes": 26399,
+ "components": 4158,
+ "nodes_non_wire": 4210,
+ "critical_path_rt": 173,
+ "layout_sha256": "c4313c4c8901e9c3ce43da93bc40fd0d08bb14b661d13587a2dd07f8ea3020b4",
+ "spec_sha256": "0ef416e9c7abad8a2c8a5afd7ad6c2ed37d2aa8509a0e15945e79c718e0f952c",
+ "prove": {
+  "verdict": "refuted",
+  "s": 23.391,
+  "cpu": 25.535
+ },
+ "certify": {
+  "aig_inputs": 55086,
+  "aig_ands": 882431,
+  "cnf_vars": 937518,
+  "cnf_clauses": 2647295,
+  "cnf_bytes": 51782905,
+  "verdict": "refuted",
+  "step": "cadical",
+  "step_s": {
+   "yosys_aiger": 44.388,
+   "aig2cnf": 4.243,
+   "cadical": 1.329
+  },
+  "step_cpu": {
+   "yosys_aiger": 54.023,
+   "aig2cnf": 4.241,
+   "cadical": 1.319
+  }
+ },
+ "abc": {
+  "verdict": "refuted",
+  "s": 0.135,
+  "cpu": 0.132,
+  "abc_reported_s": 0.01,
+  "message": "Networks are NOT EQUIVALENT.  Time =     0.01 sec"
+ },
+ "load_end": [
+  8.7,
+  10.6,
+  12.7
+ ],
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

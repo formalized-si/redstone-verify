@@ -1,0 +1,6977 @@
+{
+ "tool_versions": {
+  "cadical": "3.0.1",
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+  "python": "Python 3.10.12"
+ },
+ "seconds_parallel_phase": 137.1,
+ "loadavg_after_parallel_phase": [
+  10.06,
+  9.43,
+  6.71
+ ],
+ "timing_reps": 3,
+ "cases": [
+  {
+   "name": "add12__c4_rotated_6",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add12__c4_rotated_6",
+   "M": 43428,
+   "I": 2749,
+   "A": 40679,
+   "aag_bytes": 668325,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1646402,
+    "vars": 43428,
+    "clauses": 104355,
+    "declared": 104355
+   },
+   "ship": {
+    "bytes": 2068985,
+    "vars": 43429,
+    "clauses": 122039,
+    "declared": 122039
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 14833,
+    "only_in_b": 32517,
+    "var_substituted_pairs": 1,
+    "missing_a": 14832,
+    "extra_b": 30912
+   },
+   "normalized_diff": {
+    "clauses_a": 104355,
+    "clauses_b": 104355,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.051,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0185,
+   "time_python_s": 0.1754
+  },
+  {
+   "name": "add12__no_carry_repeater_6",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add12__no_carry_repeater_6",
+   "M": 43858,
+   "I": 2761,
+   "A": 41097,
+   "aag_bytes": 675236,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1663883,
+    "vars": 43858,
+    "clauses": 105434,
+    "declared": 105434
+   },
+   "ship": {
+    "bytes": 2090789,
+    "vars": 43859,
+    "clauses": 123293,
+    "declared": 123293
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 14992,
+    "only_in_b": 32851,
+    "var_substituted_pairs": 1,
+    "missing_a": 14991,
+    "extra_b": 31250
+   },
+   "normalized_diff": {
+    "clauses_a": 105434,
+    "clauses_b": 105434,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.051,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0186,
+   "time_python_s": 0.1758
+  },
+  {
+   "name": "add12__no_generate_repeater_6",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add12__no_generate_repeater_6",
+   "M": 43629,
+   "I": 2741,
+   "A": 40888,
+   "aag_bytes": 671663,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1654918,
+    "vars": 43629,
+    "clauses": 104891,
+    "declared": 104891
+   },
+   "ship": {
+    "bytes": 2079805,
+    "vars": 43630,
+    "clauses": 122666,
+    "declared": 122666
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 14924,
+    "only_in_b": 32699,
+    "var_substituted_pairs": 1,
+    "missing_a": 14923,
+    "extra_b": 31082
+   },
+   "normalized_diff": {
+    "clauses_a": 104891,
+    "clauses_b": 104891,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.052,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0182,
+   "time_python_s": 0.1773
+  },
+  {
+   "name": "add12__no_side_repeater_6",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add12__no_side_repeater_6",
+   "M": 43921,
+   "I": 2761,
+   "A": 41160,
+   "aag_bytes": 676294,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1666771,
+    "vars": 43921,
+    "clauses": 105604,
+    "declared": 105604
+   },
+   "ship": {
+    "bytes": 2094065,
+    "vars": 43922,
+    "clauses": 123482,
+    "declared": 123482
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 14995,
+    "only_in_b": 32873,
+    "var_substituted_pairs": 1,
+    "missing_a": 14994,
+    "extra_b": 31244
+   },
+   "normalized_diff": {
+    "clauses_a": 105604,
+    "clauses_b": 105604,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.126,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0185,
+   "time_python_s": 0.1777
+  },
+  {
+   "name": "add12__xor_compare_mode_6",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add12__xor_compare_mode_6",
+   "M": 43874,
+   "I": 2749,
+   "A": 41125,
+   "aag_bytes": 675601,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1665044,
+    "vars": 43874,
+    "clauses": 105505,
+    "declared": 105505
+   },
+   "ship": {
+    "bytes": 2092177,
+    "vars": 43875,
+    "clauses": 123377,
+    "declared": 123377
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 14989,
+    "only_in_b": 32861,
+    "var_substituted_pairs": 1,
+    "missing_a": 14988,
+    "extra_b": 31232
+   },
+   "normalized_diff": {
+    "clauses_a": 105505,
+    "clauses_b": 105505,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.052,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0185,
+   "time_python_s": 0.1774
+  },
+  {
+   "name": "add12_cla__no_carry_repeater_6",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add12_cla__no_carry_repeater_6",
+   "M": 43568,
+   "I": 2761,
+   "A": 40807,
+   "aag_bytes": 670655,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1653011,
+    "vars": 43568,
+    "clauses": 104737,
+    "declared": 104737
+   },
+   "ship": {
+    "bytes": 2075601,
+    "vars": 43569,
+    "clauses": 122423,
+    "declared": 122423
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 14821,
+    "only_in_b": 32507,
+    "var_substituted_pairs": 1,
+    "missing_a": 14820,
+    "extra_b": 30906
+   },
+   "normalized_diff": {
+    "clauses_a": 104737,
+    "clauses_b": 104737,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.05,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0184,
+   "time_python_s": 0.176
+  },
+  {
+   "name": "add12_cla__no_side_repeater_6",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add12_cla__no_side_repeater_6",
+   "M": 43631,
+   "I": 2761,
+   "A": 40870,
+   "aag_bytes": 671713,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1655899,
+    "vars": 43631,
+    "clauses": 104907,
+    "declared": 104907
+   },
+   "ship": {
+    "bytes": 2078877,
+    "vars": 43632,
+    "clauses": 122612,
+    "declared": 122612
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 14824,
+    "only_in_b": 32529,
+    "var_substituted_pairs": 1,
+    "missing_a": 14823,
+    "extra_b": 30900
+   },
+   "normalized_diff": {
+    "clauses_a": 104907,
+    "clauses_b": 104907,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.098,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0183,
+   "time_python_s": 0.1762
+  },
+  {
+   "name": "add12_cla__xor_compare_mode_6",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add12_cla__xor_compare_mode_6",
+   "M": 43584,
+   "I": 2749,
+   "A": 40835,
+   "aag_bytes": 671018,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1654157,
+    "vars": 43584,
+    "clauses": 104808,
+    "declared": 104808
+   },
+   "ship": {
+    "bytes": 2076977,
+    "vars": 43585,
+    "clauses": 122507,
+    "declared": 122507
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 14818,
+    "only_in_b": 32517,
+    "var_substituted_pairs": 1,
+    "missing_a": 14817,
+    "extra_b": 30888
+   },
+   "normalized_diff": {
+    "clauses_a": 104808,
+    "clauses_b": 104808,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.05,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0182,
+   "time_python_s": 0.1748
+  },
+  {
+   "name": "add12_ks__no_carry_repeater_6",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add12_ks__no_carry_repeater_6",
+   "M": 43558,
+   "I": 2761,
+   "A": 40797,
+   "aag_bytes": 670496,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1652533,
+    "vars": 43558,
+    "clauses": 104707,
+    "declared": 104707
+   },
+   "ship": {
+    "bytes": 2075121,
+    "vars": 43559,
+    "clauses": 122393,
+    "declared": 122393
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 14821,
+    "only_in_b": 32507,
+    "var_substituted_pairs": 1,
+    "missing_a": 14820,
+    "extra_b": 30906
+   },
+   "normalized_diff": {
+    "clauses_a": 104707,
+    "clauses_b": 104707,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.05,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0185,
+   "time_python_s": 0.176
+  },
+  {
+   "name": "add12_ks__no_side_repeater_6",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add12_ks__no_side_repeater_6",
+   "M": 43621,
+   "I": 2761,
+   "A": 40860,
+   "aag_bytes": 671554,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1655421,
+    "vars": 43621,
+    "clauses": 104877,
+    "declared": 104877
+   },
+   "ship": {
+    "bytes": 2078397,
+    "vars": 43622,
+    "clauses": 122582,
+    "declared": 122582
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 14824,
+    "only_in_b": 32529,
+    "var_substituted_pairs": 1,
+    "missing_a": 14823,
+    "extra_b": 30900
+   },
+   "normalized_diff": {
+    "clauses_a": 104877,
+    "clauses_b": 104877,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.081,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0181,
+   "time_python_s": 0.1768
+  },
+  {
+   "name": "add12_ks__xor_compare_mode_6",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add12_ks__xor_compare_mode_6",
+   "M": 43574,
+   "I": 2749,
+   "A": 40825,
+   "aag_bytes": 670859,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1653678,
+    "vars": 43574,
+    "clauses": 104778,
+    "declared": 104778
+   },
+   "ship": {
+    "bytes": 2076497,
+    "vars": 43575,
+    "clauses": 122477,
+    "declared": 122477
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 14818,
+    "only_in_b": 32517,
+    "var_substituted_pairs": 1,
+    "missing_a": 14817,
+    "extra_b": 30888
+   },
+   "normalized_diff": {
+    "clauses_a": 104778,
+    "clauses_b": 104778,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.057,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0183,
+   "time_python_s": 0.1749
+  },
+  {
+   "name": "add15__c4_rotated_7",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add15__c4_rotated_7",
+   "M": 54390,
+   "I": 3439,
+   "A": 50951,
+   "aag_bytes": 851548,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2076390,
+    "vars": 54390,
+    "clauses": 130710,
+    "declared": 130710
+   },
+   "ship": {
+    "bytes": 2607143,
+    "vars": 54391,
+    "clauses": 152855,
+    "declared": 152855
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18574,
+    "only_in_b": 40719,
+    "var_substituted_pairs": 1,
+    "missing_a": 18573,
+    "extra_b": 38706
+   },
+   "normalized_diff": {
+    "clauses_a": 130710,
+    "clauses_b": 130710,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.062,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0223,
+   "time_python_s": 0.2203
+  },
+  {
+   "name": "add15__no_carry_repeater_7",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add15__no_carry_repeater_7",
+   "M": 54820,
+   "I": 3451,
+   "A": 51369,
+   "aag_bytes": 859543,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2093884,
+    "vars": 54820,
+    "clauses": 131789,
+    "declared": 131789
+   },
+   "ship": {
+    "bytes": 2628957,
+    "vars": 54821,
+    "clauses": 154109,
+    "declared": 154109
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18733,
+    "only_in_b": 41053,
+    "var_substituted_pairs": 1,
+    "missing_a": 18732,
+    "extra_b": 39044
+   },
+   "normalized_diff": {
+    "clauses_a": 131789,
+    "clauses_b": 131789,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.062,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0226,
+   "time_python_s": 0.2213
+  },
+  {
+   "name": "add15__no_generate_repeater_7",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add15__no_generate_repeater_7",
+   "M": 54591,
+   "I": 3431,
+   "A": 51160,
+   "aag_bytes": 855402,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2084904,
+    "vars": 54591,
+    "clauses": 131246,
+    "declared": 131246
+   },
+   "ship": {
+    "bytes": 2617959,
+    "vars": 54592,
+    "clauses": 153482,
+    "declared": 153482
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18665,
+    "only_in_b": 40901,
+    "var_substituted_pairs": 1,
+    "missing_a": 18664,
+    "extra_b": 38876
+   },
+   "normalized_diff": {
+    "clauses_a": 131246,
+    "clauses_b": 131246,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.064,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0229,
+   "time_python_s": 0.2262
+  },
+  {
+   "name": "add15__no_side_repeater_7",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add15__no_side_repeater_7",
+   "M": 54883,
+   "I": 3451,
+   "A": 51432,
+   "aag_bytes": 860751,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2096772,
+    "vars": 54883,
+    "clauses": 131959,
+    "declared": 131959
+   },
+   "ship": {
+    "bytes": 2632233,
+    "vars": 54884,
+    "clauses": 154298,
+    "declared": 154298
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18736,
+    "only_in_b": 41075,
+    "var_substituted_pairs": 1,
+    "missing_a": 18735,
+    "extra_b": 39038
+   },
+   "normalized_diff": {
+    "clauses_a": 131959,
+    "clauses_b": 131959,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.104,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0238,
+   "time_python_s": 0.2257
+  },
+  {
+   "name": "add15__xor_compare_mode_7",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add15__xor_compare_mode_7",
+   "M": 54836,
+   "I": 3439,
+   "A": 51397,
+   "aag_bytes": 859944,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2095032,
+    "vars": 54836,
+    "clauses": 131860,
+    "declared": 131860
+   },
+   "ship": {
+    "bytes": 2630335,
+    "vars": 54837,
+    "clauses": 154193,
+    "declared": 154193
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18730,
+    "only_in_b": 41063,
+    "var_substituted_pairs": 1,
+    "missing_a": 18729,
+    "extra_b": 39026
+   },
+   "normalized_diff": {
+    "clauses_a": 131860,
+    "clauses_b": 131860,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.064,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0229,
+   "time_python_s": 0.2259
+  },
+  {
+   "name": "add15_cla__no_carry_repeater_7",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add15_cla__no_carry_repeater_7",
+   "M": 54471,
+   "I": 3451,
+   "A": 51020,
+   "aag_bytes": 853172,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2080874,
+    "vars": 54471,
+    "clauses": 130954,
+    "declared": 130954
+   },
+   "ship": {
+    "bytes": 2610657,
+    "vars": 54472,
+    "clauses": 153062,
+    "declared": 153062
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18523,
+    "only_in_b": 40631,
+    "var_substituted_pairs": 1,
+    "missing_a": 18522,
+    "extra_b": 38622
+   },
+   "normalized_diff": {
+    "clauses_a": 130954,
+    "clauses_b": 130954,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.062,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0228,
+   "time_python_s": 0.2268
+  },
+  {
+   "name": "add15_cla__no_side_repeater_7",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add15_cla__no_side_repeater_7",
+   "M": 54534,
+   "I": 3451,
+   "A": 51083,
+   "aag_bytes": 854390,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2083762,
+    "vars": 54534,
+    "clauses": 131124,
+    "declared": 131124
+   },
+   "ship": {
+    "bytes": 2613933,
+    "vars": 54535,
+    "clauses": 153251,
+    "declared": 153251
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18526,
+    "only_in_b": 40653,
+    "var_substituted_pairs": 1,
+    "missing_a": 18525,
+    "extra_b": 38616
+   },
+   "normalized_diff": {
+    "clauses_a": 131124,
+    "clauses_b": 131124,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.104,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0232,
+   "time_python_s": 0.2221
+  },
+  {
+   "name": "add15_cla__xor_compare_mode_7",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add15_cla__xor_compare_mode_7",
+   "M": 54487,
+   "I": 3439,
+   "A": 51048,
+   "aag_bytes": 853577,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2082026,
+    "vars": 54487,
+    "clauses": 131025,
+    "declared": 131025
+   },
+   "ship": {
+    "bytes": 2612037,
+    "vars": 54488,
+    "clauses": 153146,
+    "declared": 153146
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18520,
+    "only_in_b": 40641,
+    "var_substituted_pairs": 1,
+    "missing_a": 18519,
+    "extra_b": 38604
+   },
+   "normalized_diff": {
+    "clauses_a": 131025,
+    "clauses_b": 131025,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.064,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.023,
+   "time_python_s": 0.2212
+  },
+  {
+   "name": "add15_ks__no_carry_repeater_7",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add15_ks__no_carry_repeater_7",
+   "M": 54466,
+   "I": 3451,
+   "A": 51015,
+   "aag_bytes": 853096,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2080664,
+    "vars": 54466,
+    "clauses": 130939,
+    "declared": 130939
+   },
+   "ship": {
+    "bytes": 2610445,
+    "vars": 54467,
+    "clauses": 153047,
+    "declared": 153047
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18523,
+    "only_in_b": 40631,
+    "var_substituted_pairs": 1,
+    "missing_a": 18522,
+    "extra_b": 38622
+   },
+   "normalized_diff": {
+    "clauses_a": 130939,
+    "clauses_b": 130939,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.062,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0227,
+   "time_python_s": 0.2206
+  },
+  {
+   "name": "add15_ks__no_side_repeater_7",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add15_ks__no_side_repeater_7",
+   "M": 54529,
+   "I": 3451,
+   "A": 51078,
+   "aag_bytes": 854312,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2083552,
+    "vars": 54529,
+    "clauses": 131109,
+    "declared": 131109
+   },
+   "ship": {
+    "bytes": 2613721,
+    "vars": 54530,
+    "clauses": 153236,
+    "declared": 153236
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18526,
+    "only_in_b": 40653,
+    "var_substituted_pairs": 1,
+    "missing_a": 18525,
+    "extra_b": 38616
+   },
+   "normalized_diff": {
+    "clauses_a": 131109,
+    "clauses_b": 131109,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.134,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0228,
+   "time_python_s": 0.223
+  },
+  {
+   "name": "add15_ks__xor_compare_mode_7",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add15_ks__xor_compare_mode_7",
+   "M": 54482,
+   "I": 3439,
+   "A": 51043,
+   "aag_bytes": 853500,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2081816,
+    "vars": 54482,
+    "clauses": 131010,
+    "declared": 131010
+   },
+   "ship": {
+    "bytes": 2611827,
+    "vars": 54483,
+    "clauses": 153131,
+    "declared": 153131
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18520,
+    "only_in_b": 40641,
+    "var_substituted_pairs": 1,
+    "missing_a": 18519,
+    "extra_b": 38604
+   },
+   "normalized_diff": {
+    "clauses_a": 131010,
+    "clauses_b": 131010,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.065,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0231,
+   "time_python_s": 0.2209
+  },
+  {
+   "name": "add4__c4_rotated_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add4__c4_rotated_2",
+   "M": 14176,
+   "I": 909,
+   "A": 13267,
+   "aag_bytes": 208938,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 498739,
+    "vars": 14176,
+    "clauses": 34015,
+    "declared": 34015
+   },
+   "ship": {
+    "bytes": 632824,
+    "vars": 14177,
+    "clauses": 39803,
+    "declared": 39803
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 4857,
+    "only_in_b": 10645,
+    "var_substituted_pairs": 1,
+    "missing_a": 4856,
+    "extra_b": 10128
+   },
+   "normalized_diff": {
+    "clauses_a": 34015,
+    "clauses_b": 34015,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.019,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0069,
+   "time_python_s": 0.0693
+  },
+  {
+   "name": "add4__no_carry_repeater_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add4__no_carry_repeater_2",
+   "M": 14606,
+   "I": 921,
+   "A": 13685,
+   "aag_bytes": 215849,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 516192,
+    "vars": 14606,
+    "clauses": 35094,
+    "declared": 35094
+   },
+   "ship": {
+    "bytes": 654620,
+    "vars": 14607,
+    "clauses": 41057,
+    "declared": 41057
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 5016,
+    "only_in_b": 10979,
+    "var_substituted_pairs": 1,
+    "missing_a": 5015,
+    "extra_b": 10466
+   },
+   "normalized_diff": {
+    "clauses_a": 35094,
+    "clauses_b": 35094,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.019,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0071,
+   "time_python_s": 0.0707
+  },
+  {
+   "name": "add4__no_generate_repeater_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add4__no_generate_repeater_2",
+   "M": 14377,
+   "I": 901,
+   "A": 13476,
+   "aag_bytes": 212273,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 507165,
+    "vars": 14377,
+    "clauses": 34551,
+    "declared": 34551
+   },
+   "ship": {
+    "bytes": 643560,
+    "vars": 14378,
+    "clauses": 40430,
+    "declared": 40430
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 4948,
+    "only_in_b": 10827,
+    "var_substituted_pairs": 1,
+    "missing_a": 4947,
+    "extra_b": 10298
+   },
+   "normalized_diff": {
+    "clauses_a": 34551,
+    "clauses_b": 34551,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.018,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0071,
+   "time_python_s": 0.0703
+  },
+  {
+   "name": "add4__no_side_repeater_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add4__no_side_repeater_2",
+   "M": 14669,
+   "I": 921,
+   "A": 13748,
+   "aag_bytes": 216907,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 519072,
+    "vars": 14669,
+    "clauses": 35264,
+    "declared": 35264
+   },
+   "ship": {
+    "bytes": 657892,
+    "vars": 14670,
+    "clauses": 41246,
+    "declared": 41246
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 5019,
+    "only_in_b": 11001,
+    "var_substituted_pairs": 1,
+    "missing_a": 5018,
+    "extra_b": 10460
+   },
+   "normalized_diff": {
+    "clauses_a": 35264,
+    "clauses_b": 35264,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.033,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0069,
+   "time_python_s": 0.0712
+  },
+  {
+   "name": "add4__xor_compare_mode_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add4__xor_compare_mode_2",
+   "M": 14622,
+   "I": 909,
+   "A": 13713,
+   "aag_bytes": 216214,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 517327,
+    "vars": 14622,
+    "clauses": 35165,
+    "declared": 35165
+   },
+   "ship": {
+    "bytes": 655974,
+    "vars": 14623,
+    "clauses": 41141,
+    "declared": 41141
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 5013,
+    "only_in_b": 10989,
+    "var_substituted_pairs": 1,
+    "missing_a": 5012,
+    "extra_b": 10448
+   },
+   "normalized_diff": {
+    "clauses_a": 35165,
+    "clauses_b": 35165,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.019,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0073,
+   "time_python_s": 0.0716
+  },
+  {
+   "name": "add4_cla__no_carry_repeater_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add4_cla__no_carry_repeater_2",
+   "M": 14498,
+   "I": 921,
+   "A": 13577,
+   "aag_bytes": 214156,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 512212,
+    "vars": 14498,
+    "clauses": 34839,
+    "declared": 34839
+   },
+   "ship": {
+    "bytes": 648972,
+    "vars": 14499,
+    "clauses": 40733,
+    "declared": 40733
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 4949,
+    "only_in_b": 10843,
+    "var_substituted_pairs": 1,
+    "missing_a": 4948,
+    "extra_b": 10330
+   },
+   "normalized_diff": {
+    "clauses_a": 34839,
+    "clauses_b": 34839,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.018,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0069,
+   "time_python_s": 0.0716
+  },
+  {
+   "name": "add4_cla__no_side_repeater_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add4_cla__no_side_repeater_2",
+   "M": 14561,
+   "I": 921,
+   "A": 13640,
+   "aag_bytes": 215214,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 515075,
+    "vars": 14561,
+    "clauses": 35009,
+    "declared": 35009
+   },
+   "ship": {
+    "bytes": 652228,
+    "vars": 14562,
+    "clauses": 40922,
+    "declared": 40922
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 4952,
+    "only_in_b": 10865,
+    "var_substituted_pairs": 1,
+    "missing_a": 4951,
+    "extra_b": 10324
+   },
+   "normalized_diff": {
+    "clauses_a": 35009,
+    "clauses_b": 35009,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.028,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.007,
+   "time_python_s": 0.0717
+  },
+  {
+   "name": "add4_cla__xor_compare_mode_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add4_cla__xor_compare_mode_2",
+   "M": 14514,
+   "I": 909,
+   "A": 13605,
+   "aag_bytes": 214512,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 513299,
+    "vars": 14514,
+    "clauses": 34910,
+    "declared": 34910
+   },
+   "ship": {
+    "bytes": 650268,
+    "vars": 14515,
+    "clauses": 40817,
+    "declared": 40817
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 4946,
+    "only_in_b": 10853,
+    "var_substituted_pairs": 1,
+    "missing_a": 4945,
+    "extra_b": 10312
+   },
+   "normalized_diff": {
+    "clauses_a": 34910,
+    "clauses_b": 34910,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.018,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0069,
+   "time_python_s": 0.0714
+  },
+  {
+   "name": "add4_ks__no_carry_repeater_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add4_ks__no_carry_repeater_2",
+   "M": 14482,
+   "I": 921,
+   "A": 13561,
+   "aag_bytes": 213885,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 511425,
+    "vars": 14482,
+    "clauses": 34791,
+    "declared": 34791
+   },
+   "ship": {
+    "bytes": 648176,
+    "vars": 14483,
+    "clauses": 40685,
+    "declared": 40685
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 4949,
+    "only_in_b": 10843,
+    "var_substituted_pairs": 1,
+    "missing_a": 4948,
+    "extra_b": 10330
+   },
+   "normalized_diff": {
+    "clauses_a": 34791,
+    "clauses_b": 34791,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.019,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0069,
+   "time_python_s": 0.0718
+  },
+  {
+   "name": "add4_ks__no_side_repeater_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add4_ks__no_side_repeater_2",
+   "M": 14545,
+   "I": 921,
+   "A": 13624,
+   "aag_bytes": 214943,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 514293,
+    "vars": 14545,
+    "clauses": 34961,
+    "declared": 34961
+   },
+   "ship": {
+    "bytes": 651442,
+    "vars": 14546,
+    "clauses": 40874,
+    "declared": 40874
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 4952,
+    "only_in_b": 10865,
+    "var_substituted_pairs": 1,
+    "missing_a": 4951,
+    "extra_b": 10324
+   },
+   "normalized_diff": {
+    "clauses_a": 34961,
+    "clauses_b": 34961,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.029,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.007,
+   "time_python_s": 0.0728
+  },
+  {
+   "name": "add4_ks__xor_compare_mode_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add4_ks__xor_compare_mode_2",
+   "M": 14498,
+   "I": 909,
+   "A": 13589,
+   "aag_bytes": 214241,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 512519,
+    "vars": 14498,
+    "clauses": 34862,
+    "declared": 34862
+   },
+   "ship": {
+    "bytes": 649484,
+    "vars": 14499,
+    "clauses": 40769,
+    "declared": 40769
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 4946,
+    "only_in_b": 10853,
+    "var_substituted_pairs": 1,
+    "missing_a": 4945,
+    "extra_b": 10312
+   },
+   "normalized_diff": {
+    "clauses_a": 34862,
+    "clauses_b": 34862,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.019,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.007,
+   "time_python_s": 0.072
+  },
+  {
+   "name": "add8__c4_rotated_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add8__c4_rotated_4",
+   "M": 28802,
+   "I": 1829,
+   "A": 26973,
+   "aag_bytes": 438688,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1072700,
+    "vars": 28802,
+    "clauses": 69185,
+    "declared": 69185
+   },
+   "ship": {
+    "bytes": 1351082,
+    "vars": 28803,
+    "clauses": 80921,
+    "declared": 80921
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9845,
+    "only_in_b": 21581,
+    "var_substituted_pairs": 1,
+    "missing_a": 9844,
+    "extra_b": 20520
+   },
+   "normalized_diff": {
+    "clauses_a": 69185,
+    "clauses_b": 69185,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.037,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0123,
+   "time_python_s": 0.1253
+  },
+  {
+   "name": "add8__no_carry_repeater_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add8__no_carry_repeater_4",
+   "M": 29232,
+   "I": 1841,
+   "A": 27391,
+   "aag_bytes": 445605,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1090197,
+    "vars": 29232,
+    "clauses": 70264,
+    "declared": 70264
+   },
+   "ship": {
+    "bytes": 1372898,
+    "vars": 29233,
+    "clauses": 82175,
+    "declared": 82175
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 10004,
+    "only_in_b": 21915,
+    "var_substituted_pairs": 1,
+    "missing_a": 10003,
+    "extra_b": 20858
+   },
+   "normalized_diff": {
+    "clauses_a": 70264,
+    "clauses_b": 70264,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.037,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0128,
+   "time_python_s": 0.1272
+  },
+  {
+   "name": "add8__no_generate_repeater_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add8__no_generate_repeater_4",
+   "M": 29003,
+   "I": 1821,
+   "A": 27182,
+   "aag_bytes": 442029,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1081222,
+    "vars": 29003,
+    "clauses": 69721,
+    "declared": 69721
+   },
+   "ship": {
+    "bytes": 1361906,
+    "vars": 29004,
+    "clauses": 81548,
+    "declared": 81548
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9936,
+    "only_in_b": 21763,
+    "var_substituted_pairs": 1,
+    "missing_a": 9935,
+    "extra_b": 20690
+   },
+   "normalized_diff": {
+    "clauses_a": 69721,
+    "clauses_b": 69721,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.032,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0135,
+   "time_python_s": 0.1265
+  },
+  {
+   "name": "add8__no_side_repeater_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add8__no_side_repeater_4",
+   "M": 29295,
+   "I": 1841,
+   "A": 27454,
+   "aag_bytes": 446663,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1093085,
+    "vars": 29295,
+    "clauses": 70434,
+    "declared": 70434
+   },
+   "ship": {
+    "bytes": 1376174,
+    "vars": 29296,
+    "clauses": 82364,
+    "declared": 82364
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 10007,
+    "only_in_b": 21937,
+    "var_substituted_pairs": 1,
+    "missing_a": 10006,
+    "extra_b": 20852
+   },
+   "normalized_diff": {
+    "clauses_a": 70434,
+    "clauses_b": 70434,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.076,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0128,
+   "time_python_s": 0.1282
+  },
+  {
+   "name": "add8__xor_compare_mode_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add8__xor_compare_mode_4",
+   "M": 29248,
+   "I": 1829,
+   "A": 27419,
+   "aag_bytes": 445964,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1091342,
+    "vars": 29248,
+    "clauses": 70335,
+    "declared": 70335
+   },
+   "ship": {
+    "bytes": 1374274,
+    "vars": 29249,
+    "clauses": 82259,
+    "declared": 82259
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 10001,
+    "only_in_b": 21925,
+    "var_substituted_pairs": 1,
+    "missing_a": 10000,
+    "extra_b": 20840
+   },
+   "normalized_diff": {
+    "clauses_a": 70335,
+    "clauses_b": 70335,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.036,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.013,
+   "time_python_s": 0.1278
+  },
+  {
+   "name": "add8_cla__no_carry_repeater_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add8_cla__no_carry_repeater_4",
+   "M": 29031,
+   "I": 1841,
+   "A": 27190,
+   "aag_bytes": 442424,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1082646,
+    "vars": 29031,
+    "clauses": 69782,
+    "declared": 69782
+   },
+   "ship": {
+    "bytes": 1362344,
+    "vars": 29032,
+    "clauses": 81572,
+    "declared": 81572
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9885,
+    "only_in_b": 21675,
+    "var_substituted_pairs": 1,
+    "missing_a": 9884,
+    "extra_b": 20618
+   },
+   "normalized_diff": {
+    "clauses_a": 69782,
+    "clauses_b": 69782,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.032,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0129,
+   "time_python_s": 0.125
+  },
+  {
+   "name": "add8_cla__no_side_repeater_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add8_cla__no_side_repeater_4",
+   "M": 29094,
+   "I": 1841,
+   "A": 27253,
+   "aag_bytes": 443482,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1085534,
+    "vars": 29094,
+    "clauses": 69952,
+    "declared": 69952
+   },
+   "ship": {
+    "bytes": 1365620,
+    "vars": 29095,
+    "clauses": 81761,
+    "declared": 81761
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9888,
+    "only_in_b": 21697,
+    "var_substituted_pairs": 1,
+    "missing_a": 9887,
+    "extra_b": 20612
+   },
+   "normalized_diff": {
+    "clauses_a": 69952,
+    "clauses_b": 69952,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.067,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0129,
+   "time_python_s": 0.1246
+  },
+  {
+   "name": "add8_cla__xor_compare_mode_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add8_cla__xor_compare_mode_4",
+   "M": 29047,
+   "I": 1829,
+   "A": 27218,
+   "aag_bytes": 442787,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1083798,
+    "vars": 29047,
+    "clauses": 69853,
+    "declared": 69853
+   },
+   "ship": {
+    "bytes": 1363726,
+    "vars": 29048,
+    "clauses": 81656,
+    "declared": 81656
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9882,
+    "only_in_b": 21685,
+    "var_substituted_pairs": 1,
+    "missing_a": 9881,
+    "extra_b": 20600
+   },
+   "normalized_diff": {
+    "clauses_a": 69853,
+    "clauses_b": 69853,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.036,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0129,
+   "time_python_s": 0.124
+  },
+  {
+   "name": "add8_ks__no_carry_repeater_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add8_ks__no_carry_repeater_4",
+   "M": 29014,
+   "I": 1841,
+   "A": 27173,
+   "aag_bytes": 442137,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1081805,
+    "vars": 29014,
+    "clauses": 69731,
+    "declared": 69731
+   },
+   "ship": {
+    "bytes": 1361502,
+    "vars": 29015,
+    "clauses": 81521,
+    "declared": 81521
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9885,
+    "only_in_b": 21675,
+    "var_substituted_pairs": 1,
+    "missing_a": 9884,
+    "extra_b": 20618
+   },
+   "normalized_diff": {
+    "clauses_a": 69731,
+    "clauses_b": 69731,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.036,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0129,
+   "time_python_s": 0.126
+  },
+  {
+   "name": "add8_ks__no_side_repeater_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add8_ks__no_side_repeater_4",
+   "M": 29077,
+   "I": 1841,
+   "A": 27236,
+   "aag_bytes": 443195,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1084693,
+    "vars": 29077,
+    "clauses": 69901,
+    "declared": 69901
+   },
+   "ship": {
+    "bytes": 1364778,
+    "vars": 29078,
+    "clauses": 81710,
+    "declared": 81710
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9888,
+    "only_in_b": 21697,
+    "var_substituted_pairs": 1,
+    "missing_a": 9887,
+    "extra_b": 20612
+   },
+   "normalized_diff": {
+    "clauses_a": 69901,
+    "clauses_b": 69901,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.047,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0128,
+   "time_python_s": 0.123
+  },
+  {
+   "name": "add8_ks__xor_compare_mode_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/add8_ks__xor_compare_mode_4",
+   "M": 29030,
+   "I": 1829,
+   "A": 27201,
+   "aag_bytes": 442500,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1082953,
+    "vars": 29030,
+    "clauses": 69802,
+    "declared": 69802
+   },
+   "ship": {
+    "bytes": 1362880,
+    "vars": 29031,
+    "clauses": 81605,
+    "declared": 81605
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9882,
+    "only_in_b": 21685,
+    "var_substituted_pairs": 1,
+    "missing_a": 9881,
+    "extra_b": 20600
+   },
+   "normalized_diff": {
+    "clauses_a": 69802,
+    "clauses_b": 69802,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.032,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0127,
+   "time_python_s": 0.125
+  },
+  {
+   "name": "alu4__binv_compare_mode_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu4__binv_compare_mode_2",
+   "M": 28006,
+   "I": 1722,
+   "A": 26284,
+   "aag_bytes": 426090,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1041599,
+    "vars": 28006,
+    "clauses": 67315,
+    "declared": 67315
+   },
+   "ship": {
+    "bytes": 1314449,
+    "vars": 28007,
+    "clauses": 78854,
+    "declared": 78854
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9556,
+    "only_in_b": 21095,
+    "var_substituted_pairs": 1,
+    "missing_a": 9555,
+    "extra_b": 20020
+   },
+   "normalized_diff": {
+    "clauses_a": 67315,
+    "clauses_b": 67315,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.038,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0124,
+   "time_python_s": 0.1212
+  },
+  {
+   "name": "alu4__no_carry_repeater_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu4__no_carry_repeater_2",
+   "M": 27909,
+   "I": 1726,
+   "A": 26183,
+   "aag_bytes": 424532,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1037713,
+    "vars": 27909,
+    "clauses": 67069,
+    "declared": 67069
+   },
+   "ship": {
+    "bytes": 1309221,
+    "vars": 27910,
+    "clauses": 78551,
+    "declared": 78551
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9515,
+    "only_in_b": 20997,
+    "var_substituted_pairs": 1,
+    "missing_a": 9514,
+    "extra_b": 19942
+   },
+   "normalized_diff": {
+    "clauses_a": 67069,
+    "clauses_b": 67069,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.036,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0125,
+   "time_python_s": 0.1209
+  },
+  {
+   "name": "alu4__no_final_kill",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu4__no_final_kill",
+   "M": 26030,
+   "I": 1714,
+   "A": 24316,
+   "aag_bytes": 394104,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 960279,
+    "vars": 26030,
+    "clauses": 62285,
+    "declared": 62285
+   },
+   "ship": {
+    "bytes": 1212069,
+    "vars": 26031,
+    "clauses": 72950,
+    "declared": 72950
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 8834,
+    "only_in_b": 19499,
+    "var_substituted_pairs": 1,
+    "missing_a": 8833,
+    "extra_b": 18500
+   },
+   "normalized_diff": {
+    "clauses_a": 62285,
+    "clauses_b": 62285,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.034,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0116,
+   "time_python_s": 0.1148
+  },
+  {
+   "name": "alu4__no_kill_block_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu4__no_kill_block_2",
+   "M": 27909,
+   "I": 1726,
+   "A": 26183,
+   "aag_bytes": 424468,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1037403,
+    "vars": 27909,
+    "clauses": 67053,
+    "declared": 67053
+   },
+   "ship": {
+    "bytes": 1309221,
+    "vars": 27910,
+    "clauses": 78551,
+    "declared": 78551
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9515,
+    "only_in_b": 21013,
+    "var_substituted_pairs": 1,
+    "missing_a": 9514,
+    "extra_b": 19930
+   },
+   "normalized_diff": {
+    "clauses_a": 67053,
+    "clauses_b": 67053,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.035,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0124,
+   "time_python_s": 0.1224
+  },
+  {
+   "name": "alu4__no_q_side_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu4__no_q_side_repeater",
+   "M": 28053,
+   "I": 1734,
+   "A": 26319,
+   "aag_bytes": 426785,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1043330,
+    "vars": 28053,
+    "clauses": 67414,
+    "declared": 67414
+   },
+   "ship": {
+    "bytes": 1316345,
+    "vars": 28054,
+    "clauses": 78959,
+    "declared": 78959
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9562,
+    "only_in_b": 21107,
+    "var_substituted_pairs": 1,
+    "missing_a": 9561,
+    "extra_b": 20036
+   },
+   "normalized_diff": {
+    "clauses_a": 67414,
+    "clauses_b": 67414,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.033,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0124,
+   "time_python_s": 0.1227
+  },
+  {
+   "name": "alu4__no_sa_injection_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu4__no_sa_injection_2",
+   "M": 27680,
+   "I": 1706,
+   "A": 25974,
+   "aag_bytes": 420954,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1028762,
+    "vars": 27680,
+    "clauses": 66526,
+    "declared": 66526
+   },
+   "ship": {
+    "bytes": 1298243,
+    "vars": 27681,
+    "clauses": 77924,
+    "declared": 77924
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9447,
+    "only_in_b": 20845,
+    "var_substituted_pairs": 1,
+    "missing_a": 9446,
+    "extra_b": 19790
+   },
+   "normalized_diff": {
+    "clauses_a": 66526,
+    "clauses_b": 66526,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.033,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0126,
+   "time_python_s": 0.1232
+  },
+  {
+   "name": "alu4__xor_compare_mode_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu4__xor_compare_mode_2",
+   "M": 28006,
+   "I": 1722,
+   "A": 26284,
+   "aag_bytes": 426090,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1041599,
+    "vars": 28006,
+    "clauses": 67315,
+    "declared": 67315
+   },
+   "ship": {
+    "bytes": 1314449,
+    "vars": 28007,
+    "clauses": 78854,
+    "declared": 78854
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 9556,
+    "only_in_b": 21095,
+    "var_substituted_pairs": 1,
+    "missing_a": 9555,
+    "extra_b": 20020
+   },
+   "normalized_diff": {
+    "clauses_a": 67315,
+    "clauses_b": 67315,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.034,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0127,
+   "time_python_s": 0.1237
+  },
+  {
+   "name": "alu8__binv_compare_mode_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu8__binv_compare_mode_4",
+   "M": 53569,
+   "I": 3298,
+   "A": 50271,
+   "aag_bytes": 836417,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2044032,
+    "vars": 53569,
+    "clauses": 128792,
+    "declared": 128792
+   },
+   "ship": {
+    "bytes": 2570470,
+    "vars": 53570,
+    "clauses": 150815,
+    "declared": 150815
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18240,
+    "only_in_b": 40263,
+    "var_substituted_pairs": 1,
+    "missing_a": 18239,
+    "extra_b": 38228
+   },
+   "normalized_diff": {
+    "clauses_a": 128792,
+    "clauses_b": 128792,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.06,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0238,
+   "time_python_s": 0.2213
+  },
+  {
+   "name": "alu8__no_carry_repeater_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu8__no_carry_repeater_4",
+   "M": 53472,
+   "I": 3302,
+   "A": 50170,
+   "aag_bytes": 834609,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2040141,
+    "vars": 53472,
+    "clauses": 128546,
+    "declared": 128546
+   },
+   "ship": {
+    "bytes": 2565238,
+    "vars": 53473,
+    "clauses": 150512,
+    "declared": 150512
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18199,
+    "only_in_b": 40165,
+    "var_substituted_pairs": 1,
+    "missing_a": 18198,
+    "extra_b": 38150
+   },
+   "normalized_diff": {
+    "clauses_a": 128546,
+    "clauses_b": 128546,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.102,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0222,
+   "time_python_s": 0.2222
+  },
+  {
+   "name": "alu8__no_final_kill",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu8__no_final_kill",
+   "M": 51593,
+   "I": 3290,
+   "A": 48303,
+   "aag_bytes": 799442,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1962714,
+    "vars": 51593,
+    "clauses": 123762,
+    "declared": 123762
+   },
+   "ship": {
+    "bytes": 2468086,
+    "vars": 51594,
+    "clauses": 144911,
+    "declared": 144911
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 17518,
+    "only_in_b": 38667,
+    "var_substituted_pairs": 1,
+    "missing_a": 17517,
+    "extra_b": 36708
+   },
+   "normalized_diff": {
+    "clauses_a": 123762,
+    "clauses_b": 123762,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.067,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0215,
+   "time_python_s": 0.2111
+  },
+  {
+   "name": "alu8__no_kill_block_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu8__no_kill_block_4",
+   "M": 53472,
+   "I": 3302,
+   "A": 50170,
+   "aag_bytes": 834545,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2039831,
+    "vars": 53472,
+    "clauses": 128530,
+    "declared": 128530
+   },
+   "ship": {
+    "bytes": 2565238,
+    "vars": 53473,
+    "clauses": 150512,
+    "declared": 150512
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18199,
+    "only_in_b": 40181,
+    "var_substituted_pairs": 1,
+    "missing_a": 18198,
+    "extra_b": 38138
+   },
+   "normalized_diff": {
+    "clauses_a": 128530,
+    "clauses_b": 128530,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.067,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0223,
+   "time_python_s": 0.2177
+  },
+  {
+   "name": "alu8__no_q_side_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu8__no_q_side_repeater",
+   "M": 53616,
+   "I": 3310,
+   "A": 50306,
+   "aag_bytes": 837236,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2045755,
+    "vars": 53616,
+    "clauses": 128891,
+    "declared": 128891
+   },
+   "ship": {
+    "bytes": 2572356,
+    "vars": 53617,
+    "clauses": 150920,
+    "declared": 150920
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18246,
+    "only_in_b": 40275,
+    "var_substituted_pairs": 1,
+    "missing_a": 18245,
+    "extra_b": 38244
+   },
+   "normalized_diff": {
+    "clauses_a": 128891,
+    "clauses_b": 128891,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.088,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0225,
+   "time_python_s": 0.2195
+  },
+  {
+   "name": "alu8__no_sa_injection_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu8__no_sa_injection_4",
+   "M": 53243,
+   "I": 3282,
+   "A": 49961,
+   "aag_bytes": 830436,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2031185,
+    "vars": 53243,
+    "clauses": 128003,
+    "declared": 128003
+   },
+   "ship": {
+    "bytes": 2554254,
+    "vars": 53244,
+    "clauses": 149885,
+    "declared": 149885
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18131,
+    "only_in_b": 40013,
+    "var_substituted_pairs": 1,
+    "missing_a": 18130,
+    "extra_b": 37998
+   },
+   "normalized_diff": {
+    "clauses_a": 128003,
+    "clauses_b": 128003,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.056,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0224,
+   "time_python_s": 0.2174
+  },
+  {
+   "name": "alu8__xor_compare_mode_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/alu8__xor_compare_mode_4",
+   "M": 53569,
+   "I": 3298,
+   "A": 50271,
+   "aag_bytes": 836417,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2044032,
+    "vars": 53569,
+    "clauses": 128792,
+    "declared": 128792
+   },
+   "ship": {
+    "bytes": 2570470,
+    "vars": 53570,
+    "clauses": 150815,
+    "declared": 150815
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 18240,
+    "only_in_b": 40263,
+    "var_substituted_pairs": 1,
+    "missing_a": 18239,
+    "extra_b": 38228
+   },
+   "normalized_diff": {
+    "clauses_a": 128792,
+    "clauses_b": 128792,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.066,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0226,
+   "time_python_s": 0.2177
+  },
+  {
+   "name": "and24__no_repeater_0",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/and24__no_repeater_0",
+   "M": 4912,
+   "I": 372,
+   "A": 4540,
+   "aag_bytes": 63192,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 159000,
+    "vars": 4912,
+    "clauses": 11626,
+    "declared": 11626
+   },
+   "ship": {
+    "bytes": 199803,
+    "vars": 4913,
+    "clauses": 13622,
+    "declared": 13622
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 1707,
+    "only_in_b": 3703,
+    "var_substituted_pairs": 1,
+    "missing_a": 1706,
+    "extra_b": 3530
+   },
+   "normalized_diff": {
+    "clauses_a": 11626,
+    "clauses_b": 11626,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.011,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0032,
+   "time_python_s": 0.036
+  },
+  {
+   "name": "and24__no_repeater_1",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/and24__no_repeater_1",
+   "M": 3129,
+   "I": 352,
+   "A": 2777,
+   "aag_bytes": 39047,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 95773,
+    "vars": 3129,
+    "clauses": 7109,
+    "declared": 7109
+   },
+   "ship": {
+    "bytes": 120607,
+    "vars": 3130,
+    "clauses": 8333,
+    "declared": 8333
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 1047,
+    "only_in_b": 2271,
+    "var_substituted_pairs": 1,
+    "missing_a": 1046,
+    "extra_b": 2166
+   },
+   "normalized_diff": {
+    "clauses_a": 7109,
+    "clauses_b": 7109,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.008,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0025,
+   "time_python_s": 0.0293
+  },
+  {
+   "name": "and24__no_repeater_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/and24__no_repeater_2",
+   "M": 2170,
+   "I": 412,
+   "A": 1758,
+   "aag_bytes": 25562,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 59635,
+    "vars": 2170,
+    "clauses": 4500,
+    "declared": 4500
+   },
+   "ship": {
+    "bytes": 75244,
+    "vars": 2171,
+    "clauses": 5276,
+    "declared": 5276
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 663,
+    "only_in_b": 1439,
+    "var_substituted_pairs": 1,
+    "missing_a": 662,
+    "extra_b": 1374
+   },
+   "normalized_diff": {
+    "clauses_a": 4500,
+    "clauses_b": 4500,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.007,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0021,
+   "time_python_s": 0.0255
+  },
+  {
+   "name": "and2__long_side_wire",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/and2__long_side_wire",
+   "M": 391,
+   "I": 22,
+   "A": 369,
+   "aag_bytes": 4190,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 10661,
+    "vars": 391,
+    "clauses": 942,
+    "declared": 942
+   },
+   "ship": {
+    "bytes": 13503,
+    "vars": 392,
+    "clauses": 1109,
+    "declared": 1109
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 150,
+    "only_in_b": 317,
+    "var_substituted_pairs": 1,
+    "missing_a": 149,
+    "extra_b": 304
+   },
+   "normalized_diff": {
+    "clauses_a": 942,
+    "clauses_b": 942,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.005,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0014,
+   "time_python_s": 0.0203
+  },
+  {
+   "name": "and32__no_repeater_0",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/and32__no_repeater_0",
+   "M": 7099,
+   "I": 540,
+   "A": 6559,
+   "aag_bytes": 97063,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 232264,
+    "vars": 7099,
+    "clauses": 16803,
+    "declared": 16803
+   },
+   "ship": {
+    "bytes": 291392,
+    "vars": 7100,
+    "clauses": 19679,
+    "declared": 19679
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 2459,
+    "only_in_b": 5335,
+    "var_substituted_pairs": 1,
+    "missing_a": 2458,
+    "extra_b": 5078
+   },
+   "normalized_diff": {
+    "clauses_a": 16803,
+    "clauses_b": 16803,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.016,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.004,
+   "time_python_s": 0.0439
+  },
+  {
+   "name": "and32__no_repeater_1",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/and32__no_repeater_1",
+   "M": 5316,
+   "I": 520,
+   "A": 4796,
+   "aag_bytes": 68448,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 169058,
+    "vars": 5316,
+    "clauses": 12286,
+    "declared": 12286
+   },
+   "ship": {
+    "bytes": 212219,
+    "vars": 5317,
+    "clauses": 14390,
+    "declared": 14390
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 1799,
+    "only_in_b": 3903,
+    "var_substituted_pairs": 1,
+    "missing_a": 1798,
+    "extra_b": 3714
+   },
+   "normalized_diff": {
+    "clauses_a": 12286,
+    "clauses_b": 12286,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.012,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0032,
+   "time_python_s": 0.0371
+  },
+  {
+   "name": "and32__no_repeater_2",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/and32__no_repeater_2",
+   "M": 3553,
+   "I": 520,
+   "A": 3033,
+   "aag_bytes": 43651,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 105909,
+    "vars": 3553,
+    "clauses": 7769,
+    "declared": 7769
+   },
+   "ship": {
+    "bytes": 133107,
+    "vars": 3554,
+    "clauses": 9101,
+    "declared": 9101
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 1139,
+    "only_in_b": 2471,
+    "var_substituted_pairs": 1,
+    "missing_a": 1138,
+    "extra_b": 2350
+   },
+   "normalized_diff": {
+    "clauses_a": 7769,
+    "clauses_b": 7769,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.009,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0025,
+   "time_python_s": 0.0303
+  },
+  {
+   "name": "and32__no_repeater_3",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/and32__no_repeater_3",
+   "M": 2326,
+   "I": 560,
+   "A": 1766,
+   "aag_bytes": 26594,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 60766,
+    "vars": 2326,
+    "clauses": 4524,
+    "declared": 4524
+   },
+   "ship": {
+    "bytes": 76484,
+    "vars": 2327,
+    "clauses": 5300,
+    "declared": 5300
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 663,
+    "only_in_b": 1439,
+    "var_substituted_pairs": 1,
+    "missing_a": 662,
+    "extra_b": 1374
+   },
+   "normalized_diff": {
+    "clauses_a": 4524,
+    "clauses_b": 4524,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.006,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0022,
+   "time_python_s": 0.026
+  },
+  {
+   "name": "eq12__no_bus_repeater_0",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/eq12__no_bus_repeater_0",
+   "M": 12049,
+   "I": 924,
+   "A": 11125,
+   "aag_bytes": 174682,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 412536,
+    "vars": 12049,
+    "clauses": 28665,
+    "declared": 28665
+   },
+   "ship": {
+    "bytes": 521051,
+    "vars": 12050,
+    "clauses": 33377,
+    "declared": 33377
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 4007,
+    "only_in_b": 8719,
+    "var_substituted_pairs": 1,
+    "missing_a": 4006,
+    "extra_b": 8342
+   },
+   "normalized_diff": {
+    "clauses_a": 28665,
+    "clauses_b": 28665,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.028,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0059,
+   "time_python_s": 0.0618
+  },
+  {
+   "name": "eq12__no_output_torch",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/eq12__no_output_torch",
+   "M": 1077,
+   "I": 1012,
+   "A": 65,
+   "aag_bytes": 5617,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2419,
+    "vars": 1077,
+    "clauses": 180,
+    "declared": 180
+   },
+   "ship": {
+    "bytes": 2727,
+    "vars": 1078,
+    "clauses": 197,
+    "declared": 197
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 8,
+    "only_in_b": 25,
+    "var_substituted_pairs": 1,
+    "missing_a": 7,
+    "extra_b": 16
+   },
+   "normalized_diff": {
+    "clauses_a": 180,
+    "clauses_b": 180,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.004,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0013,
+   "time_python_s": 0.0203
+  },
+  {
+   "name": "eq12__no_side_repeater_7",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/eq12__no_side_repeater_7",
+   "M": 14353,
+   "I": 1012,
+   "A": 13341,
+   "aag_bytes": 211379,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 505857,
+    "vars": 14353,
+    "clauses": 34378,
+    "declared": 34378
+   },
+   "ship": {
+    "bytes": 637042,
+    "vars": 14354,
+    "clauses": 40025,
+    "declared": 40025
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 4798,
+    "only_in_b": 10445,
+    "var_substituted_pairs": 1,
+    "missing_a": 4797,
+    "extra_b": 9996
+   },
+   "normalized_diff": {
+    "clauses_a": 34378,
+    "clauses_b": 34378,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.019,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0069,
+   "time_python_s": 0.0713
+  },
+  {
+   "name": "eq12__xor_compare_mode_6",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/eq12__xor_compare_mode_6",
+   "M": 14306,
+   "I": 1000,
+   "A": 13306,
+   "aag_bytes": 210682,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 504145,
+    "vars": 14306,
+    "clauses": 34279,
+    "declared": 34279
+   },
+   "ship": {
+    "bytes": 635166,
+    "vars": 14307,
+    "clauses": 39920,
+    "declared": 39920
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 4792,
+    "only_in_b": 10433,
+    "var_substituted_pairs": 1,
+    "missing_a": 4791,
+    "extra_b": 9980
+   },
+   "normalized_diff": {
+    "clauses_a": 34279,
+    "clauses_b": 34279,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.019,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.007,
+   "time_python_s": 0.0702
+  },
+  {
+   "name": "eq16__no_bus_repeater_0",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/eq16__no_bus_repeater_0",
+   "M": 16895,
+   "I": 1268,
+   "A": 15627,
+   "aag_bytes": 250526,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 602595,
+    "vars": 16895,
+    "clauses": 40269,
+    "declared": 40269
+   },
+   "ship": {
+    "bytes": 757346,
+    "vars": 16896,
+    "clauses": 46883,
+    "declared": 46883
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 5621,
+    "only_in_b": 12235,
+    "var_substituted_pairs": 1,
+    "missing_a": 5620,
+    "extra_b": 11706
+   },
+   "normalized_diff": {
+    "clauses_a": 40269,
+    "clauses_b": 40269,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.032,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0078,
+   "time_python_s": 0.0794
+  },
+  {
+   "name": "eq16__no_output_torch",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/eq16__no_output_torch",
+   "M": 1437,
+   "I": 1356,
+   "A": 81,
+   "aag_bytes": 7609,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 3075,
+    "vars": 1437,
+    "clauses": 228,
+    "declared": 228
+   },
+   "ship": {
+    "bytes": 3383,
+    "vars": 1438,
+    "clauses": 245,
+    "declared": 245
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 8,
+    "only_in_b": 25,
+    "var_substituted_pairs": 1,
+    "missing_a": 7,
+    "extra_b": 16
+   },
+   "normalized_diff": {
+    "clauses_a": 228,
+    "clauses_b": 228,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.005,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0014,
+   "time_python_s": 0.0199
+  },
+  {
+   "name": "eq16__no_side_repeater_9",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/eq16__no_side_repeater_9",
+   "M": 19199,
+   "I": 1356,
+   "A": 17843,
+   "aag_bytes": 287226,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 695505,
+    "vars": 19199,
+    "clauses": 45982,
+    "declared": 45982
+   },
+   "ship": {
+    "bytes": 872886,
+    "vars": 19200,
+    "clauses": 53531,
+    "declared": 53531
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 6412,
+    "only_in_b": 13961,
+    "var_substituted_pairs": 1,
+    "missing_a": 6411,
+    "extra_b": 13360
+   },
+   "normalized_diff": {
+    "clauses_a": 45982,
+    "clauses_b": 45982,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.024,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0089,
+   "time_python_s": 0.09
+  },
+  {
+   "name": "eq16__xor_compare_mode_8",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/eq16__xor_compare_mode_8",
+   "M": 19152,
+   "I": 1344,
+   "A": 17808,
+   "aag_bytes": 286528,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 693759,
+    "vars": 19152,
+    "clauses": 45883,
+    "declared": 45883
+   },
+   "ship": {
+    "bytes": 870990,
+    "vars": 19153,
+    "clauses": 53426,
+    "declared": 53426
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 6406,
+    "only_in_b": 13949,
+    "var_substituted_pairs": 1,
+    "missing_a": 6405,
+    "extra_b": 13344
+   },
+   "normalized_diff": {
+    "clauses_a": 45883,
+    "clauses_b": 45883,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.024,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.009,
+   "time_python_s": 0.0871
+  },
+  {
+   "name": "eq8__no_bus_repeater_0",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/eq8__no_bus_repeater_0",
+   "M": 7203,
+   "I": 580,
+   "A": 6623,
+   "aag_bytes": 98807,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 236680,
+    "vars": 7203,
+    "clauses": 17061,
+    "declared": 17061
+   },
+   "ship": {
+    "bytes": 294808,
+    "vars": 7204,
+    "clauses": 19871,
+    "declared": 19871
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 2393,
+    "only_in_b": 5203,
+    "var_substituted_pairs": 1,
+    "missing_a": 2392,
+    "extra_b": 4978
+   },
+   "normalized_diff": {
+    "clauses_a": 17061,
+    "clauses_b": 17061,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.015,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0043,
+   "time_python_s": 0.0449
+  },
+  {
+   "name": "eq8__no_output_torch",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/eq8__no_output_torch",
+   "M": 717,
+   "I": 668,
+   "A": 49,
+   "aag_bytes": 3627,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1530,
+    "vars": 717,
+    "clauses": 132,
+    "declared": 132
+   },
+   "ship": {
+    "bytes": 1789,
+    "vars": 718,
+    "clauses": 149,
+    "declared": 149
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 8,
+    "only_in_b": 25,
+    "var_substituted_pairs": 1,
+    "missing_a": 7,
+    "extra_b": 16
+   },
+   "normalized_diff": {
+    "clauses_a": 132,
+    "clauses_b": 132,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.003,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0014,
+   "time_python_s": 0.02
+  },
+  {
+   "name": "eq8__no_side_repeater_5",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/eq8__no_side_repeater_5",
+   "M": 9507,
+   "I": 668,
+   "A": 8839,
+   "aag_bytes": 135540,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 317292,
+    "vars": 9507,
+    "clauses": 22774,
+    "declared": 22774
+   },
+   "ship": {
+    "bytes": 394886,
+    "vars": 9508,
+    "clauses": 26519,
+    "declared": 26519
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 3184,
+    "only_in_b": 6929,
+    "var_substituted_pairs": 1,
+    "missing_a": 3183,
+    "extra_b": 6632
+   },
+   "normalized_diff": {
+    "clauses_a": 22774,
+    "clauses_b": 22774,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.013,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0049,
+   "time_python_s": 0.0537
+  },
+  {
+   "name": "eq8__xor_compare_mode_4",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/eq8__xor_compare_mode_4",
+   "M": 9460,
+   "I": 656,
+   "A": 8804,
+   "aag_bytes": 134841,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 315783,
+    "vars": 9460,
+    "clauses": 22675,
+    "declared": 22675
+   },
+   "ship": {
+    "bytes": 393241,
+    "vars": 9461,
+    "clauses": 26414,
+    "declared": 26414
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 3178,
+    "only_in_b": 6917,
+    "var_substituted_pairs": 1,
+    "missing_a": 3177,
+    "extra_b": 6616
+   },
+   "normalized_diff": {
+    "clauses_a": 22675,
+    "clauses_b": 22675,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.013,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0052,
+   "time_python_s": 0.0547
+  },
+  {
+   "name": "mul2__and_compare_mode",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul2__and_compare_mode",
+   "M": 8770,
+   "I": 516,
+   "A": 8254,
+   "aag_bytes": 124373,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 291975,
+    "vars": 8770,
+    "clauses": 21076,
+    "declared": 21076
+   },
+   "ship": {
+    "bytes": 368176,
+    "vars": 8771,
+    "clauses": 24764,
+    "declared": 24764
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 3104,
+    "only_in_b": 6792,
+    "var_substituted_pairs": 1,
+    "missing_a": 3103,
+    "extra_b": 6462
+   },
+   "normalized_diff": {
+    "clauses_a": 21076,
+    "clauses_b": 21076,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.016,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0049,
+   "time_python_s": 0.0517
+  },
+  {
+   "name": "mul2__no_and_side_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul2__no_and_side_repeater",
+   "M": 8817,
+   "I": 528,
+   "A": 8289,
+   "aag_bytes": 125053,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 293490,
+    "vars": 8817,
+    "clauses": 21175,
+    "declared": 21175
+   },
+   "ship": {
+    "bytes": 369827,
+    "vars": 8818,
+    "clauses": 24869,
+    "declared": 24869
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 3110,
+    "only_in_b": 6804,
+    "var_substituted_pairs": 1,
+    "missing_a": 3109,
+    "extra_b": 6470
+   },
+   "normalized_diff": {
+    "clauses_a": 21175,
+    "clauses_b": 21175,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.013,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0049,
+   "time_python_s": 0.0519
+  },
+  {
+   "name": "mul2__no_carry_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul2__no_carry_repeater",
+   "M": 8754,
+   "I": 528,
+   "A": 8226,
+   "aag_bytes": 123949,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 290995,
+    "vars": 8754,
+    "clauses": 21005,
+    "declared": 21005
+   },
+   "ship": {
+    "bytes": 366992,
+    "vars": 8755,
+    "clauses": 24680,
+    "declared": 24680
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 3107,
+    "only_in_b": 6782,
+    "var_substituted_pairs": 1,
+    "missing_a": 3106,
+    "extra_b": 6480
+   },
+   "normalized_diff": {
+    "clauses_a": 21005,
+    "clauses_b": 21005,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.013,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0049,
+   "time_python_s": 0.0514
+  },
+  {
+   "name": "mul2__no_crossing_landing",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul2__no_crossing_landing",
+   "M": 7900,
+   "I": 508,
+   "A": 7392,
+   "aag_bytes": 110208,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 260660,
+    "vars": 7900,
+    "clauses": 18855,
+    "declared": 18855
+   },
+   "ship": {
+    "bytes": 329326,
+    "vars": 7901,
+    "clauses": 22178,
+    "declared": 22178
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 2803,
+    "only_in_b": 6126,
+    "var_substituted_pairs": 1,
+    "missing_a": 2802,
+    "extra_b": 5812
+   },
+   "normalized_diff": {
+    "clauses_a": 18855,
+    "clauses_b": 18855,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.012,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0045,
+   "time_python_s": 0.0486
+  },
+  {
+   "name": "mul3__c4_rotated",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul3__c4_rotated",
+   "M": 37017,
+   "I": 2146,
+   "A": 34871,
+   "aag_bytes": 567005,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1388765,
+    "vars": 37017,
+    "clauses": 88753,
+    "declared": 88753
+   },
+   "ship": {
+    "bytes": 1764736,
+    "vars": 37018,
+    "clauses": 104615,
+    "declared": 104615
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 12999,
+    "only_in_b": 28861,
+    "var_substituted_pairs": 1,
+    "missing_a": 12998,
+    "extra_b": 27300
+   },
+   "normalized_diff": {
+    "clauses_a": 88753,
+    "clauses_b": 88753,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.04,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0163,
+   "time_python_s": 0.1555
+  },
+  {
+   "name": "mul3__no_and_spur",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul3__no_and_spur",
+   "M": 37452,
+   "I": 2146,
+   "A": 35306,
+   "aag_bytes": 574079,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1406810,
+    "vars": 37452,
+    "clauses": 89869,
+    "declared": 89869
+   },
+   "ship": {
+    "bytes": 1787356,
+    "vars": 37453,
+    "clauses": 105920,
+    "declared": 105920
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 13156,
+    "only_in_b": 29207,
+    "var_substituted_pairs": 1,
+    "missing_a": 13155,
+    "extra_b": 27622
+   },
+   "normalized_diff": {
+    "clauses_a": 89869,
+    "clauses_b": 89869,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.073,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0161,
+   "time_python_s": 0.1603
+  },
+  {
+   "name": "mul3__no_generate_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul3__no_generate_repeater",
+   "M": 37362,
+   "I": 2146,
+   "A": 35216,
+   "aag_bytes": 572599,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1402902,
+    "vars": 37362,
+    "clauses": 89634,
+    "declared": 89634
+   },
+   "ship": {
+    "bytes": 1782676,
+    "vars": 37363,
+    "clauses": 105650,
+    "declared": 105650
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 13137,
+    "only_in_b": 29153,
+    "var_substituted_pairs": 1,
+    "missing_a": 13136,
+    "extra_b": 27572
+   },
+   "normalized_diff": {
+    "clauses_a": 89634,
+    "clauses_b": 89634,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.044,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0164,
+   "time_python_s": 0.1575
+  },
+  {
+   "name": "mul3_array__c4_rotated",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul3_array__c4_rotated",
+   "M": 36727,
+   "I": 2146,
+   "A": 34581,
+   "aag_bytes": 562170,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1375817,
+    "vars": 36727,
+    "clauses": 87964,
+    "declared": 87964
+   },
+   "ship": {
+    "bytes": 1749818,
+    "vars": 36728,
+    "clauses": 103745,
+    "declared": 103745
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 12931,
+    "only_in_b": 28712,
+    "var_substituted_pairs": 1,
+    "missing_a": 12930,
+    "extra_b": 27163
+   },
+   "normalized_diff": {
+    "clauses_a": 87964,
+    "clauses_b": 87964,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.044,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.016,
+   "time_python_s": 0.1547
+  },
+  {
+   "name": "mul3_array__no_and_spur",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul3_array__no_and_spur",
+   "M": 37162,
+   "I": 2146,
+   "A": 35016,
+   "aag_bytes": 569244,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1393896,
+    "vars": 37162,
+    "clauses": 89080,
+    "declared": 89080
+   },
+   "ship": {
+    "bytes": 1772474,
+    "vars": 37163,
+    "clauses": 105050,
+    "declared": 105050
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 13088,
+    "only_in_b": 29058,
+    "var_substituted_pairs": 1,
+    "missing_a": 13087,
+    "extra_b": 27485
+   },
+   "normalized_diff": {
+    "clauses_a": 89080,
+    "clauses_b": 89080,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.098,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0163,
+   "time_python_s": 0.1549
+  },
+  {
+   "name": "mul3_array__no_generate_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul3_array__no_generate_repeater",
+   "M": 37072,
+   "I": 2146,
+   "A": 34926,
+   "aag_bytes": 567764,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1389988,
+    "vars": 37072,
+    "clauses": 88845,
+    "declared": 88845
+   },
+   "ship": {
+    "bytes": 1767794,
+    "vars": 37073,
+    "clauses": 104780,
+    "declared": 104780
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 13069,
+    "only_in_b": 29004,
+    "var_substituted_pairs": 1,
+    "missing_a": 13068,
+    "extra_b": 27435
+   },
+   "normalized_diff": {
+    "clauses_a": 88845,
+    "clauses_b": 88845,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.04,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0159,
+   "time_python_s": 0.1536
+  },
+  {
+   "name": "mul3_wallace__c4_rotated",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul3_wallace__c4_rotated",
+   "M": 36837,
+   "I": 2146,
+   "A": 34691,
+   "aag_bytes": 564008,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1380819,
+    "vars": 36837,
+    "clauses": 88271,
+    "declared": 88271
+   },
+   "ship": {
+    "bytes": 1755428,
+    "vars": 36838,
+    "clauses": 104075,
+    "declared": 104075
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 12955,
+    "only_in_b": 28759,
+    "var_substituted_pairs": 1,
+    "missing_a": 12954,
+    "extra_b": 27210
+   },
+   "normalized_diff": {
+    "clauses_a": 88271,
+    "clauses_b": 88271,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.043,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0159,
+   "time_python_s": 0.1525
+  },
+  {
+   "name": "mul3_wallace__no_and_spur",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul3_wallace__no_and_spur",
+   "M": 37272,
+   "I": 2146,
+   "A": 35126,
+   "aag_bytes": 571082,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1398905,
+    "vars": 37272,
+    "clauses": 89387,
+    "declared": 89387
+   },
+   "ship": {
+    "bytes": 1778092,
+    "vars": 37273,
+    "clauses": 105380,
+    "declared": 105380
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 13112,
+    "only_in_b": 29105,
+    "var_substituted_pairs": 1,
+    "missing_a": 13111,
+    "extra_b": 27532
+   },
+   "normalized_diff": {
+    "clauses_a": 89387,
+    "clauses_b": 89387,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.069,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0157,
+   "time_python_s": 0.1542
+  },
+  {
+   "name": "mul3_wallace__no_generate_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul3_wallace__no_generate_repeater",
+   "M": 37182,
+   "I": 2146,
+   "A": 35036,
+   "aag_bytes": 569602,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1394997,
+    "vars": 37182,
+    "clauses": 89152,
+    "declared": 89152
+   },
+   "ship": {
+    "bytes": 1773412,
+    "vars": 37183,
+    "clauses": 105110,
+    "declared": 105110
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 13093,
+    "only_in_b": 29051,
+    "var_substituted_pairs": 1,
+    "missing_a": 13092,
+    "extra_b": 27482
+   },
+   "normalized_diff": {
+    "clauses_a": 89152,
+    "clauses_b": 89152,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.044,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0166,
+   "time_python_s": 0.1557
+  },
+  {
+   "name": "mul4__c4_rotated",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul4__c4_rotated",
+   "M": 73484,
+   "I": 4272,
+   "A": 69212,
+   "aag_bytes": 1198832,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2814625,
+    "vars": 73484,
+    "clauses": 176329,
+    "declared": 176329
+   },
+   "ship": {
+    "bytes": 3562986,
+    "vars": 73485,
+    "clauses": 207638,
+    "declared": 207638
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 25620,
+    "only_in_b": 56929,
+    "var_substituted_pairs": 1,
+    "missing_a": 25619,
+    "extra_b": 53838
+   },
+   "normalized_diff": {
+    "clauses_a": 176329,
+    "clauses_b": 176329,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.283,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.03,
+   "time_python_s": 0.3004
+  },
+  {
+   "name": "mul4__no_and_spur",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul4__no_and_spur",
+   "M": 73919,
+   "I": 4272,
+   "A": 69647,
+   "aag_bytes": 1207011,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2832678,
+    "vars": 73919,
+    "clauses": 177445,
+    "declared": 177445
+   },
+   "ship": {
+    "bytes": 3585606,
+    "vars": 73920,
+    "clauses": 208943,
+    "declared": 208943
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 25777,
+    "only_in_b": 57275,
+    "var_substituted_pairs": 1,
+    "missing_a": 25776,
+    "extra_b": 54160
+   },
+   "normalized_diff": {
+    "clauses_a": 177445,
+    "clauses_b": 177445,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.269,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0308,
+   "time_python_s": 0.3037
+  },
+  {
+   "name": "mul4__no_generate_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul4__no_generate_repeater",
+   "M": 73829,
+   "I": 4272,
+   "A": 69557,
+   "aag_bytes": 1205300,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2828770,
+    "vars": 73829,
+    "clauses": 177210,
+    "declared": 177210
+   },
+   "ship": {
+    "bytes": 3580926,
+    "vars": 73830,
+    "clauses": 208673,
+    "declared": 208673
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 25758,
+    "only_in_b": 57221,
+    "var_substituted_pairs": 1,
+    "missing_a": 25757,
+    "extra_b": 54110
+   },
+   "normalized_diff": {
+    "clauses_a": 177210,
+    "clauses_b": 177210,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.269,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0307,
+   "time_python_s": 0.3041
+  },
+  {
+   "name": "mul4_array__c4_rotated",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul4_array__c4_rotated",
+   "M": 72975,
+   "I": 4272,
+   "A": 68703,
+   "aag_bytes": 1188995,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2791525,
+    "vars": 72975,
+    "clauses": 174930,
+    "declared": 174930
+   },
+   "ship": {
+    "bytes": 3536802,
+    "vars": 72976,
+    "clauses": 206111,
+    "declared": 206111
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 25515,
+    "only_in_b": 56696,
+    "var_substituted_pairs": 1,
+    "missing_a": 25514,
+    "extra_b": 53627
+   },
+   "normalized_diff": {
+    "clauses_a": 174930,
+    "clauses_b": 174930,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.132,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0296,
+   "time_python_s": 0.3005
+  },
+  {
+   "name": "mul4_array__no_and_spur",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul4_array__no_and_spur",
+   "M": 73410,
+   "I": 4272,
+   "A": 69138,
+   "aag_bytes": 1197157,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2809578,
+    "vars": 73410,
+    "clauses": 176046,
+    "declared": 176046
+   },
+   "ship": {
+    "bytes": 3559422,
+    "vars": 73411,
+    "clauses": 207416,
+    "declared": 207416
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 25672,
+    "only_in_b": 57042,
+    "var_substituted_pairs": 1,
+    "missing_a": 25671,
+    "extra_b": 53949
+   },
+   "normalized_diff": {
+    "clauses_a": 176046,
+    "clauses_b": 176046,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.275,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0307,
+   "time_python_s": 0.2981
+  },
+  {
+   "name": "mul4_array__no_generate_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul4_array__no_generate_repeater",
+   "M": 73320,
+   "I": 4272,
+   "A": 69048,
+   "aag_bytes": 1195447,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2805670,
+    "vars": 73320,
+    "clauses": 175811,
+    "declared": 175811
+   },
+   "ship": {
+    "bytes": 3554742,
+    "vars": 73321,
+    "clauses": 207146,
+    "declared": 207146
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 25653,
+    "only_in_b": 56988,
+    "var_substituted_pairs": 1,
+    "missing_a": 25652,
+    "extra_b": 53899
+   },
+   "normalized_diff": {
+    "clauses_a": 175811,
+    "clauses_b": 175811,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.279,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0299,
+   "time_python_s": 0.2973
+  },
+  {
+   "name": "mul4_wallace__c4_rotated",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul4_wallace__c4_rotated",
+   "M": 73178,
+   "I": 4272,
+   "A": 68906,
+   "aag_bytes": 1192958,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2801014,
+    "vars": 73178,
+    "clauses": 175505,
+    "declared": 175505
+   },
+   "ship": {
+    "bytes": 3547174,
+    "vars": 73179,
+    "clauses": 206720,
+    "declared": 206720
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 25550,
+    "only_in_b": 56765,
+    "var_substituted_pairs": 1,
+    "missing_a": 25549,
+    "extra_b": 53696
+   },
+   "normalized_diff": {
+    "clauses_a": 175505,
+    "clauses_b": 175505,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.144,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0303,
+   "time_python_s": 0.2964
+  },
+  {
+   "name": "mul4_wallace__no_and_spur",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul4_wallace__no_and_spur",
+   "M": 73613,
+   "I": 4272,
+   "A": 69341,
+   "aag_bytes": 1201129,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2819067,
+    "vars": 73613,
+    "clauses": 176621,
+    "declared": 176621
+   },
+   "ship": {
+    "bytes": 3569794,
+    "vars": 73614,
+    "clauses": 208025,
+    "declared": 208025
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 25707,
+    "only_in_b": 57111,
+    "var_substituted_pairs": 1,
+    "missing_a": 25706,
+    "extra_b": 54018
+   },
+   "normalized_diff": {
+    "clauses_a": 176621,
+    "clauses_b": 176621,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.121,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0306,
+   "time_python_s": 0.2986
+  },
+  {
+   "name": "mul4_wallace__no_generate_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/mul4_wallace__no_generate_repeater",
+   "M": 73523,
+   "I": 4272,
+   "A": 69251,
+   "aag_bytes": 1199425,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2815159,
+    "vars": 73523,
+    "clauses": 176386,
+    "declared": 176386
+   },
+   "ship": {
+    "bytes": 3565114,
+    "vars": 73524,
+    "clauses": 207755,
+    "declared": 207755
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 25688,
+    "only_in_b": 57057,
+    "var_substituted_pairs": 1,
+    "missing_a": 25687,
+    "extra_b": 53968
+   },
+   "normalized_diff": {
+    "clauses_a": 176386,
+    "clauses_b": 176386,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.146,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0301,
+   "time_python_s": 0.297
+  },
+  {
+   "name": "or17__no_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/or17__no_repeater",
+   "M": 3126,
+   "I": 265,
+   "A": 2861,
+   "aag_bytes": 39721,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 99497,
+    "vars": 3126,
+    "clauses": 7385,
+    "declared": 7385
+   },
+   "ship": {
+    "bytes": 123684,
+    "vars": 3127,
+    "clauses": 8585,
+    "declared": 8585
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 991,
+    "only_in_b": 2191,
+    "var_substituted_pairs": 1,
+    "missing_a": 990,
+    "extra_b": 2086
+   },
+   "normalized_diff": {
+    "clauses_a": 7385,
+    "clauses_b": 7385,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.008,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0025,
+   "time_python_s": 0.03
+  },
+  {
+   "name": "or24__no_repeater_0",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/or24__no_repeater_0",
+   "M": 3381,
+   "I": 292,
+   "A": 3089,
+   "aag_bytes": 43072,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 107998,
+    "vars": 3381,
+    "clauses": 7977,
+    "declared": 7977
+   },
+   "ship": {
+    "bytes": 134133,
+    "vars": 3382,
+    "clauses": 9269,
+    "declared": 9269
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 1067,
+    "only_in_b": 2359,
+    "var_substituted_pairs": 1,
+    "missing_a": 1066,
+    "extra_b": 2230
+   },
+   "normalized_diff": {
+    "clauses_a": 7977,
+    "clauses_b": 7977,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.008,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0027,
+   "time_python_s": 0.0306
+  },
+  {
+   "name": "or32__no_repeater_0",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/or32__no_repeater_0",
+   "M": 4726,
+   "I": 412,
+   "A": 4314,
+   "aag_bytes": 60678,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 153121,
+    "vars": 4726,
+    "clauses": 11147,
+    "declared": 11147
+   },
+   "ship": {
+    "bytes": 189783,
+    "vars": 4727,
+    "clauses": 12944,
+    "declared": 12944
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 1492,
+    "only_in_b": 3289,
+    "var_substituted_pairs": 1,
+    "missing_a": 1491,
+    "extra_b": 3100
+   },
+   "normalized_diff": {
+    "clauses_a": 11147,
+    "clauses_b": 11147,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.013,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0033,
+   "time_python_s": 0.0356
+  },
+  {
+   "name": "or32__no_repeater_1",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/or32__no_repeater_1",
+   "M": 3649,
+   "I": 552,
+   "A": 3097,
+   "aag_bytes": 44859,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 109757,
+    "vars": 3649,
+    "clauses": 8001,
+    "declared": 8001
+   },
+   "ship": {
+    "bytes": 136075,
+    "vars": 3650,
+    "clauses": 9293,
+    "declared": 9293
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 1067,
+    "only_in_b": 2359,
+    "var_substituted_pairs": 1,
+    "missing_a": 1066,
+    "extra_b": 2230
+   },
+   "normalized_diff": {
+    "clauses_a": 8001,
+    "clauses_b": 8001,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.009,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0026,
+   "time_python_s": 0.0308
+  },
+  {
+   "name": "sevenseg2__neck_wire",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/sevenseg2__neck_wire",
+   "M": 62713,
+   "I": 3492,
+   "A": 59221,
+   "aag_bytes": 999847,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2378579,
+    "vars": 62713,
+    "clauses": 150098,
+    "declared": 150098
+   },
+   "ship": {
+    "bytes": 3037236,
+    "vars": 62714,
+    "clauses": 177665,
+    "declared": 177665
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 22918,
+    "only_in_b": 50485,
+    "var_substituted_pairs": 1,
+    "missing_a": 22917,
+    "extra_b": 47368
+   },
+   "normalized_diff": {
+    "clauses_a": 150098,
+    "clauses_b": 150098,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.071,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0255,
+   "time_python_s": 0.2522
+  },
+  {
+   "name": "sevenseg2__no_lift_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/sevenseg2__no_lift_repeater",
+   "M": 60338,
+   "I": 3280,
+   "A": 57058,
+   "aag_bytes": 957751,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2291878,
+    "vars": 60338,
+    "clauses": 144731,
+    "declared": 144731
+   },
+   "ship": {
+    "bytes": 2923466,
+    "vars": 60339,
+    "clauses": 171176,
+    "declared": 171176
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 21964,
+    "only_in_b": 48409,
+    "var_substituted_pairs": 1,
+    "missing_a": 21963,
+    "extra_b": 45372
+   },
+   "normalized_diff": {
+    "clauses_a": 144731,
+    "clauses_b": 144731,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.072,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0252,
+   "time_python_s": 0.2437
+  },
+  {
+   "name": "sevenseg2__no_or_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/sevenseg2__no_or_repeater",
+   "M": 59403,
+   "I": 3260,
+   "A": 56143,
+   "aag_bytes": 940276,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2254244,
+    "vars": 59403,
+    "clauses": 142402,
+    "declared": 142402
+   },
+   "ship": {
+    "bytes": 2875766,
+    "vars": 59404,
+    "clauses": 168431,
+    "declared": 168431
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 21612,
+    "only_in_b": 47641,
+    "var_substituted_pairs": 1,
+    "missing_a": 21611,
+    "extra_b": 44640
+   },
+   "normalized_diff": {
+    "clauses_a": 142402,
+    "clauses_b": 142402,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.155,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0249,
+   "time_python_s": 0.2389
+  },
+  {
+   "name": "sevenseg2__no_prefix_torch",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/sevenseg2__no_prefix_torch",
+   "M": 60361,
+   "I": 3276,
+   "A": 57085,
+   "aag_bytes": 958194,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2292842,
+    "vars": 60361,
+    "clauses": 144796,
+    "declared": 144796
+   },
+   "ship": {
+    "bytes": 2924846,
+    "vars": 60362,
+    "clauses": 171257,
+    "declared": 171257
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 21980,
+    "only_in_b": 48441,
+    "var_substituted_pairs": 1,
+    "missing_a": 21979,
+    "extra_b": 45404
+   },
+   "normalized_diff": {
+    "clauses_a": 144796,
+    "clauses_b": 144796,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.073,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0252,
+   "time_python_s": 0.2432
+  },
+  {
+   "name": "sevenseg2__spine_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/sevenseg2__spine_repeater",
+   "M": 60248,
+   "I": 3272,
+   "A": 56976,
+   "aag_bytes": 956113,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2288271,
+    "vars": 60248,
+    "clauses": 144516,
+    "declared": 144516
+   },
+   "ship": {
+    "bytes": 2919154,
+    "vars": 60249,
+    "clauses": 170930,
+    "declared": 170930
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 21949,
+    "only_in_b": 48363,
+    "var_substituted_pairs": 1,
+    "missing_a": 21948,
+    "extra_b": 45342
+   },
+   "normalized_diff": {
+    "clauses_a": 144516,
+    "clauses_b": 144516,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.074,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0247,
+   "time_python_s": 0.2414
+  },
+  {
+   "name": "sevenseg2__weight_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/sevenseg2__weight_repeater",
+   "M": 60536,
+   "I": 3288,
+   "A": 57248,
+   "aag_bytes": 961348,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 2299525,
+    "vars": 60536,
+    "clauses": 145206,
+    "declared": 145206
+   },
+   "ship": {
+    "bytes": 2933398,
+    "vars": 60537,
+    "clauses": 171746,
+    "declared": 171746
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 22043,
+    "only_in_b": 48583,
+    "var_substituted_pairs": 1,
+    "missing_a": 22042,
+    "extra_b": 45534
+   },
+   "normalized_diff": {
+    "clauses_a": 145206,
+    "clauses_b": 145206,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.092,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.025,
+   "time_python_s": 0.2421
+  },
+  {
+   "name": "sevenseg__neck_wire",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/sevenseg__neck_wire",
+   "M": 28931,
+   "I": 1584,
+   "A": 27347,
+   "aag_bytes": 439774,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1070437,
+    "vars": 28931,
+    "clauses": 69389,
+    "declared": 69389
+   },
+   "ship": {
+    "bytes": 1369381,
+    "vars": 28932,
+    "clauses": 82043,
+    "declared": 82043
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 10517,
+    "only_in_b": 23171,
+    "var_substituted_pairs": 1,
+    "missing_a": 10516,
+    "extra_b": 21706
+   },
+   "normalized_diff": {
+    "clauses_a": 69389,
+    "clauses_b": 69389,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.033,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0125,
+   "time_python_s": 0.1234
+  },
+  {
+   "name": "sevenseg__no_lift_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/sevenseg__no_lift_repeater",
+   "M": 28931,
+   "I": 1584,
+   "A": 27347,
+   "aag_bytes": 439806,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1070577,
+    "vars": 28931,
+    "clauses": 69397,
+    "declared": 69397
+   },
+   "ship": {
+    "bytes": 1369373,
+    "vars": 28932,
+    "clauses": 82043,
+    "declared": 82043
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 10517,
+    "only_in_b": 23163,
+    "var_substituted_pairs": 1,
+    "missing_a": 10516,
+    "extra_b": 21710
+   },
+   "normalized_diff": {
+    "clauses_a": 69397,
+    "clauses_b": 69397,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.037,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0128,
+   "time_python_s": 0.1238
+  },
+  {
+   "name": "sevenseg__no_or_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/sevenseg__no_or_repeater",
+   "M": 27996,
+   "I": 1564,
+   "A": 26432,
+   "aag_bytes": 424845,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1032939,
+    "vars": 27996,
+    "clauses": 67068,
+    "declared": 67068
+   },
+   "ship": {
+    "bytes": 1321665,
+    "vars": 27997,
+    "clauses": 79298,
+    "declared": 79298
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 10165,
+    "only_in_b": 22395,
+    "var_substituted_pairs": 1,
+    "missing_a": 10164,
+    "extra_b": 20978
+   },
+   "normalized_diff": {
+    "clauses_a": 67068,
+    "clauses_b": 67068,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.035,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0123,
+   "time_python_s": 0.1218
+  },
+  {
+   "name": "sevenseg__no_prefix_torch",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/sevenseg__no_prefix_torch",
+   "M": 28954,
+   "I": 1580,
+   "A": 27374,
+   "aag_bytes": 440196,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1071545,
+    "vars": 28954,
+    "clauses": 69462,
+    "declared": 69462
+   },
+   "ship": {
+    "bytes": 1370757,
+    "vars": 28955,
+    "clauses": 82124,
+    "declared": 82124
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 10533,
+    "only_in_b": 23195,
+    "var_substituted_pairs": 1,
+    "missing_a": 10532,
+    "extra_b": 21742
+   },
+   "normalized_diff": {
+    "clauses_a": 69462,
+    "clauses_b": 69462,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.037,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.013,
+   "time_python_s": 0.1282
+  },
+  {
+   "name": "sevenseg__spine_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/sevenseg__spine_repeater",
+   "M": 28841,
+   "I": 1576,
+   "A": 27265,
+   "aag_bytes": 438391,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1067023,
+    "vars": 28841,
+    "clauses": 69182,
+    "declared": 69182
+   },
+   "ship": {
+    "bytes": 1365097,
+    "vars": 28842,
+    "clauses": 81797,
+    "declared": 81797
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 10502,
+    "only_in_b": 23117,
+    "var_substituted_pairs": 1,
+    "missing_a": 10501,
+    "extra_b": 21680
+   },
+   "normalized_diff": {
+    "clauses_a": 69182,
+    "clauses_b": 69182,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.037,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.0129,
+   "time_python_s": 0.126
+  },
+  {
+   "name": "sevenseg__weight_repeater",
+   "group": "refuted",
+   "dir": "build/exp_enc_refuted/sevenseg__weight_repeater",
+   "M": 29129,
+   "I": 1592,
+   "A": 27537,
+   "aag_bytes": 442908,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "ind": {
+    "bytes": 1078179,
+    "vars": 29129,
+    "clauses": 69872,
+    "declared": 69872
+   },
+   "ship": {
+    "bytes": 1379267,
+    "vars": 29130,
+    "clauses": 82613,
+    "declared": 82613
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 10596,
+    "only_in_b": 23337,
+    "var_substituted_pairs": 1,
+    "missing_a": 10595,
+    "extra_b": 21872
+   },
+   "normalized_diff": {
+    "clauses_a": 69872,
+    "clauses_b": 69872,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 10,
+   "cadical_seconds": 0.034,
+   "shipped_cnf_cadical_rc": 10,
+   "result": "SAT",
+   "sat_model_output_is_1": true,
+   "sat_model_and_vars_disagreeing": 0,
+   "shipped_sat_model_output_is_1": true,
+   "shipped_sat_model_constant_var_false": true,
+   "time_rust_s": 0.013,
+   "time_python_s": 0.1292
+  }
+ ],
+ "shipped_encoder_sha256": "7af6bbea9354536d7aabe10bb6bf54ab0e9712295893a7e5d55ebb28f32864e1"
+}

@@ -1,0 +1,6 @@
+name: or17_folded
+% levers on both sides of a 11-block bus: max distance 10 < 15, repeater no longer needed
+layer
+L:i0 L:i1 L:i2 L:i3 L:i4 L:i5 L:i6 L:i7 L:i8 . . .
+w w w w w w w w w w w O:y
+L:i9 L:i10 L:i11 L:i12 L:i13 L:i14 L:i15 L:i16 . . . .

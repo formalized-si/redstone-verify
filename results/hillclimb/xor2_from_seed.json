@@ -1,0 +1,16 @@
+{
+ "start": "circuits/xor2/seed.rsl",
+ "steps": [],
+ "evaluated": 534,
+ "start_blocks": 51,
+ "end_blocks": 51,
+ "out": "xor2_from_seed.rsl",
+ "seconds": 79.8,
+ "iters": [
+  {
+   "mutants": 534,
+   "accepted": 68,
+   "smaller": 0
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+\begin{table*}[t]
+\caption{Benchmark. Blocks count every block, including levers, lamps and floor. ``Best'' is the fewest blocks among the accepted candidates listed (hand-designed, agent, hill-climb), not a claim of optimality. Time: prove + certify of the best layout on an idle AWS server (AMD EPYC 7R13, 32 vCPU, load at most 1.4). CNF and proof sizes are of the best layout. Mutants: shipped mutants (a dropped repeater; for AND2 a longer side wire) rejected / total, and in parentheses how many of the rejected pass co-simulation (exhaustive up to 16 inputs, else structured plus 4096 random vectors); -- means none shipped. Components, critical path (redstone ticks, model; crit.\ rt) and glitches (engine, all vectors) are seed/best: compact layouts tend to be slower and glitchier.}
+\label{tab:bench}
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+circuit & in/out & seed & best & comp. & crit.\ rt & glitches & prove+cert s & CNF vars/cl. & LRAT kB & mutants (tests pass) \\
+\midrule
+not & 1/1 & 9 & 4 & 1/1 & 1/1 & 0/0 & 0.09 & 86/254 & 4 & -- \\
+and2 & 2/1 & 25 & 16 & 3/2 & 2/2 & 0/0 & 0.10 & 248/701 & 11 & 1/1 (0) \\
+nand2 & 2/1 & 21 & 7 & 2/2 & 1/1 & 0/0 & 0.10 & 212/593 & 9 & -- \\
+xor2 & 2/1 & 51 & 31 & 3/4 & 2/2 & 0/0 & 0.13 & 798/2231 & 37 & -- \\
+xnor2 & 2/1 & 53 & 32 & 4/5 & 3/3 & 0/0 & 0.14 & 825/2312 & 39 & -- \\
+imply2 & 2/1 & 23 & 5 & 1/1 & 1/1 & 0/0 & 0.10 & 185/512 & 7 & -- \\
+mux2 & 3/1 & 43 & 18 & 4/5 & 3/3 & 1/0 & 0.12 & 550/1532 & 25 & -- \\
+maj3 & 3/1 & 89 & 29 & 4/9 & 2/3 & 0/0 & 0.15 & 1010/2816 & 48 & -- \\
+half\_adder & 2/2 & 96 & 34 & 6/7 & 2/4 & 0/1 & 0.15 & 988/2753 & 50 & -- \\
+full\_adder & 3/2 & 236 & 71 & 14/13 & 5/7 & 2/8 & 0.21 & 1932/5342 & 95 & -- \\
+dec2to4 & 2/4 & 124 & 27 & 8/7 & 2/3 & 0/1 & 0.14 & 934/2651 & 47 & -- \\
+c17 & 5/2 & 162 & 41 & 12/7 & 3/4 & 6/8 & 0.17 & 1294/3602 & 60 & -- \\
+mul2 & 4/4 & 504 & -- & 44 & 13 & 7 & 0.74 & 8845/24950 & 566 & 4/4 (0) \\
+add4 & 9/5 & 699 & -- & 60 & 12 & 769 & 1.20 & 14697/41327 & 812 & 5/5 (0) \\
+add8 & 17/9 & 1399 & -- & 120 & 20 & 12858 & 2.53 & 29323/82445 & 1824 & 5/5 (0) \\
+add12 & 25/13 & 2099 & -- & 180 & 28 & 19658 & 4.02 & 43949/123563 & 3085 & 5/5 (0) \\
+add15 & 31/16 & 2624 & -- & 225 & 34 & 24756 & 5.25 & 54911/154379 & 4275 & 5/5 (0) \\
+eq8 & 16/1 & 481 & -- & 37 & 7 & 0 & 0.76 & 9535/26600 & 497 & 4/4 (0) \\
+eq12 & 24/1 & 721 & -- & 55 & 9 & 0 & 1.14 & 14381/40106 & 779 & 4/4 (0) \\
+eq16 & 32/1 & 961 & -- & 73 & 11 & 0 & 1.58 & 19227/53612 & 1073 & 4/4 (0) \\
+or17 & 17/1 & 73 & 56 & 1/0 & 1/0 & 0/0 & 0.36 & 4091/11237 & 208 & 1/1 (0) \\
+or24 & 24/1 & 99 & -- & 1 & 1 & 0 & 0.46 & 5675/15572 & 253 & 1/1 (0) \\
+or32 & 32/1 & 131 & -- & 2 & 2 & 0 & 0.61 & 7502/20573 & 393 & 2/2 (0) \\
+and24 & 24/1 & 245 & -- & 28 & 5 & 0 & 0.52 & 6548/18167 & 283 & 3/3 (0) \\
+and32 & 32/1 & 325 & -- & 37 & 6 & 0 & 0.68 & 8735/24224 & 383 & 4/4 (0) \\
+\bottomrule
+\end{tabular}
+\end{table*}

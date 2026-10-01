@@ -1,0 +1,173 @@
+hud off
+fov 50
+cmd gamemode spectator
+cmd time set 6000
+cmd gamerule doDaylightCycle false
+cmd weather clear
+cmd gamerule doWeatherCycle false
+cmd gamerule doMobSpawning false
+cmd kill @e[type=!player]
+cmd tick rate 20
+cmd forceload add -8 -8 12 10
+cmd forceload add 20 -8 40 10
+cmd forceload add 48 -8 69 12
+cmd forceload add 77 -8 103 11
+wait 40
+cmd fill -3 -61 -3 6 -61 4 minecraft:smooth_stone
+cmd fill -3 -60 -3 6 -55 4 minecraft:air
+cmd setblock 2 -60 0 minecraft:sandstone
+cmd setblock 1 -60 1 minecraft:sandstone
+cmd setblock 2 -60 1 minecraft:sandstone
+cmd setblock 0 -59 0 minecraft:sandstone
+cmd setblock 3 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 1 -59 1 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 1 -59 0 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 2 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 2 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 0 -58 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd fill 25 -61 -3 34 -61 4 minecraft:smooth_stone
+cmd fill 25 -60 -3 34 -55 4 minecraft:air
+cmd setblock 30 -60 0 minecraft:sandstone
+cmd setblock 29 -60 1 minecraft:sandstone
+cmd setblock 30 -60 1 minecraft:sandstone
+cmd setblock 28 -59 0 minecraft:sandstone
+cmd setblock 31 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 29 -59 1 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 29 -59 0 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 30 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 30 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 28 -58 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd fill 53 -61 -3 63 -61 6 minecraft:smooth_stone
+cmd fill 53 -60 -3 63 -56 6 minecraft:air
+cmd setblock 56 -60 0 minecraft:sandstone
+cmd setblock 57 -60 0 minecraft:sandstone
+cmd setblock 58 -60 0 minecraft:sandstone
+cmd setblock 58 -60 1 minecraft:sandstone
+cmd setblock 56 -60 3 minecraft:sandstone
+cmd setblock 57 -60 3 minecraft:sandstone
+cmd setblock 59 -59 0 minecraft:sandstone
+cmd setblock 58 -59 3 minecraft:sandstone
+cmd setblock 60 -59 0 minecraft:redstone_lamp[lit=false]
+cmd setblock 56 -59 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 56 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 58 -59 2 minecraft:redstone_wall_torch[facing=north,lit=true]
+cmd setblock 58 -59 0 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 57 -59 0 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 58 -59 1 minecraft:redstone_wire[east=none,north=side,power=15,south=side,west=none]
+cmd setblock 57 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 82 -61 -3 97 -61 5 minecraft:smooth_stone
+cmd fill 82 -60 -3 97 -56 5 minecraft:air
+cmd setblock 85 -60 0 minecraft:sandstone
+cmd setblock 86 -60 0 minecraft:sandstone
+cmd setblock 89 -60 0 minecraft:sandstone
+cmd setblock 89 -60 1 minecraft:sandstone
+cmd setblock 90 -60 1 minecraft:sandstone
+cmd setblock 93 -60 1 minecraft:sandstone
+cmd setblock 85 -60 2 minecraft:sandstone
+cmd setblock 86 -60 2 minecraft:sandstone
+cmd setblock 89 -60 2 minecraft:sandstone
+cmd setblock 87 -59 0 minecraft:sandstone
+cmd setblock 91 -59 1 minecraft:sandstone
+cmd setblock 87 -59 2 minecraft:sandstone
+cmd setblock 94 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 85 -59 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 85 -59 2 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 88 -59 0 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 92 -59 1 minecraft:redstone_wall_torch[facing=east,lit=false]
+cmd setblock 88 -59 2 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 86 -59 0 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 89 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 89 -59 1 minecraft:redstone_wire[east=side,north=side,power=14,south=side,west=none]
+cmd setblock 90 -59 1 minecraft:redstone_wire[east=side,north=none,power=13,south=none,west=side]
+cmd setblock 93 -59 1 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 86 -59 2 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 89 -59 2 minecraft:redstone_wire[east=none,north=side,power=15,south=none,west=side]
+wait 20
+use 2 -59 1
+use 2 -59 1
+use 30 -59 1
+use 30 -59 1
+use 58 -59 0
+use 58 -59 0
+wait 60
+mark layout ../../..<scratch>
+use 1 -59 1
+wait 30
+probe ../../..<scratch> 3 -59 1
+use 0 -58 0
+wait 30
+probe ../../..<scratch> 3 -59 1
+use 1 -59 1
+wait 30
+probe ../../..<scratch> 3 -59 1
+use 0 -58 0
+wait 30
+probe ../../..<scratch> 3 -59 1
+use 1 -59 1
+use 0 -58 0
+wait 30
+probe ../../..<scratch> 3 -59 1
+cmd tp @s 3.34 -52.92 4.67 160.0 55.0
+wait 40
+shot ..__..__..__private__tmp__claude-501__-Users-user-redstone-pce__b6199ae8-cedc-475a-a829-b39822be8162__scratchpad__cand__and2_shinka_J1
+mark layout ../../..<scratch>
+use 29 -59 1
+wait 30
+probe ../../..<scratch> 31 -59 1
+use 28 -58 0
+wait 30
+probe ../../..<scratch> 31 -59 1
+use 29 -59 1
+wait 30
+probe ../../..<scratch> 31 -59 1
+use 28 -58 0
+wait 30
+probe ../../..<scratch> 31 -59 1
+use 29 -59 1
+use 28 -58 0
+wait 30
+probe ../../..<scratch> 31 -59 1
+cmd tp @s 31.34 -52.92 4.67 160.0 55.0
+wait 40
+shot ..__..__..__private__tmp__claude-501__-Users-user-redstone-pce__b6199ae8-cedc-475a-a829-b39822be8162__scratchpad__cand__and2_shinka_J0
+mark layout circuits/and2/cand_hillclimb.rsl
+use 56 -59 0
+wait 30
+probe circuits/and2/cand_hillclimb.rsl|1|y 60 -59 0
+use 56 -59 3
+wait 30
+probe circuits/and2/cand_hillclimb.rsl|3|y 60 -59 0
+use 56 -59 0
+wait 30
+probe circuits/and2/cand_hillclimb.rsl|2|y 60 -59 0
+use 56 -59 3
+wait 30
+probe circuits/and2/cand_hillclimb.rsl|0|y 60 -59 0
+use 56 -59 0
+use 56 -59 3
+wait 30
+probe circuits/and2/cand_hillclimb.rsl|3|y 60 -59 0
+cmd tp @s 59.96 -52.89 6.02 160.0 55.0
+wait 40
+shot and2__cand_hillclimb
+mark layout circuits/and2/seed.rsl
+use 85 -59 0
+wait 30
+probe circuits/and2/seed.rsl|1|y 94 -59 1
+use 85 -59 2
+wait 30
+probe circuits/and2/seed.rsl|3|y 94 -59 1
+use 85 -59 0
+wait 30
+probe circuits/and2/seed.rsl|2|y 94 -59 1
+use 85 -59 2
+wait 30
+probe circuits/and2/seed.rsl|0|y 94 -59 1
+use 85 -59 0
+use 85 -59 2
+wait 30
+probe circuits/and2/seed.rsl|3|y 94 -59 1
+cmd tp @s 91.47 -52.87 5.53 160.0 55.0
+wait 40
+shot and2__seed
+quit

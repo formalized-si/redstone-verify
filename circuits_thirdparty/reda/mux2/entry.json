@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/mux2/spec.v",
+ "top": "mux2",
+ "circuit": "mux2",
+ "tool_input": "circuits_thirdparty/reda/mux2/tool_input.v",
+ "io": "tool pinout"
+}

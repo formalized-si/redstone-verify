@@ -1,0 +1,21 @@
+{
+  "layout": "circuits/not/seed.rsl",
+  "name": "not__seed",
+  "nodes": 3,
+  "T_bound": 3,
+  "settle": {
+    "T": 3,
+    "proved": true,
+    "seconds": 18.01
+  },
+  "glitch": {
+    "y": {
+      "glitch_free": true
+    }
+  },
+  "tight": {
+    "T-1": 2,
+    "fails": true,
+    "seconds": 7.07
+  }
+}

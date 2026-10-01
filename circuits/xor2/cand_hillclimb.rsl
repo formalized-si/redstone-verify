@@ -1,0 +1,8 @@
+name: xor2_comparators_hillclimb
+% certified greedy local search from circuits/xor2/cand_comparators.rsl: 33 -> 31 blocks in 2 steps (864 funnel runs)
+layer
+. w w w # .
+. w . . r1S .
+. L:a sE O:y sW L:b
+. . r1N . . w
+. . # w w w

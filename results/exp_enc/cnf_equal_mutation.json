@@ -1,0 +1,133 @@
+{
+ "bases": 9,
+ "per_kind": {
+  "drop_clause": {
+   "mutants": 450,
+   "killed": 450,
+   "equivalent_mutants": 0,
+   "MISSED": 0,
+   "FALSE_ALARM": 0,
+   "not_applicable": 0,
+   "killed_only_by_multiset_level": 0
+  },
+  "flip_sign": {
+   "mutants": 450,
+   "killed": 450,
+   "equivalent_mutants": 0,
+   "MISSED": 0,
+   "FALSE_ALARM": 0,
+   "not_applicable": 0,
+   "killed_only_by_multiset_level": 0
+  },
+  "swap_vars_local": {
+   "mutants": 450,
+   "killed": 450,
+   "equivalent_mutants": 0,
+   "MISSED": 0,
+   "FALSE_ALARM": 0,
+   "not_applicable": 0,
+   "killed_only_by_multiset_level": 0
+  },
+  "swap_vars_global": {
+   "mutants": 450,
+   "killed": 410,
+   "equivalent_mutants": 40,
+   "MISSED": 0,
+   "FALSE_ALARM": 0,
+   "not_applicable": 0,
+   "killed_only_by_multiset_level": 0
+  },
+  "duplicate_clause": {
+   "mutants": 450,
+   "killed": 450,
+   "killed_only_by_multiset_level": 450,
+   "equivalent_mutants": 0,
+   "MISSED": 0,
+   "FALSE_ALARM": 0,
+   "not_applicable": 0
+  },
+  "overwrite_clause": {
+   "mutants": 450,
+   "killed": 426,
+   "equivalent_mutants": 24,
+   "MISSED": 0,
+   "FALSE_ALARM": 0,
+   "not_applicable": 0,
+   "killed_only_by_multiset_level": 0
+  },
+  "change_unit": {
+   "mutants": 450,
+   "killed": 450,
+   "equivalent_mutants": 0,
+   "MISSED": 0,
+   "FALSE_ALARM": 0,
+   "not_applicable": 0,
+   "killed_only_by_multiset_level": 0
+  },
+  "drop_unit": {
+   "mutants": 450,
+   "killed": 450,
+   "equivalent_mutants": 0,
+   "MISSED": 0,
+   "FALSE_ALARM": 0,
+   "not_applicable": 0,
+   "killed_only_by_multiset_level": 0
+  },
+  "extra_literal": {
+   "mutants": 376,
+   "killed": 376,
+   "not_applicable": 37,
+   "equivalent_mutants": 0,
+   "MISSED": 0,
+   "FALSE_ALARM": 0,
+   "killed_only_by_multiset_level": 0
+  },
+  "header_vars": {
+   "mutants": 225,
+   "killed": 225,
+   "killed_only_by_multiset_level": 225,
+   "equivalent_mutants": 0,
+   "MISSED": 0,
+   "FALSE_ALARM": 0,
+   "not_applicable": 0
+  },
+  "header_count": {
+   "mutants": 225,
+   "killed": 225,
+   "killed_only_by_multiset_level": 225,
+   "equivalent_mutants": 0,
+   "MISSED": 0,
+   "FALSE_ALARM": 0,
+   "not_applicable": 0
+  },
+  "shuffle_clauses": {
+   "mutants": 225,
+   "equivalent_mutants": 225,
+   "FALSE_ALARM": 0,
+   "killed": 0,
+   "MISSED": 0,
+   "not_applicable": 0
+  },
+  "shuffle_literals": {
+   "mutants": 225,
+   "equivalent_mutants": 225,
+   "FALSE_ALARM": 0,
+   "killed": 0,
+   "MISSED": 0,
+   "not_applicable": 0
+  },
+  "identity": {
+   "mutants": 225,
+   "equivalent_mutants": 225,
+   "FALSE_ALARM": 0,
+   "killed": 0,
+   "MISSED": 0,
+   "not_applicable": 0
+  }
+ },
+ "bug_mutants_different": 4362,
+ "killed": 4362,
+ "missed": 0,
+ "false_alarms": 0,
+ "kills_only_visible_at_multiset_level": 900
+}

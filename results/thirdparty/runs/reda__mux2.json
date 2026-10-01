@@ -1,0 +1,309 @@
+{
+ "layout": "circuits_thirdparty/reda/mux2/layout.rsi",
+ "spec": "circuits/mux2/spec.v",
+ "stages": {
+  "extract": {
+   "ok": true,
+   "msg": "88 graph nodes",
+   "time_s": 0.0088
+  },
+  "subset": {
+   "ok": true,
+   "msg": "combinational, supported components",
+   "time_s": 0.0237
+  },
+  "ports": {
+   "ok": true,
+   "msg": "3 inputs, 1 outputs, all 1-bit",
+   "time_s": 0.006
+  },
+  "prove": {
+   "ok": true,
+   "msg": "SAT: miter output unreachable for all inputs",
+   "time_s": 0.0247
+  },
+  "certify": {
+   "ok": true,
+   "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+   "step_time_s": {
+    "yosys": 0.1203,
+    "aig2cnf": 0.0352,
+    "cadical": 0.009,
+    "rup_check": 0.0476,
+    "lrat-check": 0.0237,
+    "cake_lpr": 0.0202
+   },
+   "cnf": [
+    "2398",
+    "6704"
+   ],
+   "aig_ands": 2234,
+   "proof_bytes": 99708,
+   "checkers": {
+    "rup_check": "empty clause derived at proof line 3966",
+    "lrat-check": "c VERIFIED",
+    "cake_lpr": "s VERIFIED UNSAT"
+   },
+   "aig_cone_ands": 2234,
+   "lrat_lemmas": 2298,
+   "trivial": false,
+   "time_s": 0.3024
+  },
+  "lean": {
+   "ok": true,
+   "msg": "PROVED (kernel route; axioms: propext, Quot.sound)",
+   "spec": {
+    "port_inputs": 3,
+    "free_inputs": 0,
+    "and_gates": 3
+   },
+   "route": "kernel",
+   "lean_s": 0.602,
+   "sha256": {
+    "spec.lean": "375ca8a82ff57d917f07f69dea0a03d2544d2fa2334402b742b203371d65917f",
+    "cert.lean": "de1827aa08e23df72a22d73b7f1dd813b44accfc092a3e288a7536e6e6c430c2"
+   },
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "time_s": 0.8483
+  },
+  "cosim_redstone": {
+   "ok": true,
+   "msg": "8 exhaustive vectors, model==engine; engine vs spec: agree",
+   "vectors": 8,
+   "exhaustive": true,
+   "structured_vectors": 0,
+   "random_vectors": 0,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 0.0367
+  },
+  "cosim_redpiler": {
+   "ok": true,
+   "msg": "8 exhaustive vectors, model==engine; engine vs spec: agree",
+   "vectors": 8,
+   "exhaustive": true,
+   "structured_vectors": 0,
+   "random_vectors": 0,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 0.0254
+  }
+ },
+ "metrics": {
+  "blocks": 174,
+  "volume": 2470,
+  "bbox": [
+   26,
+   5,
+   19
+  ],
+  "components": 8,
+  "by_type": {
+   "lamp": 1,
+   "lever": 3,
+   "repeater": 3,
+   "solid": 86,
+   "torch": 5,
+   "wire": 76
+  },
+  "critical_path_rt": {
+   "y": 4
+  },
+  "max_settle_ticks": 4,
+  "glitches": 0
+ },
+ "verdict": "ACCEPT",
+ "certificate": {
+  "file": "reda__mux2/certificate.json",
+  "sha256": "4baee71efc96b9e836572fe1ce85609f86da5a99bb3f750fcc573382224b2c9d",
+  "verdict": "VERIFIED",
+  "aig": {
+   "inputs": 163,
+   "spec_inputs": 3,
+   "free_inputs": 160,
+   "ands": 2234,
+   "cone_ands": 2234,
+   "cone_inputs": 3,
+   "output_literal": 4794
+  },
+  "cnf": {
+   "vars": 2398,
+   "clauses": 6704
+  },
+  "lrat": {
+   "bytes": 99708,
+   "lemmas": 2298,
+   "deletions": 1668
+  },
+  "lean": {
+   "proved": true,
+   "route": "kernel",
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "theorem": "Generated.cert.certified : Implements layout V2L.<top>.spec",
+   "files_sha256": {
+    "spec.lean": "375ca8a82ff57d917f07f69dea0a03d2544d2fa2334402b742b203371d65917f",
+    "cert.lean": "de1827aa08e23df72a22d73b7f1dd813b44accfc092a3e288a7536e6e6c430c2"
+   },
+   "spec": {
+    "port_inputs": 3,
+    "free_inputs": 0,
+    "and_gates": 3
+   },
+   "check": "cd lean && lake env lean <work>/cert.lean"
+  },
+  "trivial": {
+   "aig_output_constant": false,
+   "cone_has_no_and_gate": false,
+   "unit_propagation_refutes_cnf": false
+  },
+  "files_sha256": {
+   "input.rsl": "9a8eaff18f0588fc97d10e8cc4c4c8dec3507655461fc39e0a2bd1010e189c9b",
+   "input_spec.v": "38cb817a4d57e7884856dd9997a7c981db8c03edef8ee3752f83e378fb96f090",
+   "graph.json": "fd4653da73e902d9258caea523ca03dac6d6f8d98d82d19ca6b8b4661ecc94f1",
+   "impl.v": "f8e56f6f5cf9d5cc9f46470512348083aa424bb40dfce104a1ec8e80648319a0",
+   "miter.v": "71517e9b13bb8a756f07f339d9de1668d92ec70d22b7013ce1b88316eb3c57e8",
+   "divzero_map.v": "35ecf5cd995223bd3cab7f11957bd12faeabe4120bc42f6a85b8a6a2133d019d",
+   "aiger.ys": "cd4df76a346c3e65ff60610b85daa4f823235de90fd673178177c76626e20254",
+   "miter.aag": "64da602e4e4d801460c11dc7d4272732136ecce19add20638c98dfec1db3ad41",
+   "miter.cnf": "c5dbd006661f6e0292f2ca91dcdfbd082ddff9e11df8fa9ce5855dea976c5474",
+   "miter.lrat": "ec2b68ee9eca49737b68aa2e418c4d4f79a73ee5c8086525b082556c34bad155"
+  }
+ },
+ "import_stats": {
+  "bbox": [
+   26,
+   5,
+   19
+  ],
+  "blocks": 174,
+  "by_type": {
+   "lamp": 1,
+   "lever": 3,
+   "repeater": 3,
+   "solid": 86,
+   "torch": 5,
+   "wire": 76
+  },
+  "floor_blocks": 0,
+  "import": {
+   "added_blocks": 0,
+   "format": "litematic",
+   "mapped_to_sandstone": {
+    "minecraft:stone": 86
+   },
+   "name": "reda__mux2",
+   "observer_outputs": {},
+   "shift": [
+    0,
+    0,
+    0
+   ],
+   "source": {
+    "bytes": 698,
+    "file": "mux2.litematic",
+    "sha256": "5fcaf44b0f6f3a0d1131755d4252c61017517275493afcead494701cbf31a341"
+   },
+   "structure_blocks": 174,
+   "wire_shapes": {
+    "connectivity_differs": 76,
+    "differ_from_file": 76,
+    "examples": [
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=side,w=none",
+      "pos": [
+       38,
+       1,
+       24
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       39,
+       1,
+       24
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       40,
+       1,
+       24
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=side,w=side",
+      "pos": [
+       42,
+       1,
+       24
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=none,s=side,w=side",
+      "pos": [
+       44,
+       1,
+       24
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=side,e=none,s=side,w=none",
+      "pos": [
+       38,
+       1,
+       25
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=side,e=none,s=side,w=none",
+      "pos": [
+       42,
+       1,
+       25
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=side,e=none,s=side,w=none",
+      "pos": [
+       44,
+       1,
+       25
+      ]
+     }
+    ],
+    "file_has_shapes": false,
+    "wires": 76
+   }
+  },
+  "name": "reda__mux2",
+  "volume": 2470
+ },
+ "entry": {
+  "tool": "reda",
+  "kind": "compiled",
+  "spec": "circuits/mux2/spec.v",
+  "top": "mux2",
+  "circuit": "mux2",
+  "tool_input": "circuits_thirdparty/reda/mux2/tool_input.v",
+  "io": "tool pinout"
+ },
+ "wall_s": 1.34
+}

@@ -1,0 +1,48 @@
+{
+ "name": "reda__mul2",
+ "inputs": {
+  "a0": [
+   12,
+   1,
+   100
+  ],
+  "a1": [
+   26,
+   1,
+   100
+  ],
+  "b0": [
+   40,
+   1,
+   100
+  ],
+  "b1": [
+   54,
+   1,
+   100
+  ]
+ },
+ "outputs": {
+  "p0": [
+   14,
+   0,
+   29
+  ],
+  "p1": [
+   42,
+   0,
+   3
+  ],
+  "p2": [
+   26,
+   0,
+   14
+  ],
+  "p3": [
+   42,
+   0,
+   29
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v mul2` (tool_input.v = circuits/mul2/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps)."
+}

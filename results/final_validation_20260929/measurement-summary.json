@@ -1,0 +1,38 @@
+{
+  "scope": "Completed scaling measurements only; full native validation is a separate running campaign.",
+  "source_revision": "ef2639a",
+  "full_gate_accepts": 20,
+  "proof_certificate_repeats": 3,
+  "model_enumeration_repeats": 5,
+  "widths": [
+    4,
+    8,
+    12,
+    16,
+    18,
+    20,
+    22,
+    24,
+    28,
+    32
+  ],
+  "proof_certificate_median_range_s": [
+    0.1411,
+    0.6507
+  ],
+  "engine20_s": {
+    "and20": 160.252,
+    "or20": 120.826
+  },
+  "model32_median_s": {
+    "and32": 24.1801,
+    "or32": 22.9591
+  },
+  "frozen_hashes_match": 81,
+  "data_sha256": {
+    "environment.json": "1b6118b96d2d11dadafa85eadd207e5ceb523d82ec60009b3370278c364ab62e",
+    "scaling.json": "40945988c562cf18ba3bf2e662675a515ba2b3f0d6d127b83df4e17395328a4f",
+    "bitsim.json": "4b53b34838d5d32d7b656c3a3a2759b5eab4b31417e9647d7732a5440c40f432",
+    "scaling-gate.log": "45dd4a18e333487fa71f1c9dbf1dabf727c3eb719a7a95a9c189514cd235d408"
+  }
+}

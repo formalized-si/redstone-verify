@@ -1,0 +1,704 @@
+{
+  "inputs": [
+    "a",
+    "b"
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "inputs": [
+        {
+          "side": false,
+          "src": 2,
+          "ss": 1
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 1,
+      "inputs": [
+        {
+          "side": false,
+          "src": 2,
+          "ss": 0
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 2,
+      "inputs": [],
+      "name": "a",
+      "params": {},
+      "pos": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "lever"
+    },
+    {
+      "id": 3,
+      "inputs": [
+        {
+          "side": false,
+          "src": 2,
+          "ss": 2
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 4,
+      "inputs": [
+        {
+          "side": false,
+          "src": 2,
+          "ss": 0
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 5,
+      "inputs": [
+        {
+          "side": false,
+          "src": 2,
+          "ss": 3
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 6,
+      "inputs": [
+        {
+          "side": false,
+          "src": 8,
+          "ss": 1
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 7,
+      "inputs": [
+        {
+          "side": false,
+          "src": 8,
+          "ss": 0
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          2,
+          1,
+          4
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 8,
+      "inputs": [],
+      "name": "b",
+      "params": {},
+      "pos": [
+        [
+          2,
+          1,
+          5
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "lever"
+    },
+    {
+      "id": 9,
+      "inputs": [
+        {
+          "side": false,
+          "src": 2,
+          "ss": 4
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 10,
+      "inputs": [
+        {
+          "side": false,
+          "src": 8,
+          "ss": 1
+        },
+        {
+          "side": false,
+          "src": 2,
+          "ss": 0
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 15,
+        "powered": true
+      },
+      "type": "torch"
+    },
+    {
+      "id": 11,
+      "inputs": [
+        {
+          "side": false,
+          "src": 8,
+          "ss": 0
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          3,
+          1,
+          5
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 12,
+      "inputs": [
+        {
+          "side": false,
+          "src": 10,
+          "ss": 1
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          4,
+          1,
+          1
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 14,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 13,
+      "inputs": [
+        {
+          "side": false,
+          "src": 10,
+          "ss": 0
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          4,
+          1,
+          2
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 15,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 14,
+      "inputs": [
+        {
+          "side": false,
+          "src": 10,
+          "ss": 1
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          4,
+          1,
+          3
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 14,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 15,
+      "inputs": [
+        {
+          "side": false,
+          "src": 10,
+          "ss": 2
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          4,
+          1,
+          4
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 13,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 16,
+      "inputs": [
+        {
+          "side": false,
+          "src": 10,
+          "ss": 1
+        },
+        {
+          "side": false,
+          "src": 2,
+          "ss": 4
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          5,
+          1,
+          0
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "torch"
+    },
+    {
+      "id": 17,
+      "inputs": [
+        {
+          "side": false,
+          "src": 10,
+          "ss": 2
+        },
+        {
+          "side": false,
+          "src": 8,
+          "ss": 0
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          5,
+          1,
+          5
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "torch"
+    },
+    {
+      "id": 18,
+      "inputs": [
+        {
+          "side": false,
+          "src": 16,
+          "ss": 0
+        },
+        {
+          "side": false,
+          "src": 17,
+          "ss": 5
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          6,
+          1,
+          0
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 19,
+      "inputs": [
+        {
+          "side": false,
+          "src": 16,
+          "ss": 1
+        },
+        {
+          "side": false,
+          "src": 17,
+          "ss": 4
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          6,
+          1,
+          1
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 20,
+      "inputs": [
+        {
+          "side": false,
+          "src": 16,
+          "ss": 2
+        },
+        {
+          "side": false,
+          "src": 17,
+          "ss": 3
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          6,
+          1,
+          2
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 21,
+      "inputs": [
+        {
+          "side": false,
+          "src": 17,
+          "ss": 2
+        },
+        {
+          "side": false,
+          "src": 16,
+          "ss": 3
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          6,
+          1,
+          3
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 22,
+      "inputs": [
+        {
+          "side": false,
+          "src": 17,
+          "ss": 1
+        },
+        {
+          "side": false,
+          "src": 16,
+          "ss": 4
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          6,
+          1,
+          4
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 23,
+      "inputs": [
+        {
+          "side": false,
+          "src": 17,
+          "ss": 0
+        },
+        {
+          "side": false,
+          "src": 16,
+          "ss": 5
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          6,
+          1,
+          5
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 24,
+      "inputs": [
+        {
+          "side": false,
+          "src": 17,
+          "ss": 3
+        },
+        {
+          "side": false,
+          "src": 16,
+          "ss": 4
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          7,
+          1,
+          3
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 25,
+      "inputs": [
+        {
+          "side": false,
+          "src": 17,
+          "ss": 3
+        },
+        {
+          "side": false,
+          "src": 16,
+          "ss": 4
+        }
+      ],
+      "name": "y",
+      "params": {},
+      "pos": [
+        [
+          8,
+          1,
+          3
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "lamp"
+    }
+  ],
+  "outputs": [
+    "y"
+  ]
+}

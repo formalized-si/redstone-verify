@@ -1,0 +1,74 @@
+{
+ "offset": [
+  280,
+  79,
+  15
+ ],
+ "sources": [
+  {
+   "name": "in_a_0",
+   "port": "a",
+   "bit_index": 0,
+   "logical_bit": 2,
+   "position": [
+    0,
+    5,
+    2
+   ],
+   "probe": [
+    280,
+    84,
+    18
+   ],
+   "wire": "w0001"
+  },
+  {
+   "name": "in_b_0",
+   "port": "b",
+   "bit_index": 0,
+   "logical_bit": 3,
+   "position": [
+    24,
+    5,
+    2
+   ],
+   "probe": [
+    304,
+    84,
+    18
+   ],
+   "wire": "w0003"
+  },
+  {
+   "name": "in_s_0",
+   "port": "s",
+   "bit_index": 0,
+   "logical_bit": 4,
+   "position": [
+    48,
+    5,
+    2
+   ],
+   "probe": [
+    328,
+    84,
+    18
+   ],
+   "wire": "w0005"
+  }
+ ],
+ "outputs": [
+  {
+   "name": "out_y_0",
+   "port": "y",
+   "bit_index": 0,
+   "position": [
+    168,
+    5,
+    3
+   ],
+   "wire": "w0010",
+   "logical_bit": 5
+  }
+ ]
+}

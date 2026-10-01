@@ -1,0 +1,7 @@
+name: and2_comparator
+% y = a - NOT b  (comparator, subtract mode): one torch + one comparator
+layer
+L:a w sE@y . .
+.   . w  . .
+.   . tN . .
+L:b w #  . .

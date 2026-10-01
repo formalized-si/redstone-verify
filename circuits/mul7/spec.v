@@ -1,0 +1,3 @@
+module mul7(input a0, input a1, input a2, input a3, input a4, input a5, input a6, input b0, input b1, input b2, input b3, input b4, input b5, input b6, output p0, output p1, output p2, output p3, output p4, output p5, output p6, output p7, output p8, output p9, output p10, output p11, output p12, output p13);
+  assign {p13, p12, p11, p10, p9, p8, p7, p6, p5, p4, p3, p2, p1, p0} = {a6, a5, a4, a3, a2, a1, a0} * {b6, b5, b4, b3, b2, b1, b0};
+endmodule

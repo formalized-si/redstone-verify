@@ -1,0 +1,55 @@
+{
+ "layout": "build/hardmiters_layouts/mul7/seed.rsl",
+ "spec": "circuits/mul7/spec.v",
+ "top": "mul7",
+ "cap_s": 600,
+ "load_start": [
+  16.1,
+  18.4,
+  12.6
+ ],
+ "date": "2026-09-28 20:25",
+ "extract_s": 0.306,
+ "blocks": 14628,
+ "volume": 149396,
+ "bbox": [
+  221,
+  4,
+  169
+ ],
+ "inputs": 14,
+ "outputs": 14,
+ "graph_nodes": 7313,
+ "components": 1146,
+ "nodes_non_wire": 1174,
+ "critical_path_rt": 89,
+ "layout_sha256": "f952e1a6730bbed5d27fada3b2b30bb031dac15f72962e5a056786afba0c004a",
+ "spec_sha256": "7c3d7a4e849e4fdcd9bdc6285753f0e5dbd9a20fca9b74da2b9a681a7ede7045",
+ "lean": {
+  "s": 644.983,
+  "cpu": 620.066,
+  "kernel_route": false,
+  "simp_s": 569.0,
+  "tactic_s": 323.0,
+  "kernel_s": 70.5,
+  "verdict": "sat_timeout",
+  "message": "<host-home>/hm_h/work/mul7_lean/H_mul7.lean:1195:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached"
+ },
+ "load_end": [
+  16.6,
+  33.8,
+  29.5
+ ],
+ "lean_long": {
+  "s": 371.375,
+  "cpu": 455.062,
+  "kernel_route": false,
+  "simp_s": 301.0,
+  "tactic_s": 92.7,
+  "kernel_s": 65.2,
+  "verdict": "sat_timeout",
+  "message": "<host-home>/hm_h/work/mul7_leanlong/H_mul7_long.lean:1195:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached"
+ },
+ "skipped": {},
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

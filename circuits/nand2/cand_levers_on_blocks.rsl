@@ -1,0 +1,6 @@
+name: nand2_cand
+% y = !a | !b : each lever sits on the block its torch hangs on; both torches face the lamp
+layer
+#   tE O:y tW #
+layer
+L:a .  .   .  L:b

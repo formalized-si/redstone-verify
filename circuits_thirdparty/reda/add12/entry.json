@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/add12/spec.v",
+ "top": "add12",
+ "circuit": "add12",
+ "tool_input": "circuits_thirdparty/reda/add12/tool_input.v",
+ "io": "tool pinout"
+}

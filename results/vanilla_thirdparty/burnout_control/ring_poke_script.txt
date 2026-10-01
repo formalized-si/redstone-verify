@@ -1,0 +1,128 @@
+hud off
+fov 50
+cmd gamemode spectator
+cmd time set 6000
+cmd gamerule doDaylightCycle false
+cmd weather clear
+cmd gamerule doWeatherCycle false
+cmd gamerule doMobSpawning false
+cmd kill @e[type=!player]
+cmd tick unfreeze
+cmd forceload remove all
+cmd forceload add 2992 2992 3018 3015
+cmd forceload add 3026 2992 3052 3015
+wait 200
+cmd tick rate 20
+cmd tick freeze
+wait 10
+cmd fill 2997 -61 2997 3012 -61 3009 minecraft:smooth_stone
+cmd fill 2997 -60 2997 3012 -53 3009 minecraft:air
+cmd fill 3031 -61 2997 3046 -61 3009 minecraft:smooth_stone
+cmd fill 3031 -60 2997 3046 -53 3009 minecraft:air
+wait 20
+mark layout circuits_thirdparty/redstone-compiler/and2/final
+cmd setblock 3008 -60 3005 minecraft:stone_bricks
+cmd setblock 3007 -59 3005 minecraft:stone_bricks
+cmd setblock 3009 -59 3005 minecraft:stone_bricks
+cmd setblock 3008 -59 3005 minecraft:redstone_wire[east=side,power=0,west=side]
+cmd setblock 3004 -58 3005 minecraft:stone_bricks
+cmd setblock 3006 -58 3005 minecraft:stone_bricks
+cmd setblock 3007 -58 3004 minecraft:stone_bricks
+cmd setblock 3008 -58 3004 minecraft:stone_bricks
+cmd setblock 3009 -58 3004 minecraft:stone_bricks
+cmd setblock 3007 -58 3003 minecraft:sandstone
+cmd setblock 3007 -58 3005 minecraft:redstone_torch[lit=false]
+cmd setblock 3006 -58 3004 minecraft:redstone_wall_torch[facing=north,lit=false]
+cmd setblock 3009 -58 3005 minecraft:redstone_wire[north=side,power=0,west=side]
+cmd setblock 3004 -57 3004 minecraft:stone_bricks
+cmd setblock 3004 -57 3006 minecraft:stone_bricks
+cmd setblock 3005 -57 3004 minecraft:stone_bricks
+cmd setblock 3005 -57 3006 minecraft:stone_bricks
+cmd setblock 3007 -57 3005 minecraft:stone_bricks
+cmd setblock 3005 -57 3003 minecraft:sandstone
+cmd setblock 3007 -57 3003 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 3004 -57 3005 minecraft:redstone_wire[north=side,power=0,south=side]
+cmd setblock 3006 -57 3005 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 3007 -57 3004 minecraft:redstone_wire[east=side,power=0,west=side]
+cmd setblock 3008 -57 3004 minecraft:redstone_wire[east=side,power=0,west=side]
+cmd setblock 3009 -57 3004 minecraft:redstone_wire[power=0,south=side,west=side]
+cmd setblock 3006 -56 3006 minecraft:stone_bricks
+cmd setblock 3005 -56 3003 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 3006 -56 3005 minecraft:redstone_wall_torch[facing=north,lit=false]
+cmd setblock 3004 -56 3004 minecraft:redstone_wire[east=side,power=0,south=side]
+cmd setblock 3004 -56 3006 minecraft:redstone_wire[east=side,north=side,power=0]
+cmd setblock 3005 -56 3004 minecraft:redstone_wire[east=side,power=0,west=side]
+cmd setblock 3005 -56 3006 minecraft:redstone_wire[east=side,power=0,west=side]
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|8,1,5 3008 -59 3005
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|6,2,4 3006 -58 3004
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|7,2,5 3007 -58 3005
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|9,2,5 3009 -58 3005
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|4,3,5 3004 -57 3005
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|6,3,5 3006 -57 3005
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|7,3,4 3007 -57 3004
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|8,3,4 3008 -57 3004
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|9,3,4 3009 -57 3004
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|4,4,4 3004 -56 3004
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|4,4,6 3004 -56 3006
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|5,4,4 3005 -56 3004
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|5,4,6 3005 -56 3006
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|6,4,5 3006 -56 3005
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|7,3,3 3007 -57 3003
+probe blk0|circuits_thirdparty/redstone-compiler/and2/final|5,4,3 3005 -56 3003
+cmd tick unfreeze
+wait 300
+probe p0|torch 3007 -58 3005
+probe p0|base 3007 -59 3005
+probe p0|N 3007 -58 3004
+probe p0|S 3007 -58 3006
+probe p0|E 3008 -58 3005
+probe p0|W 3006 -58 3005
+probe p0|up 3007 -57 3005
+wait 100
+probe p1|torch 3007 -58 3005
+cmd setblock 3007 -58 3006 minecraft:glass
+wait 4
+probe p2|torch_glass 3007 -58 3005
+cmd setblock 3007 -58 3006 minecraft:air
+wait 5
+probe p3|5 3007 -58 3005
+wait 5
+probe p3|10 3007 -58 3005
+wait 5
+probe p3|15 3007 -58 3005
+wait 5
+probe p3|20 3007 -58 3005
+wait 5
+probe p3|25 3007 -58 3005
+wait 5
+probe p3|30 3007 -58 3005
+wait 5
+probe p3|35 3007 -58 3005
+wait 5
+probe p3|40 3007 -58 3005
+wait 5
+probe p3|45 3007 -58 3005
+wait 5
+probe p3|50 3007 -58 3005
+wait 5
+probe p3|55 3007 -58 3005
+wait 5
+probe p3|60 3007 -58 3005
+wait 5
+probe p3|65 3007 -58 3005
+wait 5
+probe p3|70 3007 -58 3005
+wait 5
+probe p3|75 3007 -58 3005
+wait 5
+probe p3|80 3007 -58 3005
+wait 5
+probe p3|85 3007 -58 3005
+wait 5
+probe p3|90 3007 -58 3005
+wait 5
+probe p3|95 3007 -58 3005
+wait 5
+probe p3|100 3007 -58 3005
+cmd tick freeze
+quit

@@ -1,0 +1,45 @@
+wrote output/and32.blocks.txt
+wrote output/and32.pinout.json
+circuit: and32
+bounding box: 456 x 7 x 231
+non-air blocks: 23516
+gate count: 63
+wrote output/and32.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    i0           (12, 1, 227)
+    i1           (26, 1, 227)
+    i10          (40, 1, 227)
+    i11          (54, 1, 227)
+    i12          (68, 1, 227)
+    i13          (82, 1, 227)
+    i14          (96, 1, 227)
+    i15          (110, 1, 227)
+    i16          (124, 1, 227)
+    i17          (138, 1, 227)
+    i18          (152, 1, 227)
+    i19          (166, 1, 227)
+    i2           (180, 1, 227)
+    i20          (194, 1, 227)
+    i21          (208, 1, 227)
+    i22          (222, 1, 227)
+    i23          (236, 1, 227)
+    i24          (250, 1, 227)
+    i25          (264, 1, 227)
+    i26          (278, 1, 227)
+    i27          (292, 1, 227)
+    i28          (306, 1, 227)
+    i29          (320, 1, 227)
+    i3           (334, 1, 227)
+    i30          (348, 1, 227)
+    i31          (362, 1, 227)
+    i4           (376, 1, 227)
+    i5           (390, 1, 227)
+    i6           (404, 1, 227)
+    i7           (418, 1, 227)
+    i8           (432, 1, 227)
+    i9           (446, 1, 227)
+  outputs (lamp, unless pinned):
+    y            (222, 0, 3)
+exit=0 seconds=61 top=and32

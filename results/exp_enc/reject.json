@@ -1,0 +1,10 @@
+{
+ "golden": 18,
+ "golden_const_var": 5,
+ "reject": 46,
+ "fuzz": 3000,
+ "fuzz_accepted": 129,
+ "fuzz_rejected": 2871,
+ "fuzz_crashes": 0,
+ "problems": 0
+}

@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/c17/spec.v",
+ "top": "c17",
+ "circuit": "c17",
+ "tool_input": "circuits_thirdparty/reda/c17/tool_input.v",
+ "io": "tool pinout"
+}

@@ -1,0 +1,44 @@
+{
+ "layout": "circuits/add15_cla/seed.rsl",
+ "spec": "circuits/add15_cla/spec.v",
+ "top": "add15_cla",
+ "cap_s": 600,
+ "load_start": [
+  27.3,
+  12.2,
+  6.5
+ ],
+ "date": "2026-09-28 20:17",
+ "extract_s": 0.192,
+ "blocks": 2624,
+ "volume": 5880,
+ "bbox": [
+  196,
+  2,
+  15
+ ],
+ "inputs": 31,
+ "outputs": 16,
+ "graph_nodes": 1320,
+ "components": 225,
+ "nodes_non_wire": 272,
+ "critical_path_rt": 34,
+ "layout_sha256": "1f32097f8d6e19c4fef9272c4357877cf6bb3b74bab647512404d75f52b84082",
+ "spec_sha256": "e616441bb544c1c2fcbfc523b31bddb1c54427a7034f05a453373931af9de4db",
+ "lean": {
+  "s": 35.716,
+  "cpu": 40.734,
+  "kernel_route": false,
+  "simp_s": 23.7,
+  "tactic_s": 8.54,
+  "kernel_s": 5.94,
+  "verdict": "proved"
+ },
+ "load_end": [
+  27.6,
+  14.0,
+  7.3
+ ],
+ "skipped": {},
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

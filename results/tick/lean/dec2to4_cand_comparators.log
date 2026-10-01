@@ -1,0 +1,5 @@
+circuits/dec2to4/cand_comparators.rsl: settle within 5 rt: PROVED  (106.3 s for the file)
+  lamp y0: GLITCH x'=2 -> x=1: lean [0, 0, 0, 1, 1, 1, 0] (theorem proved), engine [0, 0, 0, 1, 1, 1, 0]
+  lamp y1: glitch-free within 5 rt: PROVED
+  lamp y2: glitch-free within 5 rt: PROVED
+  lamp y3: GLITCH x'=0 -> x=2: lean [0, 0, 1, 1, 1, 1, 0] (theorem proved), engine [0, 0, 1, 1, 1, 1, 0]

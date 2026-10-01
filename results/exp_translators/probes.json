@@ -1,0 +1,6404 @@
+{
+ "probes": {
+  "ok_lamp": "control: lever -> lamp",
+  "ok_constant": "constant strength 7 -> lamp (no .rsl layout has a constant)",
+  "unsupported": "unsupported component (e.g. a button) on the path",
+  "locking": "repeater with a side (lock) input",
+  "far_input": "comparator reading a container",
+  "cycle": "feedback loop of two torches",
+  "obs_wire_chain": "observed wire fed by another wire",
+  "obs_wire_side": "observed wire with a side link",
+  "obs_two": "two observed wires fed by the lever (independent observer lines)",
+  "obs_dup": "two observer outputs on the same wire node",
+  "obs_null": "observer at a position without a node (null id)",
+  "obs_lamp": "observer on a lamp node",
+  "obs_clash": "observer name equal to a lamp name",
+  "link_missing": "link from a node that does not exist",
+  "wire_source": "torch fed by a wire node",
+  "ss_asym": "subtract comparator: back link one step weaker than the constant side (attenuation matters)",
+  "cmp_mode": "compare comparator with back 14 and side 15 (strict ordering)",
+  "repeater_delay": "chain of a repeater and a torch (delay only feeds the metrics)"
+ },
+ "real": {
+  "graph2v": {
+   "ok_lamp": {
+    "rc": 0,
+    "out": "181ae1a0dd3b",
+    "meta": "cd26f5c1d655",
+    "err": ""
+   },
+   "ok_constant": {
+    "rc": 0,
+    "out": "b522a9504ace",
+    "meta": "cd26f5c1d655",
+    "err": ""
+   },
+   "unsupported": {
+    "rc": 2,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "UNSUPPORTED: node 1 at [[1, 0, 0]]: unsupported component {'debug': 'Button'}"
+   },
+   "locking": {
+    "rc": 2,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "UNSUPPORTED: repeater 2 at [[2, 0, 0]]: locking (side input) is sequential"
+   },
+   "far_input": {
+    "rc": 2,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "UNSUPPORTED: comparator 1 at [[1, 0, 0]]: far_input (container) unsupported"
+   },
+   "cycle": {
+    "rc": 3,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "SEQUENTIAL: feedback loop through nodes torch[1, 0, 0] -> torch[2, 0, 0] -> torch[1, 0, 0]"
+   },
+   "obs_wire_chain": {
+    "rc": 1,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "observer output 'y': wire node 2 has a link from a wire or a side link"
+   },
+   "obs_wire_side": {
+    "rc": 1,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "observer output 'y': wire node 2 has a link from a wire or a side link"
+   },
+   "obs_two": {
+    "rc": 0,
+    "out": "b2edef3694e0",
+    "meta": "449325b350ab",
+    "err": ""
+   },
+   "obs_dup": {
+    "rc": 0,
+    "out": "e4593135fbe0",
+    "meta": "449325b350ab",
+    "err": ""
+   },
+   "obs_null": {
+    "rc": 1,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "observer output 'y': node None is not a wire/torch/repeater/comparator/lever/constant"
+   },
+   "obs_lamp": {
+    "rc": 1,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "observer output 'y': node 1 is not a wire/torch/repeater/comparator/lever/constant"
+   },
+   "obs_clash": {
+    "rc": 1,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "observer output 'y': node 0 is not a wire/torch/repeater/comparator/lever/constant"
+   },
+   "link_missing": {
+    "rc": 1,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "KeyError: 9"
+   },
+   "wire_source": {
+    "rc": 1,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "KeyError: 1"
+   },
+   "ss_asym": {
+    "rc": 0,
+    "out": "a4bcabf764a0",
+    "meta": "3d257a9016f2",
+    "err": ""
+   },
+   "cmp_mode": {
+    "rc": 0,
+    "out": "821ddd81ca8b",
+    "meta": "3d257a9016f2",
+    "err": ""
+   },
+   "repeater_delay": {
+    "rc": 0,
+    "out": "7cbf81fd973c",
+    "meta": "e2e37c5a20ef",
+    "err": ""
+   }
+  },
+  "graph2lean": {
+   "ok_lamp": {
+    "rc": 0,
+    "out": "df914bcfd869",
+    "meta": "e3b0c44298fc",
+    "err": ""
+   },
+   "ok_constant": {
+    "rc": 0,
+    "out": "518f356c03b5",
+    "meta": "e3b0c44298fc",
+    "err": ""
+   },
+   "unsupported": {
+    "rc": 2,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "UNSUPPORTED: node 1 (unsupported) at [[1, 0, 0]]: unsupported component {'debug': 'Button'}"
+   },
+   "locking": {
+    "rc": 2,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "UNSUPPORTED: node 2 (repeater) at [[2, 0, 0]]: locking repeater (side input) is sequential"
+   },
+   "far_input": {
+    "rc": 2,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "UNSUPPORTED: node 1 (comparator) at [[1, 0, 0]]: comparator far_input (container) unsupported"
+   },
+   "cycle": {
+    "rc": 3,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "SEQUENTIAL: feedback loop among nodes torch[1, 0, 0], torch[2, 0, 0], lamp[3, 0, 0]"
+   },
+   "obs_wire_chain": {
+    "rc": 2,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "UNSUPPORTED: node 3 (lamp) at [[2, 0, 0]]: link from wire node 1 (wires must be observers)"
+   },
+   "obs_wire_side": {
+    "rc": 0,
+    "out": "8237d9497764",
+    "meta": "e3b0c44298fc",
+    "err": ""
+   },
+   "obs_two": {
+    "rc": 0,
+    "out": "29a517bb2e44",
+    "meta": "e3b0c44298fc",
+    "err": ""
+   },
+   "obs_dup": {
+    "rc": 0,
+    "out": "f1cee4ba9600",
+    "meta": "e3b0c44298fc",
+    "err": ""
+   },
+   "obs_null": {
+    "rc": 2,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "observer output 'y': node None is not a wire/torch/repeater/comparator/lever/constant"
+   },
+   "obs_lamp": {
+    "rc": 2,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "observer output 'y': node 1 is not a wire/torch/repeater/comparator/lever/constant"
+   },
+   "obs_clash": {
+    "rc": 2,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "two lamps named 'y'"
+   },
+   "link_missing": {
+    "rc": 2,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "UNSUPPORTED: node 1 (lamp) at [[1, 0, 0]]: link from missing node 9"
+   },
+   "wire_source": {
+    "rc": 2,
+    "out": "e3b0c44298fc",
+    "meta": "e3b0c44298fc",
+    "err": "UNSUPPORTED: node 2 (torch) at [[2, 0, 0]]: link from wire node 1 (wires must be observers)"
+   },
+   "ss_asym": {
+    "rc": 0,
+    "out": "2869003d6749",
+    "meta": "e3b0c44298fc",
+    "err": ""
+   },
+   "cmp_mode": {
+    "rc": 0,
+    "out": "58ebd589d654",
+    "meta": "e3b0c44298fc",
+    "err": ""
+   },
+   "repeater_delay": {
+    "rc": 0,
+    "out": "3a794c8abda4",
+    "meta": "e3b0c44298fc",
+    "err": ""
+   }
+  }
+ },
+ "mutants": {
+  "graph2v": {
+   "1": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "e7dfdbd4af25",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "bff4eb655e92",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "090d4fd2f51a",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "3df39bd03c90",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "fa05b846cfeb",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "737f3d2a61f1",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "ed3a35a4897e",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "2": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "332cd968034a",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "cd13079e1e32",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "820c266fa0fe",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "74c520935f91",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "5df026f6abc4",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "452d4a7852c7",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "f7f3b90767a5",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "3": {
+    "locking": {
+     "rc": 0,
+     "out": "5198b653cde0",
+     "meta": "3d257a9016f2",
+     "err": ""
+    }
+   },
+   "4": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "c2db90d163c1",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "497164a8be78",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type wire"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type wire"
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "f122e0047634",
+     "meta": "31dfa5577db9",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "f122e0047634",
+     "meta": "31dfa5577db9",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "f122e0047634",
+     "meta": "13e44c3a76c4",
+     "err": ""
+    }
+   },
+   "5": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "e2b7bcf60d97",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "9009868bfc16",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "1143bb8b1ffc",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "5abefdd13bd7",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "b3cd33ac22c4",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "7402a4fb0643",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "622abdaf8ec9",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "6": {
+    "cycle": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop through nodes torch[2, 0, 0] -> torch[1, 0, 0]"
+    }
+   },
+   "7": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'rhs' is not defined"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'rhs' is not defined"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'rhs' is not defined"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'rhs' is not defined"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'rhs' is not defined"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'rhs' is not defined"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'rhs' is not defined"
+    }
+   },
+   "8": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "obs_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "link_missing": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "wire_source": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    }
+   },
+   "9": {
+    "obs_wire_chain": {
+     "rc": 0,
+     "out": "8b37ec0e0402",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "b791bffbd8b5",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    }
+   },
+   "10": {
+    "repeater_delay": {
+     "rc": 0,
+     "out": "0361a00c2da1",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "11": {
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'side' is not defined. Did you mean: 'slice'?"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'side' is not defined. Did you mean: 'slice'?"
+    }
+   },
+   "12": {
+    "repeater_delay": {
+     "rc": 0,
+     "out": "7cbf81fd973c",
+     "meta": "869d9d0049fa",
+     "err": ""
+    }
+   },
+   "14": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'y': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    }
+   },
+   "15": {
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: unsupported operand type(s) for -: 'list' and 'list'"
+    }
+   },
+   "16": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "6676039e7b10",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "061df683f27a",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "5738d715f1a7",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "f6ac942a40b8",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "425c45fe8e12",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "206ac4630913",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "f757bfbb2018",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "19": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "a201b33faf59",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "38ee0e00904b",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "baac47d61f51",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "bc16cdd81285",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "4542bfdf6df9",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "20": {
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: unsupported operand type(s) for -: 'str' and 'str'"
+    },
+    "locking": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: unsupported operand type(s) for -: 'str' and 'str'"
+    },
+    "far_input": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: unsupported operand type(s) for -: 'str' and 'str'"
+    }
+   },
+   "21": {
+    "obs_wire_chain": {
+     "rc": 0,
+     "out": "8b37ec0e0402",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "b791bffbd8b5",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: None"
+    },
+    "obs_lamp": {
+     "rc": 0,
+     "out": "181ae1a0dd3b",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_clash": {
+     "rc": 0,
+     "out": "c378e47a33de",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    }
+   },
+   "22": {
+    "ss_asym": {
+     "rc": 0,
+     "out": "a4bcabf764a0",
+     "meta": "31dfa5577db9",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "821ddd81ca8b",
+     "meta": "31dfa5577db9",
+     "err": ""
+    }
+   },
+   "23": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'mode'"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'mode'"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type comparator"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type comparator"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'mode'"
+    }
+   },
+   "24": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "181ae1a0dd3b",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "b522a9504ace",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "b2edef3694e0",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "e4593135fbe0",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "a4bcabf764a0",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "821ddd81ca8b",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "7cbf81fd973c",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "25": {
+    "obs_wire_chain": {
+     "rc": 0,
+     "out": "8b37ec0e0402",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "b791bffbd8b5",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    }
+   },
+   "26": {
+    "ss_asym": {
+     "rc": 0,
+     "out": "c6cd20694604",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "fdd1b56dfe07",
+     "meta": "3d257a9016f2",
+     "err": ""
+    }
+   },
+   "27": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "356a24f56f6c",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "41ff74ef8b80",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "0468c622dd32",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "81c900a1604c",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "bf04e4806360",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "c8cfe10ccd54",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "d3d2864f33fa",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "28": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "482362bff411",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "1197f63a7452",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "b8330e82d5e4",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "d99404abeb78",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "2bdfb53737bd",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "8b8bf21afd9a",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "1b10e6b3a54b",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "29": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "4adf858bc08a",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "6a4083f00e37",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "dbfed0f7ae90",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "3395e1f6b802",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "931e4003d411",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "78a68b7e2771",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "103e8dab2bb8",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "30": {
+    "repeater_delay": {
+     "rc": 0,
+     "out": "fc714cf53b40",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "31": {
+    "ss_asym": {
+     "rc": 0,
+     "out": "a4bcabf764a0",
+     "meta": "869d9d0049fa",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "821ddd81ca8b",
+     "meta": "869d9d0049fa",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "7cbf81fd973c",
+     "meta": "e8ebd2ba08a0",
+     "err": ""
+    }
+   },
+   "32": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'd' is not defined. Did you mean: 'id'?"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'd' is not defined. Did you mean: 'id'?"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'd' is not defined. Did you mean: 'id'?"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'd' is not defined. Did you mean: 'id'?"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'd' is not defined. Did you mean: 'id'?"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'd' is not defined. Did you mean: 'id'?"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'd' is not defined. Did you mean: 'id'?"
+    }
+   },
+   "33": {
+    "cycle": {
+     "rc": 0,
+     "out": "1e707e7aea06",
+     "meta": "9a9e23cc935e",
+     "err": ""
+    }
+   },
+   "34": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "6695348c88a9",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "6fb30ab1eb59",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "074d0fcee19d",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "c4957a6cd6f2",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "5f84de1b71b8",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "fe887bdb57c1",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "38c93a1a1203",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "35": {
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type unsupported"
+    }
+   },
+   "36": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "cf8f5866511d",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "d0ac7d47f5d4",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "7004dd766d1a",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "c14c41dc3b41",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "d6b650480c06",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "d6b650480c06",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "d6b650480c06",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "37": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "obs_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "link_missing": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "wire_source": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'state' is not defined. Did you mean: 'stack'?"
+    }
+   },
+   "38": {
+    "repeater_delay": {
+     "rc": 0,
+     "out": "7cbf81fd973c",
+     "meta": "869d9d0049fa",
+     "err": ""
+    }
+   },
+   "39": {
+    "ss_asym": {
+     "rc": 0,
+     "out": "a4bcabf764a0",
+     "meta": "93528841564f",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "821ddd81ca8b",
+     "meta": "93528841564f",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "7cbf81fd973c",
+     "meta": "4e865b8cb0ec",
+     "err": ""
+    }
+   },
+   "40": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'mode'"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'mode'"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type comparator"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type comparator"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'mode'"
+    }
+   },
+   "42": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'y'"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'y'"
+    },
+    "obs_clash": {
+     "rc": 0,
+     "out": "c378e47a33de",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'y'"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'y'"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'y'"
+    }
+   },
+   "43": {
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'cyc' is not defined"
+    }
+   },
+   "45": {
+    "repeater_delay": {
+     "rc": 0,
+     "out": "514274f203f0",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "46": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ins' is not defined. Did you mean: 'int'?"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ins' is not defined. Did you mean: 'int'?"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ins' is not defined. Did you mean: 'int'?"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ins' is not defined. Did you mean: 'int'?"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ins' is not defined. Did you mean: 'int'?"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ins' is not defined. Did you mean: 'int'?"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ins' is not defined. Did you mean: 'int'?"
+    }
+   },
+   "48": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "e7f0a62d5d5c",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "fa9d3372b71e",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "c655902941bd",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "2185fc962875",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "3a988deac76e",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "49": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'lamp_of' is not defined"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'lamp_of' is not defined"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'lamp_of' is not defined"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'lamp_of' is not defined"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'lamp_of' is not defined"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'lamp_of' is not defined"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'lamp_of' is not defined"
+    },
+    "obs_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'lamp_of' is not defined"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'lamp_of' is not defined"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'lamp_of' is not defined"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'lamp_of' is not defined"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'lamp_of' is not defined"
+    }
+   },
+   "50": {
+    "obs_wire_chain": {
+     "rc": 0,
+     "out": "8b37ec0e0402",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "b791bffbd8b5",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': wire node 1 has a link from a wire or a side link"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': wire node 1 has a link from a wire or a side link"
+    }
+   },
+   "51": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: unsupported operand type(s) for -: 'list' and 'list'"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: unsupported operand type(s) for -: 'list' and 'list'"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: unsupported operand type(s) for -: 'list' and 'list'"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: unsupported operand type(s) for -: 'list' and 'list'"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: unsupported operand type(s) for -: 'list' and 'list'"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: unsupported operand type(s) for -: 'list' and 'list'"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: unsupported operand type(s) for -: 'list' and 'list'"
+    }
+   },
+   "52": {
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type unsupported"
+    },
+    "locking": {
+     "rc": 0,
+     "out": "5198b653cde0",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "far_input": {
+     "rc": 0,
+     "out": "89dcde4d061d",
+     "meta": "3d257a9016f2",
+     "err": ""
+    }
+   },
+   "53": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "e7f0a62d5d5c",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "fa9d3372b71e",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "06c9acb1cd7d",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "b114502b9a2b",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "3a988deac76e",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "54": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "6676039e7b10",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "061df683f27a",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "5738d715f1a7",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "f6ac942a40b8",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "425c45fe8e12",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "206ac4630913",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "f757bfbb2018",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "56": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "locking": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "far_input": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "obs_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "link_missing": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "wire_source": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 't' referenced before assignment"
+    }
+   },
+   "57": {
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'b' is not defined"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'b' is not defined"
+    }
+   },
+   "58": {
+    "ok_constant": {
+     "rc": 0,
+     "out": "b522a9504ace",
+     "meta": "93528841564f",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "a4bcabf764a0",
+     "meta": "b411ce32e3ef",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "821ddd81ca8b",
+     "meta": "b411ce32e3ef",
+     "err": ""
+    }
+   },
+   "59": {
+    "obs_two": {
+     "rc": 0,
+     "out": "374fce786f58",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "fe4907fb72a4",
+     "meta": "449325b350ab",
+     "err": ""
+    }
+   },
+   "60": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type lamp"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type lamp"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type lamp"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type lamp"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type lamp"
+    }
+   },
+   "61": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "d90ea5df2cea",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "b8b219b6921a",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "dae63efba3cb",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "13e9e392d061",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "2170cdc5edc2",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "62": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'out_of' is not defined"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'out_of' is not defined"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'out_of' is not defined"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'out_of' is not defined"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'out_of' is not defined"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'out_of' is not defined"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'out_of' is not defined"
+    }
+   },
+   "63": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: None"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: None"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: None"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: None"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: None"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: None"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: None"
+    }
+   },
+   "64": {
+    "obs_two": {
+     "rc": 0,
+     "out": "eb8e75f9d19b",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "a1356d2b98a6",
+     "meta": "449325b350ab",
+     "err": ""
+    }
+   },
+   "65": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "181ae1a0dd3b",
+     "meta": "20d5b63ec95d",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "b2edef3694e0",
+     "meta": "b18e24b6315b",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "e4593135fbe0",
+     "meta": "b18e24b6315b",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "7cbf81fd973c",
+     "meta": "dd5fd7807acc",
+     "err": ""
+    }
+   },
+   "66": {
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 'rhs' referenced before assignment"
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "4613b63472b3",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "f3d181438470",
+     "meta": "3d257a9016f2",
+     "err": ""
+    }
+   },
+   "67": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "181ae1a0dd3b",
+     "meta": "93528841564f",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "b522a9504ace",
+     "meta": "93528841564f",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "a4bcabf764a0",
+     "meta": "b411ce32e3ef",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "821ddd81ca8b",
+     "meta": "b411ce32e3ef",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "7cbf81fd973c",
+     "meta": "86dca831f6e5",
+     "err": ""
+    }
+   },
+   "68": {
+    "repeater_delay": {
+     "rc": 0,
+     "out": "e07ece39ffbc",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "69": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'y': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad port name 'a': use [A-Za-z_][A-Za-z0-9_]*"
+    }
+   },
+   "70": {
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type unsupported"
+    }
+   },
+   "71": {
+    "ss_asym": {
+     "rc": 0,
+     "out": "b16de5569c9e",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "c5fded53f30f",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "5137f68a3de2",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "72": {
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "RecursionError: maximum recursion depth exceeded while calling a Python object"
+    }
+   },
+   "73": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "181ae1a0dd3b",
+     "meta": "13e44c3a76c4",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "b522a9504ace",
+     "meta": "13e44c3a76c4",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "b2edef3694e0",
+     "meta": "e861fd393bf3",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "e4593135fbe0",
+     "meta": "4fe9c9d8728d",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "a4bcabf764a0",
+     "meta": "2cf2f148fa42",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "821ddd81ca8b",
+     "meta": "2cf2f148fa42",
+     "err": ""
+    }
+   },
+   "74": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "obs_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 1 is not in list"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "ValueError: 0 is not in list"
+    }
+   },
+   "75": {
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: None"
+    },
+    "obs_lamp": {
+     "rc": 0,
+     "out": "181ae1a0dd3b",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_clash": {
+     "rc": 0,
+     "out": "c378e47a33de",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    }
+   },
+   "78": {
+    "cycle": {
+     "rc": 0,
+     "out": "973850d95ab9",
+     "meta": "869d9d0049fa",
+     "err": ""
+    },
+    "link_missing": {
+     "rc": 0,
+     "out": "b45d2b3aa68e",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "wire_source": {
+     "rc": 0,
+     "out": "71634944298c",
+     "meta": "3d257a9016f2",
+     "err": ""
+    }
+   },
+   "79": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "a201b33faf59",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "38ee0e00904b",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "cycle": {
+     "rc": 0,
+     "out": "151199b98fa9",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "baac47d61f51",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "bc16cdd81285",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "4542bfdf6df9",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "81": {
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "RecursionError: maximum recursion depth exceeded while calling a Python object"
+    }
+   },
+   "82": {
+    "ok_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type unsupported"
+    },
+    "locking": {
+     "rc": 0,
+     "out": "5198b653cde0",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "far_input": {
+     "rc": 0,
+     "out": "89dcde4d061d",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cycle": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_chain": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_null": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_clash": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "link_missing": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "wire_source": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "83": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "cf8f5866511d",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "d0ac7d47f5d4",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "cycle": {
+     "rc": 0,
+     "out": "d6b650480c06",
+     "meta": "13e44c3a76c4",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "7004dd766d1a",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "c14c41dc3b41",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "link_missing": {
+     "rc": 0,
+     "out": "cf8f5866511d",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "wire_source": {
+     "rc": 0,
+     "out": "d6b650480c06",
+     "meta": "31dfa5577db9",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "d6b650480c06",
+     "meta": "31dfa5577db9",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "d6b650480c06",
+     "meta": "31dfa5577db9",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "d6b650480c06",
+     "meta": "13e44c3a76c4",
+     "err": ""
+    }
+   },
+   "84": {
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type unsupported"
+    },
+    "locking": {
+     "rc": 0,
+     "out": "5198b653cde0",
+     "meta": "3d257a9016f2",
+     "err": "UNSUPPORTED: repeater 2 at [[2, 0, 0]]: locking (side input) is sequential"
+    },
+    "far_input": {
+     "rc": 0,
+     "out": "89dcde4d061d",
+     "meta": "3d257a9016f2",
+     "err": "UNSUPPORTED: comparator 1 at [[1, 0, 0]]: far_input (container) unsupported"
+    }
+   },
+   "86": {
+    "repeater_delay": {
+     "rc": 0,
+     "out": "ae168623bc32",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "88": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "locking": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "far_input": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "obs_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "link_missing": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "wire_source": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'far_input'"
+    }
+   },
+   "89": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "cd5f9b668cce",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "77e461fe39e8",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "39be6ae98df5",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "a335c621339e",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "555889d8068d",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "02a25da79823",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "90": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "7820158c91a2",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "fdb1f85b629c",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "4d4cb4200048",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "a37b25ef7da5",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "c40ee97894a5",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "91": {
+    "repeater_delay": {
+     "rc": 0,
+     "out": "7cbf81fd973c",
+     "meta": "86dca831f6e5",
+     "err": ""
+    }
+   },
+   "92": {
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type unsupported"
+    },
+    "locking": {
+     "rc": 0,
+     "out": "5198b653cde0",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "far_input": {
+     "rc": 0,
+     "out": "89dcde4d061d",
+     "meta": "3d257a9016f2",
+     "err": ""
+    }
+   },
+   "93": {
+    "obs_dup": {
+     "rc": 0,
+     "out": "936ebbe38706",
+     "meta": "449325b350ab",
+     "err": ""
+    }
+   },
+   "95": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "c7ec68a1a0f8",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type constant"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type constant"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "internal: type constant"
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "d17244026ac0",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "96": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "cf8f5866511d",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "d0ac7d47f5d4",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "7004dd766d1a",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "c14c41dc3b41",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "d6b650480c06",
+     "meta": "31dfa5577db9",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "d6b650480c06",
+     "meta": "31dfa5577db9",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "d6b650480c06",
+     "meta": "13e44c3a76c4",
+     "err": ""
+    }
+   },
+   "97": {
+    "obs_two": {
+     "rc": 0,
+     "out": "eb8e75f9d19b",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "a1356d2b98a6",
+     "meta": "449325b350ab",
+     "err": ""
+    }
+   },
+   "98": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "e39b8d008734",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "06090ca29bf0",
+     "meta": "cd26f5c1d655",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "0b1ad27dfc5f",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "69759de78857",
+     "meta": "449325b350ab",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "5f75f3baa7cc",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "f462819c10f4",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "bd4b53fca0c7",
+     "meta": "e2e37c5a20ef",
+     "err": ""
+    }
+   },
+   "99": {
+    "ss_asym": {
+     "rc": 0,
+     "out": "c6cd20694604",
+     "meta": "3d257a9016f2",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "fdd1b56dfe07",
+     "meta": "3d257a9016f2",
+     "err": ""
+    }
+   }
+  },
+  "graph2lean": {
+   "2": {
+    "ok_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 1 (lamp) at [[1, 0, 0]]: comparator mode None"
+    },
+    "ok_constant": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 1 (lamp) at [[1, 0, 0]]: comparator mode None"
+    },
+    "unsupported": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (lamp) at [[2, 0, 0]]: comparator mode None"
+    },
+    "locking": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: comparator mode None"
+    },
+    "far_input": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (lamp) at [[2, 0, 0]]: comparator mode None"
+    },
+    "cycle": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: comparator mode None"
+    },
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[2, 0, 0]]: comparator mode None"
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 4 (lamp) at [[2, 0, 0]]: comparator mode None"
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[1, 0, 0]]: comparator mode None"
+    },
+    "obs_clash": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[0, 0, 0]]: comparator mode None"
+    },
+    "wire_source": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: comparator mode None"
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: comparator mode None"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: comparator mode None"
+    },
+    "repeater_delay": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: comparator mode None"
+    }
+   },
+   "3": {
+    "ok_lamp": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "ok_constant": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "obs_wire_side": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "obs_two": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "obs_dup": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "ss_asym": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[3, 0, 0]"
+    },
+    "cmp_mode": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[3, 0, 0]"
+    },
+    "repeater_delay": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes torch[2, 0, 0], lamp[3, 0, 0]"
+    }
+   },
+   "4": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "b5c4e0800df5",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "c8fb22e8716b",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "77223272b604",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "4273d89018f9",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "c065c5cbf9b3",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "d830fdfa9e0c",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "29b199ca36a5",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "101261c48ea4",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "5": {
+    "cycle": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    }
+   },
+   "6": {
+    "ok_constant": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 0 (constant) at [[0, 0, 0]]: constant strength 7"
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 1 (constant) at [[1, 0, 0]]: constant strength 14"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 1 (constant) at [[1, 0, 0]]: constant strength 15"
+    }
+   },
+   "9": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    }
+   },
+   "10": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "f4849b0c78be",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "b98d8bca6a18",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "900772ddfb6b",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "e6052c054f08",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "55b1141054dc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "a30be3bebb71",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "902ec861fe58",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "a0ae2649d42e",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "11": {
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'comparator'"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'comparator'"
+    }
+   },
+   "12": {
+    "repeater_delay": {
+     "rc": 0,
+     "out": "563aae13676e",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "13": {
+    "cycle": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lever[0, 0, 0], torch[1, 0, 0], torch[2, 0, 0], lamp[3, 0, 0]"
+    }
+   },
+   "14": {
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'v' is not defined"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'v' is not defined"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'v' is not defined"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'v' is not defined"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'v' is not defined"
+    },
+    "obs_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'v' is not defined"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'v' is not defined"
+    }
+   },
+   "16": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "e18b316ef7d8",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "7692ff91ee8f",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "b4fbd877d029",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "0727e30317a9",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "25abe3db0966",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "b6300db6ce88",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "418ba86c35ce",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "bd0210c8874c",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "17": {
+    "ok_lamp": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[1, 0, 0]"
+    },
+    "ok_constant": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[1, 0, 0]"
+    },
+    "obs_wire_side": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[2, 0, 0]"
+    },
+    "obs_two": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[1, 0, 0], lamp[2, 0, 0]"
+    },
+    "obs_dup": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[1, 0, 0], lamp[1, 0, 0]"
+    },
+    "ss_asym": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes comparator[2, 0, 0], lamp[3, 0, 0]"
+    },
+    "cmp_mode": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes comparator[2, 0, 0], lamp[3, 0, 0]"
+    },
+    "repeater_delay": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes repeater[1, 0, 0], torch[2, 0, 0], lamp[3, 0, 0]"
+    }
+   },
+   "18": {
+    "locking": {
+     "rc": 0,
+     "out": "c8ff86b349e0",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "20": {
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 'fresh' referenced before assignment"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 'fresh' referenced before assignment"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 'fresh' referenced before assignment"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 'fresh' referenced before assignment"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UnboundLocalError: local variable 'fresh' referenced before assignment"
+    }
+   },
+   "21": {
+    "ok_lamp": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "ok_constant": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "cycle": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "obs_wire_side": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[2, 0, 0]"
+    },
+    "obs_two": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "obs_dup": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "ss_asym": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes comparator[2, 0, 0]"
+    },
+    "cmp_mode": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes comparator[2, 0, 0]"
+    },
+    "repeater_delay": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    }
+   },
+   "22": {
+    "ok_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 1 (lamp) at [[1, 0, 0]]: lever with incoming links"
+    },
+    "ok_constant": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 1 (lamp) at [[1, 0, 0]]: lever with incoming links"
+    },
+    "unsupported": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (lamp) at [[2, 0, 0]]: lever with incoming links"
+    },
+    "locking": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: lever with incoming links"
+    },
+    "far_input": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (lamp) at [[2, 0, 0]]: lever with incoming links"
+    },
+    "cycle": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: lever with incoming links"
+    },
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[2, 0, 0]]: lever with incoming links"
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 4 (lamp) at [[2, 0, 0]]: lever with incoming links"
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[1, 0, 0]]: lever with incoming links"
+    },
+    "obs_clash": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[0, 0, 0]]: lever with incoming links"
+    },
+    "wire_source": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: lever with incoming links"
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: lever with incoming links"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: lever with incoming links"
+    },
+    "repeater_delay": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: lever with incoming links"
+    }
+   },
+   "23": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "429df538fa0e",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "98f619712c84",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cycle": {
+     "rc": 0,
+     "out": "af44a46200f4",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 0"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 0"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 0"
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "55aaea80111a",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "de11ac496eb8",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "7573f011c252",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "24": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "bc0812496419",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "0d2695b00e25",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "18166060ae31",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "f499a9bf466b",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "43c040837083",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "21ba89327b48",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "412a5cd74fe6",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "a8188b4833f4",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "25": {
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'unsupported'"
+    },
+    "locking": {
+     "rc": 0,
+     "out": "c8ff86b349e0",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (repeater) at [[2, 0, 0]]: locking repeater (side input) is sequential"
+    },
+    "far_input": {
+     "rc": 0,
+     "out": "2ee505e0975f",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 1 (comparator) at [[1, 0, 0]]: comparator far_input (container) unsupported"
+    },
+    "cycle": {
+     "rc": 0,
+     "out": "5c10ed52c984",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes torch[1, 0, 0], torch[2, 0, 0], lamp[3, 0, 0]"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 1"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: 'NoneType' object is not subscriptable"
+    },
+    "obs_lamp": {
+     "rc": 0,
+     "out": "14807b948bf3",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': node 1 is not a wire/torch/repeater/comparator/lever/constant"
+    },
+    "obs_clash": {
+     "rc": 0,
+     "out": "a77a8b89c39e",
+     "meta": "e3b0c44298fc",
+     "err": "two lamps named 'y'"
+    },
+    "link_missing": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 9"
+    },
+    "wire_source": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 1"
+    }
+   },
+   "26": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "e18b316ef7d8",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "7692ff91ee8f",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "2ae32e7f0727",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "f9e16e608a12",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "5d5ef10e9804",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "6de2dc5171f0",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "eb2e7abba4c8",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "85fc98140c09",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "27": {
+    "ok_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "ok_constant": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "unsupported": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "locking": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "far_input": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "cycle": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "obs_wire_chain": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "obs_null": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "obs_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "obs_clash": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "link_missing": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "wire_source": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    },
+    "repeater_delay": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "tool.py: error: unrecognized arguments: --name p"
+    }
+   },
+   "28": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "44b490b44460",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "ae0b9896c729",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "0b17cba03a1a",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "c3adbd0e414e",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "f3ccb833a2d4",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "7a69bc76a6eb",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "904d2db6e59f",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "a53c8432cc66",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "29": {
+    "obs_wire_chain": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': node 2 is not a wire/torch/repeater/comparator/lever/constant"
+    },
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': node 2 is not a wire/torch/repeater/comparator/lever/constant"
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': node 1 is not a wire/torch/repeater/comparator/lever/constant"
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': node 1 is not a wire/torch/repeater/comparator/lever/constant"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "TypeError: 'NoneType' object is not subscriptable"
+    },
+    "obs_clash": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': node 0 is not a wire/torch/repeater/comparator/lever/constant"
+    }
+   },
+   "31": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "44b490b44460",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "ae0b9896c729",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "0b17cba03a1a",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "c3adbd0e414e",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "f3ccb833a2d4",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "7a69bc76a6eb",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "904d2db6e59f",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "a53c8432cc66",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "32": {
+    "cycle": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    }
+   },
+   "33": {
+    "obs_wire_chain": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[2, 0, 0]]: link from wire node 2 (wires must be observers)"
+    },
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[2, 0, 0]]: link from wire node 2 (wires must be observers)"
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 4 (lamp) at [[2, 0, 0]]: link from wire node 2 (wires must be observers)"
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[1, 0, 0]]: link from wire node 1 (wires must be observers)"
+    }
+   },
+   "35": {
+    "ok_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 1 (lamp) at [[1, 0, 0]]: constant strength 0"
+    },
+    "ok_constant": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 1 (lamp) at [[1, 0, 0]]: constant strength 0"
+    },
+    "unsupported": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (lamp) at [[2, 0, 0]]: constant strength 0"
+    },
+    "locking": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: constant strength 0"
+    },
+    "far_input": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (lamp) at [[2, 0, 0]]: constant strength 0"
+    },
+    "cycle": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: constant strength 0"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'output_strength'"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'output_strength'"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'output_strength'"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'output_strength'"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'output_strength'"
+    },
+    "wire_source": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: constant strength 0"
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: constant strength 0"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: constant strength 0"
+    },
+    "repeater_delay": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[3, 0, 0]]: constant strength 0"
+    }
+   },
+   "36": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "locking": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "far_input": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "obs_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "link_missing": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "wire_source": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'raw' is not defined"
+    }
+   },
+   "38": {
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'repeater'"
+    }
+   },
+   "41": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "a622695d4533",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "61f4a066675f",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "5b8ed4eaa2d6",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "7081270ff885",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "e21f7d1cb4ad",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "726864f68f63",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "0bfbe71a4de9",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "133a0f3e6866",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "43": {
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 3 (lamp) at [[2, 0, 0]]: locking repeater (side input) is sequential"
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (comparator) at [[2, 0, 0]]: locking repeater (side input) is sequential"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (comparator) at [[2, 0, 0]]: locking repeater (side input) is sequential"
+    },
+    "repeater_delay": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 1 (repeater) at [[1, 0, 0]]: locking repeater (side input) is sequential"
+    }
+   },
+   "44": {
+    "ok_lamp": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[1, 0, 0]"
+    },
+    "ok_constant": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[1, 0, 0]"
+    },
+    "obs_wire_side": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[2, 0, 0]"
+    },
+    "obs_two": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[1, 0, 0], lamp[2, 0, 0]"
+    },
+    "obs_dup": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[1, 0, 0], lamp[1, 0, 0]"
+    },
+    "ss_asym": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes comparator[2, 0, 0], lamp[3, 0, 0]"
+    },
+    "cmp_mode": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes comparator[2, 0, 0], lamp[3, 0, 0]"
+    },
+    "repeater_delay": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes repeater[1, 0, 0], torch[2, 0, 0], lamp[3, 0, 0]"
+    }
+   },
+   "45": {
+    "ok_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: []"
+    },
+    "ok_constant": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: []"
+    },
+    "cycle": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: []"
+    },
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: []"
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: []"
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: []"
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: []"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: []"
+    },
+    "repeater_delay": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: []"
+    }
+   },
+   "46": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "locking": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "far_input": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "link_missing": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "wire_source": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'src' is not defined"
+    }
+   },
+   "47": {
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 1"
+    },
+    "wire_source": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 1"
+    }
+   },
+   "50": {
+    "obs_wire_chain": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': node 2 is not a wire/torch/repeater/comparator/lever/constant"
+    },
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': node 2 is not a wire/torch/repeater/comparator/lever/constant"
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': node 1 is not a wire/torch/repeater/comparator/lever/constant"
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': node 1 is not a wire/torch/repeater/comparator/lever/constant"
+    },
+    "obs_lamp": {
+     "rc": 0,
+     "out": "14807b948bf3",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_clash": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'y': node 0 is not a wire/torch/repeater/comparator/lever/constant"
+    }
+   },
+   "51": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "fbc7dcfc3ba2",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "df29b8b6b40f",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "fbfdc1dc2484",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "c67cf37a62ce",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "19dad3617bef",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "eaa14ad1fa08",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "b9138172422e",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "1b98fc4275cf",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "53": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'NoneType' object has no attribute 'replace'"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'NoneType' object has no attribute 'replace'"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'NoneType' object has no attribute 'replace'"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'NoneType' object has no attribute 'replace'"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'NoneType' object has no attribute 'replace'"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'NoneType' object has no attribute 'replace'"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'NoneType' object has no attribute 'replace'"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'NoneType' object has no attribute 'replace'"
+    }
+   },
+   "54": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'users' is not defined"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'users' is not defined"
+    },
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'users' is not defined"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'users' is not defined"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'users' is not defined"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'users' is not defined"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'users' is not defined"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'users' is not defined"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'users' is not defined"
+    }
+   },
+   "56": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "locking": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "far_input": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "obs_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "link_missing": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "wire_source": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'a' is not defined. Did you mean: 'ap'?"
+    }
+   },
+   "57": {
+    "cycle": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lever[0, 0, 0]"
+    }
+   },
+   "60": {
+    "ok_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    },
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    },
+    "repeater_delay": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    }
+   },
+   "62": {
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 1 (constant) at [[1, 0, 0]]: constant strength 15"
+    }
+   },
+   "63": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "ed8519cc212e",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "df201e173af5",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "c3de6fd33872",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "baefea3277cc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "7ac22d67acc6",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "9a061f113866",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "d718a778493f",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "d89d2a3b5c94",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "64": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "a622695d4533",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "61f4a066675f",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "5b8ed4eaa2d6",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "7081270ff885",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "e21f7d1cb4ad",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "726864f68f63",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "0bfbe71a4de9",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "133a0f3e6866",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "67": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "44b490b44460",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "ae0b9896c729",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "0b17cba03a1a",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "c3adbd0e414e",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "f3ccb833a2d4",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "7a69bc76a6eb",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "904d2db6e59f",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "a53c8432cc66",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "71": {
+    "link_missing": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 9"
+    }
+   },
+   "74": {
+    "far_input": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 1 (comparator) at [[1, 0, 0]]: comparator mode 'compare'"
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (comparator) at [[2, 0, 0]]: comparator mode 'subtract'"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (comparator) at [[2, 0, 0]]: comparator mode 'compare'"
+    }
+   },
+   "76": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "44b490b44460",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "ae0b9896c729",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "0b17cba03a1a",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "c3adbd0e414e",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "f3ccb833a2d4",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "7a69bc76a6eb",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "904d2db6e59f",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "a53c8432cc66",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "77": {
+    "ok_lamp": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[1, 0, 0]"
+    },
+    "ok_constant": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[1, 0, 0]"
+    },
+    "obs_wire_side": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[2, 0, 0]"
+    },
+    "obs_two": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[1, 0, 0], lamp[2, 0, 0]"
+    },
+    "obs_dup": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes lamp[1, 0, 0], lamp[1, 0, 0]"
+    },
+    "ss_asym": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes comparator[2, 0, 0], lamp[3, 0, 0]"
+    },
+    "cmp_mode": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes comparator[2, 0, 0], lamp[3, 0, 0]"
+    },
+    "repeater_delay": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes repeater[1, 0, 0], torch[2, 0, 0], lamp[3, 0, 0]"
+    }
+   },
+   "78": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "unsupported": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "locking": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "far_input": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "obs_wire_chain": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "obs_null": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "obs_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "obs_clash": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "link_missing": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "wire_source": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "bad --spec-ref None"
+    }
+   },
+   "79": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "290cc41afca0",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "6a95740fef35",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "c0277f238c06",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "148596d3cf23",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "0c7e54cbefda",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "09b8c440d56a",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "85170d6e3506",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "ad93bc7d7356",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "80": {
+    "ok_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: ['y']"
+    },
+    "ok_constant": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: ['y']"
+    },
+    "cycle": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: ['y']"
+    },
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: ['y']"
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: ['y', 'z']"
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: ['y', 'z']"
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: ['y']"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: ['y']"
+    },
+    "repeater_delay": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "outputs without a lamp: ['y']"
+    }
+   },
+   "81": {
+    "ok_lamp": {
+     "rc": -9,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": -9,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cycle": {
+     "rc": -9,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": -9,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": -9,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": -9,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": -9,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": -9,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": -9,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "82": {
+    "ok_lamp": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "ok_constant": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "obs_two": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "obs_dup": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "ss_asym": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "cmp_mode": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes"
+    },
+    "repeater_delay": {
+     "rc": 3,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "SEQUENTIAL: feedback loop among nodes torch[2, 0, 0], lamp[3, 0, 0]"
+    }
+   },
+   "83": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "4ee02cd53da9",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "ab376a8b7a69",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "4f6743a88f35",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "fcba786f4f18",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "38f398121ceb",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "aa79a45f950c",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "ff0b01f30c81",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "07db9a15e54d",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "84": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "fea83a94ffbb",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "0d40be4a1d75",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "e7b53de87951",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "7f984a02f438",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "68caaddfdef9",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "745f6f2f96b9",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "130c66906d4b",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "45bc689a7b50",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "85": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "f4849b0c78be",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "b98d8bca6a18",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "900772ddfb6b",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "e6052c054f08",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "55b1141054dc",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "a30be3bebb71",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "902ec861fe58",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "a0ae2649d42e",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "86": {
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (comparator) at [[2, 0, 0]]: link distance 1 outside 0..15"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (comparator) at [[2, 0, 0]]: link distance 1 outside 0..15"
+    }
+   },
+   "89": {
+    "ok_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    },
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    },
+    "repeater_delay": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named 'a' is not an input"
+    }
+   },
+   "90": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'Namespace' object has no attribute 'source'"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'Namespace' object has no attribute 'source'"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'Namespace' object has no attribute 'source'"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'Namespace' object has no attribute 'source'"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'Namespace' object has no attribute 'source'"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'Namespace' object has no attribute 'source'"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'Namespace' object has no attribute 'source'"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "AttributeError: 'Namespace' object has no attribute 'source'"
+    }
+   },
+   "91": {
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'constant'"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'constant'"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'constant'"
+    }
+   },
+   "92": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ready' is not defined"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ready' is not defined"
+    },
+    "cycle": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ready' is not defined"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ready' is not defined"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ready' is not defined"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ready' is not defined"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ready' is not defined"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ready' is not defined"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "NameError: name 'ready' is not defined"
+    }
+   },
+   "93": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    },
+    "ok_constant": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "lever 0 named None is not an input"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'lever'"
+    }
+   },
+   "94": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "1a253a87d09f",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "07cd254a0c5a",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "2c0ede05335b",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "1c385a1d9f24",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "e74742bfb841",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "9a2a348977ac",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "39b0fa6cde7b",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "2b53bca721dd",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "95": {
+    "obs_wire_chain": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "UNSUPPORTED: node 2 (lamp) at [[2, 0, 0]]: link from wire node 1 (wires must be observers)"
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "da126bf00327",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'z': node 2 is not a wire/torch/repeater/comparator/lever/constant"
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "observer output 'z': node 1 is not a wire/torch/repeater/comparator/lever/constant"
+    },
+    "obs_clash": {
+     "rc": 0,
+     "out": "cfb4da91a0c0",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "96": {
+    "ok_lamp": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'mode'"
+    },
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'mode'"
+    },
+    "obs_wire_side": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'mode'"
+    },
+    "obs_two": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'mode'"
+    },
+    "obs_dup": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'mode'"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'comparator'"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'comparator'"
+    },
+    "repeater_delay": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'mode'"
+    }
+   },
+   "97": {
+    "ok_constant": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'constant'"
+    },
+    "ss_asym": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'constant'"
+    },
+    "cmp_mode": {
+     "rc": 1,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "KeyError: 'constant'"
+    }
+   },
+   "98": {
+    "ok_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "ok_constant": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "unsupported": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "locking": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "far_input": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "cycle": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "obs_wire_chain": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "obs_wire_side": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "obs_two": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "obs_dup": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "obs_null": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "obs_lamp": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "obs_clash": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "link_missing": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "wire_source": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "ss_asym": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "cmp_mode": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    },
+    "repeater_delay": {
+     "rc": 2,
+     "out": "e3b0c44298fc",
+     "meta": "e3b0c44298fc",
+     "err": "duplicate node ids"
+    }
+   },
+   "99": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "bfa11ff00c9c",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "e5e4362b0a04",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "b4448f773cb3",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "6297800b0f62",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "5e935a6644a2",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "a64299defc30",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "bf57333b16dd",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "0a2db39d4ef5",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   },
+   "100": {
+    "ok_lamp": {
+     "rc": 0,
+     "out": "bfa11ff00c9c",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ok_constant": {
+     "rc": 0,
+     "out": "e5e4362b0a04",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_wire_side": {
+     "rc": 0,
+     "out": "b4448f773cb3",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_two": {
+     "rc": 0,
+     "out": "6297800b0f62",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "obs_dup": {
+     "rc": 0,
+     "out": "5e935a6644a2",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "ss_asym": {
+     "rc": 0,
+     "out": "a64299defc30",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "cmp_mode": {
+     "rc": 0,
+     "out": "bf57333b16dd",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    },
+    "repeater_delay": {
+     "rc": 0,
+     "out": "0a2db39d4ef5",
+     "meta": "e3b0c44298fc",
+     "err": ""
+    }
+   }
+  }
+ }
+}

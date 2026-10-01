@@ -1,0 +1,72 @@
+{
+ "top": "mul9",
+ "fam": "star",
+ "n": 9,
+ "date": "2026-09-29 12:04:41",
+ "repeat": 3,
+ "runs": [
+  {
+   "ok": true,
+   "vectors": 262144,
+   "cone_inputs": 18,
+   "raw_inputs": 25482,
+   "ands_raw": 410533,
+   "ands_strashed_cone": 22420,
+   "depth": 811,
+   "buffer_rows": 81,
+   "failing_seen": 0,
+   "prep_s": 0.745,
+   "sim_s": 0.062,
+   "wall_s": 0.807,
+   "cpu_s": 0.807,
+   "cpu_sim_s": 0.062
+  },
+  {
+   "ok": true,
+   "vectors": 262144,
+   "cone_inputs": 18,
+   "raw_inputs": 25482,
+   "ands_raw": 410533,
+   "ands_strashed_cone": 22420,
+   "depth": 811,
+   "buffer_rows": 81,
+   "failing_seen": 0,
+   "prep_s": 0.708,
+   "sim_s": 0.061,
+   "wall_s": 0.769,
+   "cpu_s": 0.769,
+   "cpu_sim_s": 0.061
+  },
+  {
+   "ok": true,
+   "vectors": 262144,
+   "cone_inputs": 18,
+   "raw_inputs": 25482,
+   "ands_raw": 410533,
+   "ands_strashed_cone": 22420,
+   "depth": 811,
+   "buffer_rows": 81,
+   "failing_seen": 0,
+   "prep_s": 0.749,
+   "sim_s": 0.062,
+   "wall_s": 0.811,
+   "cpu_s": 0.811,
+   "cpu_sim_s": 0.062
+  }
+ ],
+ "min_cpu_s": 0.769,
+ "min_sim_s": 0.061,
+ "min_wall_s": 0.769,
+ "max_wall_s": 0.811,
+ "all_ok": true,
+ "cpu_affinity": [
+  2
+ ],
+ "words_per_chunk": 16384,
+ "load1_start": 10.25,
+ "load1_end": 10.25,
+ "load1_max": 10.25,
+ "load1_mean": 10.25,
+ "other_runnable_max": 10,
+ "other_runnable_mean": 10.0
+}

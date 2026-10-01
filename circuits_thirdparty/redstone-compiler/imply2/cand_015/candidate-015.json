@@ -1,0 +1,66 @@
+{
+  "blocked_cells": [],
+  "format": "redstone-compiler.candidate.v1",
+  "id": "fnv1a64:8860fbfe06da56cf",
+  "module_name": "imply2",
+  "ports": [
+    {
+      "access_points": [
+        [
+          14,
+          0,
+          5
+        ]
+      ],
+      "connection": "input_diode",
+      "direction": "input",
+      "name": "a",
+      "position": [
+        14,
+        0,
+        5
+      ],
+      "route_position": null
+    },
+    {
+      "access_points": [
+        [
+          10,
+          0,
+          3
+        ]
+      ],
+      "connection": "input_diode",
+      "direction": "input",
+      "name": "b",
+      "position": [
+        10,
+        0,
+        3
+      ],
+      "route_position": null
+    },
+    {
+      "access_points": [
+        [
+          13,
+          1,
+          4
+        ]
+      ],
+      "connection": "direct",
+      "direction": "output",
+      "name": "y",
+      "position": [
+        13,
+        1,
+        4
+      ],
+      "route_position": [
+        13,
+        1,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "generation": 4,
+  "novelty_attempt": 1,
+  "resample_attempt": 1,
+  "patch_attempt": 1,
+  "success": true,
+  "num_applied": 1,
+  "patch_name": "comparator_xor_compact",
+  "patch_description": "Replace the textbook torch XOR and NOR-AND with a comparator/subtractor design in a 5x5x2 box. Fewer blocks is better, and the seed spends most of its 96 blocks on long wire runs.\n- Two subtractors compute a-b and b-a. The subtract-mode comparator `s` outputs max(0, rear - side). Each of a-b and b-a is 15 only when its own input is on and the other is off, so together they cover a XOR b.\n- Both outputs feed the same solid block, and that block conducts to a dust. Two repeaters carry the dust's signal north to the s lamp and south to the c cell.\n- The c cell is a third subtractor with c = b - s. When a=b=1, s=0 and c=1. When only b is high, s=1 and b-s=0. So c = a AND b.\n- This replaces the seed's 3-torch XOR and the NOR-of-inverters AND with 7 components, and the layout is 34 blocks instead of 96.\nThis came from the repo's own candidate `circuits/half_adder/cand_comparators.rsl`. I ran it through `tools/verify.py`. The verdict was ACCEPT with 34 blocks and volume 75. The stages passed were extract, subset, ports, SAT proof, LRAT certificate, Lean proof, and cosimulation on both engines.",
+  "error_msg": null,
+  "timestamp": "2026-09-30T14:01:09.422702",
+  "llm_cost": 0.09723300000000001,
+  "llm_model": "headless/claude@claude-sonnet-5-5",
+  "headless_prompt_path": "<scratch>"
+}

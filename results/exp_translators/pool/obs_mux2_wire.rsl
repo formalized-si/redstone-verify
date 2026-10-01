@@ -1,0 +1,12 @@
+name: mux2_cand
+% y = (a - s) | (b - !s): two subtract comparators face the lamp.
+% lever s stands on block S; a wire next to S carries s (15) into repeater R1 -> side of the a-comparator;
+% torch on S (= !s) drives repeater R2 -> side of the b-comparator.
+layer
+L:a sE  w@y sW  L:b
+.   r1N .   r1N .
+.   w   #   tE  .
+layer
+.   .   .   .   .
+.   .   .   .   .
+.   .   L:s .   .

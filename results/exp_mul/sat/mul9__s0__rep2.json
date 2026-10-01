@@ -1,0 +1,48 @@
+{
+ "top": "mul9",
+ "fam": "star",
+ "n": 9,
+ "inputs": 18,
+ "seed": 0,
+ "tag": "rep2",
+ "date": "2026-09-29 12:39:08",
+ "cnf_vars": 436016,
+ "cnf_clauses": 1231601,
+ "miter_cnf_sha256": "7229d06b404849466851f1dd5a9bc245251759bbcb2f48ae023fa8737d07ae60",
+ "cpu_affinity": [
+  4
+ ],
+ "load_start": [
+  16.45,
+  15.05,
+  12.08
+ ],
+ "lrat_bytes": 803029337,
+ "lrat_lines": 2673330,
+ "verdict": "unsat",
+ "step": "done",
+ "steps": {
+  "cadical": {
+   "rc": 20,
+   "s": 46.683,
+   "cpu": 46.659,
+   "cpu_over_wall": 0.999,
+   "timeout": false,
+   "killed_other": false,
+   "load1_start": 16.45,
+   "load1_end": 14.88,
+   "load1_max": 16.45,
+   "load1_mean": 15.69,
+   "other_runnable_max": 15,
+   "other_runnable_mean": 13.67
+  }
+ },
+ "cpu": {
+  "cadical": 46.659
+ },
+ "load_end": [
+  14.88,
+  14.85,
+  12.16
+ ]
+}

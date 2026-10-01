@@ -1,0 +1,9 @@
+name: xnor2_cand
+% y = NOT((a - b) | (b - a)): the two XOR comparators face block M; torch on M lights the lamp
+layer
+.    w    w    w    w    .
+.    w    .    .    r1S  .
+.    L:a  sE   #    sW   L:b
+.    .    r1N  tS   .    w
+.    .    w    O:y  .    w
+.    .    w    w    w    w

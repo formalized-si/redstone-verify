@@ -1,0 +1,4 @@
+circuits/half_adder/cand_comparators.rsl: settle within 6 rt: PROVED  (108.79 s for the file)
+  lamp c: GLITCH x'=0 -> x=2: lean [0, 0, 1, 1, 1, 1, 0, 0] (theorem proved), engine [0, 0, 1, 1, 1, 1, 0, 0]
+  lamp s: glitch-free within 6 rt: PROVED
+  settle within 5 rt: fails (bound is tight)

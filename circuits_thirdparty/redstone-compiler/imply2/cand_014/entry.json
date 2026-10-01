@@ -1,0 +1,9 @@
+{
+ "tool": "redstone-compiler",
+ "kind": "compiled-candidate",
+ "spec": "circuits/imply2/spec.v",
+ "top": "imply2",
+ "circuit": "imply2",
+ "tool_input": "circuits_thirdparty/redstone-compiler/imply2/tool_input.v",
+ "io": "tool ports (candidate json) + test-bench levers"
+}

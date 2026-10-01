@@ -1,0 +1,56 @@
+{
+ "format": "rsv-import/1",
+ "name": "rc__and2__final",
+ "source": {
+  "file": "and2.nbt",
+  "sha256": "a6e134f7f75053b5a3a6a6322f24899cf6bbc8db64136fd68499f991215ccc18",
+  "bytes": 356
+ },
+ "inputs": {
+  "a": [
+   7,
+   3,
+   3
+  ],
+  "b": [
+   5,
+   4,
+   3
+  ]
+ },
+ "outputs": {
+  "y": [
+   6,
+   2,
+   4
+  ]
+ },
+ "add_blocks": [
+  [
+   7,
+   2,
+   3,
+   "minecraft:sandstone"
+  ],
+  [
+   7,
+   3,
+   3,
+   "minecraft:lever[face=floor,facing=north,powered=false]"
+  ],
+  [
+   5,
+   3,
+   3,
+   "minecraft:sandstone"
+  ],
+  [
+   5,
+   4,
+   3,
+   "minecraft:lever[face=floor,facing=north,powered=false]"
+  ]
+ ],
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d: final world of `redstone-compiler tool_input.rcir` (combinational-samples 64); it is candidate 0 translated by [-1, 0, 4] (NBT coordinates). interface.json lists the candidate's port coordinates without that offset and no outputs; ports here = candidate ports + offset. input a: wire at [7, 3, 4], test-bench sandstone at [7, 2, 3], lever[face=floor,facing=north,powered=false] at [7, 3, 3]; input b: wire at [5, 4, 4], test-bench sandstone at [5, 3, 3], lever[face=floor,facing=north,powered=false] at [5, 4, 3]; output y at [6, 2, 4]: redstone_wall_torch[facing=north,lit=false]",
+ "data_base64": "H4sIAAAAAAAC/7WUS26DMBBAh/iD4QBtF+0duu4hqt4gcsiksUowsl1F6ulrlJA0MHwaJUgjYfz8xmMb5wAZcG9+kAFAE3kMESPNQK5KW3z55sszA+GDDhjf4whWW98OUHB4BAwzaYykyyR9TzLhyWYwPMaiyywuGXlk+IhHUh6irp6H0cyYR82YT0YxnGam1od1PYJm5njkCCOoXAPMhUf294JNnJ90Rq50hkdRnrS/zj1G9deHd5mMZuTIfATlGWDkxJnnE3sqT54M0lqXGAI2v3+ugL/rHcLDzlRYOL0Jbz7YCpcrZ+IVAW3/47nf4fqA7I2LkvzD2RpdMOgViNru0UHyGseh9qG5gtYYG3tsG3ByvlBOXZbLYF2x7ZjlRhem+gRRWRe2ClhpAoiNLv0f4xNhpGTk4CtKPFeljhPr1vh/qfD2u/Xczjq0G3fLN5TiZkXcR3pRPvwCLly790YHAAA="
+}

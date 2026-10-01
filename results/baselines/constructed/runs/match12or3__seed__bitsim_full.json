@@ -1,0 +1,43 @@
+{
+ "load_start": [
+  35.41,
+  30.84,
+  26.77
+ ],
+ "funnel": {
+  "verdict": "ACCEPT",
+  "prove_ok": true,
+  "counterexample": null,
+  "stage_times": {
+   "extract": 0.0278,
+   "subset": 0.0624,
+   "ports": 0.0319,
+   "prove": 0.1153,
+   "certify": 0.4364,
+   "cosim_redstone": 1.5373,
+   "cosim_redpiler": 2.5635
+  },
+  "random_tests_pass": true,
+  "verify_py_s": 4.932
+ },
+ "n_inputs": 18,
+ "bitsim_full": {
+  "verdict": "pass",
+  "first_cex_aig": null,
+  "vectors_enumerated": 262144,
+  "failing_seen": 0,
+  "inputs": 18,
+  "ands_yosys": 1052,
+  "ands_strashed": 339,
+  "depth": 101,
+  "rows": 37,
+  "build_s": 0.0019,
+  "time_s": 0.0039,
+  "p_detect_random4096": 0.0
+ },
+ "load_end": [
+  33.22,
+  30.46,
+  26.66
+ ]
+}

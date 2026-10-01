@@ -1,0 +1,51 @@
+{
+ "start": "circuits/xor2/cand_comparators.rsl",
+ "steps": [
+  {
+   "iter": 0,
+   "cell": [
+    0,
+    0,
+    4
+   ],
+   "from": "w",
+   "to": "#",
+   "blocks": 32,
+   "accepted_mutants": 40
+  },
+  {
+   "iter": 1,
+   "cell": [
+    0,
+    4,
+    2
+   ],
+   "from": "w",
+   "to": "#",
+   "blocks": 31,
+   "accepted_mutants": 40
+  }
+ ],
+ "evaluated": 864,
+ "start_blocks": 33,
+ "end_blocks": 31,
+ "out": "xor2_from_cand.rsl",
+ "seconds": 85.6,
+ "iters": [
+  {
+   "mutants": 288,
+   "accepted": 40,
+   "smaller": 2
+  },
+  {
+   "mutants": 288,
+   "accepted": 40,
+   "smaller": 1
+  },
+  {
+   "mutants": 288,
+   "accepted": 40,
+   "smaller": 0
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "start": "circuits/mux2/seed.rsl",
+ "steps": [],
+ "evaluated": 468,
+ "start_blocks": 43,
+ "end_blocks": 43,
+ "out": "mux2_from_seed.rsl",
+ "seconds": 42.9,
+ "iters": [
+  {
+   "mutants": 468,
+   "accepted": 67,
+   "smaller": 0
+  }
+ ]
+}

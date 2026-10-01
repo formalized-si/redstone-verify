@@ -1,0 +1,28 @@
+{
+ "name": "reda__half_adder",
+ "inputs": {
+  "a": [
+   26,
+   1,
+   37
+  ],
+  "b": [
+   29,
+   1,
+   34
+  ]
+ },
+ "outputs": {
+  "c": [
+   29,
+   0,
+   28
+  ],
+  "s": [
+   29,
+   0,
+   23
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v half_adder` (tool_input.v = circuits/half_adder/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps)."
+}

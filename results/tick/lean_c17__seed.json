@@ -1,0 +1,65 @@
+{
+  "layout": "circuits/c17/seed.rsl",
+  "name": "c17__seed",
+  "nodes": 19,
+  "T_bound": 5,
+  "settle": {
+    "T": 5,
+    "proved": true,
+    "seconds": 49.24
+  },
+  "glitch": {
+    "N22": {
+      "glitch_free": false,
+      "error": "The prover found a potentially spurious counterexample:",
+      "old": 17,
+      "new": 30,
+      "witness_theorem": true,
+      "witness_seconds": 34.86,
+      "lean_trace": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "engine_trace": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "N23": {
+      "glitch_free": false,
+      "error": "The prover found a potentially spurious counterexample:",
+      "old": 9,
+      "new": 31,
+      "witness_theorem": true,
+      "witness_seconds": 38.36,
+      "lean_trace": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "engine_trace": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  }
+}

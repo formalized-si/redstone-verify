@@ -1,0 +1,10 @@
+{"design": "dec2to4", "role": "seed", "attempt": 1, "file": "dec2to4_seed_v1.rsl", "tool": "tt", "result": "mismatch", "failed_stage": "truth_table", "blocks": 112, "note": "first textbook layout, per-gate inverters"}
+{"design": "dec2to4", "role": "seed", "attempt": 2, "file": "dec2to4_seed_v2.rsl", "tool": "tt", "result": "ok", "failed_stage": null, "blocks": 124, "note": "stride 4 so gate block does not touch previous lamp"}
+{"design": "dec2to4", "role": "seed", "attempt": 3, "file": "dec2to4_seed.rsl", "tool": "verify", "result": "ACCEPT", "failed_stage": null, "blocks": 124, "note": "final seed = v2"}
+{"design": "probe", "role": "cand", "attempt": 1, "file": "probe_lamp_conducts.rsl", "tool": "tt", "result": "ok", "failed_stage": null, "blocks": 10, "note": "mechanics probe: lamp as conductor"}
+{"design": "dec2to4", "role": "cand", "attempt": 1, "file": "dec2to4_cand_v1.rsl", "tool": "tt", "result": "ok", "failed_stage": null, "blocks": 27, "note": "G core + relay y3 + torch-on-lamp y0"}
+{"design": "dec2to4", "role": "cand", "attempt": 2, "file": "dec2to4_cand_v1.rsl", "tool": "verify", "result": "ACCEPT", "failed_stage": null, "blocks": 27, "note": "verify v1 (27 blocks)"}
+{"design": "c17", "role": "seed", "attempt": 1, "file": "c17_seed_v1.rsl", "tool": "tt", "result": "ok", "failed_stage": null, "blocks": 162, "note": "textbook torch NANDs, 3 stages, planar"}
+{"design": "c17", "role": "seed", "attempt": 2, "file": "c17_seed.rsl", "tool": "verify", "result": "ACCEPT", "failed_stage": null, "blocks": 162, "note": "final seed = v1"}
+{"design": "c17", "role": "cand", "attempt": 1, "file": "c17_cand_v1.rsl", "tool": "tt", "result": "ok", "failed_stage": null, "blocks": 41, "note": "comparator formulation, A36 shared, repeaters for strength"}
+{"design": "c17", "role": "cand", "attempt": 2, "file": "c17_cand_v1.rsl", "tool": "verify", "result": "ACCEPT", "failed_stage": null, "blocks": 41, "note": "verify v1 (41 blocks)"}

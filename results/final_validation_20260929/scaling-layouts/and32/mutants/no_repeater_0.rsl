@@ -1,0 +1,8 @@
+name: and32_no_repeater_0
+% MUTANT: repeater at x=13 replaced by wire; far inputs no longer reach the lamp alone
+layer
+L:i0 . L:i1 . L:i2 . L:i3 . L:i4 . L:i5 . L:i6 . L:i7 . L:i8 . L:i9 . L:i10 . L:i11 . L:i12 . L:i13 . L:i14 . L:i15 . L:i16 . L:i17 . L:i18 . L:i19 . L:i20 . L:i21 . L:i22 . L:i23 . L:i24 . L:i25 . L:i26 . L:i27 . L:i28 . L:i29 . L:i30 . L:i31 . . . . .
+w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . w . . . . .
+# . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . # . . . . .
+tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . tS . . . . .
+w w w w w w w w w w w w w w w w w w w w w w w w w w w r1E w w w w w w w w w w w w w r1E w w w w w w w w w w w w w r1E w w w w w w w w w # tE O:y

@@ -1,0 +1,13 @@
+name: ha_cand_v3
+% XOR: C1=a-b, C2=b-a face lamp s (strongly powered). V dust on top of lamp s exports s at L2
+% into the side of C3 (L2, on #): c = b - s. lever b on # (2,1) at L2.
+layer
+w    L:a  r1E  w    .
+w    sE   O:s  sW   w
+.    r1N  #    #    #
+.    w    w    w    w
+layer
+.    .    .    .    .
+.    .    w    .    .
+.    O:c  sW   w    L:b
+.    .    .    .    .

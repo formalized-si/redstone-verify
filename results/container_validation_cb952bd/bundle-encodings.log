@@ -1,0 +1,310 @@
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)
+ok    10 sha256 in certificate.json match miter.cnf, miter.lrat and the 8 derivation files
+ok    CHECKSUMS: 14 files match
+ok    encoding: aig2cnf.py miter.aag is byte-identical to miter.cnf
+ok    cake_lpr miter.cnf miter.lrat: s VERIFIED UNSAT
+RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that covers)

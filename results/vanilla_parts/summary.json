@@ -1,0 +1,34 @@
+[
+ {
+  "layout": "circuits/alu4/seed.rsl",
+  "vectors": 46,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/alu8/seed.rsl",
+  "vectors": 63,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/sevenseg/seed.rsl",
+  "vectors": 16,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/sevenseg2/seed.rsl",
+  "vectors": 41,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ }
+]

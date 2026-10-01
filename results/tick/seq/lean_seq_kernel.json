@@ -1,0 +1,96 @@
+{
+ "seq/rs_latch.rsl__kernel": {
+  "layout": "seq/rs_latch.rsl",
+  "tables": 4,
+  "representatives": 1,
+  "route": "kernel",
+  "machines": {
+   "rsLatch": {
+    "0": {
+     "T": 3,
+     "R": 4,
+     "table": 0
+    },
+    "vanilla": {
+     "T": 3,
+     "R": 4,
+     "table": 0
+    }
+   },
+   "rsLatchFull": {
+    "0": {
+     "T": 3,
+     "R": 5,
+     "table": 0
+    },
+    "vanilla": {
+     "T": 3,
+     "R": 5,
+     "table": 0
+    }
+   }
+  },
+  "tight_witness": {
+   "rsLatch": {
+    "0": [
+     2
+    ],
+    "vanilla": [
+     2
+    ]
+   },
+   "rsLatchFull": {
+    "0": [
+     2
+    ],
+    "vanilla": [
+     2
+    ]
+   }
+  },
+  "nodes": 6,
+  "probe_s": 0.6,
+  "check_s": 1.7,
+  "proved": true
+ },
+ "seq/tff.rsl__kernel": {
+  "layout": "seq/tff.rsl",
+  "tables": 288,
+  "representatives": 1,
+  "route": "kernel",
+  "machines": {
+   "tff": {
+    "0": {
+     "T": 5,
+     "R": 4,
+     "table": 0
+    },
+    "vanilla": {
+     "T": 5,
+     "R": 4,
+     "table": 0
+    }
+   }
+  },
+  "tight_witness": {
+   "tff": {
+    "0": [
+     1
+    ],
+    "vanilla": [
+     1
+    ]
+   }
+  },
+  "nodes": 11,
+  "probe_s": 1.0,
+  "check_s": 28.5,
+  "proved": true
+ },
+ "seq/counter2.rsl__kernel": {
+  "layout": "seq/counter2.rsl",
+  "route": "kernel",
+  "proved": false,
+  "note": "decide +kernel stopped at 55 GB after 10 min; the native_decide certificate stands"
+ }
+}

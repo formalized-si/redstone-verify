@@ -1,0 +1,551 @@
+{
+ "n": 748,
+ "env": {
+  "jobs": 6,
+  "wall_s": 848.9,
+  "load_start": [
+   2.03,
+   1.55,
+   0.79
+  ],
+  "load_end": [
+   9.71,
+   9.62,
+   6.2
+  ],
+  "ncpu": 32,
+  "manifest_seed": 1,
+  "per_class": 10,
+  "methods": [
+   "random",
+   "struct1",
+   "struct2",
+   "cosim",
+   "bitsim",
+   "bitsim_full",
+   "abc_cec",
+   "proof"
+  ],
+  "tick_probe": "v2: walking-one over up to 24 inputs, all-high, walking-zero, 16 random; tick_v1 keeps the first probe"
+ },
+ "controls": [
+  {
+   "id": "control.add4.seed",
+   "gate": "accept",
+   "tick_engine_differs": false,
+   "tick_model_differs": false
+  },
+  {
+   "id": "control.and2.cand_comparator",
+   "gate": "accept",
+   "tick_engine_differs": false,
+   "tick_model_differs": false
+  },
+  {
+   "id": "control.and24.seed",
+   "gate": "accept",
+   "tick_engine_differs": false,
+   "tick_model_differs": false
+  },
+  {
+   "id": "control.dec2to4.seed",
+   "gate": "accept",
+   "tick_engine_differs": false,
+   "tick_model_differs": false
+  },
+  {
+   "id": "control.eq12.seed",
+   "gate": "accept",
+   "tick_engine_differs": false,
+   "tick_model_differs": false
+  },
+  {
+   "id": "control.maj3.cand_hillclimb",
+   "gate": "accept",
+   "tick_engine_differs": false,
+   "tick_model_differs": false
+  },
+  {
+   "id": "control.mul2.seed",
+   "gate": "accept",
+   "tick_engine_differs": false,
+   "tick_model_differs": false
+  },
+  {
+   "id": "control.or24.seed",
+   "gate": "accept",
+   "tick_engine_differs": false,
+   "tick_model_differs": false
+  },
+  {
+   "id": "control.xnor2.cand_hillclimb",
+   "gate": "accept",
+   "tick_engine_differs": false,
+   "tick_model_differs": false
+  }
+ ],
+ "per_class": {
+  "wire_remove": {
+   "family": "wire",
+   "n": 75,
+   "accept": 3,
+   "reject": 72,
+   "invalid": 0,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 1,
+   "accept_tick_model_diff": 1,
+   "single_block_space": 75
+  },
+  "wire_add": {
+   "family": "wire",
+   "n": 86,
+   "accept": 60,
+   "reject": 23,
+   "invalid": 3,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 1,
+   "accept_tick_model_diff": 1,
+   "single_block_space": 86
+  },
+  "shift_wire": {
+   "family": "wire",
+   "n": 77,
+   "accept": 2,
+   "reject": 75,
+   "invalid": 0,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 0,
+   "accept_tick_model_diff": 0,
+   "single_block_space": 0
+  },
+  "shift_solid": {
+   "family": "wire",
+   "n": 3,
+   "accept": 0,
+   "reject": 3,
+   "invalid": 0,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 0,
+   "accept_tick_model_diff": 0,
+   "single_block_space": 0
+  },
+  "shift_repeater": {
+   "family": "component",
+   "n": 43,
+   "accept": 0,
+   "reject": 43,
+   "invalid": 0,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 0,
+   "accept_tick_model_diff": 0,
+   "single_block_space": 0
+  },
+  "shift_comparator": {
+   "family": "component",
+   "n": 33,
+   "accept": 2,
+   "reject": 27,
+   "invalid": 4,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 0,
+   "accept_tick_model_diff": 0,
+   "single_block_space": 0
+  },
+  "repeater_rotate": {
+   "family": "component",
+   "n": 57,
+   "accept": 0,
+   "reject": 57,
+   "invalid": 0,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 0,
+   "accept_tick_model_diff": 0,
+   "single_block_space": 57
+  },
+  "comparator_flip": {
+   "family": "component",
+   "n": 36,
+   "accept": 20,
+   "reject": 16,
+   "invalid": 0,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 0,
+   "accept_tick_model_diff": 0,
+   "single_block_space": 36
+  },
+  "comparator_rotate": {
+   "family": "component",
+   "n": 48,
+   "accept": 1,
+   "reject": 40,
+   "invalid": 7,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 0,
+   "accept_tick_model_diff": 0,
+   "single_block_space": 48
+  },
+  "torch_attach": {
+   "family": "component",
+   "n": 35,
+   "accept": 1,
+   "reject": 34,
+   "invalid": 0,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 0,
+   "accept_tick_model_diff": 0,
+   "single_block_space": 35
+  },
+  "repeater_delay": {
+   "family": "timing",
+   "n": 95,
+   "accept": 95,
+   "reject": 0,
+   "invalid": 0,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 91,
+   "accept_tick_model_diff": 91,
+   "single_block_space": 0
+  },
+  "lever_move": {
+   "family": "port",
+   "n": 50,
+   "accept": 13,
+   "reject": 37,
+   "invalid": 0,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 0,
+   "accept_tick_model_diff": 0,
+   "single_block_space": 0
+  },
+  "lamp_move": {
+   "family": "port",
+   "n": 36,
+   "accept": 0,
+   "reject": 36,
+   "invalid": 0,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 0,
+   "accept_tick_model_diff": 0,
+   "single_block_space": 0
+  },
+  "io_swap_in": {
+   "family": "port",
+   "n": 52,
+   "accept": 27,
+   "reject": 25,
+   "invalid": 0,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 17,
+   "accept_tick_model_diff": 17,
+   "single_block_space": 0
+  },
+  "io_swap_out": {
+   "family": "port",
+   "n": 22,
+   "accept": 0,
+   "reject": 22,
+   "invalid": 0,
+   "crash": 0,
+   "wrong_accept": 0,
+   "false_reject": 0,
+   "accept_tick_engine_diff": 0,
+   "accept_tick_model_diff": 0,
+   "single_block_space": 0
+  }
+ },
+ "per_family": {
+  "wire": {
+   "n": 241,
+   "accept": 65,
+   "reject": 173,
+   "invalid": 3,
+   "wrong_accept": 0,
+   "accept_tick_engine_diff": 2
+  },
+  "component": {
+   "n": 252,
+   "accept": 24,
+   "reject": 217,
+   "invalid": 11,
+   "wrong_accept": 0,
+   "accept_tick_engine_diff": 0
+  },
+  "timing": {
+   "n": 95,
+   "accept": 95,
+   "reject": 0,
+   "invalid": 0,
+   "wrong_accept": 0,
+   "accept_tick_engine_diff": 91
+  },
+  "port": {
+   "n": 160,
+   "accept": 40,
+   "reject": 120,
+   "invalid": 0,
+   "wrong_accept": 0,
+   "accept_tick_engine_diff": 17
+  }
+ },
+ "per_layout": {
+  "circuits/add4/seed.rsl": {
+   "n": 156,
+   "n_inputs": 9,
+   "accept": 51,
+   "reject": 101,
+   "invalid": 4,
+   "wrong_accept": 0
+  },
+  "circuits/and2/cand_comparator.rsl": {
+   "n": 26,
+   "n_inputs": 2,
+   "accept": 7,
+   "reject": 18,
+   "invalid": 1,
+   "wrong_accept": 0
+  },
+  "circuits/and24/seed.rsl": {
+   "n": 76,
+   "n_inputs": 24,
+   "accept": 17,
+   "reject": 59,
+   "invalid": 0,
+   "wrong_accept": 0
+  },
+  "circuits/dec2to4/seed.rsl": {
+   "n": 59,
+   "n_inputs": 2,
+   "accept": 9,
+   "reject": 50,
+   "invalid": 0,
+   "wrong_accept": 0
+  },
+  "circuits/eq12/seed.rsl": {
+   "n": 133,
+   "n_inputs": 24,
+   "accept": 38,
+   "reject": 95,
+   "invalid": 0,
+   "wrong_accept": 0
+  },
+  "circuits/maj3/cand_hillclimb.rsl": {
+   "n": 50,
+   "n_inputs": 3,
+   "accept": 13,
+   "reject": 32,
+   "invalid": 5,
+   "wrong_accept": 0
+  },
+  "circuits/mul2/seed.rsl": {
+   "n": 132,
+   "n_inputs": 4,
+   "accept": 47,
+   "reject": 81,
+   "invalid": 4,
+   "wrong_accept": 0
+  },
+  "circuits/or24/seed.rsl": {
+   "n": 58,
+   "n_inputs": 24,
+   "accept": 31,
+   "reject": 27,
+   "invalid": 0,
+   "wrong_accept": 0
+  },
+  "circuits/xnor2/cand_hillclimb.rsl": {
+   "n": 58,
+   "n_inputs": 2,
+   "accept": 11,
+   "reject": 47,
+   "invalid": 0,
+   "wrong_accept": 0
+  }
+ },
+ "baselines_on_refuted": {
+  "all": {
+   "n": 510,
+   "random": 427,
+   "struct1": 498,
+   "struct2": 510,
+   "cosim": 506,
+   "bitsim": 510,
+   "abc_cec": 510,
+   "proof": 510
+  },
+  "narrow (<=16 inputs)": {
+   "n": 329,
+   "random": 329,
+   "struct1": 327,
+   "struct2": 329,
+   "cosim": 329,
+   "bitsim": 329,
+   "abc_cec": 329,
+   "proof": 329
+  },
+  "wide (>16 inputs)": {
+   "n": 181,
+   "random": 98,
+   "struct1": 171,
+   "struct2": 181,
+   "cosim": 177,
+   "bitsim": 181,
+   "abc_cec": 181,
+   "proof": 181
+  }
+ },
+ "missed": {
+  "random": [
+   "or24.seed.wire_remove.1",
+   "or24.seed.wire_remove.4",
+   "or24.seed.wire_remove.6",
+   "or24.seed.wire_remove.7",
+   "or24.seed.shift_wire.0",
+   "or24.seed.shift_wire.1",
+   "or24.seed.shift_wire.8",
+   "and24.seed.wire_remove.1",
+   "and24.seed.wire_remove.2",
+   "and24.seed.wire_remove.5",
+   "and24.seed.wire_remove.6",
+   "and24.seed.wire_remove.7",
+   "and24.seed.wire_remove.9",
+   "and24.seed.wire_add.0",
+   "and24.seed.wire_add.1",
+   "and24.seed.wire_add.2",
+   "and24.seed.wire_add.4",
+   "and24.seed.wire_add.7",
+   "and24.seed.wire_add.9",
+   "and24.seed.shift_wire.2",
+   "and24.seed.shift_wire.4",
+   "and24.seed.shift_wire.5",
+   "and24.seed.shift_wire.6",
+   "and24.seed.shift_wire.7",
+   "and24.seed.shift_wire.8",
+   "and24.seed.shift_wire.9",
+   "and24.seed.shift_repeater.0",
+   "and24.seed.repeater_rotate.3",
+   "and24.seed.repeater_rotate.4",
+   "and24.seed.repeater_rotate.8",
+   "and24.seed.torch_attach.0",
+   "and24.seed.torch_attach.1",
+   "and24.seed.torch_attach.2",
+   "and24.seed.torch_attach.3",
+   "and24.seed.torch_attach.4",
+   "and24.seed.torch_attach.5",
+   "and24.seed.torch_attach.6",
+   "and24.seed.torch_attach.7",
+   "and24.seed.torch_attach.8",
+   "and24.seed.torch_attach.9",
+   "and24.seed.lever_move.0",
+   "and24.seed.lever_move.1",
+   "and24.seed.lever_move.2",
+   "and24.seed.lever_move.3",
+   "and24.seed.lever_move.4",
+   "and24.seed.lever_move.5",
+   "and24.seed.lever_move.6",
+   "and24.seed.lever_move.7",
+   "and24.seed.lever_move.8",
+   "and24.seed.lever_move.9",
+   "and24.seed.lamp_move.0",
+   "eq12.seed.wire_remove.4",
+   "eq12.seed.wire_remove.6",
+   "eq12.seed.wire_add.0",
+   "eq12.seed.wire_add.7",
+   "eq12.seed.shift_wire.1",
+   "eq12.seed.shift_wire.4",
+   "eq12.seed.shift_repeater.3",
+   "eq12.seed.shift_repeater.5",
+   "eq12.seed.shift_repeater.6",
+   "eq12.seed.shift_comparator.3",
+   "eq12.seed.shift_comparator.4",
+   "eq12.seed.shift_comparator.5",
+   "eq12.seed.shift_comparator.8",
+   "eq12.seed.repeater_rotate.4",
+   "eq12.seed.repeater_rotate.6",
+   "eq12.seed.repeater_rotate.7",
+   "eq12.seed.repeater_rotate.8",
+   "eq12.seed.repeater_rotate.9",
+   "eq12.seed.comparator_flip.0",
+   "eq12.seed.comparator_flip.1",
+   "eq12.seed.comparator_flip.8",
+   "eq12.seed.comparator_rotate.0",
+   "eq12.seed.comparator_rotate.2",
+   "eq12.seed.comparator_rotate.4",
+   "eq12.seed.comparator_rotate.5",
+   "eq12.seed.comparator_rotate.9",
+   "eq12.seed.lever_move.2",
+   "eq12.seed.lever_move.4",
+   "eq12.seed.io_swap_in.1",
+   "eq12.seed.io_swap_in.2",
+   "eq12.seed.io_swap_in.3",
+   "eq12.seed.io_swap_in.8"
+  ],
+  "struct1": [
+   "mul2.seed.io_swap_in.1",
+   "mul2.seed.io_swap_in.5",
+   "eq12.seed.io_swap_in.0",
+   "eq12.seed.io_swap_in.1",
+   "eq12.seed.io_swap_in.2",
+   "eq12.seed.io_swap_in.3",
+   "eq12.seed.io_swap_in.4",
+   "eq12.seed.io_swap_in.5",
+   "eq12.seed.io_swap_in.6",
+   "eq12.seed.io_swap_in.7",
+   "eq12.seed.io_swap_in.8",
+   "eq12.seed.io_swap_in.9"
+  ],
+  "struct2": [],
+  "cosim": [
+   "eq12.seed.io_swap_in.1",
+   "eq12.seed.io_swap_in.2",
+   "eq12.seed.io_swap_in.3",
+   "eq12.seed.io_swap_in.8"
+  ]
+ },
+ "confusion": {
+  "accept/equal": 224,
+  "invalid/None": 14,
+  "reject/differs": 510
+ },
+ "failing_stage_sets": {
+  "prove+certify+lean+cosim_redstone+cosim_redpiler": 506,
+  "prove+certify+lean": 4
+ },
+ "timing": {
+  "accepted_probed": 224,
+  "engine_differs": 110,
+  "model_differs": 110,
+  "engine_only": 0,
+  "model_only": 0,
+  "engine_differs_first_probe": 75,
+  "settle_bound_changed": 36,
+  "errors": 0
+ }
+}

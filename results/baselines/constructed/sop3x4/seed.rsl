@@ -1,0 +1,16 @@
+name: sop3x4
+% constructed by tools/baselines.py: OR of far AND3 + AND3 + AND3 + AND3; bus repeater at x=15
+layer
+L:a0 . L:a1 . L:a2 . . . . L:b0_0 . L:b0_1 . L:b0_2 . . . . L:b2_0 . L:b2_1 . L:b2_2 . . . . .
+w . w . w . . . . w . w . w . . . . w . w . w . . . . .
+# . # . # . . . . # . # . # . . . . # . # . # . . . . .
+tS . tS . tS . . . . tS . tS . tS . . . . tS . tS . tS . . . . .
+w w w w w w # tE . w w w w w w # tE . w w w w w w # tE . .
+. . . . . . . w . . . . . . . . w . . . . . . . . w . .
+. . . . . . . w w w w w w w w r1E w w w w w w w w w w w O:y
+. . . . . . . . . . . . . . . . w . . . . . . . . . . .
+. . . . . . . . . w w w w w w # tE . . . . . . . . . . .
+. . . . . . . . . tN . tN . tN . . . . . . . . . . . . . .
+. . . . . . . . . # . # . # . . . . . . . . . . . . . .
+. . . . . . . . . w . w . w . . . . . . . . . . . . . .
+. . . . . . . . . L:b1_0 . L:b1_1 . L:b1_2 . . . . . . . . . . . . . .

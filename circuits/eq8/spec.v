@@ -1,0 +1,3 @@
+module eq8(input a0, input a1, input a2, input a3, input a4, input a5, input a6, input a7, input b0, input b1, input b2, input b3, input b4, input b5, input b6, input b7, output eq);
+  assign eq = ({a7, a6, a5, a4, a3, a2, a1, a0} == {b7, b6, b5, b4, b3, b2, b1, b0});
+endmodule

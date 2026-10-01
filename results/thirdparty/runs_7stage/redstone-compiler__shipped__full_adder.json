@@ -1,0 +1,228 @@
+{
+ "layout": "<host-home>/wt/t/circuits_thirdparty/redstone-compiler/shipped/full_adder/layout.rsi",
+ "spec": "<host-home>/wt/t/circuits/full_adder/spec.v",
+ "stages": {
+  "extract": {
+   "ok": true,
+   "msg": "31 graph nodes",
+   "time_s": 0.0106
+  },
+  "subset": {
+   "ok": true,
+   "msg": "combinational, supported components",
+   "time_s": 0.0492
+  },
+  "ports": {
+   "ok": true,
+   "msg": "3 inputs, 2 outputs, all 1-bit",
+   "time_s": 0.0103
+  },
+  "prove": {
+   "ok": true,
+   "msg": "SAT: miter output unreachable for all inputs",
+   "time_s": 0.0466
+  },
+  "certify": {
+   "ok": true,
+   "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+   "cnf": [
+    "1843",
+    "5075"
+   ],
+   "aig_ands": 1691,
+   "proof_bytes": 81925,
+   "step_time_s": {
+    "yosys": 0.236,
+    "aig2cnf": 0.0524,
+    "cadical": 0.0108,
+    "rup_check": 0.0678,
+    "lrat-check": 0.046,
+    "cake_lpr": 0.0608
+   },
+   "checkers": {
+    "rup_check": "empty clause derived at proof line 3146",
+    "lrat-check": "c VERIFIED",
+    "cake_lpr": "s VERIFIED UNSAT"
+   },
+   "aig_cone_ands": 1691,
+   "lrat_lemmas": 2009,
+   "trivial": false,
+   "time_s": 0.5582
+  },
+  "cosim_redstone": {
+   "ok": true,
+   "msg": "8 exhaustive vectors, model==engine; engine vs spec: agree",
+   "vectors": 8,
+   "exhaustive": true,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 0.0807
+  },
+  "cosim_redpiler": {
+   "ok": true,
+   "msg": "8 exhaustive vectors, model==engine; engine vs spec: agree",
+   "vectors": 8,
+   "exhaustive": true,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 0.0767
+  }
+ },
+ "metrics": {
+  "blocks": 59,
+  "volume": 175,
+  "bbox": [
+   5,
+   5,
+   7
+  ],
+  "components": 10,
+  "by_type": {
+   "lever": 3,
+   "solid": 28,
+   "torch": 10,
+   "wire": 18
+  },
+  "critical_path_rt": {
+   "cout": 5,
+   "s": 6
+  },
+  "max_settle_ticks": 6,
+  "glitches": 5
+ },
+ "verdict": "ACCEPT",
+ "certificate": {
+  "file": "redstone-compiler__shipped__full_adder/certificate.json",
+  "sha256": "353f9b722b9bd8fd297af3c5bd48edeea40a0966cde0a83808445a13f7b2bdbe",
+  "verdict": "VERIFIED",
+  "aig": {
+   "inputs": 151,
+   "spec_inputs": 3,
+   "free_inputs": 148,
+   "ands": 1691,
+   "cone_ands": 1691,
+   "cone_inputs": 3,
+   "output_literal": 3685
+  },
+  "cnf": {
+   "vars": 1843,
+   "clauses": 5075
+  },
+  "lrat": {
+   "bytes": 81925,
+   "lemmas": 2009,
+   "deletions": 1137
+  },
+  "trivial": {
+   "aig_output_constant": false,
+   "cone_has_no_and_gate": false,
+   "unit_propagation_refutes_cnf": false
+  },
+  "files_sha256": {
+   "input.rsl": "248c02cf1af57c18c3a2de1a740b622f0165e9ff4ca0d44056351b1e94878550",
+   "input_spec.v": "5888fe3a00283212fb4e9933d35f9203a43dd70b4177b4402e8e6a9697c45b9c",
+   "graph.json": "92a8bc922991169775611c23e8c3c86c0e6e54eadaa6993e5b51a7af8656a18c",
+   "impl.v": "fc07b549e6c95c2b614d95a0eae22f7af23bd8bbc7cdb476053c26c6858c5289",
+   "miter.v": "9103da15c3434d6bcc1b1a664616491d8449e69cd3b88ec1e7e402e4bec21769",
+   "divzero_map.v": "35ecf5cd995223bd3cab7f11957bd12faeabe4120bc42f6a85b8a6a2133d019d",
+   "aiger.ys": "cd4df76a346c3e65ff60610b85daa4f823235de90fd673178177c76626e20254",
+   "miter.aag": "fac1e036a570cbf0fecccf1da286a9d051043dc675c4dfcb4882516a40477224",
+   "miter.cnf": "5afb72f3276353ce5ea9e501fc67ae946e471254e0b0bd71f1194a73e2eff6ff",
+   "miter.lrat": "1e45410c4f625088ab52840851f9c64cbb015082390647a7d36e9ebdafc59e55"
+  }
+ },
+ "import_stats": {
+  "bbox": [
+   5,
+   5,
+   7
+  ],
+  "blocks": 59,
+  "by_type": {
+   "lever": 3,
+   "solid": 28,
+   "torch": 10,
+   "wire": 18
+  },
+  "floor_blocks": 0,
+  "import": {
+   "added_blocks": 0,
+   "format": "structure",
+   "mapped_to_sandstone": {
+    "minecraft:stone_bricks": 28
+   },
+   "name": "rc__shipped__full_adder",
+   "observer_outputs": {
+    "cout": [
+     1,
+     2,
+     5
+    ],
+    "s": [
+     4,
+     2,
+     6
+    ]
+   },
+   "shift": [
+    0,
+    0,
+    0
+   ],
+   "source": {
+    "bytes": 508,
+    "file": "full-adder.nbt",
+    "sha256": "b22231d06ee23b707ef54995ba9f3c8b5ea3b40742d4e5da0ece2d67654585bb"
+   },
+   "structure_blocks": 59,
+   "wire_shapes": {
+    "connectivity_differs": 0,
+    "differ_from_file": 3,
+    "examples": [
+     {
+      "file": "n=none,e=none,s=side,w=side",
+      "placed": "n=none,e=none,s=up,w=side",
+      "pos": [
+       3,
+       1,
+       1
+      ]
+     },
+     {
+      "file": "n=side,e=side,s=none,w=none",
+      "placed": "n=up,e=up,s=none,w=none",
+      "pos": [
+       1,
+       2,
+       5
+      ]
+     },
+     {
+      "file": "n=side,e=none,s=side,w=none",
+      "placed": "n=up,e=none,s=side,w=none",
+      "pos": [
+       4,
+       3,
+       4
+      ]
+     }
+    ],
+    "file_has_shapes": true,
+    "wires": 18
+   }
+  },
+  "name": "rc__shipped__full_adder",
+  "volume": 175
+ },
+ "entry": {
+  "tool": "redstone-compiler",
+  "kind": "shipped-placer",
+  "spec": "circuits/full_adder/spec.v",
+  "top": "full_adder",
+  "source_file": "test/full-adder.nbt",
+  "io": "probe search"
+ },
+ "wall_s": 0.91
+}

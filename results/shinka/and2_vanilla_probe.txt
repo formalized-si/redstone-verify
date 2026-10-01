@@ -1,0 +1,25 @@
+#layout ../../..<scratch>
+../../..<scratch>	Block{minecraft:redstone_lamp}[lit=false]
+../../..<scratch>	Block{minecraft:redstone_lamp}[lit=true]
+../../..<scratch>	Block{minecraft:redstone_lamp}[lit=false]
+../../..<scratch>	Block{minecraft:redstone_lamp}[lit=false]
+../../..<scratch>	Block{minecraft:redstone_lamp}[lit=true]
+#layout ../../..<scratch>
+../../..<scratch>	Block{minecraft:redstone_lamp}[lit=false]
+../../..<scratch>	Block{minecraft:redstone_lamp}[lit=true]
+../../..<scratch>	Block{minecraft:redstone_lamp}[lit=false]
+../../..<scratch>	Block{minecraft:redstone_lamp}[lit=false]
+../../..<scratch>	Block{minecraft:redstone_lamp}[lit=true]
+#layout circuits/and2/cand_hillclimb.rsl
+circuits/and2/cand_hillclimb.rsl|1|y	Block{minecraft:redstone_lamp}[lit=false]
+circuits/and2/cand_hillclimb.rsl|3|y	Block{minecraft:redstone_lamp}[lit=true]
+circuits/and2/cand_hillclimb.rsl|2|y	Block{minecraft:redstone_lamp}[lit=false]
+circuits/and2/cand_hillclimb.rsl|0|y	Block{minecraft:redstone_lamp}[lit=false]
+circuits/and2/cand_hillclimb.rsl|3|y	Block{minecraft:redstone_lamp}[lit=true]
+#layout circuits/and2/seed.rsl
+circuits/and2/seed.rsl|1|y	Block{minecraft:redstone_lamp}[lit=false]
+circuits/and2/seed.rsl|3|y	Block{minecraft:redstone_lamp}[lit=true]
+circuits/and2/seed.rsl|2|y	Block{minecraft:redstone_lamp}[lit=false]
+circuits/and2/seed.rsl|0|y	Block{minecraft:redstone_lamp}[lit=false]
+circuits/and2/seed.rsl|3|y	Block{minecraft:redstone_lamp}[lit=true]
+#done

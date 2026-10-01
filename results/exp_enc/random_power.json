@@ -1,0 +1,19 @@
+{
+ "n_aigs_per_variant": 300,
+ "results": {
+  "unmodified": "PASS",
+  "third_clause_dropped": "FAIL",
+  "second_clause_dropped": "FAIL",
+  "wrong_sign_in_second_clause": "FAIL",
+  "third_clause_forgets_negation_of_rhs1": "FAIL",
+  "goal_clause_negated": "FAIL",
+  "constants_swapped": "FAIL",
+  "constant_output_true_asserts_false": "FAIL",
+  "constant_output_false_asserts_nothing": "FAIL",
+  "variables_renumbered_off_by_one": "FAIL",
+  "goal_clause_missing": "FAIL",
+  "first_clause_ignores_rhs0_polarity": "FAIL"
+ },
+ "killed": 11,
+ "broken": 11
+}

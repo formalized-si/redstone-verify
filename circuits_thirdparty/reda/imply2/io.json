@@ -1,0 +1,23 @@
+{
+ "name": "reda__imply2",
+ "inputs": {
+  "a": [
+   14,
+   1,
+   29
+  ],
+  "b": [
+   23,
+   1,
+   25
+  ]
+ },
+ "outputs": {
+  "y": [
+   19,
+   0,
+   23
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v imply2` (tool_input.v = circuits/imply2/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps)."
+}

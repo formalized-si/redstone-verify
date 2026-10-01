@@ -1,0 +1,8 @@
+name: dec2to4_cand
+% y1=a0-a1, y2=a1-a0 (subtract comparators); y3=a1-y2 (lamp y2 conducts -> dust -> relay cE -> side);
+% y0=~y1-a1 (torch hung on lamp y1 as back, repeater relays a1 into side)
+layer
+.    w    L:a0 sE  O:y1 tE
+O:y2 sW   L:a1 w   r1E  sS
+w    cE   sS   .   .    O:y0
+.    .    O:y3 .   .    .

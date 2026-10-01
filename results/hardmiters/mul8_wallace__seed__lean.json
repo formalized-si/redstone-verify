@@ -1,0 +1,55 @@
+{
+ "layout": "build/hardmiters_layouts/mul8/seed.rsl",
+ "spec": "circuits/mul8_wallace/spec.v",
+ "top": "mul8_wallace",
+ "cap_s": 600,
+ "load_start": [
+  19.0,
+  24.7,
+  26.6
+ ],
+ "date": "2026-09-28 20:43",
+ "extract_s": 0.404,
+ "blocks": 19358,
+ "volume": 193292,
+ "bbox": [
+  253,
+  4,
+  191
+ ],
+ "inputs": 16,
+ "outputs": 16,
+ "graph_nodes": 9674,
+ "components": 1518,
+ "nodes_non_wire": 1550,
+ "critical_path_rt": 103,
+ "layout_sha256": "1ac3cdf2896c6148d91ce90297a456250500d81fe94d28fde5672130fa3e20b1",
+ "spec_sha256": "56d47a56f9822945624ac01e119060dc58f3e0d51bb0afe7afb7c12aa7c0109a",
+ "lean": {
+  "s": 277.881,
+  "cpu": 305.44,
+  "kernel_route": false,
+  "simp_s": 13.9,
+  "tactic_s": 154.0,
+  "kernel_s": 121.0,
+  "verdict": "error",
+  "message": "<host-home>/hm_h/work/mul8_wallace_lean/H_mul8_wallace.lean:1575:2: error: `simp` failed: maximum number of steps exceeded"
+ },
+ "load_end": [
+  15.4,
+  18.6,
+  23.5
+ ],
+ "lean_long": {
+  "s": 266.249,
+  "cpu": 293.159,
+  "kernel_route": false,
+  "simp_s": 13.5,
+  "tactic_s": 151.0,
+  "kernel_s": 112.0,
+  "verdict": "error",
+  "message": "<host-home>/hm_h/work/mul8_wallace_leanlong/H_mul8_wallace_long.lean:1575:2: error: `simp` failed: maximum number of steps exceeded"
+ },
+ "skipped": {},
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

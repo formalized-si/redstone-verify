@@ -1,0 +1,6 @@
+name: dec2to4_cand
+layer
+. w L:a0 sE O:y1 tE
+O:y2 sW L:a1 w r1E sW
+w cE sS . . O:y0
+. . O:y3 . . .

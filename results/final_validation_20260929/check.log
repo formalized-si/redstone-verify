@@ -1,0 +1,243 @@
+setup OK
+python3 tools/run_suite.py
+circuits/add12/seed.rsl                                 want ACCEPT  got ACCEPT   ok          
+circuits/add12/mutants/c4_rotated_6.rsl                 want REJECT  got REJECT   ok          tests fail too; cex a0=1,a11=1,a4=1,a5=1,a6=1,a7=1,a8=1,a9=1,b11=1,b4=1,b6=1,b7=1
+circuits/add12/mutants/no_carry_repeater_6.rsl          want REJECT  got REJECT   ok          tests fail too; cex a0=1,a10=1,a11=1,a4=1,a5=1,a6=1,a9=1,b4=1,b5=1,b6=1,b8=1,cin=1
+circuits/add12/mutants/no_generate_repeater_6.rsl       want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a10=1,a11=1,a3=1,a4=1,a5=1,a6=1,a7=1,a9=1,b0=1,b11=1,b2=1,b5=1,b6=1,b7=1
+circuits/add12/mutants/no_side_repeater_6.rsl           want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a10=1,a2=1,a5=1,a8=1,a9=1,b0=1,b1=1,b10=1,b11=1,b4=1,b5=1,b6=1,b8=1
+circuits/add12/mutants/xor_compare_mode_6.rsl           want REJECT  got REJECT   ok          tests fail too; cex a2=1,a3=1,a6=1,a9=1,b0=1,b11=1,b2=1,b4=1,b6=1,b8=1,cin=1
+circuits/add12_cla/seed.rsl                             want ACCEPT  got ACCEPT   ok          
+circuits/add12_cla/mutants/no_carry_repeater_6.rsl      want REJECT  got REJECT   ok          tests fail too; cex a10=1,a2=1,a6=1,a7=1,a9=1,b2=1,b4=1,b6=1,b7=1,cin=1
+circuits/add12_cla/mutants/no_side_repeater_6.rsl       want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a10=1,a11=1,a5=1,a6=1,a7=1,a8=1,a9=1,b2=1,b3=1,b4=1,b8=1,cin=1
+circuits/add12_cla/mutants/xor_compare_mode_6.rsl       want REJECT  got REJECT   ok          tests fail too; cex a1=1,a3=1,a6=1,b10=1,b3=1,b4=1,b6=1,b7=1,b8=1,b9=1,cin=1
+circuits/add12_ks/seed.rsl                              want ACCEPT  got ACCEPT   ok          
+circuits/add12_ks/mutants/no_carry_repeater_6.rsl       want REJECT  got REJECT   ok          tests fail too; cex a1=1,a10=1,a6=1,a7=1,a8=1,a9=1,b10=1,b2=1,b6=1,b7=1
+circuits/add12_ks/mutants/no_side_repeater_6.rsl        want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a10=1,a2=1,a4=1,a5=1,a6=1,a7=1,a8=1,b10=1,b11=1,b3=1,b4=1,b5=1,b7=1,b8=1,b9=1,cin=1
+circuits/add12_ks/mutants/xor_compare_mode_6.rsl        want REJECT  got REJECT   ok          tests fail too; cex a0=1,a10=1,a2=1,a3=1,a4=1,a5=1,a6=1,a7=1,a9=1,b11=1,b4=1,b6=1,b7=1
+circuits/add15/seed.rsl                                 want ACCEPT  got ACCEPT   ok          
+circuits/add15/mutants/c4_rotated_7.rsl                 want REJECT  got REJECT   ok          tests fail too; cex a0=1,a10=1,a11=1,a13=1,a4=1,a6=1,b0=1,b10=1,b11=1,b13=1,b4=1,b6=1,cin=1
+circuits/add15/mutants/no_carry_repeater_7.rsl          want REJECT  got REJECT   ok          tests fail too; cex a0=1,a10=1,a13=1,a5=1,a6=1,a8=1,b1=1,b10=1,b13=1,b4=1,b5=1,b7=1,b8=1,cin=1
+circuits/add15/mutants/no_generate_repeater_7.rsl       want REJECT  got REJECT   ok          tests fail too; cex a10=1,a12=1,a13=1,a14=1,a2=1,a3=1,a4=1,a6=1,a7=1,b0=1,b11=1,b12=1,b2=1,b3=1,b4=1,b6=1,b7=1
+circuits/add15/mutants/no_side_repeater_7.rsl           want REJECT  got REJECT   ok          tests fail too; cex a1=1,a12=1,a2=1,a6=1,a7=1,a8=1,b0=1,b1=1,b11=1,b12=1,b14=1,b2=1,b6=1,b8=1,b9=1,cin=1
+circuits/add15/mutants/xor_compare_mode_7.rsl           want REJECT  got REJECT   ok          tests fail too; cex a10=1,a11=1,a13=1,a14=1,a4=1,a6=1,a7=1,b0=1,b1=1,b11=1,b14=1,b3=1,b5=1,b7=1,b9=1
+circuits/add15_cla/seed.rsl                             want ACCEPT  got ACCEPT   ok          
+circuits/add15_cla/mutants/no_carry_repeater_7.rsl      want REJECT  got REJECT   ok          tests fail too; cex a0=1,a12=1,a13=1,a3=1,a6=1,a7=1,a8=1,b0=1,b1=1,b12=1,b14=1,b2=1,b5=1,b6=1,b7=1,b8=1,cin=1
+circuits/add15_cla/mutants/no_side_repeater_7.rsl       want REJECT  got REJECT   ok          tests fail too; cex a0=1,a12=1,a2=1,a4=1,a6=1,b1=1,b12=1,b13=1,b14=1,b2=1,b3=1,b5=1,b7=1
+circuits/add15_cla/mutants/xor_compare_mode_7.rsl       want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a12=1,a13=1,a6=1,a7=1,b0=1,b1=1,b10=1,b12=1,b3=1,b7=1
+circuits/add15_ks/seed.rsl                              want ACCEPT  got ACCEPT   ok          
+circuits/add15_ks/mutants/no_carry_repeater_7.rsl       want REJECT  got REJECT   ok          tests fail too; cex a0=1,a10=1,a11=1,a2=1,a3=1,a5=1,a6=1,a7=1,a9=1,b0=1,b1=1,b2=1,b7=1,b8=1,cin=1
+circuits/add15_ks/mutants/no_side_repeater_7.rsl        want REJECT  got REJECT   ok          tests fail too; cex a0=1,a10=1,a13=1,a2=1,a3=1,a5=1,a6=1,a7=1,a8=1,a9=1,b0=1,b1=1,b11=1,b12=1,b13=1,b4=1,b5=1,cin=1
+circuits/add15_ks/mutants/xor_compare_mode_7.rsl        want REJECT  got REJECT   ok          tests fail too; cex a10=1,a12=1,a13=1,a6=1,a7=1,a8=1,a9=1,b11=1,b12=1,b13=1,b5=1,b7=1
+circuits/add4/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/add4/mutants/c4_rotated_2.rsl                  want REJECT  got REJECT   ok          tests fail too; cex a1=1,b0=1,b1=1,cin=1
+circuits/add4/mutants/no_carry_repeater_2.rsl           want REJECT  got REJECT   ok          tests fail too; cex a2=1,b0=1,b1=1,b2=1
+circuits/add4/mutants/no_generate_repeater_2.rsl        want REJECT  got REJECT   ok          tests fail too; cex a0=1,a2=1,b1=1,b2=1,cin=1
+circuits/add4/mutants/no_side_repeater_2.rsl            want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,b1=1,b2=1,b3=1
+circuits/add4/mutants/xor_compare_mode_2.rsl            want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b1=1,b2=1,cin=1
+circuits/add4_cla/seed.rsl                              want ACCEPT  got ACCEPT   ok          
+circuits/add4_cla/mutants/no_carry_repeater_2.rsl       want REJECT  got REJECT   ok          tests fail too; cex a1=1,a2=1,b0=1,b1=1,b2=1
+circuits/add4_cla/mutants/no_side_repeater_2.rsl        want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,b0=1,b1=1,b2=1,cin=1
+circuits/add4_cla/mutants/xor_compare_mode_2.rsl        want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,a3=1,b2=1,cin=1
+circuits/add4_ks/seed.rsl                               want ACCEPT  got ACCEPT   ok          
+circuits/add4_ks/mutants/no_carry_repeater_2.rsl        want REJECT  got REJECT   ok          tests fail too; cex a0=1,a2=1,a3=1,b0=1,b2=1,b3=1,cin=1
+circuits/add4_ks/mutants/no_side_repeater_2.rsl         want REJECT  got REJECT   ok          tests fail too; cex a1=1,a3=1,b0=1,b2=1,cin=1
+circuits/add4_ks/mutants/xor_compare_mode_2.rsl         want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b2=1,cin=1
+circuits/add8/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/add8/mutants/c4_rotated_4.rsl                  want REJECT  got REJECT   ok          tests fail too; cex a0=1,a2=1,a3=1,a7=1,b0=1,b3=1,b6=1,b7=1,cin=1
+circuits/add8/mutants/no_carry_repeater_4.rsl           want REJECT  got REJECT   ok          tests fail too; cex a3=1,a4=1,b3=1,b4=1,b5=1,b6=1
+circuits/add8/mutants/no_generate_repeater_4.rsl        want REJECT  got REJECT   ok          tests fail too; cex a4=1,a6=1,a7=1,b4=1,b6=1
+circuits/add8/mutants/no_side_repeater_4.rsl            want REJECT  got REJECT   ok          tests fail too; cex a3=1,a6=1,b3=1,b4=1,b5=1
+circuits/add8/mutants/xor_compare_mode_4.rsl            want REJECT  got REJECT   ok          tests fail too; cex a2=1,a3=1,a4=1,a5=1,b0=1,b2=1,b3=1,b4=1,cin=1
+circuits/add8_cla/seed.rsl                              want ACCEPT  got ACCEPT   ok          
+circuits/add8_cla/mutants/no_carry_repeater_4.rsl       want REJECT  got REJECT   ok          tests fail too; cex a1=1,a3=1,a4=1,b1=1,b3=1,b5=1
+circuits/add8_cla/mutants/no_side_repeater_4.rsl        want REJECT  got REJECT   ok          tests fail too; cex a0=1,a5=1,a7=1,b0=1,b1=1,b2=1,b3=1,b4=1,b7=1
+circuits/add8_cla/mutants/xor_compare_mode_4.rsl        want REJECT  got REJECT   ok          tests fail too; cex a1=1,a2=1,a4=1,a5=1,b1=1,b3=1,b4=1,b5=1,b6=1,cin=1
+circuits/add8_ks/seed.rsl                               want ACCEPT  got ACCEPT   ok          
+circuits/add8_ks/mutants/no_carry_repeater_4.rsl        want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a4=1,a5=1,a6=1,b2=1,b4=1,b5=1,cin=1
+circuits/add8_ks/mutants/no_side_repeater_4.rsl         want REJECT  got REJECT   ok          tests fail too; cex a3=1,a5=1,b1=1,b2=1,b3=1,b4=1,b5=1
+circuits/add8_ks/mutants/xor_compare_mode_4.rsl         want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a4=1,b1=1,b2=1,b3=1,b4=1,cin=1
+circuits/alu4/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/alu4/mutants/binv_compare_mode_2.rsl           want REJECT  got REJECT   ok          tests fail too; cex a2=1,a3=1,b1=1,b2=1,b3=1,op1=1
+circuits/alu4/mutants/no_carry_repeater_2.rsl           want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b1=1
+circuits/alu4/mutants/no_final_kill.rsl                 want REJECT  got REJECT   ok          tests fail too; cex a0=1,a3=1,b1=1,b2=1,op0=1
+circuits/alu4/mutants/no_kill_block_2.rsl               want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b1=1,b2=1,op0=1,op1=1
+circuits/alu4/mutants/no_q_side_repeater.rsl            want REJECT  got REJECT   ok          tests fail too; cex a2=1,b1=1,b2=1,b3=1,op0=1,op1=1
+circuits/alu4/mutants/no_sa_injection_2.rsl             want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a3=1,b3=1,op1=1
+circuits/alu4/mutants/xor_compare_mode_2.rsl            want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,a3=1,b1=1,op0=1
+circuits/alu8/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/alu8/mutants/binv_compare_mode_4.rsl           want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,a5=1,a7=1,b0=1,b3=1,b4=1,b5=1,op0=1
+circuits/alu8/mutants/no_carry_repeater_4.rsl           want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a3=1,a4=1,a5=1,a7=1,b1=1,b4=1,b6=1,b7=1,op0=1
+circuits/alu8/mutants/no_final_kill.rsl                 want REJECT  got REJECT   ok          tests fail too; cex a2=1,a4=1,a7=1,b1=1,b3=1,b4=1,op0=1
+circuits/alu8/mutants/no_kill_block_4.rsl               want REJECT  got REJECT   ok          tests fail too; cex a0=1,a3=1,a4=1,b1=1,b2=1,b5=1,b7=1,op1=1
+circuits/alu8/mutants/no_q_side_repeater.rsl            want REJECT  got REJECT   ok          tests fail too; cex a3=1,a6=1,a7=1,b0=1,b2=1,b3=1,op0=1,op1=1
+circuits/alu8/mutants/no_sa_injection_4.rsl             want REJECT  got REJECT   ok          tests fail too; cex a0=1,a2=1,a3=1,a5=1,a6=1,a7=1,b0=1,b1=1,b5=1,b7=1,op1=1
+circuits/alu8/mutants/xor_compare_mode_4.rsl            want REJECT  got REJECT   ok          tests fail too; cex a1=1,a3=1,a4=1,a5=1,b0=1,b4=1,b5=1
+circuits/and2/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/and2/cand_comparator.rsl                       want ACCEPT  got ACCEPT   ok          blocks 25->17
+circuits/and2/cand_hillclimb.rsl                        want ACCEPT  got ACCEPT   ok          blocks 25->16
+circuits/and2/mutants/long_side_wire.rsl                want REJECT  got REJECT   ok          tests fail too; cex a=1
+circuits/and24/seed.rsl                                 want ACCEPT  got ACCEPT   ok          
+circuits/and24/mutants/no_repeater_0.rsl                want REJECT  got REJECT   ok          tests fail too; cex i0=1,i1=1,i10=1,i11=1,i12=1,i13=1,i14=1,i15=1,i16=1,i17=1,i18=1,i19=1,i2=1,i20=1,i21=1,i22=1,i23=1,i3=1,i5=1,i6=1,i7=1,i8=1,i9=1
+circuits/and24/mutants/no_repeater_1.rsl                want REJECT  got REJECT   ok          tests fail too; cex i0=1,i1=1,i10=1,i11=1,i12=1,i13=1,i14=1,i15=1,i16=1,i17=1,i18=1,i19=1,i2=1,i20=1,i21=1,i22=1,i23=1,i3=1,i4=1,i5=1,i6=1,i7=1,i9=1
+circuits/and24/mutants/no_repeater_2.rsl                want REJECT  got REJECT   ok          tests fail too; cex i17=1,i18=1,i19=1,i20=1,i21=1,i22=1,i23=1
+circuits/and32/seed.rsl                                 want ACCEPT  got ACCEPT   ok          
+circuits/and32/mutants/no_repeater_0.rsl                want REJECT  got REJECT   ok          tests fail too; cex i10=1,i11=1,i12=1,i13=1,i14=1,i15=1,i16=1,i17=1,i18=1,i19=1,i20=1,i21=1,i22=1,i23=1,i24=1,i25=1,i26=1,i27=1,i28=1,i29=1,i30=1,i31=1,i6=1,i7=1,i8=1,i9=1
+circuits/and32/mutants/no_repeater_1.rsl                want REJECT  got REJECT   ok          tests fail too; cex i13=1,i14=1,i15=1,i16=1,i17=1,i18=1,i19=1,i20=1,i21=1,i22=1,i23=1,i24=1,i25=1,i26=1,i27=1,i28=1,i29=1,i30=1,i31=1
+circuits/and32/mutants/no_repeater_2.rsl                want REJECT  got REJECT   ok          tests fail too; cex i20=1,i21=1,i22=1,i23=1,i24=1,i25=1,i26=1,i27=1,i28=1,i29=1,i30=1,i31=1
+circuits/and32/mutants/no_repeater_3.rsl                want REJECT  got REJECT   ok          tests fail too; cex i25=1,i26=1,i27=1,i28=1,i29=1,i30=1,i31=1
+circuits/c17/seed.rsl                                   want ACCEPT  got ACCEPT   ok          
+circuits/c17/cand_comparators.rsl                       want ACCEPT  got ACCEPT   ok          blocks 162->41
+circuits/dec2to4/seed.rsl                               want ACCEPT  got ACCEPT   ok          
+circuits/dec2to4/cand_comparators.rsl                   want ACCEPT  got ACCEPT   ok          blocks 124->27
+circuits/eq12/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/eq12/mutants/no_bus_repeater_0.rsl             want REJECT  got REJECT   ok          tests fail too; cex a0=1,a11=1,a3=1,a4=1,a6=1,a9=1,b0=1,b1=1,b11=1,b3=1,b4=1,b6=1,b9=1
+circuits/eq12/mutants/no_output_torch.rsl               want REJECT  got REJECT   ok          tests fail too; cex all 0
+circuits/eq12/mutants/no_side_repeater_7.rsl            want REJECT  got REJECT   ok          tests fail too; cex a0=1,a6=1,a7=1,b0=1,b6=1,b7=1
+circuits/eq12/mutants/xor_compare_mode_6.rsl            want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,a5=1,a6=1,a8=1,a9=1,b0=1,b1=1,b2=1,b5=1,b6=1,b8=1,b9=1
+circuits/eq16/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/eq16/mutants/no_bus_repeater_0.rsl             want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a10=1,a11=1,a12=1,a13=1,a14=1,a9=1,b1=1,b10=1,b11=1,b12=1,b13=1,b14=1,b9=1
+circuits/eq16/mutants/no_output_torch.rsl               want REJECT  got REJECT   ok          tests fail too; cex all 0
+circuits/eq16/mutants/no_side_repeater_9.rsl            want REJECT  got REJECT   ok          tests fail too; cex a10=1,a11=1,a14=1,a15=1,a8=1,a9=1,b10=1,b11=1,b14=1,b15=1,b8=1,b9=1
+circuits/eq16/mutants/xor_compare_mode_8.rsl            want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a11=1,a12=1,a2=1,a3=1,a4=1,a5=1,a6=1,a8=1,a9=1,b0=1,b1=1,b11=1,b12=1,b2=1,b3=1,b4=1,b5=1,b6=1,b8=1,b9=1
+circuits/eq8/seed.rsl                                   want ACCEPT  got ACCEPT   ok          
+circuits/eq8/mutants/no_bus_repeater_0.rsl              want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1
+circuits/eq8/mutants/no_output_torch.rsl                want REJECT  got REJECT   ok          tests fail too; cex all 0
+circuits/eq8/mutants/no_side_repeater_5.rsl             want REJECT  got REJECT   ok          tests fail too; cex a1=1,a2=1,a3=1,a5=1,a6=1,a7=1,b1=1,b2=1,b3=1,b5=1,b6=1,b7=1
+circuits/eq8/mutants/xor_compare_mode_4.rsl             want REJECT  got REJECT   ok          tests fail too; cex a1=1,a4=1,a6=1,b1=1,b4=1,b6=1
+circuits/full_adder/seed.rsl                            want ACCEPT  got ACCEPT   ok          
+circuits/full_adder/cand_comparators.rsl                want ACCEPT  got ACCEPT   ok          blocks 236->71
+circuits/half_adder/seed.rsl                            want ACCEPT  got ACCEPT   ok          
+circuits/half_adder/cand_comparators.rsl                want ACCEPT  got ACCEPT   ok          blocks 96->34
+circuits/imply2/seed.rsl                                want ACCEPT  got ACCEPT   ok          
+circuits/imply2/cand_levers_on_blocks.rsl               want ACCEPT  got ACCEPT   ok          blocks 23->5
+circuits/maj3/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/maj3/cand_comparators.rsl                      want ACCEPT  got ACCEPT   ok          blocks 89->30
+circuits/maj3/cand_hillclimb.rsl                        want ACCEPT  got ACCEPT   ok          blocks 89->29
+circuits/mul10/                                         want -       got -        skipped     no seed.rsl yet
+circuits/mul10_array/                                   want -       got -        skipped     no seed.rsl yet
+circuits/mul10_wallace/                                 want -       got -        skipped     no seed.rsl yet
+circuits/mul11/                                         want -       got -        skipped     no seed.rsl yet
+circuits/mul11_array/                                   want -       got -        skipped     no seed.rsl yet
+circuits/mul11_wallace/                                 want -       got -        skipped     no seed.rsl yet
+circuits/mul12/                                         want -       got -        skipped     no seed.rsl yet
+circuits/mul12_array/                                   want -       got -        skipped     no seed.rsl yet
+circuits/mul12_wallace/                                 want -       got -        skipped     no seed.rsl yet
+circuits/mul13/                                         want -       got -        skipped     no seed.rsl yet
+circuits/mul13_array/                                   want -       got -        skipped     no seed.rsl yet
+circuits/mul13_wallace/                                 want -       got -        skipped     no seed.rsl yet
+circuits/mul14/                                         want -       got -        skipped     no seed.rsl yet
+circuits/mul14_array/                                   want -       got -        skipped     no seed.rsl yet
+circuits/mul14_wallace/                                 want -       got -        skipped     no seed.rsl yet
+circuits/mul15/                                         want -       got -        skipped     no seed.rsl yet
+circuits/mul15_array/                                   want -       got -        skipped     no seed.rsl yet
+circuits/mul15_wallace/                                 want -       got -        skipped     no seed.rsl yet
+circuits/mul16/                                         want -       got -        skipped     no seed.rsl yet
+circuits/mul16_array/                                   want -       got -        skipped     no seed.rsl yet
+circuits/mul16_wallace/                                 want -       got -        skipped     no seed.rsl yet
+circuits/mul2/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/mul2/mutants/and_compare_mode.rsl              want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,b1=1
+circuits/mul2/mutants/no_and_side_repeater.rsl          want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,b0=1
+circuits/mul2/mutants/no_carry_repeater.rsl             want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,b0=1,b1=1
+circuits/mul2/mutants/no_crossing_landing.rsl           want REJECT  got REJECT   ok          tests fail too; cex a0=1,b1=1
+circuits/mul3/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/mul3/mutants/c4_rotated.rsl                    want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b0=1,b1=1
+circuits/mul3/mutants/no_and_spur.rsl                   want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1
+circuits/mul3/mutants/no_generate_repeater.rsl          want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b0=1,b1=1
+circuits/mul3_array/seed.rsl                            want ACCEPT  got ACCEPT   ok          
+circuits/mul3_array/mutants/c4_rotated.rsl              want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b0=1,b1=1,b2=1
+circuits/mul3_array/mutants/no_and_spur.rsl             want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b0=1
+circuits/mul3_array/mutants/no_generate_repeater.rsl    want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b0=1,b1=1
+circuits/mul3_wallace/seed.rsl                          want ACCEPT  got ACCEPT   ok          
+circuits/mul3_wallace/mutants/c4_rotated.rsl            want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b0=1,b1=1,b2=1
+circuits/mul3_wallace/mutants/no_and_spur.rsl           want REJECT  got REJECT   ok          tests fail too; cex a1=1,a2=1
+circuits/mul3_wallace/mutants/no_generate_repeater.rsl  want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b0=1,b1=1
+circuits/mul4/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/mul4/mutants/c4_rotated.rsl                    want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,b0=1,b1=1,b2=1,b3=1
+circuits/mul4/mutants/no_and_spur.rsl                   want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1
+circuits/mul4/mutants/no_generate_repeater.rsl          want REJECT  got REJECT   ok          tests fail too; cex a1=1,a2=1,a3=1,b1=1,b2=1
+circuits/mul4_array/seed.rsl                            want ACCEPT  got ACCEPT   ok          
+circuits/mul4_array/mutants/c4_rotated.rsl              want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b0=1,b1=1,b2=1,b3=1
+circuits/mul4_array/mutants/no_and_spur.rsl             want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b0=1,b1=1
+circuits/mul4_array/mutants/no_generate_repeater.rsl    want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,a3=1,b1=1,b2=1,b3=1
+circuits/mul4_wallace/seed.rsl                          want ACCEPT  got ACCEPT   ok          
+circuits/mul4_wallace/mutants/c4_rotated.rsl            want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,a3=1,b1=1,b2=1,b3=1
+circuits/mul4_wallace/mutants/no_and_spur.rsl           want REJECT  got REJECT   ok          tests fail too; cex a0=1,a1=1,a2=1,b0=1
+circuits/mul4_wallace/mutants/no_generate_repeater.rsl  want REJECT  got REJECT   ok          tests fail too; cex a1=1,a2=1,b0=1,b1=1,b2=1,b3=1
+circuits/mul5/                                          want -       got -        skipped     no seed.rsl yet
+circuits/mul5_array/                                    want -       got -        skipped     no seed.rsl yet
+circuits/mul5_wallace/                                  want -       got -        skipped     no seed.rsl yet
+circuits/mul6/                                          want -       got -        skipped     no seed.rsl yet
+circuits/mul6_array/                                    want -       got -        skipped     no seed.rsl yet
+circuits/mul6_wallace/                                  want -       got -        skipped     no seed.rsl yet
+circuits/mul7/                                          want -       got -        skipped     no seed.rsl yet
+circuits/mul7_array/                                    want -       got -        skipped     no seed.rsl yet
+circuits/mul7_wallace/                                  want -       got -        skipped     no seed.rsl yet
+circuits/mul8/                                          want -       got -        skipped     no seed.rsl yet
+circuits/mul8_array/                                    want -       got -        skipped     no seed.rsl yet
+circuits/mul8_wallace/                                  want -       got -        skipped     no seed.rsl yet
+circuits/mul9/                                          want -       got -        skipped     no seed.rsl yet
+circuits/mul9_array/                                    want -       got -        skipped     no seed.rsl yet
+circuits/mul9_wallace/                                  want -       got -        skipped     no seed.rsl yet
+circuits/mux2/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/mux2/cand_comparators.rsl                      want ACCEPT  got ACCEPT   ok          blocks 43->18
+circuits/nand2/seed.rsl                                 want ACCEPT  got ACCEPT   ok          
+circuits/nand2/cand_levers_on_blocks.rsl                want ACCEPT  got ACCEPT   ok          blocks 21->7
+circuits/not/seed.rsl                                   want ACCEPT  got ACCEPT   ok          
+circuits/not/cand_lever_on_block.rsl                    want ACCEPT  got ACCEPT   ok          blocks 9->4
+circuits/or17/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/or17/cand_folded.rsl                           want ACCEPT  got ACCEPT   ok          blocks 73->57
+circuits/or17/cand_hillclimb.rsl                        want ACCEPT  got ACCEPT   ok          blocks 73->56
+circuits/or17/mutants/no_repeater.rsl                   want REJECT  got REJECT   ok          tests fail too; cex i3=1
+circuits/or24/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/or24/mutants/no_repeater_0.rsl                 want REJECT  got REJECT   ok          tests fail too; cex i9=1
+circuits/or32/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/or32/mutants/no_repeater_0.rsl                 want REJECT  got REJECT   ok          tests fail too; cex i11=1
+circuits/or32/mutants/no_repeater_1.rsl                 want REJECT  got REJECT   ok          tests fail too; cex i17=1
+circuits/sevenseg/seed.rsl                              want ACCEPT  got ACCEPT   ok          
+circuits/sevenseg/mutants/neck_wire.rsl                 want REJECT  got REJECT   ok          tests fail too; cex d1=1,d2=1
+circuits/sevenseg/mutants/no_lift_repeater.rsl          want REJECT  got REJECT   ok          tests fail too; cex d0=1,d1=1
+circuits/sevenseg/mutants/no_or_repeater.rsl            want REJECT  got REJECT   ok          tests fail too; cex d3=1
+circuits/sevenseg/mutants/no_prefix_torch.rsl           want REJECT  got REJECT   ok          tests fail too; cex d0=1,d1=1,d2=1,d3=1
+circuits/sevenseg/mutants/spine_repeater.rsl            want REJECT  got REJECT   ok          tests fail too; cex d0=1,d1=1,d3=1
+circuits/sevenseg/mutants/weight_repeater.rsl           want REJECT  got REJECT   ok          tests fail too; cex d0=1,d1=1,d3=1
+circuits/sevenseg2/seed.rsl                             want ACCEPT  got ACCEPT   ok          
+circuits/sevenseg2/mutants/neck_wire.rsl                want REJECT  got REJECT   ok          tests fail too; cex x0=1,x1=1,x3=1,x4=1,x5=1,x6=1,x7=1
+circuits/sevenseg2/mutants/no_lift_repeater.rsl         want REJECT  got REJECT   ok          tests fail too; cex x0=1,x4=1,x5=1,x6=1
+circuits/sevenseg2/mutants/no_or_repeater.rsl           want REJECT  got REJECT   ok          tests fail too; cex x3=1,x4=1,x5=1,x7=1
+circuits/sevenseg2/mutants/no_prefix_torch.rsl          want REJECT  got REJECT   ok          tests fail too; cex x0=1,x1=1,x2=1,x3=1,x4=1,x5=1,x6=1
+circuits/sevenseg2/mutants/spine_repeater.rsl           want REJECT  got REJECT   ok          tests fail too; cex x0=1,x1=1,x2=1,x4=1,x6=1
+circuits/sevenseg2/mutants/weight_repeater.rsl          want REJECT  got REJECT   ok          tests fail too; cex x0=1,x1=1,x3=1
+circuits/xnor2/seed.rsl                                 want ACCEPT  got ACCEPT   ok          
+circuits/xnor2/cand_comparators.rsl                     want ACCEPT  got ACCEPT   ok          blocks 53->34
+circuits/xnor2/cand_hillclimb.rsl                       want ACCEPT  got ACCEPT   ok          blocks 53->32
+circuits/xor2/seed.rsl                                  want ACCEPT  got ACCEPT   ok          
+circuits/xor2/cand_agent.rsl                            want ACCEPT  got ACCEPT   ok          blocks 51->35
+circuits/xor2/cand_comparators.rsl                      want ACCEPT  got ACCEPT   ok          blocks 51->33
+circuits/xor2/cand_hillclimb.rsl                        want ACCEPT  got ACCEPT   ok          blocks 51->31
+
+178/178 as expected
+python3 tools/run_adversarial.py
+miter name clash (g_y)                      want REJECT got REJECT first fail prove          ok
+multi-bit output                            want REJECT got REJECT first fail ports          ok
+comma-continued port list                   want REJECT got REJECT first fail ports          ok
+x in spec is not a don't-care               want REJECT got REJECT first fail prove          ok
+undriven spec output                        want REJECT got REJECT first fail prove          ok
+sequential spec (flip-flop)                 want REJECT got REJECT first fail ports          ok
+sequential spec (latch)                     want REJECT got REJECT first fail ports          ok
+port names clash with model wires           want REJECT got REJECT first fail ports          ok
+floating wire                               want REJECT got REJECT first fail extract        ok
+wire on a lever                             want REJECT got REJECT first fail extract        ok
+duplicate lever name                        want REJECT got REJECT first fail extract        ok
+arithmetic in spec is certified             want ACCEPT got ACCEPT first fail None           ok
+stale certificate in a reused --keep dir    want REJECT got REJECT first fail certify        ok
+spec defines a module named like the model  want REJECT got REJECT first fail prove          ok
+spec defines a module named like the miter  want REJECT got REJECT first fail prove          ok
+implicit net in spec                        want REJECT got REJECT first fail prove          ok
+forged LRAT proof (lying solver)            want REJECT got REJECT first fail certify        ok
+solver rewrites the CNF it was given        want REJECT got REJECT first fail certify        ok
+combinational loop in spec                  want REJECT got REJECT first fail certify        ok
+x from an out-of-range index                want REJECT got REJECT first fail certify        ok
+division by zero in spec                    want REJECT got REJECT first fail certify        ok
+verified checker missing (cake_lpr)         want REJECT got REJECT first fail certify        ok
+
+22/22 as expected

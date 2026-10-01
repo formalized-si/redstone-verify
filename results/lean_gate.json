@@ -1,0 +1,2484 @@
+{
+ "layouts": [
+  {
+   "layout": "circuits/add12/mutants/c4_rotated_6.rsl",
+   "circuit": "add12",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 13.152,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add12/mutants/no_carry_repeater_6.rsl",
+   "circuit": "add12",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 13.083,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add12/mutants/no_generate_repeater_6.rsl",
+   "circuit": "add12",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 12.953,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add12/mutants/no_side_repeater_6.rsl",
+   "circuit": "add12",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 13.049,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add12/mutants/xor_compare_mode_6.rsl",
+   "circuit": "add12",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 13.314,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add12/seed.rsl",
+   "circuit": "add12",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 15.415,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/add12_cla/mutants/no_carry_repeater_6.rsl",
+   "circuit": "add12_cla",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 12.546,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add12_cla/mutants/no_side_repeater_6.rsl",
+   "circuit": "add12_cla",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 12.525,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add12_cla/mutants/xor_compare_mode_6.rsl",
+   "circuit": "add12_cla",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 12.538,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add12_cla/seed.rsl",
+   "circuit": "add12_cla",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 14.55,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/add12_ks/mutants/no_carry_repeater_6.rsl",
+   "circuit": "add12_ks",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 12.403,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add12_ks/mutants/no_side_repeater_6.rsl",
+   "circuit": "add12_ks",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 12.731,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add12_ks/mutants/xor_compare_mode_6.rsl",
+   "circuit": "add12_ks",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 12.745,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add12_ks/seed.rsl",
+   "circuit": "add12_ks",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 14.417,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/add15/mutants/c4_rotated_7.rsl",
+   "circuit": "add15",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 18.588,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add15/mutants/no_carry_repeater_7.rsl",
+   "circuit": "add15",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 18.428,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add15/mutants/no_generate_repeater_7.rsl",
+   "circuit": "add15",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 18.751,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add15/mutants/no_side_repeater_7.rsl",
+   "circuit": "add15",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 18.962,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add15/mutants/xor_compare_mode_7.rsl",
+   "circuit": "add15",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 18.992,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add15/seed.rsl",
+   "circuit": "add15",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 21.831,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/add15_cla/mutants/no_carry_repeater_7.rsl",
+   "circuit": "add15_cla",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 18.246,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add15_cla/mutants/no_side_repeater_7.rsl",
+   "circuit": "add15_cla",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 18.296,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add15_cla/mutants/xor_compare_mode_7.rsl",
+   "circuit": "add15_cla",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 18.469,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add15_cla/seed.rsl",
+   "circuit": "add15_cla",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 21.111,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/add15_ks/mutants/no_carry_repeater_7.rsl",
+   "circuit": "add15_ks",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 18.139,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add15_ks/mutants/no_side_repeater_7.rsl",
+   "circuit": "add15_ks",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 18.484,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add15_ks/mutants/xor_compare_mode_7.rsl",
+   "circuit": "add15_ks",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 18.619,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add15_ks/seed.rsl",
+   "circuit": "add15_ks",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 21.22,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/add4/mutants/c4_rotated_2.rsl",
+   "circuit": "add4",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.835,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add4/mutants/no_carry_repeater_2.rsl",
+   "circuit": "add4",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.844,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add4/mutants/no_generate_repeater_2.rsl",
+   "circuit": "add4",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.773,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add4/mutants/no_side_repeater_2.rsl",
+   "circuit": "add4",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.798,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add4/mutants/xor_compare_mode_2.rsl",
+   "circuit": "add4",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.873,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add4/seed.rsl",
+   "circuit": "add4",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 3.411,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/add4_cla/mutants/no_carry_repeater_2.rsl",
+   "circuit": "add4_cla",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.767,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add4_cla/mutants/no_side_repeater_2.rsl",
+   "circuit": "add4_cla",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.742,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add4_cla/mutants/xor_compare_mode_2.rsl",
+   "circuit": "add4_cla",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.764,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add4_cla/seed.rsl",
+   "circuit": "add4_cla",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 3.329,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/add4_ks/mutants/no_carry_repeater_2.rsl",
+   "circuit": "add4_ks",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.763,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add4_ks/mutants/no_side_repeater_2.rsl",
+   "circuit": "add4_ks",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.669,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add4_ks/mutants/xor_compare_mode_2.rsl",
+   "circuit": "add4_ks",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.768,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add4_ks/seed.rsl",
+   "circuit": "add4_ks",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 3.316,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/add8/mutants/c4_rotated_4.rsl",
+   "circuit": "add8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 7.0,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add8/mutants/no_carry_repeater_4.rsl",
+   "circuit": "add8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 6.92,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add8/mutants/no_generate_repeater_4.rsl",
+   "circuit": "add8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 6.891,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add8/mutants/no_side_repeater_4.rsl",
+   "circuit": "add8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 7.276,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add8/mutants/xor_compare_mode_4.rsl",
+   "circuit": "add8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 7.364,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add8/seed.rsl",
+   "circuit": "add8",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 8.123,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/add8_cla/mutants/no_carry_repeater_4.rsl",
+   "circuit": "add8_cla",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 7.067,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add8_cla/mutants/no_side_repeater_4.rsl",
+   "circuit": "add8_cla",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 6.648,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add8_cla/mutants/xor_compare_mode_4.rsl",
+   "circuit": "add8_cla",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 6.723,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add8_cla/seed.rsl",
+   "circuit": "add8_cla",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 8.496,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/add8_ks/mutants/no_carry_repeater_4.rsl",
+   "circuit": "add8_ks",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 6.625,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add8_ks/mutants/no_side_repeater_4.rsl",
+   "circuit": "add8_ks",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 6.63,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add8_ks/mutants/xor_compare_mode_4.rsl",
+   "circuit": "add8_ks",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 6.664,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/add8_ks/seed.rsl",
+   "circuit": "add8_ks",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 7.975,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/alu4/mutants/binv_compare_mode_2.rsl",
+   "circuit": "alu4",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 6.058,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu4/mutants/no_carry_repeater_2.rsl",
+   "circuit": "alu4",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 5.99,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu4/mutants/no_final_kill.rsl",
+   "circuit": "alu4",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 7.412,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu4/mutants/no_kill_block_2.rsl",
+   "circuit": "alu4",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 7.351,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu4/mutants/no_q_side_repeater.rsl",
+   "circuit": "alu4",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 6.077,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu4/mutants/no_sa_injection_2.rsl",
+   "circuit": "alu4",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 5.964,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu4/mutants/xor_compare_mode_2.rsl",
+   "circuit": "alu4",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 6.006,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu4/seed.rsl",
+   "circuit": "alu4",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 7.082,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/alu8/mutants/binv_compare_mode_4.rsl",
+   "circuit": "alu8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 16.225,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu8/mutants/no_carry_repeater_4.rsl",
+   "circuit": "alu8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 16.635,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu8/mutants/no_final_kill.rsl",
+   "circuit": "alu8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 20.838,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu8/mutants/no_kill_block_4.rsl",
+   "circuit": "alu8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 21.049,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu8/mutants/no_q_side_repeater.rsl",
+   "circuit": "alu8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 16.489,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu8/mutants/no_sa_injection_4.rsl",
+   "circuit": "alu8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 16.438,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu8/mutants/xor_compare_mode_4.rsl",
+   "circuit": "alu8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 16.368,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/alu8/seed.rsl",
+   "circuit": "alu8",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 19.156,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/and24/mutants/no_repeater_0.rsl",
+   "circuit": "and24",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 1.728,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/and24/mutants/no_repeater_1.rsl",
+   "circuit": "and24",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 1.754,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/and24/mutants/no_repeater_2.rsl",
+   "circuit": "and24",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 1.729,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/and24/seed.rsl",
+   "circuit": "and24",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 2.162,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/and2/cand_comparator.rsl",
+   "circuit": "and2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.425,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/and2/cand_hillclimb.rsl",
+   "circuit": "and2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.422,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/and2/mutants/long_side_wire.rsl",
+   "circuit": "and2",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 0.441,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/and2/seed.rsl",
+   "circuit": "and2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.424,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/and32/mutants/no_repeater_0.rsl",
+   "circuit": "and32",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.354,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/and32/mutants/no_repeater_1.rsl",
+   "circuit": "and32",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.363,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/and32/mutants/no_repeater_2.rsl",
+   "circuit": "and32",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.302,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/and32/mutants/no_repeater_3.rsl",
+   "circuit": "and32",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.397,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/and32/seed.rsl",
+   "circuit": "and32",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 2.91,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/c17/cand_comparators.rsl",
+   "circuit": "c17",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.589,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/c17/seed.rsl",
+   "circuit": "c17",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.686,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/dec2to4/cand_comparators.rsl",
+   "circuit": "dec2to4",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.48,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/dec2to4/seed.rsl",
+   "circuit": "dec2to4",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.477,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq12/mutants/no_bus_repeater_0.rsl",
+   "circuit": "eq12",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.851,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq12/mutants/no_output_torch.rsl",
+   "circuit": "eq12",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 3.499,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq12/mutants/no_side_repeater_7.rsl",
+   "circuit": "eq12",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.867,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq12/mutants/xor_compare_mode_6.rsl",
+   "circuit": "eq12",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.916,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq12/seed.rsl",
+   "circuit": "eq12",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 3.6,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/eq16/mutants/no_bus_repeater_0.rsl",
+   "circuit": "eq16",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 4.047,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq16/mutants/no_output_torch.rsl",
+   "circuit": "eq16",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 5.146,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq16/mutants/no_side_repeater_9.rsl",
+   "circuit": "eq16",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 4.119,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq16/mutants/xor_compare_mode_8.rsl",
+   "circuit": "eq16",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 4.205,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq16/seed.rsl",
+   "circuit": "eq16",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 5.074,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/eq8/mutants/no_bus_repeater_0.rsl",
+   "circuit": "eq8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 1.856,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq8/mutants/no_output_torch.rsl",
+   "circuit": "eq8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 2.231,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq8/mutants/no_side_repeater_5.rsl",
+   "circuit": "eq8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 1.885,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq8/mutants/xor_compare_mode_4.rsl",
+   "circuit": "eq8",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 1.941,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/eq8/seed.rsl",
+   "circuit": "eq8",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 2.378,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/full_adder/cand_comparators.rsl",
+   "circuit": "full_adder",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.519,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/full_adder/seed.rsl",
+   "circuit": "full_adder",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.53,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/half_adder/cand_comparators.rsl",
+   "circuit": "half_adder",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.45,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/half_adder/seed.rsl",
+   "circuit": "half_adder",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.446,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/imply2/cand_levers_on_blocks.rsl",
+   "circuit": "imply2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.411,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/imply2/seed.rsl",
+   "circuit": "imply2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.415,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/maj3/cand_comparators.rsl",
+   "circuit": "maj3",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.467,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/maj3/cand_hillclimb.rsl",
+   "circuit": "maj3",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.469,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/maj3/seed.rsl",
+   "circuit": "maj3",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.446,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul2/mutants/and_compare_mode.rsl",
+   "circuit": "mul2",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 0.952,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul2/mutants/no_and_side_repeater.rsl",
+   "circuit": "mul2",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 1.187,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul2/mutants/no_carry_repeater.rsl",
+   "circuit": "mul2",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 1.614,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul2/mutants/no_crossing_landing.rsl",
+   "circuit": "mul2",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 1.25,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul2/seed.rsl",
+   "circuit": "mul2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 1.135,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul3/mutants/c4_rotated.rsl",
+   "circuit": "mul3",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 21.207,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul3/mutants/no_and_spur.rsl",
+   "circuit": "mul3",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 7.664,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul3/mutants/no_generate_repeater.rsl",
+   "circuit": "mul3",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 11.702,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul3/seed.rsl",
+   "circuit": "mul3",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 11.892,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul3_array/mutants/c4_rotated.rsl",
+   "circuit": "mul3_array",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 20.754,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul3_array/mutants/no_and_spur.rsl",
+   "circuit": "mul3_array",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 7.064,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul3_array/mutants/no_generate_repeater.rsl",
+   "circuit": "mul3_array",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 11.094,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul3_array/seed.rsl",
+   "circuit": "mul3_array",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 11.159,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul3_wallace/mutants/c4_rotated.rsl",
+   "circuit": "mul3_wallace",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 20.864,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul3_wallace/mutants/no_and_spur.rsl",
+   "circuit": "mul3_wallace",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 7.123,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul3_wallace/mutants/no_generate_repeater.rsl",
+   "circuit": "mul3_wallace",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 11.324,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul3_wallace/seed.rsl",
+   "circuit": "mul3_wallace",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 11.559,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul4/mutants/c4_rotated.rsl",
+   "circuit": "mul4",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 75.618,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul4/mutants/no_and_spur.rsl",
+   "circuit": "mul4",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 30.817,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul4/mutants/no_generate_repeater.rsl",
+   "circuit": "mul4",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 46.665,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul4/seed.rsl",
+   "circuit": "mul4",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 94.698,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul4_array/mutants/c4_rotated.rsl",
+   "circuit": "mul4_array",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 118.091,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul4_array/mutants/no_and_spur.rsl",
+   "circuit": "mul4_array",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 29.424,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul4_array/mutants/no_generate_repeater.rsl",
+   "circuit": "mul4_array",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 44.794,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul4_array/seed.rsl",
+   "circuit": "mul4_array",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 116.247,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul4_wallace/mutants/c4_rotated.rsl",
+   "circuit": "mul4_wallace",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 74.201,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul4_wallace/mutants/no_and_spur.rsl",
+   "circuit": "mul4_wallace",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 30.57,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul4_wallace/mutants/no_generate_repeater.rsl",
+   "circuit": "mul4_wallace",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 45.903,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mul4_wallace/seed.rsl",
+   "circuit": "mul4_wallace",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 92.03,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mux2/cand_comparators.rsl",
+   "circuit": "mux2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.448,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/mux2/seed.rsl",
+   "circuit": "mux2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.443,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/nand2/cand_levers_on_blocks.rsl",
+   "circuit": "nand2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.416,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/nand2/seed.rsl",
+   "circuit": "nand2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.418,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/not/cand_lever_on_block.rsl",
+   "circuit": "not",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.406,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/not/seed.rsl",
+   "circuit": "not",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.409,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/or17/cand_folded.rsl",
+   "circuit": "or17",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 1.064,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/or17/cand_hillclimb.rsl",
+   "circuit": "or17",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 1.071,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/or17/mutants/no_repeater.rsl",
+   "circuit": "or17",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 0.853,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/or17/seed.rsl",
+   "circuit": "or17",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 1.068,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/or24/mutants/no_repeater_0.rsl",
+   "circuit": "or24",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 0.959,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/or24/seed.rsl",
+   "circuit": "or24",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 1.317,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/or32/mutants/no_repeater_0.rsl",
+   "circuit": "or32",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 1.176,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/or32/mutants/no_repeater_1.rsl",
+   "circuit": "or32",
+   "mutant": true,
+   "accepted": false,
+   "route": "bv_decide",
+   "seconds": 1.225,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/or32/seed.rsl",
+   "circuit": "or32",
+   "mutant": false,
+   "accepted": true,
+   "route": "bv_decide",
+   "seconds": 1.638,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound",
+    "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg2/mutants/neck_wire.rsl",
+   "circuit": "sevenseg2",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 20.162,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg2/mutants/no_lift_repeater.rsl",
+   "circuit": "sevenseg2",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 91.649,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg2/mutants/no_or_repeater.rsl",
+   "circuit": "sevenseg2",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 31.338,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg2/mutants/no_prefix_torch.rsl",
+   "circuit": "sevenseg2",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 337.379,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg2/mutants/spine_repeater.rsl",
+   "circuit": "sevenseg2",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 50.728,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg2/mutants/weight_repeater.rsl",
+   "circuit": "sevenseg2",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 90.341,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg2/seed.rsl",
+   "circuit": "sevenseg2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 147.862,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg/mutants/neck_wire.rsl",
+   "circuit": "sevenseg",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 5.182,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg/mutants/no_lift_repeater.rsl",
+   "circuit": "sevenseg",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 5.848,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg/mutants/no_or_repeater.rsl",
+   "circuit": "sevenseg",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 5.37,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg/mutants/no_prefix_torch.rsl",
+   "circuit": "sevenseg",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 9.12,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg/mutants/spine_repeater.rsl",
+   "circuit": "sevenseg",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 5.462,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg/mutants/weight_repeater.rsl",
+   "circuit": "sevenseg",
+   "mutant": true,
+   "accepted": false,
+   "route": "kernel",
+   "seconds": 5.739,
+   "proved": false,
+   "axioms": [
+    "propext",
+    "sorryAx",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/sevenseg/seed.rsl",
+   "circuit": "sevenseg",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 7.669,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/xnor2/cand_comparators.rsl",
+   "circuit": "xnor2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.453,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/xnor2/cand_hillclimb.rsl",
+   "circuit": "xnor2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.45,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/xnor2/seed.rsl",
+   "circuit": "xnor2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.442,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/xor2/cand_agent.rsl",
+   "circuit": "xor2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.44,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/xor2/cand_comparators.rsl",
+   "circuit": "xor2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.442,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/xor2/cand_hillclimb.rsl",
+   "circuit": "xor2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.451,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  {
+   "layout": "circuits/xor2/seed.rsl",
+   "circuit": "xor2",
+   "mutant": false,
+   "accepted": true,
+   "route": "kernel",
+   "seconds": 0.447,
+   "proved": true,
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ]
+  }
+ ],
+ "lean_seconds": 2705.7,
+ "total_seconds": 5059.4
+}

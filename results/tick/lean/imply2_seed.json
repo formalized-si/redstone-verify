@@ -1,0 +1,21 @@
+{
+  "layout": "circuits/imply2/seed.rsl",
+  "name": "imply2__seed",
+  "nodes": 4,
+  "T_bound": 3,
+  "settle": {
+    "T": 3,
+    "proved": true,
+    "seconds": 21.5
+  },
+  "glitch": {
+    "y": {
+      "glitch_free": true
+    }
+  },
+  "tight": {
+    "T-1": 2,
+    "fails": true,
+    "seconds": 6.8
+  }
+}

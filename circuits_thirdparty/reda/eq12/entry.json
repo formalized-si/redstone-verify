@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/eq12/spec.v",
+ "top": "eq12",
+ "circuit": "eq12",
+ "tool_input": "circuits_thirdparty/reda/eq12/tool_input.v",
+ "io": "tool pinout"
+}

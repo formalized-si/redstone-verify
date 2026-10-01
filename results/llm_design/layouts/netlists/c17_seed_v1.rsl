@@ -1,0 +1,14 @@
+name: c17_seed
+% textbook: every NAND = two block+torch inverters whose outputs wire-OR
+% stages left->right: (N10,N11) (N16,N19) (N22,N23); N2/N7 levers sit mid-layout, N10 runs along row 1
+layer
+L:N1  w     w     #     tE    w     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+.     .     .     .     .     w     w     w     w     w     w     w     w     w     w     w     w     #     tE    w     .     .
+.     w     w     #     tE    w     .     .     .     .     .     .     .     .     .     .     .     .     .     w     w     O:N22
+L:N3  w     .     .     .     .     .     .     L:N2  w     #     tE    w     .     w     w     w     #     tE    w     .     .
+.     w     w     #     tE    w     .     .     .     .     .     .     w     w     w     .     .     .     .     .     .     .
+.     .     .     .     .     w     w     w     w     w     #     tE    w     .     w     w     w     #     tE    w     .     .
+L:N6  w     w     #     tE    w     .     w     .     .     .     .     .     .     .     .     .     .     .     w     w     O:N23
+.     .     .     .     .     .     .     w     w     w     #     tE    w     .     w     w     w     #     tE    w     .     .
+.     .     .     .     .     .     .     .     .     .     .     .     w     w     w     .     .     .     .     .     .     .
+.     .     .     .     .     .     .     .     L:N7  w     #     tE    w     .     .     .     .     .     .     .     .     .

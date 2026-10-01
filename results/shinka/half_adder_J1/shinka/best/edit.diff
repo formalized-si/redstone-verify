@@ -1,0 +1,39 @@
+--- a/original.py
++++ b/original.py
+@@ -1,22 +1,23 @@
+ # EVOLVE-BLOCK-START
+ LAYOUT = '''
+-name: half_adder_seed
+-% textbook cells: XOR = 3-torch (m=NOR(a,b), p=NOR(a,m), q=NOR(b,m), s=p|q); AND = NOR(NOT a, NOT b)
++name: ha_cand_v4
++% XOR: C1=a-b, C2=b-a strongly power block X; hops use repeater -> via block -> dust.
++% V dust on X exports s at L2 through two repeaters: N -> lamp s, S -> side of C3 (c = b - s).
+ layer
+-w    w    w    w    #    tE   w    .    .    .    .
+-w    .    .    .    w    .    w    .    .    .    .
+-L:a  w    #    tE   w    .    w    .    .    .    .
+-w    .    w    .    w    .    w    w    O:s  .    .
+-w    .    w    .    w    .    w    .    .    .    .
+-w    .    L:b  w    #    tE   w    .    .    .    .
+-w    .    w    .    .    .    .    .    .    .    .
+-w    .    w    .    .    .    .    .    .    .    .
+-w    .    w    w    #    tE   w    .    .    .    .
+-w    .    .    .    .    .    w    w    #    tE   O:c
+-w    w    w    w    #    tE   w    .    .    .    .
++.    .    .    .    .
++L:a  r1E  #    w    .
++w    sE   #    sW   w
++.    w    #    r1W  #
++.    .    #    #    #
++layer
++.    .    O:s  .    .
++.    .    r1N  .    .
++.    .    w    .    .
++.    .    r1S  .    L:b
++.    O:c  sW   w    w
+ '''
+ # EVOLVE-BLOCK-END
+ 
+ 
+ def run_experiment():
+     return LAYOUT

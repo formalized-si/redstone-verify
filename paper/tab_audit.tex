@@ -1,0 +1,37 @@
+\begin{table}[t]
+\caption{Adversarial audit of the funnel. ``Before'' is measured by running the older code on the same input
+(epoch 0 unless marked 0.1, the version after the first fixes); ``now'' is the verdict and the first failing stage.
+The five cases before the last were found while rebuilding the certificate. $^\dagger$A lying solver: the circuit is correct,
+but the certificate could be forged. The correct verdict is \REJ{} except for ``arithmetic in spec is certified''.}
+\label{tab:audit}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.43\columnwidth}p{0.3\columnwidth}l@{}}
+\toprule
+case & before & now \\
+\midrule
+miter name clash (g\_y) & \ACC{} + certificate & \REJ{} @prove \\
+multi-bit output & \ACC{} + certificate & \REJ{} @ports \\
+comma-continued port list & \ACC{} + certificate & \REJ{} @ports \\
+x in spec is not a don't-care & proof passed; then crash & \REJ{} @prove \\
+undriven spec output & crash & \REJ{} @prove \\
+sequential spec (flip-flop) & \REJ{}, wrong reason & \REJ{} @ports \\
+sequential spec (latch) & crash & \REJ{} @ports \\
+port names clash with model wires & crash & \REJ{} @ports \\
+floating wire & \ACC{} + certificate & \REJ{} @extract \\
+wire on a lever & \ACC{} + certificate & \REJ{} @extract \\
+duplicate lever name & \REJ{}, confusing & \REJ{} @extract \\
+arithmetic in spec is certified & \REJ{} (no certificate) & \ACC{} \\
+stale certificate in a reused --keep dir & \ACC{}, stale certificate & \REJ{} @certify \\
+spec defines a module named like the model & \REJ{} (held) & \REJ{} @prove \\
+spec defines a module named like the miter & \REJ{} (held) & \REJ{} @prove \\
+implicit net in spec & \REJ{} (held) & \REJ{} @prove \\
+forged LRAT proof (lying solver) & forged proof accepted$^\dagger$ & \REJ{} @certify \\
+solver rewrites the CNF it was given & certificate for a swapped CNF$^\dagger$ & \REJ{} @certify \\
+combinational loop in spec & proof vacuous; \REJ{} by accident & \REJ{} @certify \\
+x from an out-of-range index & \REJ{} by accident & \REJ{} @certify \\
+division by zero in spec & \ACC{} + certificate (0.1) & \REJ{} @certify \\
+verified checker missing (cake\_lpr) & \ACC{}, cake\_lpr optional & \REJ{} @certify \\
+\bottomrule
+\end{tabular}
+\end{table}

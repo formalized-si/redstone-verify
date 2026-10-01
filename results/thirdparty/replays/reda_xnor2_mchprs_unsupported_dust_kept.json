@@ -1,0 +1,1 @@
+{"backend":"redstone","exhaustive":true,"inputs":["a","b"],"outputs":["y"],"rows":[{"glitches":0,"in":0,"out":{"y":0},"quiet":true,"settle_ticks":0},{"glitches":0,"in":1,"out":{"y":0},"quiet":true,"settle_ticks":3},{"glitches":0,"in":2,"out":{"y":0},"quiet":true,"settle_ticks":3},{"glitches":0,"in":3,"out":{"y":1},"quiet":true,"settle_ticks":4}]}

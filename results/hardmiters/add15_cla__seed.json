@@ -1,0 +1,152 @@
+{
+ "layout": "circuits/add15_cla/seed.rsl",
+ "spec": "circuits/add15_cla/spec.v",
+ "top": "add15_cla",
+ "cap_s": 600,
+ "load_start": [
+  24.9,
+  17.7,
+  9.5
+ ],
+ "date": "2026-09-28 20:20",
+ "extract_s": 0.078,
+ "blocks": 2624,
+ "volume": 5880,
+ "bbox": [
+  196,
+  2,
+  15
+ ],
+ "inputs": 31,
+ "outputs": 16,
+ "graph_nodes": 1320,
+ "components": 225,
+ "nodes_non_wire": 272,
+ "critical_path_rt": 34,
+ "layout_sha256": "1f32097f8d6e19c4fef9272c4357877cf6bb3b74bab647512404d75f52b84082",
+ "spec_sha256": "e616441bb544c1c2fcbfc523b31bddb1c54427a7034f05a453373931af9de4db",
+ "prove": {
+  "verdict": "proved",
+  "s": 0.851,
+  "cpu": 0.847
+ },
+ "certify": {
+  "aig_inputs": 3451,
+  "aig_ands": 51110,
+  "cnf_vars": 54562,
+  "cnf_clauses": 153332,
+  "cnf_bytes": 2615337,
+  "lrat_bytes": 4056117,
+  "lrat_lemmas": 39676,
+  "checkers": {
+   "rup_check": "VERIFIED",
+   "lrat-check": "VERIFIED",
+   "cake_lpr": "VERIFIED"
+  },
+  "verdict": "proved",
+  "step_s": {
+   "yosys_aiger": 3.431,
+   "aig2cnf": 0.339,
+   "cadical": 0.932,
+   "rup_check": 1.764,
+   "lrat-check": 0.197,
+   "cake_lpr": 0.886
+  },
+  "step_cpu": {
+   "yosys_aiger": 3.962,
+   "aig2cnf": 0.337,
+   "cadical": 0.931,
+   "rup_check": 1.763,
+   "lrat-check": 0.196,
+   "cake_lpr": 0.884
+  },
+  "total_s": 7.549,
+  "total_cpu": 8.073
+ },
+ "abc": {
+  "verdict": "proved",
+  "s": 0.613,
+  "cpu": 0.612,
+  "abc_reported_s": 0.56,
+  "message": "Networks are equivalent.  Time =     0.56 sec"
+ },
+ "funnel": {
+  "s": 61.374,
+  "cpu": 59.365,
+  "verdict": "ACCEPT",
+  "stages": {
+   "extract": {
+    "ok": true,
+    "s": 0.0493,
+    "msg": "1320 graph nodes"
+   },
+   "subset": {
+    "ok": true,
+    "s": 0.0414,
+    "msg": "combinational, supported components"
+   },
+   "ports": {
+    "ok": true,
+    "s": 0.0243,
+    "msg": "31 inputs, 16 outputs, all 1-bit"
+   },
+   "prove": {
+    "ok": true,
+    "s": 0.795,
+    "msg": "SAT: miter output unreachable for all inputs"
+   },
+   "certify": {
+    "ok": true,
+    "s": 7.7561,
+    "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr"
+   },
+   "cosim_redstone": {
+    "ok": true,
+    "s": 22.2593,
+    "msg": "4096 random vectors, model==engine; engine vs spec: agree"
+   },
+   "cosim_redpiler": {
+    "ok": true,
+    "s": 30.3807,
+    "msg": "4096 random vectors, model==engine; engine vs spec: agree"
+   }
+  },
+  "metrics": {
+   "blocks": 2624,
+   "volume": 5880,
+   "bbox": [
+    196,
+    2,
+    15
+   ],
+   "components": 225,
+   "critical_path_rt": {
+    "cout": 34,
+    "s0": 5,
+    "s1": 8,
+    "s10": 26,
+    "s11": 28,
+    "s12": 30,
+    "s13": 32,
+    "s14": 34,
+    "s2": 10,
+    "s3": 12,
+    "s4": 14,
+    "s5": 16,
+    "s6": 18,
+    "s7": 20,
+    "s8": 22,
+    "s9": 24
+   },
+   "max_settle_ticks": 30,
+   "glitches": 24711
+  }
+ },
+ "load_end": [
+  25.7,
+  19.6,
+  10.8
+ ],
+ "skipped": {},
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

@@ -1,0 +1,4 @@
+name: buffer_gy
+% a plain wire: y = g_y, which is NOT the constant 0 of the spec
+layer
+L:g_y w w w O:y

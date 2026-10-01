@@ -1,0 +1,36 @@
+{
+  "recovered_on": "2026-09-29",
+  "source": "build-host:wt/exp-mul",
+  "driver_sha256": "363e0db03c9d0e29f55c80d04e546679859444547d39bbf97f27b52de4ce6aba",
+  "driver_matches_remote": true,
+  "original_records_byte_identical": true,
+  "added_records": {
+    "prep/mul15_array.json": "cd4c8cf156274d12139aafcbcc575c080d254cd66f58bfe2a300ca212c81d5f9",
+    "sat/mul11_array__s0__par.json": "e4bb1742475a73f0edd59a8d02498054a23f332070d2de1334a4be56fe06c473",
+    "sat/mul11_array__s0__solo.json": "c6a981ce42c6ba067f581a9ca99145daa4fa1291229bc2c1d2f19239ade98a0b",
+    "sat/mul12__s0.json": "5d162918f72d22473fc63ea5943f18ed44087687810e4a885bb8c51ee73d3d44",
+    "sat/mul12__s1.json": "f55db247c3271c162534e75e54f685d7fc07fffcb5f42da0551a3ef8142d024d",
+    "sat/mul12__s2.json": "ad908076872c4c15b62e86e40ef63ea23a9d41dccc7ab25e9424482ccc781e6e",
+    "sat/mul12_wallace__s0.json": "9f2c9da790273e76235649c8c073f58ed1a8bc8f1736f92495b183719e7b718b",
+    "sat/mul12_wallace__s1.json": "c9bee4f9fc2471924bc681e930759eefc76368d2ab053bbb888a2bff1877aeff",
+    "sat/mul12_wallace__s2.json": "576cfea31b8fe245d6d29c20269abc82729146d3a08d208858b8225866602fd3",
+    "sat/mul13__s0.json": "b244b0f864cc19bc41d574f946ca399c4fbb2e109f7f1506d5a485e7e9a1246e",
+    "sat/mul13_array__s0.json": "6abbfc684a6151d4e6384da2d07c592456ca306cfe67576c48e11312d2e3914a",
+    "sat/mul13_array__s1.json": "48da777374ba82b2ea086ff97c16d0324c1792c8d2474781d02dc91aee1983d6",
+    "sat/mul13_array__s2.json": "b06f94d948fbc5483f7b7812c4c213fdf198ad563d5a795bfcba70cbbe27c079",
+    "sat/mul13_wallace__s0.json": "c965b5b37711dce897cd030b75bbe34e04ef8ac36d24b6bf14e8ef0854c94f81",
+    "sat/mul15_array__s0.json": "806976cbb30169805c71f395c91e87ba9d73aaa174724d4af42298709701e345",
+    "sat/mul15_array__s1.json": "a997390b429ddad3991017619f1c961057585f8aaba24d169fb35560eb42ce55",
+    "sat/mul15_array__s2.json": "3c109dd49358421475f283c9c768758aecbfad98066e70f54e3d7685ca363d81",
+    "sat/mul9__s0__par.json": "3fe30333353a7fe85938f39362babe14f1337e96b969d90f4feee1f7d8027c22",
+    "sat/mul9__s0__solo.json": "d6b2aee99fef822e78a381f65dcbd6529d6d952b6d2f5c69b574296d59b421bd",
+    "sat/mul9_wallace__s0__par.json": "007e37bc0eebb55512eb9ecc48b7f9b5616fe7f7668362e4f15f65f0a8044279",
+    "sat/mul9_wallace__s0__solo.json": "c2430c65fd88e46b61a5c2860268eb480abb9ee189d3e794e096f42ce84f258e"
+  },
+  "limitations": [
+    "Recovered records, not new executions.",
+    "Exact historical source revision and ABC version remain unrecorded.",
+    "Wallace solo/parallel runs measure solving only, without certificate checking.",
+    "Parallel calibration uses 13 driver processes; it does not saturate all 32 logical CPUs."
+  ]
+}

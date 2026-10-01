@@ -1,0 +1,523 @@
+{
+ "n_faulty": 45,
+ "n_ok": 6,
+ "methods": {
+  "gate_cosim": {
+   "label": "gate co-simulation (2n+2 structured + 4096 random)",
+   "detected": 25,
+   "n": 45,
+   "ci95": [
+    0.39997349640367885,
+    0.7035560761341417
+   ],
+   "median_time_s": 10.2308,
+   "median_time_with_frontend_s": 10.2308,
+   "false_alarms": 0,
+   "extra": false
+  },
+  "s1": {
+   "label": "S1: zero, ones, walking 1, walking 0",
+   "detected": 0,
+   "n": 45,
+   "ci95": [
+    0.0,
+    0.07870510040684303
+   ],
+   "median_time_s": 0.0864,
+   "median_time_with_frontend_s": 0.0864,
+   "false_alarms": 0,
+   "extra": false
+  },
+  "s2": {
+   "label": "S2: S1 + all 2-hot and 2-cold",
+   "detected": 0,
+   "n": 45,
+   "ci95": [
+    0.0,
+    0.07870510040684303
+   ],
+   "median_time_s": 1.027,
+   "median_time_with_frontend_s": 1.027,
+   "false_alarms": 0,
+   "extra": false
+  },
+  "s3": {
+   "label": "S3 (extra): all-propagate patterns, one bit flipped",
+   "detected": 45,
+   "n": 45,
+   "ci95": [
+    0.9212948995931569,
+    1.0
+   ],
+   "median_time_s": 0.6204,
+   "median_time_with_frontend_s": 0.6204,
+   "false_alarms": 0,
+   "extra": true
+  },
+  "r1e5": {
+   "label": "random 10^5 (bit-parallel)",
+   "detected": 44,
+   "n": 45,
+   "ci95": [
+    0.8822956685817058,
+    0.9994375402845976
+   ],
+   "median_time_s": 0.007,
+   "median_time_with_frontend_s": 2.511,
+   "false_alarms": 0,
+   "extra": false
+  },
+  "r1e6": {
+   "label": "random 10^6 (bit-parallel)",
+   "detected": 45,
+   "n": 45,
+   "ci95": [
+    0.9212948995931569,
+    1.0
+   ],
+   "median_time_s": 0.0349,
+   "median_time_with_frontend_s": 2.5396,
+   "false_alarms": 0,
+   "extra": false
+  },
+  "r1e7": {
+   "label": "random 10^7 (bit-parallel)",
+   "detected": 45,
+   "n": 45,
+   "ci95": [
+    0.9212948995931569,
+    1.0
+   ],
+   "median_time_s": 0.348,
+   "median_time_with_frontend_s": 2.8431,
+   "false_alarms": 0,
+   "extra": false
+  },
+  "enum_first": {
+   "label": "enumeration, stop at first counterexample",
+   "detected": 45,
+   "n": 45,
+   "ci95": [
+    0.9212948995931569,
+    1.0
+   ],
+   "median_time_s": 0.0412,
+   "median_time_with_frontend_s": 2.6297,
+   "false_alarms": 0,
+   "extra": false
+  },
+  "enum_full": {
+   "label": "full enumeration 2^n (bit-parallel)",
+   "detected": 45,
+   "n": 45,
+   "ci95": [
+    0.9212948995931569,
+    1.0
+   ],
+   "median_time_s": 4.2577,
+   "median_time_with_frontend_s": 6.902,
+   "false_alarms": 0,
+   "extra": false
+  },
+  "abc_cec": {
+   "label": "ABC &cec",
+   "detected": 45,
+   "n": 45,
+   "ci95": [
+    0.9212948995931569,
+    1.0
+   ],
+   "median_time_s": 0.0277,
+   "median_time_with_frontend_s": 2.5344,
+   "false_alarms": 0,
+   "extra": false
+  },
+  "abc_dcec": {
+   "label": "ABC dcec (extra)",
+   "detected": 45,
+   "n": 45,
+   "ci95": [
+    0.9212948995931569,
+    1.0
+   ],
+   "median_time_s": 0.0604,
+   "median_time_with_frontend_s": 2.5686,
+   "false_alarms": 0,
+   "extra": true
+  },
+  "yosys_sat": {
+   "label": "Yosys sat -prove",
+   "detected": 45,
+   "n": 45,
+   "ci95": [
+    0.9212948995931569,
+    1.0
+   ],
+   "median_time_s": 0.4042,
+   "median_time_with_frontend_s": 0.4769,
+   "false_alarms": 0,
+   "extra": false
+  },
+  "cert": {
+   "label": "CaDiCaL SAT on the certificate CNF",
+   "detected": 45,
+   "n": 45,
+   "ci95": [
+    0.9212948995931569,
+    1.0
+   ],
+   "median_time_s": 2.6854,
+   "median_time_with_frontend_s": 2.7565,
+   "false_alarms": 0,
+   "extra": false
+  },
+  "funnel": {
+   "label": "funnel (verify.py): REJECT with counterexample",
+   "detected": 45,
+   "n": 45,
+   "ci95": [
+    0.9212948995931569,
+    1.0
+   ],
+   "median_time_s": 0.4901,
+   "median_time_with_frontend_s": 0.4901,
+   "false_alarms": 0,
+   "extra": false
+  }
+ },
+ "tiers": {
+  "T0": {
+   "members": [
+    "gate_cosim",
+    "s1",
+    "s2"
+   ],
+   "population": 45,
+   "passes": 20,
+   "refuted_confirmed": 20,
+   "enum_full": 20,
+   "enum_full_n": 20,
+   "abc_cec": 20,
+   "yosys_sat": 20,
+   "median_funnel_s": 0.493,
+   "median_enum_full_s": 17.4404,
+   "median_abc_s": 0.0282
+  },
+  "T1": {
+   "members": [
+    "gate_cosim",
+    "s1",
+    "s2",
+    "r1e5"
+   ],
+   "population": 45,
+   "passes": 1,
+   "refuted_confirmed": 1,
+   "enum_full": 1,
+   "enum_full_n": 1,
+   "abc_cec": 1,
+   "yosys_sat": 1,
+   "median_funnel_s": 0.5095,
+   "median_enum_full_s": 17.6508,
+   "median_abc_s": 0.0771
+  },
+  "T2": {
+   "members": [
+    "gate_cosim",
+    "s1",
+    "s2",
+    "r1e6"
+   ],
+   "population": 45,
+   "passes": 0,
+   "refuted_confirmed": 0,
+   "enum_full": 0,
+   "enum_full_n": 0,
+   "abc_cec": 0,
+   "yosys_sat": 0,
+   "median_funnel_s": null,
+   "median_enum_full_s": null,
+   "median_abc_s": null
+  },
+  "T3": {
+   "members": [
+    "gate_cosim",
+    "s1",
+    "s2",
+    "r1e7"
+   ],
+   "population": 45,
+   "passes": 0,
+   "refuted_confirmed": 0,
+   "enum_full": 0,
+   "enum_full_n": 0,
+   "abc_cec": 0,
+   "yosys_sat": 0,
+   "median_funnel_s": null,
+   "median_enum_full_s": null,
+   "median_abc_s": null
+  },
+  "T4": {
+   "members": [
+    "gate_cosim",
+    "s1",
+    "s2",
+    "r1e5",
+    "r1e6",
+    "r1e7"
+   ],
+   "population": 45,
+   "passes": 0,
+   "refuted_confirmed": 0,
+   "enum_full": 0,
+   "enum_full_n": 0,
+   "abc_cec": 0,
+   "yosys_sat": 0,
+   "median_funnel_s": null,
+   "median_enum_full_s": null,
+   "median_abc_s": null
+  },
+  "R5": {
+   "members": [
+    "r1e5"
+   ],
+   "population": 45,
+   "passes": 1,
+   "refuted_confirmed": 1,
+   "enum_full": 1,
+   "enum_full_n": 1,
+   "abc_cec": 1,
+   "yosys_sat": 1,
+   "median_funnel_s": 0.5095,
+   "median_enum_full_s": 17.6508,
+   "median_abc_s": 0.0771
+  },
+  "R6": {
+   "members": [
+    "r1e6"
+   ],
+   "population": 45,
+   "passes": 0,
+   "refuted_confirmed": 0,
+   "enum_full": 0,
+   "enum_full_n": 0,
+   "abc_cec": 0,
+   "yosys_sat": 0,
+   "median_funnel_s": null,
+   "median_enum_full_s": null,
+   "median_abc_s": null
+  },
+  "R7": {
+   "members": [
+    "r1e7"
+   ],
+   "population": 45,
+   "passes": 0,
+   "refuted_confirmed": 0,
+   "enum_full": 0,
+   "enum_full_n": 0,
+   "abc_cec": 0,
+   "yosys_sat": 0,
+   "median_funnel_s": null,
+   "median_enum_full_s": null,
+   "median_abc_s": null
+  }
+ },
+ "by_p": {
+  "2^-10": {
+   "n": 6,
+   "gate_cosim": 6,
+   "exp_gate_cosim": 5.890320733158081,
+   "s1": 0,
+   "s2": 0,
+   "s3": 6,
+   "r1e5": 6,
+   "exp_r1e5": 6.0,
+   "r1e6": 6,
+   "exp_r1e6": 6.0,
+   "r1e7": 6,
+   "exp_r1e7": 6.0,
+   "enum_full": 6,
+   "abc_cec": 6,
+   "funnel": 6
+  },
+  "2^-11": {
+   "n": 7,
+   "gate_cosim": 7,
+   "exp_gate_cosim": 6.053115626756772,
+   "s1": 0,
+   "s2": 0,
+   "s3": 7,
+   "r1e5": 7,
+   "exp_r1e5": 7.0,
+   "r1e6": 7,
+   "exp_r1e6": 7.0,
+   "r1e7": 7,
+   "exp_r1e7": 7.0,
+   "enum_full": 7,
+   "abc_cec": 7,
+   "funnel": 7
+  },
+  "2^-12": {
+   "n": 8,
+   "gate_cosim": 6,
+   "exp_gate_cosim": 5.057323764445231,
+   "s1": 0,
+   "s2": 0,
+   "s3": 8,
+   "r1e5": 8,
+   "exp_r1e5": 7.999999999800977,
+   "r1e6": 8,
+   "exp_r1e6": 8.0,
+   "r1e7": 8,
+   "exp_r1e7": 8.0,
+   "enum_full": 8,
+   "abc_cec": 8,
+   "funnel": 8
+  },
+  "2^-13": {
+   "n": 7,
+   "gate_cosim": 3,
+   "exp_gate_cosim": 2.754414959507062,
+   "s1": 0,
+   "s2": 0,
+   "s3": 7,
+   "r1e5": 7,
+   "exp_r1e5": 6.999965059579543,
+   "r1e6": 7,
+   "exp_r1e6": 7.0,
+   "r1e7": 7,
+   "exp_r1e7": 7.0,
+   "enum_full": 7,
+   "abc_cec": 7,
+   "funnel": 7
+  },
+  "2^-14": {
+   "n": 8,
+   "gate_cosim": 1,
+   "exp_gate_cosim": 1.7696412714091618,
+   "s1": 0,
+   "s2": 0,
+   "s3": 8,
+   "r1e5": 8,
+   "exp_r1e5": 7.98212335837422,
+   "r1e6": 8,
+   "exp_r1e6": 8.0,
+   "r1e7": 8,
+   "exp_r1e7": 8.0,
+   "enum_full": 8,
+   "abc_cec": 8,
+   "funnel": 8
+  },
+  "2^-15": {
+   "n": 5,
+   "gate_cosim": 2,
+   "exp_gate_cosim": 0.5875239033865304,
+   "s1": 0,
+   "s2": 0,
+   "s3": 5,
+   "r1e5": 5,
+   "exp_r1e5": 4.76363226017937,
+   "r1e6": 5,
+   "exp_r1e6": 4.999999999999721,
+   "r1e7": 5,
+   "exp_r1e7": 5.0,
+   "enum_full": 5,
+   "abc_cec": 5,
+   "funnel": 5
+  },
+  "2^-16": {
+   "n": 4,
+   "gate_cosim": 0,
+   "exp_gate_cosim": 0.24234954055211766,
+   "s1": 0,
+   "s2": 0,
+   "s3": 4,
+   "r1e5": 3,
+   "exp_r1e5": 3.130290635362905,
+   "r1e6": 4,
+   "exp_r1e6": 3.999999055500914,
+   "r1e7": 4,
+   "exp_r1e7": 4.0,
+   "enum_full": 4,
+   "abc_cec": 4,
+   "funnel": 4
+  }
+ },
+ "random_all_seeds": {
+  "100000": [
+   220,
+   225
+  ],
+  "1000000": [
+   225,
+   225
+  ],
+  "10000000": [
+   225,
+   225
+  ]
+ },
+ "by_width": {
+  "12": {
+   "gate_cosim": 9.4059,
+   "r1e7": 0.3242,
+   "enum_full": 0.9832,
+   "abc_cec": 0.0282,
+   "yosys_sat": 0.3855,
+   "cert": 2.5592,
+   "funnel": 0.4602
+  },
+  "13": {
+   "gate_cosim": 10.138,
+   "r1e7": 0.3469,
+   "enum_full": 4.2408,
+   "abc_cec": 0.0285,
+   "yosys_sat": 0.4082,
+   "cert": 2.718,
+   "funnel": 0.5045
+  },
+  "14": {
+   "gate_cosim": 10.6464,
+   "r1e7": 0.37,
+   "enum_full": 17.7656,
+   "abc_cec": 0.027,
+   "yosys_sat": 0.4137,
+   "cert": 2.6681,
+   "funnel": 0.4973
+  }
+ },
+ "random_hits_z": {
+  "max_abs": 2.8228,
+  "n": 45
+ },
+ "architecture_usable": true,
+ "layouts_with_errors": [],
+ "env": {
+  "host": "ip-private",
+  "platform": "Linux-6.8.0-1044-aws-x86_64-with-glibc2.35",
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "cpu": "AMD EPYC 7R13 Processor",
+  "yosys": "Yosys 0.64 (git sha1 6d2c445ae, g++ 11.4.0-1ubuntu1~22.04.3 -fPIC -O3)",
+  "verify_py_sha256": "71d25977a981b7d6208a2f4c2f3b6ba42df585bf9a483daade36db59b40ab28b",
+  "baselines_py_sha256": "6fe2792916caecd384d8ab3d0f00c01615dd90dc2314edae3c7730e3d6205ced",
+  "exp_weak_py_sha256": "22757b391a88cf63d824b231fcebea34273160e753d1169874218eef215d8ed6",
+  "gen_adder_skip_py_sha256": "74fe7cb242d1d32329bed492736612cfd668c4043ef51f352d81abdeae5d3537",
+  "rsv_sha256": "8528a7c41f72dd97b880da91db32efd2b541d68ea47d7329648ff6b63da3bd66",
+  "jobs": 4,
+  "repeat": 3,
+  "seeds": 5,
+  "budgets": [
+   100000,
+   1000000,
+   10000000
+  ],
+  "load_end": [
+   6.24,
+   8.83,
+   10.62
+  ],
+  "wall_s": 1145.2
+ }
+}

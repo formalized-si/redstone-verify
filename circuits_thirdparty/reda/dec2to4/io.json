@@ -1,0 +1,38 @@
+{
+ "name": "reda__dec2to4",
+ "inputs": {
+  "a0": [
+   12,
+   1,
+   44
+  ],
+  "a1": [
+   26,
+   1,
+   44
+  ]
+ },
+ "outputs": {
+  "y0": [
+   28,
+   0,
+   27
+  ],
+  "y1": [
+   12,
+   0,
+   3
+  ],
+  "y2": [
+   40,
+   0,
+   3
+  ],
+  "y3": [
+   26,
+   0,
+   3
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v dec2to4` (tool_input.v = circuits/dec2to4/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps)."
+}

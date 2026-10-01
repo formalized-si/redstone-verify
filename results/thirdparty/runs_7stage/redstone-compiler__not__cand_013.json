@@ -1,0 +1,193 @@
+{
+ "layout": "<host-home>/wt/t/circuits_thirdparty/redstone-compiler/not/cand_013/layout.rsi",
+ "spec": "<host-home>/wt/t/circuits/not/spec.v",
+ "stages": {
+  "extract": {
+   "ok": true,
+   "msg": "2 graph nodes",
+   "time_s": 0.0077
+  },
+  "subset": {
+   "ok": true,
+   "msg": "combinational, supported components",
+   "time_s": 0.0585
+  },
+  "ports": {
+   "ok": true,
+   "msg": "1 inputs, 1 outputs, all 1-bit",
+   "time_s": 0.0101
+  },
+  "prove": {
+   "ok": true,
+   "msg": "SAT: miter output unreachable for all inputs",
+   "time_s": 0.0293
+  },
+  "certify": {
+   "ok": true,
+   "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+   "cnf": [
+    "59",
+    "173"
+   ],
+   "aig_ands": 57,
+   "proof_bytes": 2538,
+   "step_time_s": {
+    "yosys": 0.0639,
+    "aig2cnf": 0.0326,
+    "cadical": 0.0033,
+    "rup_check": 0.0016,
+    "lrat-check": 0.0525,
+    "cake_lpr": 0.0069
+   },
+   "checkers": {
+    "rup_check": "empty clause derived at proof line 138",
+    "lrat-check": "c VERIFIED",
+    "cake_lpr": "s VERIFIED UNSAT"
+   },
+   "aig_cone_ands": 57,
+   "lrat_lemmas": 90,
+   "trivial": false,
+   "time_s": 0.1921
+  },
+  "cosim_redstone": {
+   "ok": true,
+   "msg": "2 exhaustive vectors, model==engine; engine vs spec: agree",
+   "vectors": 2,
+   "exhaustive": true,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 0.0671
+  },
+  "cosim_redpiler": {
+   "ok": true,
+   "msg": "2 exhaustive vectors, model==engine; engine vs spec: agree",
+   "vectors": 2,
+   "exhaustive": true,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 0.0558
+  }
+ },
+ "metrics": {
+  "blocks": 3,
+  "volume": 4,
+  "bbox": [
+   2,
+   2,
+   1
+  ],
+  "components": 1,
+  "by_type": {
+   "lever": 1,
+   "solid": 1,
+   "torch": 1
+  },
+  "critical_path_rt": {
+   "y": 1
+  },
+  "max_settle_ticks": 1,
+  "glitches": 0
+ },
+ "verdict": "ACCEPT",
+ "certificate": {
+  "file": "redstone-compiler__not__cand_013/certificate.json",
+  "sha256": "e3c25f1315e4d2b2dde46040a6b6b2798c8c25bff606b9b9f1459e867dce0237",
+  "verdict": "VERIFIED",
+  "aig": {
+   "inputs": 1,
+   "spec_inputs": 1,
+   "free_inputs": 0,
+   "ands": 57,
+   "cone_ands": 57,
+   "cone_inputs": 1,
+   "output_literal": 116
+  },
+  "cnf": {
+   "vars": 59,
+   "clauses": 173
+  },
+  "lrat": {
+   "bytes": 2538,
+   "lemmas": 90,
+   "deletions": 48
+  },
+  "trivial": {
+   "aig_output_constant": false,
+   "cone_has_no_and_gate": false,
+   "unit_propagation_refutes_cnf": false
+  },
+  "files_sha256": {
+   "input.rsl": "9a0d37f95ddae599e0ef08fb70983f3eb5cc81725f27d891d67fdb4f5651bc25",
+   "input_spec.v": "ef5db215229a3ed37c1eb387c8be2d79c1d9f4084bd1e2c92c204da0739e3e7f",
+   "graph.json": "63f30834bd95d00942e37be5da500511ff52b661d09848b06fb20c214f0dc49c",
+   "impl.v": "c2fd6fb06a2e7934a7d80fbe0377df7f3bc03612e94d2b85ea9a5cf216f93391",
+   "miter.v": "6c0af69c203ecff5253a8402db84d8e8da583ca26e5ab2da1e0db862a6ac3156",
+   "divzero_map.v": "35ecf5cd995223bd3cab7f11957bd12faeabe4120bc42f6a85b8a6a2133d019d",
+   "aiger.ys": "cd4df76a346c3e65ff60610b85daa4f823235de90fd673178177c76626e20254",
+   "miter.aag": "54b23565e33fe3e3990014802fd389107140afed2322546a98bfb1c49b9b190d",
+   "miter.cnf": "4245dbb29c46e70d8a27a30c6cee1e759de09a4674300c06bbb086a82b125533",
+   "miter.lrat": "9cd3eefaf5cd1cb086ddf8bd11e24e7392cb912f80f3538bc78a6692b848ffd8"
+  }
+ },
+ "import_stats": {
+  "bbox": [
+   2,
+   2,
+   1
+  ],
+  "blocks": 3,
+  "by_type": {
+   "lever": 1,
+   "solid": 1,
+   "torch": 1
+  },
+  "floor_blocks": 0,
+  "import": {
+   "added_blocks": 1,
+   "format": "structure",
+   "mapped_to_sandstone": {
+    "minecraft:stone_bricks": 1
+   },
+   "name": "rc__not__cand_013",
+   "observer_outputs": {
+    "y": [
+     10,
+     2,
+     1
+    ]
+   },
+   "shift": [
+    0,
+    0,
+    0
+   ],
+   "source": {
+    "bytes": 157,
+    "file": "candidate-013.nbt",
+    "sha256": "c020143597ad629c39f0fe801f6bdf6bfa08190200fb86c8db99027e601f3f21"
+   },
+   "structure_blocks": 2,
+   "wire_shapes": {
+    "connectivity_differs": 0,
+    "differ_from_file": 0,
+    "examples": [],
+    "file_has_shapes": false,
+    "wires": 0
+   }
+  },
+  "name": "rc__not__cand_013",
+  "volume": 4
+ },
+ "entry": {
+  "tool": "redstone-compiler",
+  "kind": "compiled-candidate",
+  "spec": "circuits/not/spec.v",
+  "top": "not1",
+  "circuit": "not",
+  "tool_input": "circuits_thirdparty/redstone-compiler/not/tool_input.v",
+  "io": "tool ports (candidate json) + test-bench levers"
+ },
+ "wall_s": 0.53
+}

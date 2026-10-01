@@ -1,0 +1,125 @@
+{
+ "load_start": [
+  19.65,
+  22.97,
+  24.11
+ ],
+ "funnel": {
+  "verdict": "ACCEPT",
+  "prove_ok": true,
+  "counterexample": null,
+  "stage_times": {
+   "extract": 0.0153,
+   "subset": 0.046,
+   "ports": 0.0177,
+   "prove": 0.0691,
+   "certify": 0.2917,
+   "cosim_redstone": 1.0356,
+   "cosim_redpiler": 1.5255
+  },
+  "random_tests_pass": true,
+  "verify_py_s": 3.096
+ },
+ "n_inputs": 12,
+ "random": {
+  "verdict": "pass",
+  "vectors": 4096,
+  "failing": 0,
+  "first_cex": null,
+  "unsettled": 0,
+  "engine_s": 0.7735,
+  "spec_s": 0.0787,
+  "time_s": 0.8522,
+  "exhaustive_flag": true
+ },
+ "struct1": {
+  "verdict": "pass",
+  "vectors": 26,
+  "failing": 0,
+  "first_cex": null,
+  "unsettled": 0,
+  "engine_s": 0.033,
+  "spec_s": 0.2413,
+  "time_s": 0.2743,
+  "exhaustive_flag": false,
+  "families": {
+   "zero": false,
+   "ones": false,
+   "walk1": false,
+   "walk0": false
+  }
+ },
+ "struct2": {
+  "verdict": "pass",
+  "vectors": 158,
+  "failing": 0,
+  "first_cex": null,
+  "unsettled": 0,
+  "engine_s": 0.0704,
+  "spec_s": 0.0943,
+  "time_s": 0.1647,
+  "exhaustive_flag": false,
+  "families": {
+   "zero": false,
+   "ones": false,
+   "walk1": false,
+   "walk0": false,
+   "hot2": false,
+   "cold2": false
+  }
+ },
+ "exh_engine": {
+  "verdict": "pass",
+  "vectors": 4096,
+  "failing": 0,
+  "first_cex": null,
+  "unsettled": 0,
+  "engine_s": 1.1921,
+  "spec_s": 0.0787,
+  "time_s": 1.2708,
+  "exhaustive_flag": true
+ },
+ "bitsim": {
+  "verdict": "pass",
+  "first_cex_aig": null,
+  "vectors_enumerated": 4096,
+  "failing_seen": 0,
+  "inputs": 12,
+  "ands_yosys": 760,
+  "ands_strashed": 185,
+  "depth": 44,
+  "rows": 25,
+  "build_s": 0.001,
+  "time_s": 0.0014
+ },
+ "abc_dcec": {
+  "verdict": "pass",
+  "time_s": 0.0625
+ },
+ "abc_cec": {
+  "verdict": "pass",
+  "time_s": 0.0694
+ },
+ "proof": {
+  "verdict": "pass",
+  "time_s": 0.0756
+ },
+ "cert": {
+  "verdict": "pass",
+  "proof_bytes": 157,
+  "cnf_vars_clauses": [
+   "37",
+   "93"
+  ],
+  "aiger_s": 0.1841,
+  "cnf_s": 0.0565,
+  "cadical_s": 0.0097,
+  "drat_trim_s": 0.0558,
+  "time_s": 0.306
+ },
+ "load_end": [
+  19.36,
+  22.85,
+  24.06
+ ]
+}

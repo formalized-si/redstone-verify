@@ -1,0 +1,334 @@
+{
+ "layout": "skip22_no_cin",
+ "n": 22,
+ "family": "no_cin",
+ "j": null,
+ "kind": "faulty",
+ "pred_log2p": 23,
+ "load_start": [
+  13.97,
+  12.26,
+  11.45
+ ],
+ "host": "ip-private",
+ "layout_sha256": "ffe47beb1c37ed028e9b3a75ffa18db594712f0571f934dba537dd594dcad435",
+ "spec": "results/exp_weak/wide/specs/add22/spec.v",
+ "started": "2026-09-29 13:21:50",
+ "gate": {
+  "verdict": "REJECT",
+  "wall_s": 57.062,
+  "stage_ok": {
+   "extract": true,
+   "subset": true,
+   "ports": true,
+   "prove": false,
+   "certify": false,
+   "lean": false,
+   "cosim_redstone": false,
+   "cosim_redpiler": false
+  },
+  "stage_time_s": {
+   "extract": 0.0578,
+   "subset": 0.0338,
+   "ports": 0.0094,
+   "prove": 0.8556,
+   "certify": 4.659,
+   "lean": 51.3752,
+   "cosim_redstone": 0.0116,
+   "cosim_redpiler": 0.0116
+  },
+  "first_fail": "prove",
+  "prove": {
+   "ok": false,
+   "msg": "counterexample: a0=1, a1=1, a12=1, a13=1, a17=1, a2=1, a21=1, a5=1, a7=1, b10=1, b11=1, b14=1, b15=1, b16=1, b18=1, b19=1, b20=1, b3=1, b4=1, b6=1, b8=1, b9=1",
+   "counterexample": {
+    "a0": 1,
+    "a1": 1,
+    "a10": 0,
+    "a11": 0,
+    "a12": 1,
+    "a13": 1,
+    "a14": 0,
+    "a15": 0,
+    "a16": 0,
+    "a17": 1,
+    "a18": 0,
+    "a19": 0,
+    "a2": 1,
+    "a20": 0,
+    "a21": 1,
+    "a3": 0,
+    "a4": 0,
+    "a5": 1,
+    "a6": 0,
+    "a7": 1,
+    "a8": 0,
+    "a9": 0,
+    "b0": 0,
+    "b1": 0,
+    "b10": 1,
+    "b11": 1,
+    "b12": 0,
+    "b13": 0,
+    "b14": 1,
+    "b15": 1,
+    "b16": 1,
+    "b17": 0,
+    "b18": 1,
+    "b19": 1,
+    "b2": 0,
+    "b20": 1,
+    "b21": 0,
+    "b3": 1,
+    "b4": 1,
+    "b5": 0,
+    "b6": 1,
+    "b7": 0,
+    "b8": 1,
+    "b9": 1,
+    "cin": 0
+   },
+   "replay": null
+  },
+  "certify": {
+   "ok": false,
+   "msg": "CNF is SAT (not equivalent)",
+   "step_time_s": {
+    "yosys": 4.1117,
+    "aig2cnf": 0.3823,
+    "cadical": 0.1432
+   },
+   "cnf": [
+    "93420",
+    "262604"
+   ],
+   "aig_ands": 87534,
+   "proof_bytes": null,
+   "checkers": []
+  },
+  "lean": {
+   "ok": false,
+   "msg": "NOT PROVED (bv_decide route): cert.lean:1403:2: error: The prover found a potentially spurious counterexample:; counterexample: a10=1, a16=1, a18=1, a20=1, a5=1, a6=1, b0=1, b1=1, b11=1, b12=1, b13=1,"
+  },
+  "cosim": {
+   "redstone": {
+    "ok": false,
+    "tests_vs_spec_pass": null,
+    "vectors": null,
+    "msg": "Error: 45 inputs: at most 32 supported"
+   },
+   "redpiler": {
+    "ok": false,
+    "tests_vs_spec_pass": null,
+    "vectors": null,
+    "msg": "Error: 45 inputs: at most 32 supported"
+   }
+  },
+  "metrics": {
+   "blocks": 4499,
+   "volume": 17520,
+   "components": 377,
+   "max_settle_ticks": null,
+   "glitches": 0
+  }
+ },
+ "n_inputs": 45,
+ "frontend_s": 0.101,
+ "engine": false,
+ "aig": {
+  "inputs": 45,
+  "ands_cone": 6834,
+  "ands_raw": 87534,
+  "free_inputs": 0,
+  "build_s": 0.1655,
+  "yosys_aiger_s": 4.1117,
+  "compile_s": 0.0072
+ },
+ "random": {
+  "100000": {
+   "seeds": [
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0114
+    },
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0115
+    },
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0114
+    },
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0114
+    },
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0114
+    }
+   ],
+   "time_s": 0.0114,
+   "hits_seed0": 0,
+   "detect_seed0": false
+  },
+  "1000000": {
+   "seeds": [
+    {
+     "vectors": 1000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0628
+    },
+    {
+     "vectors": 1000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0609
+    },
+    {
+     "vectors": 1000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0615
+    },
+    {
+     "vectors": 1000000,
+     "hits": 1,
+     "first_hit_index": 587609,
+     "time_s": 0.0614
+    },
+    {
+     "vectors": 1000000,
+     "hits": 1,
+     "first_hit_index": 661445,
+     "time_s": 0.0604
+    }
+   ],
+   "time_s": 0.0614,
+   "hits_seed0": 0,
+   "detect_seed0": false
+  },
+  "10000000": {
+   "seeds": [
+    {
+     "vectors": 10000000,
+     "hits": 1,
+     "first_hit_index": 5996949,
+     "time_s": 0.6093
+    },
+    {
+     "vectors": 10000000,
+     "hits": 2,
+     "first_hit_index": 3426679,
+     "time_s": 0.6101
+    },
+    {
+     "vectors": 10000000,
+     "hits": 1,
+     "first_hit_index": 407990,
+     "time_s": 0.6
+    },
+    {
+     "vectors": 10000000,
+     "hits": 2,
+     "first_hit_index": 1179532,
+     "time_s": 0.592
+    },
+    {
+     "vectors": 10000000,
+     "hits": 2,
+     "first_hit_index": 6763087,
+     "time_s": 0.585
+    }
+   ],
+   "time_s": 0.6,
+   "hits_seed0": 1,
+   "detect_seed0": true
+  }
+ },
+ "enum_first": {
+  "verdict": "skipped",
+  "inputs": 45,
+  "time_s": 0.0
+ },
+ "enum_full": {
+  "verdict": "skipped",
+  "inputs": 45,
+  "time_s": 0.0
+ },
+ "abc_cec": {
+  "verdict": "detect",
+  "time_s": 0.2122,
+  "times": [
+   0.2257,
+   0.2122,
+   0.2103
+  ],
+  "verdicts": [
+   "detect"
+  ]
+ },
+ "abc_dcec": {
+  "verdict": "detect",
+  "time_s": 0.0885,
+  "times": [
+   0.0885,
+   0.0887,
+   0.0885
+  ],
+  "verdicts": [
+   "detect"
+  ]
+ },
+ "yosys_sat": {
+  "verdict": "detect",
+  "time_s": 0.8384,
+  "times": [
+   0.8384,
+   0.8514,
+   0.8209
+  ],
+  "verdicts": [
+   "detect"
+  ]
+ },
+ "cert": {
+  "verdict": "detect",
+  "msg": "CNF is SAT (not equivalent)",
+  "cnf_vars_clauses": [
+   "93420",
+   "262604"
+  ],
+  "aig_ands": 87534,
+  "step_time_s": {
+   "yosys": 4.0604,
+   "aig2cnf": 0.3813,
+   "cadical": 0.1269
+  },
+  "time_s": 4.6146,
+  "times": [
+   4.5774,
+   4.6518
+  ],
+  "verdicts": [
+   "detect"
+  ]
+ },
+ "load_end": [
+  12.6,
+  12.26,
+  11.52
+ ],
+ "finished": "2026-09-29 13:23:03"
+}

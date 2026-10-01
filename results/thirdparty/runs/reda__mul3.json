@@ -1,0 +1,314 @@
+{
+ "layout": "circuits_thirdparty/reda/mul3/layout.rsi",
+ "spec": "circuits/mul3/spec.v",
+ "stages": {
+  "extract": {
+   "ok": true,
+   "msg": "6219 graph nodes",
+   "time_s": 0.3447
+  },
+  "subset": {
+   "ok": true,
+   "msg": "combinational, supported components",
+   "time_s": 0.0531
+  },
+  "ports": {
+   "ok": true,
+   "msg": "6 inputs, 6 outputs, all 1-bit",
+   "time_s": 0.009
+  },
+  "prove": {
+   "ok": true,
+   "msg": "SAT: miter output unreachable for all inputs",
+   "time_s": 1.1876
+  },
+  "certify": {
+   "ok": true,
+   "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+   "step_time_s": {
+    "yosys": 4.997,
+    "aig2cnf": 0.4055,
+    "cadical": 0.5397,
+    "rup_check": 1.9826,
+    "lrat-check": 0.2125,
+    "cake_lpr": 1.0896
+   },
+   "cnf": [
+    "97216",
+    "276281"
+   ],
+   "aig_ands": 92093,
+   "proof_bytes": 10017183,
+   "checkers": {
+    "rup_check": "empty clause derived at proof line 204902",
+    "lrat-check": "c VERIFIED",
+    "cake_lpr": "s VERIFIED UNSAT"
+   },
+   "aig_cone_ands": 92093,
+   "lrat_lemmas": 130046,
+   "trivial": false,
+   "time_s": 10.174
+  },
+  "lean": {
+   "ok": true,
+   "msg": "PROVED (kernel route; axioms: propext, Quot.sound)",
+   "spec": {
+    "port_inputs": 6,
+    "free_inputs": 0,
+    "and_gates": 340
+   },
+   "route": "kernel",
+   "lean_s": 47.873,
+   "sha256": {
+    "spec.lean": "415f02ce55d9280f178baf4433ee29a9bdaa913db5c15653678c118652b5d019",
+    "cert.lean": "6831a1b95fe2a0db50469528c74dcf42a115e0dd2a9282c31b1c68594630ec7d"
+   },
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "time_s": 48.1334
+  },
+  "cosim_redstone": {
+   "ok": true,
+   "msg": "64 exhaustive vectors, model==engine; engine vs spec: agree",
+   "vectors": 64,
+   "exhaustive": true,
+   "structured_vectors": 0,
+   "random_vectors": 0,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 0.6851
+  },
+  "cosim_redpiler": {
+   "ok": true,
+   "msg": "64 exhaustive vectors, model==engine; engine vs spec: agree",
+   "vectors": 64,
+   "exhaustive": true,
+   "structured_vectors": 0,
+   "random_vectors": 0,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 2.0133
+  }
+ },
+ "metrics": {
+  "blocks": 12426,
+  "volume": 367866,
+  "bbox": [
+   191,
+   6,
+   321
+  ],
+  "components": 499,
+  "by_type": {
+   "lamp": 6,
+   "lever": 6,
+   "repeater": 454,
+   "solid": 6207,
+   "torch": 45,
+   "wire": 5708
+  },
+  "critical_path_rt": {
+   "p0": 17,
+   "p1": 26,
+   "p2": 45,
+   "p3": 55,
+   "p4": 55,
+   "p5": 48
+  },
+  "max_settle_ticks": 56,
+  "glitches": 29
+ },
+ "verdict": "ACCEPT",
+ "certificate": {
+  "file": "reda__mul3/certificate.json",
+  "sha256": "2cbb88613e87729221658f8d73205f8baa53c3229cc30d84772127d5be17aac6",
+  "verdict": "VERIFIED",
+  "aig": {
+   "inputs": 5122,
+   "spec_inputs": 6,
+   "free_inputs": 5116,
+   "ands": 92093,
+   "cone_ands": 92093,
+   "cone_inputs": 6,
+   "output_literal": 194431
+  },
+  "cnf": {
+   "vars": 97216,
+   "clauses": 276281
+  },
+  "lrat": {
+   "bytes": 10017183,
+   "lemmas": 130046,
+   "deletions": 74856
+  },
+  "lean": {
+   "proved": true,
+   "route": "kernel",
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "theorem": "Generated.cert.certified : Implements layout V2L.<top>.spec",
+   "files_sha256": {
+    "spec.lean": "415f02ce55d9280f178baf4433ee29a9bdaa913db5c15653678c118652b5d019",
+    "cert.lean": "6831a1b95fe2a0db50469528c74dcf42a115e0dd2a9282c31b1c68594630ec7d"
+   },
+   "spec": {
+    "port_inputs": 6,
+    "free_inputs": 0,
+    "and_gates": 340
+   },
+   "check": "cd lean && lake env lean <work>/cert.lean"
+  },
+  "trivial": {
+   "aig_output_constant": false,
+   "cone_has_no_and_gate": false,
+   "unit_propagation_refutes_cnf": false
+  },
+  "files_sha256": {
+   "input.rsl": "c8c504f82fef53275e3746f7fb4b206de12f93d8ee10aec3376626242aae911d",
+   "input_spec.v": "9c751801c5e7e8123d4abaa811405abc8d16638113da9ee5fb2917f4e9d7531b",
+   "graph.json": "be362b8cd0434ffd1a12b633c8739e63ea5b083d05b189a4621e2bb0fd35c01e",
+   "impl.v": "7b30a9ea3afda34f74ac3920593dc46e3154b3a185049b37257675f07ea86bfa",
+   "miter.v": "8f1091d5835dc4a1fe4a5499014dfd97c97f2676a94316625c704e836e6a2ca1",
+   "divzero_map.v": "35ecf5cd995223bd3cab7f11957bd12faeabe4120bc42f6a85b8a6a2133d019d",
+   "aiger.ys": "cd4df76a346c3e65ff60610b85daa4f823235de90fd673178177c76626e20254",
+   "miter.aag": "4f28aef9f289fee60eabb237c52c53d65697a73e2d5ec44458eea7958262f78d",
+   "miter.cnf": "3bc5b45744af35adc410fff0bc433e945befcc777a61268dbe04bff1a15028ce",
+   "miter.lrat": "ca0d588a5b7fe2b0346cb287f28d8358aae7c94947dfa4980bddc2b21671dc09"
+  }
+ },
+ "import_stats": {
+  "bbox": [
+   191,
+   6,
+   321
+  ],
+  "blocks": 12426,
+  "by_type": {
+   "lamp": 6,
+   "lever": 6,
+   "repeater": 454,
+   "solid": 6207,
+   "torch": 45,
+   "wire": 5708
+  },
+  "floor_blocks": 0,
+  "import": {
+   "added_blocks": 0,
+   "format": "litematic",
+   "mapped_to_sandstone": {
+    "minecraft:stone": 6207
+   },
+   "name": "reda__mul3",
+   "observer_outputs": {},
+   "shift": [
+    0,
+    0,
+    0
+   ],
+   "source": {
+    "bytes": 7443,
+    "file": "mul3.litematic",
+    "sha256": "348cd79fc715503da90f25e57a8e2dbd8b3bc354466bdd605403be5379ab4601"
+   },
+   "structure_blocks": 12426,
+   "wire_shapes": {
+    "connectivity_differs": 5708,
+    "differ_from_file": 5708,
+    "examples": [
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=side,e=none,s=side,w=none",
+      "pos": [
+       98,
+       1,
+       4
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=side,e=none,s=side,w=none",
+      "pos": [
+       112,
+       1,
+       4
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=side,w=none",
+      "pos": [
+       94,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       95,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       96,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       97,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=side,e=side,s=none,w=side",
+      "pos": [
+       98,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       99,
+       1,
+       5
+      ]
+     }
+    ],
+    "file_has_shapes": false,
+    "wires": 5708
+   }
+  },
+  "name": "reda__mul3",
+  "volume": 367866
+ },
+ "entry": {
+  "tool": "reda",
+  "kind": "compiled",
+  "spec": "circuits/mul3/spec.v",
+  "top": "mul3",
+  "circuit": "mul3",
+  "tool_input": "circuits_thirdparty/reda/mul3/tool_input.v",
+  "io": "tool pinout"
+ },
+ "wall_s": 62.65
+}

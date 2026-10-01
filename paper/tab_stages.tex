@@ -1,0 +1,24 @@
+\begin{table}[t]
+\caption{Detection summary, not an ablation: the first stage that rejected each case. ext, sub, prt, prv, cer, lea, cos: extract, subset, ports, prove, certify, Lean, co-simulation. crs: crash or timeout. out: caught only by a check outside the gate. acc: accepted (the right answer for controls). none: nothing noticed (for translator faults mostly because no test layout exercises the fault; none was a wrong \\ACC{}). n/r: not recorded; the five carry-skip controls in cos are wider than the engine's 32-input limit. Translator faults are injected: $^a$ graph2v and miter text, funnel run; $^b$ graph2lean and v2lean, Lean only; $^c$ paired edits.}
+\label{tab:stages}
+\centering\scriptsize
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular}{@{}p{0.27\columnwidth}r*{11}{r}@{}}
+\toprule
+class & $N$ & ext & sub & prt & prv & cer & lea & cos & crs & out & acc & none \\
+\midrule
+Audit, must reject & 21 & 3 & 0 & 5 & 6 & 7 & 0 & 0 & 0 & 0 & 0 & 0 \\
+Audit, must accept (control) & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 \\
+\midrule
+Shipped mutants & 116 & 0 & 0 & 0 & 116 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\midrule
+Transl.\ faults, funnel run$^a$ & 114 & 0 & 24 & 0 & 35 & 0 & 0 & 1 & 10 & 8 & 0 & 36 \\
+Transl.\ faults, Lean only$^b$ & 200 & n/r & n/r & n/r & n/r & n/r & 132 & n/r & n/r & 12 & 0 & 56 \\
+Transl.\ faults, paired$^c$ & 10 & 0 & 0 & 0 & 5 & 0 & 0 & 0 & 0 & 0 & 0 & 5 \\
+\midrule
+Wire, timing mutants & 748 & 0 & 14 & 0 & 510 & 0 & 0 & 0 & 0 & 0 & 224 & 0 \\
+Carry-skip faults & 69 & 0 & 0 & 0 & 69 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+Carry-skip controls & 12 & 0 & 0 & 0 & 0 & 0 & 0 & 5 & 0 & 0 & 7 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,49 @@
+{
+ "name": "rc__and2__final",
+ "inputs": {
+  "a": [
+   7,
+   3,
+   3
+  ],
+  "b": [
+   5,
+   4,
+   3
+  ]
+ },
+ "outputs": {
+  "y": [
+   6,
+   2,
+   4
+  ]
+ },
+ "add_blocks": [
+  [
+   7,
+   2,
+   3,
+   "minecraft:sandstone"
+  ],
+  [
+   7,
+   3,
+   3,
+   "minecraft:lever[face=floor,facing=north,powered=false]"
+  ],
+  [
+   5,
+   3,
+   3,
+   "minecraft:sandstone"
+  ],
+  [
+   5,
+   4,
+   3,
+   "minecraft:lever[face=floor,facing=north,powered=false]"
+  ]
+ ],
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d: final world of `redstone-compiler tool_input.rcir` (combinational-samples 64); it is candidate 0 translated by [-1, 0, 4] (NBT coordinates). interface.json lists the candidate's port coordinates without that offset and no outputs; ports here = candidate ports + offset. input a: wire at [7, 3, 4], test-bench sandstone at [7, 2, 3], lever[face=floor,facing=north,powered=false] at [7, 3, 3]; input b: wire at [5, 4, 4], test-bench sandstone at [5, 3, 3], lever[face=floor,facing=north,powered=false] at [5, 4, 3]; output y at [6, 2, 4]: redstone_wall_torch[facing=north,lit=false]"
+}

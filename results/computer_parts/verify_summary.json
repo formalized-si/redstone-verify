@@ -1,0 +1,783 @@
+{
+ "seeds": {
+  "alu4": {
+   "verdict": "ACCEPT",
+   "ports": "10 inputs, 5 outputs, all 1-bit",
+   "blocks": 1447,
+   "bbox": [
+    61,
+    4,
+    28
+   ],
+   "by_type": {
+    "comparator": 39,
+    "lamp": 5,
+    "lever": 10,
+    "repeater": 73,
+    "solid": 31,
+    "torch": 4,
+    "wire": 593
+   },
+   "components": 116,
+   "critical_path_rt": {
+    "cout": 24,
+    "y0": 13,
+    "y1": 17,
+    "y2": 20,
+    "y3": 23
+   },
+   "max_settle_ticks": 24,
+   "glitches": 4260,
+   "graph_nodes": "724 graph nodes",
+   "prove_s": 0.1968,
+   "certify_s": 2.517,
+   "certify_steps_s": {
+    "yosys": 1.0504,
+    "aig2cnf": 0.1245,
+    "cadical": 0.1509,
+    "rup_check": 0.568,
+    "lrat-check": 0.0726,
+    "cake_lpr": 0.3075
+   },
+   "cnf_vars": 28081,
+   "cnf_clauses": 79040,
+   "lrat_bytes": 2601777,
+   "lrat_lemmas": 31321,
+   "checkers": {
+    "rup_check": "empty clause derived at proof line 50948",
+    "lrat-check": "c VERIFIED",
+    "cake_lpr": "s VERIFIED UNSAT"
+   },
+   "cosim": "1024 exhaustive vectors, model==engine; engine vs spec: agree",
+   "cosim_redpiler": "1024 exhaustive vectors, model==engine; engine vs spec: agree",
+   "cosim_s": 4.7212,
+   "certificate_sha256": "4d009a8d1d07614f315c24e19593549d2263f5e60bdb35dda2787bcfc03636f7",
+   "input_sha256": "5d54f73907df7f1d7fe0bc1535bfb00d8cc481d35b47276042e1ce97df270434",
+   "spec_sha256": "bfd5d46ea8b93c3cd487e00c78fac1b839926446e273f4c25c4e9bb609d46cd2",
+   "lean": {
+    "verdict": "PROVED",
+    "lean_s": 7.088,
+    "nodes": 131,
+    "links": 182,
+    "simp_s": 4.48,
+    "tactic_s": 1.23,
+    "kernel_s": 1.29,
+    "kernel_route": false
+   }
+  },
+  "alu8": {
+   "verdict": "ACCEPT",
+   "ports": "18 inputs, 9 outputs, all 1-bit",
+   "blocks": 2711,
+   "bbox": [
+    113,
+    4,
+    28
+   ],
+   "by_type": {
+    "comparator": 75,
+    "lamp": 9,
+    "lever": 18,
+    "repeater": 137,
+    "solid": 59,
+    "torch": 8,
+    "wire": 1109
+   },
+   "components": 220,
+   "critical_path_rt": {
+    "cout": 36,
+    "y0": 13,
+    "y1": 17,
+    "y2": 20,
+    "y3": 23,
+    "y4": 26,
+    "y5": 29,
+    "y6": 32,
+    "y7": 35
+   },
+   "max_settle_ticks": 36,
+   "glitches": 35488,
+   "graph_nodes": "1356 graph nodes",
+   "prove_s": 0.4058,
+   "certify_s": 5.1966,
+   "certify_steps_s": {
+    "yosys": 2.183,
+    "aig2cnf": 0.2261,
+    "cadical": 0.4413,
+    "rup_check": 1.1195,
+    "lrat-check": 0.1267,
+    "cake_lpr": 0.6246
+   },
+   "cnf_vars": 53644,
+   "cnf_clauses": 151001,
+   "lrat_bytes": 5670640,
+   "lrat_lemmas": 51830,
+   "checkers": {
+    "rup_check": "empty clause derived at proof line 89740",
+    "lrat-check": "c VERIFIED",
+    "cake_lpr": "s VERIFIED UNSAT"
+   },
+   "cosim": "4096 random vectors, model==engine; engine vs spec: agree",
+   "cosim_redpiler": "4096 random vectors, model==engine; engine vs spec: agree",
+   "cosim_s": 40.7113,
+   "certificate_sha256": "b2b76d7b9d980365e82c4d4800324f4941546ab15af779dcd04ffefaa40853d5",
+   "input_sha256": "c02f81a14f56d99579141e662ed668730c3eda02d82283b52033d8de97666852",
+   "spec_sha256": "466123fe2240c5d064a24aefb91a363198ada1ebda30a6763a16bf67bae94868",
+   "lean": {
+    "verdict": "PROVED",
+    "lean_s": 18.542,
+    "nodes": 247,
+    "links": 346,
+    "simp_s": 12.2,
+    "tactic_s": 4.05,
+    "kernel_s": 3.98,
+    "kernel_route": false
+   }
+  },
+  "sevenseg": {
+   "verdict": "ACCEPT",
+   "ports": "4 inputs, 7 outputs, all 1-bit",
+   "blocks": 1199,
+   "bbox": [
+    42,
+    4,
+    37
+   ],
+   "by_type": {
+    "comparator": 70,
+    "lamp": 7,
+    "lever": 4,
+    "repeater": 138,
+    "solid": 189,
+    "torch": 5,
+    "wire": 345
+   },
+   "components": 213,
+   "critical_path_rt": {
+    "a": 37,
+    "b": 25,
+    "c": 24,
+    "d": 24,
+    "e": 25,
+    "f": 38,
+    "g": 36
+   },
+   "max_settle_ticks": 37,
+   "glitches": 21,
+   "graph_nodes": "569 graph nodes",
+   "prove_s": 0.1949,
+   "certify_s": 2.4005,
+   "certify_steps_s": {
+    "yosys": 1.0478,
+    "aig2cnf": 0.1312,
+    "cadical": 0.0788,
+    "rup_check": 0.5028,
+    "lrat-check": 0.0695,
+    "cake_lpr": 0.3118
+   },
+   "cnf_vars": 28959,
+   "cnf_clauses": 82124,
+   "lrat_bytes": 2297027,
+   "lrat_lemmas": 31943,
+   "checkers": {
+    "rup_check": "empty clause derived at proof line 52897",
+    "lrat-check": "c VERIFIED",
+    "cake_lpr": "s VERIFIED UNSAT"
+   },
+   "cosim": "16 exhaustive vectors, model==engine; engine vs spec: agree",
+   "cosim_redpiler": "16 exhaustive vectors, model==engine; engine vs spec: agree",
+   "cosim_s": 0.1742,
+   "certificate_sha256": "7055aa40960735e0194ae95136ec738a27b07d40689d2687ad01e07338467431",
+   "input_sha256": "12d2b206bef17a0b3cbd6d9fcbdded60f08d9cf35b024b12608946d490581547",
+   "spec_sha256": "f797901ea36710ba6ee3683167c38a681fb50dd3503b2e21d4c9f791650d9b00",
+   "lean": {
+    "verdict": "PROVED",
+    "lean_s": 21.396,
+    "nodes": 224,
+    "links": 258,
+    "simp_s": 11.2,
+    "tactic_s": 7.08,
+    "kernel_s": 8.29,
+    "kernel_route": true
+   }
+  },
+  "sevenseg2": {
+   "verdict": "ACCEPT",
+   "ports": "8 inputs, 14 outputs, all 1-bit",
+   "blocks": 2764,
+   "bbox": [
+    90,
+    4,
+    37
+   ],
+   "by_type": {
+    "comparator": 140,
+    "lamp": 14,
+    "lever": 8,
+    "repeater": 292,
+    "solid": 556,
+    "torch": 10,
+    "wire": 857
+   },
+   "components": 442,
+   "critical_path_rt": {
+    "a0": 26,
+    "a1": 27,
+    "b0": 25,
+    "b1": 39,
+    "c0": 36,
+    "c1": 40,
+    "d0": 36,
+    "d1": 35,
+    "e0": 40,
+    "e1": 25,
+    "f0": 28,
+    "f1": 26,
+    "g0": 25,
+    "g1": 26
+   },
+   "max_settle_ticks": 40,
+   "glitches": 672,
+   "graph_nodes": "1321 graph nodes",
+   "prove_s": 0.4242,
+   "certify_s": 5.1447,
+   "certify_steps_s": {
+    "yosys": 2.3813,
+    "aig2cnf": 0.2499,
+    "cadical": 0.1771,
+    "rup_check": 1.0275,
+    "lrat-check": 0.1236,
+    "cake_lpr": 0.6473
+   },
+   "cnf_vars": 60366,
+   "cnf_clauses": 171257,
+   "lrat_bytes": 4915176,
+   "lrat_lemmas": 55781,
+   "checkers": {
+    "rup_check": "empty clause derived at proof line 99818",
+    "lrat-check": "c VERIFIED",
+    "cake_lpr": "s VERIFIED UNSAT"
+   },
+   "cosim": "256 exhaustive vectors, model==engine; engine vs spec: agree",
+   "cosim_redpiler": "256 exhaustive vectors, model==engine; engine vs spec: agree",
+   "cosim_s": 2.9267000000000003,
+   "certificate_sha256": "87a50ea07b1823726bf20a5bcfc93a88d6a35224a83b9ce0fa7e0c2937247eee",
+   "input_sha256": "2635f06f84a7248af66ba9afe365df8deaf3a7a2af0b84e23d06311f274616ec",
+   "spec_sha256": "bc70bf271a6c6c2d7f1cbefd30430aca13cb68d6e00284cf1ab5db9ecdfef4f3",
+   "lean": {
+    "verdict": "PROVED",
+    "lean_s": 194.032,
+    "nodes": 464,
+    "links": 532,
+    "simp_s": 42.6,
+    "tactic_s": 21.8,
+    "kernel_s": 147.0,
+    "kernel_route": true
+   }
+  }
+ },
+ "mutants": {
+  "circuits/alu4/mutants/binv_compare_mode_2.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a2=1, a3=1, b1=1, b2=1, b3=1, op1=1",
+   "cosim_tests_pass": false,
+   "cosim": "1024 exhaustive vectors, model==engine; engine vs spec: DIFFER on 192",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 1,
+    "a1": 0,
+    "a2": 0,
+    "a3": 0,
+    "b0": 1,
+    "b1": 1,
+    "b2": 1,
+    "b3": 1,
+    "op0": 1,
+    "op1": 0
+   }
+  },
+  "circuits/alu8/mutants/binv_compare_mode_4.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a0=1, a1=1, a2=1, a5=1, a7=1, b0=1, b3=1, b4=1, b5=1, op0=1",
+   "cosim_tests_pass": false,
+   "cosim": "4096 random vectors, model==engine; engine vs spec: DIFFER on 794",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 1,
+    "a1": 0,
+    "a2": 0,
+    "a3": 1,
+    "a4": 1,
+    "a5": 1,
+    "a6": 0,
+    "a7": 1,
+    "b0": 1,
+    "b1": 0,
+    "b2": 1,
+    "b3": 0,
+    "b4": 1,
+    "b5": 0,
+    "b6": 1,
+    "b7": 0,
+    "op0": 1,
+    "op1": 0
+   }
+  },
+  "circuits/sevenseg/mutants/neck_wire.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: d1=1, d2=1",
+   "cosim_tests_pass": false,
+   "cosim": "16 exhaustive vectors, model==engine; engine vs spec: DIFFER on 9",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "d0": 0,
+    "d1": 0,
+    "d2": 0,
+    "d3": 0
+   }
+  },
+  "circuits/sevenseg2/mutants/neck_wire.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: x0=1, x1=1, x3=1, x4=1, x5=1, x6=1, x7=1",
+   "cosim_tests_pass": false,
+   "cosim": "256 exhaustive vectors, model==engine; engine vs spec: DIFFER on 144",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "x0": 1,
+    "x1": 1,
+    "x2": 1,
+    "x3": 1,
+    "x4": 1,
+    "x5": 1,
+    "x6": 1,
+    "x7": 1
+   }
+  },
+  "circuits/alu4/mutants/no_carry_repeater_2.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a0=1, a1=1, a2=1, b1=1",
+   "cosim_tests_pass": false,
+   "cosim": "1024 exhaustive vectors, model==engine; engine vs spec: DIFFER on 256",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 0,
+    "a1": 1,
+    "a2": 1,
+    "a3": 0,
+    "b0": 0,
+    "b1": 1,
+    "b2": 0,
+    "b3": 0,
+    "op0": 0,
+    "op1": 0
+   }
+  },
+  "circuits/alu8/mutants/no_carry_repeater_4.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a0=1, a1=1, a3=1, a4=1, a5=1, a7=1, b1=1, b4=1, b6=1, b7=1, op0=1",
+   "cosim_tests_pass": false,
+   "cosim": "4096 random vectors, model==engine; engine vs spec: DIFFER on 1001",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 0,
+    "a1": 0,
+    "a2": 1,
+    "a3": 1,
+    "a4": 1,
+    "a5": 1,
+    "a6": 0,
+    "a7": 0,
+    "b0": 0,
+    "b1": 0,
+    "b2": 0,
+    "b3": 0,
+    "b4": 1,
+    "b5": 0,
+    "b6": 1,
+    "b7": 1,
+    "op0": 1,
+    "op1": 0
+   }
+  },
+  "circuits/alu4/mutants/no_final_kill.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a0=1, a3=1, b1=1, b2=1, op0=1",
+   "cosim_tests_pass": false,
+   "cosim": "1024 exhaustive vectors, model==engine; engine vs spec: DIFFER on 256",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 0,
+    "a1": 1,
+    "a2": 0,
+    "a3": 1,
+    "b0": 0,
+    "b1": 1,
+    "b2": 1,
+    "b3": 0,
+    "op0": 1,
+    "op1": 0
+   }
+  },
+  "circuits/alu8/mutants/no_final_kill.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a2=1, a4=1, a7=1, b1=1, b3=1, b4=1, op0=1",
+   "cosim_tests_pass": false,
+   "cosim": "4096 random vectors, model==engine; engine vs spec: DIFFER on 1026",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 0,
+    "a1": 0,
+    "a2": 1,
+    "a3": 1,
+    "a4": 1,
+    "a5": 0,
+    "a6": 1,
+    "a7": 1,
+    "b0": 1,
+    "b1": 0,
+    "b2": 0,
+    "b3": 0,
+    "b4": 0,
+    "b5": 1,
+    "b6": 1,
+    "b7": 0,
+    "op0": 1,
+    "op1": 0
+   }
+  },
+  "circuits/alu4/mutants/no_kill_block_2.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a0=1, a1=1, a2=1, b1=1, b2=1, op0=1, op1=1",
+   "cosim_tests_pass": false,
+   "cosim": "1024 exhaustive vectors, model==engine; engine vs spec: DIFFER on 128",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 1,
+    "a1": 1,
+    "a2": 1,
+    "a3": 1,
+    "b0": 1,
+    "b1": 0,
+    "b2": 1,
+    "b3": 0,
+    "op0": 0,
+    "op1": 1
+   }
+  },
+  "circuits/alu8/mutants/no_kill_block_4.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a0=1, a3=1, a4=1, b1=1, b2=1, b5=1, b7=1, op1=1",
+   "cosim_tests_pass": false,
+   "cosim": "4096 random vectors, model==engine; engine vs spec: DIFFER on 508",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 1,
+    "a1": 1,
+    "a2": 1,
+    "a3": 1,
+    "a4": 1,
+    "a5": 1,
+    "a6": 0,
+    "a7": 1,
+    "b0": 1,
+    "b1": 1,
+    "b2": 1,
+    "b3": 1,
+    "b4": 0,
+    "b5": 1,
+    "b6": 1,
+    "b7": 0,
+    "op0": 1,
+    "op1": 1
+   }
+  },
+  "circuits/sevenseg/mutants/no_lift_repeater.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: d0=1, d1=1",
+   "cosim_tests_pass": false,
+   "cosim": "16 exhaustive vectors, model==engine; engine vs spec: DIFFER on 3",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "d0": 0,
+    "d1": 1,
+    "d2": 0,
+    "d3": 0
+   }
+  },
+  "circuits/sevenseg2/mutants/no_lift_repeater.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: x0=1, x4=1, x5=1, x6=1",
+   "cosim_tests_pass": false,
+   "cosim": "256 exhaustive vectors, model==engine; engine vs spec: DIFFER on 48",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "x0": 1,
+    "x1": 1,
+    "x2": 0,
+    "x3": 0,
+    "x4": 1,
+    "x5": 1,
+    "x6": 0,
+    "x7": 1
+   }
+  },
+  "circuits/sevenseg/mutants/no_or_repeater.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: d3=1",
+   "cosim_tests_pass": false,
+   "cosim": "16 exhaustive vectors, model==engine; engine vs spec: DIFFER on 3",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "d0": 0,
+    "d1": 0,
+    "d2": 0,
+    "d3": 1
+   }
+  },
+  "circuits/sevenseg2/mutants/no_or_repeater.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: x3=1, x4=1, x5=1, x7=1",
+   "cosim_tests_pass": false,
+   "cosim": "256 exhaustive vectors, model==engine; engine vs spec: DIFFER on 48",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "x0": 0,
+    "x1": 1,
+    "x2": 0,
+    "x3": 1,
+    "x4": 0,
+    "x5": 0,
+    "x6": 0,
+    "x7": 1
+   }
+  },
+  "circuits/sevenseg/mutants/no_prefix_torch.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: d0=1, d1=1, d2=1, d3=1",
+   "cosim_tests_pass": false,
+   "cosim": "16 exhaustive vectors, model==engine; engine vs spec: DIFFER on 1",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "d0": 1,
+    "d1": 1,
+    "d2": 1,
+    "d3": 1
+   }
+  },
+  "circuits/sevenseg2/mutants/no_prefix_torch.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: x0=1, x1=1, x2=1, x3=1, x4=1, x5=1, x6=1",
+   "cosim_tests_pass": false,
+   "cosim": "256 exhaustive vectors, model==engine; engine vs spec: DIFFER on 16",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "x0": 1,
+    "x1": 1,
+    "x2": 1,
+    "x3": 1,
+    "x4": 1,
+    "x5": 1,
+    "x6": 1,
+    "x7": 1
+   }
+  },
+  "circuits/alu4/mutants/no_q_side_repeater.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a2=1, b1=1, b2=1, b3=1, op0=1, op1=1",
+   "cosim_tests_pass": false,
+   "cosim": "1024 exhaustive vectors, model==engine; engine vs spec: DIFFER on 256",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 1,
+    "a1": 1,
+    "a2": 1,
+    "a3": 0,
+    "b0": 0,
+    "b1": 1,
+    "b2": 0,
+    "b3": 0,
+    "op0": 1,
+    "op1": 1
+   }
+  },
+  "circuits/alu8/mutants/no_q_side_repeater.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a3=1, a6=1, a7=1, b0=1, b2=1, b3=1, op0=1, op1=1",
+   "cosim_tests_pass": false,
+   "cosim": "4096 random vectors, model==engine; engine vs spec: DIFFER on 1036",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 1,
+    "a1": 0,
+    "a2": 1,
+    "a3": 1,
+    "a4": 0,
+    "a5": 0,
+    "a6": 1,
+    "a7": 0,
+    "b0": 0,
+    "b1": 0,
+    "b2": 1,
+    "b3": 0,
+    "b4": 1,
+    "b5": 0,
+    "b6": 0,
+    "b7": 0,
+    "op0": 1,
+    "op1": 1
+   }
+  },
+  "circuits/alu4/mutants/no_sa_injection_2.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a0=1, a1=1, a3=1, b3=1, op1=1",
+   "cosim_tests_pass": false,
+   "cosim": "1024 exhaustive vectors, model==engine; engine vs spec: DIFFER on 64",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 1,
+    "a1": 1,
+    "a2": 0,
+    "a3": 0,
+    "b0": 1,
+    "b1": 1,
+    "b2": 0,
+    "b3": 1,
+    "op0": 0,
+    "op1": 1
+   }
+  },
+  "circuits/alu8/mutants/no_sa_injection_4.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a0=1, a2=1, a3=1, a5=1, a6=1, a7=1, b0=1, b1=1, b5=1, b7=1, op1=1",
+   "cosim_tests_pass": false,
+   "cosim": "4096 random vectors, model==engine; engine vs spec: DIFFER on 265",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 1,
+    "a1": 1,
+    "a2": 0,
+    "a3": 1,
+    "a4": 0,
+    "a5": 0,
+    "a6": 0,
+    "a7": 1,
+    "b0": 0,
+    "b1": 0,
+    "b2": 1,
+    "b3": 1,
+    "b4": 0,
+    "b5": 1,
+    "b6": 1,
+    "b7": 1,
+    "op0": 0,
+    "op1": 1
+   }
+  },
+  "circuits/sevenseg/mutants/spine_repeater.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: d0=1, d1=1, d3=1",
+   "cosim_tests_pass": false,
+   "cosim": "16 exhaustive vectors, model==engine; engine vs spec: DIFFER on 4",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "d0": 1,
+    "d1": 0,
+    "d2": 1,
+    "d3": 1
+   }
+  },
+  "circuits/sevenseg2/mutants/spine_repeater.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: x0=1, x1=1, x2=1, x4=1, x6=1",
+   "cosim_tests_pass": false,
+   "cosim": "256 exhaustive vectors, model==engine; engine vs spec: DIFFER on 96",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "x0": 1,
+    "x1": 0,
+    "x2": 1,
+    "x3": 0,
+    "x4": 0,
+    "x5": 0,
+    "x6": 0,
+    "x7": 1
+   }
+  },
+  "circuits/sevenseg/mutants/weight_repeater.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: d0=1, d1=1, d3=1",
+   "cosim_tests_pass": false,
+   "cosim": "16 exhaustive vectors, model==engine; engine vs spec: DIFFER on 7",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "d0": 0,
+    "d1": 1,
+    "d2": 0,
+    "d3": 1
+   }
+  },
+  "circuits/sevenseg2/mutants/weight_repeater.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: x0=1, x1=1, x3=1",
+   "cosim_tests_pass": false,
+   "cosim": "256 exhaustive vectors, model==engine; engine vs spec: DIFFER on 112",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "x0": 0,
+    "x1": 1,
+    "x2": 1,
+    "x3": 0,
+    "x4": 0,
+    "x5": 0,
+    "x6": 0,
+    "x7": 1
+   }
+  },
+  "circuits/alu4/mutants/xor_compare_mode_2.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a0=1, a1=1, a2=1, a3=1, b1=1, op0=1",
+   "cosim_tests_pass": false,
+   "cosim": "1024 exhaustive vectors, model==engine; engine vs spec: DIFFER on 256",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 1,
+    "a1": 1,
+    "a2": 1,
+    "a3": 0,
+    "b0": 0,
+    "b1": 1,
+    "b2": 1,
+    "b3": 0,
+    "op0": 1,
+    "op1": 1
+   }
+  },
+  "circuits/alu8/mutants/xor_compare_mode_4.rsl": {
+   "verdict": "REJECT",
+   "prove": "counterexample: a1=1, a3=1, a4=1, a5=1, b0=1, b4=1, b5=1",
+   "cosim_tests_pass": false,
+   "cosim": "4096 random vectors, model==engine; engine vs spec: DIFFER on 1012",
+   "lean": "FAILED",
+   "lean_counterexample": {
+    "a0": 1,
+    "a1": 1,
+    "a2": 0,
+    "a3": 0,
+    "a4": 1,
+    "a5": 0,
+    "a6": 0,
+    "a7": 1,
+    "b0": 1,
+    "b1": 1,
+    "b2": 1,
+    "b3": 0,
+    "b4": 0,
+    "b5": 0,
+    "b6": 0,
+    "b7": 1,
+    "op0": 1,
+    "op1": 0
+   }
+  }
+ }
+}

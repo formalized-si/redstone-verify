@@ -1,0 +1,30 @@
+{
+ "format": "rsv-import/1",
+ "name": "rc__shipped__xor_generated",
+ "source": {
+  "file": "xor-generated.nbt",
+  "sha256": "fd884f379055f9fb500819d979cb4b5612b04592fbea0bdc437a1b0e0221e9db",
+  "bytes": 353
+ },
+ "inputs": {
+  "a": [
+   6,
+   0,
+   0
+  ],
+  "b": [
+   6,
+   3,
+   0
+  ]
+ },
+ "outputs": {
+  "y": [
+   7,
+   2,
+   4
+  ]
+ },
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d test/xor-generated.nbt; switches Position(0,6,0), Position(0,6,3) and output Position(4,7,2) from unittest_simulator_xor_generated_truth_table, in NBT coordinates",
+ "data_base64": "H4sIAAAAAAAC/7WU206EMBRFD7RcX3zz8uA/+OxHGP9g0mHOSCNDSVsl8ettuQy3CmgiSUML62x2dw5NARKgin8hAQA7UjMCe08gPBYie1f2yQOBQGmm0cxNBamE6gssbC8PRow3ZULorxHjuxlvB+OvMEGjMdMhS50FQ92Mv+HHa+YjJpgykYvx3QwdM+FyX/5GPj3jr/gJXYzDz16GrHjumcm+HP1DdvQP2dE/ZEf/kI18IpcOdTNb+ZB5PpGboRs6tBkJRBUrUGu0v2QcA31hF4THCy8xk+ysnyWelBYlHmpWFActZJankL5KUaHUHFUM4ZllvHwDWqPSRqTTuBk0CvxE+UNVUAqpc1Nk1mg0zFcGjdtBozVxlNwcH9f39w6fjcUrcefaCZc4cxNUokYJ3pOZKvGhc3uCnTDu7LWrwdff8kE2zuf3zlqBzlibdu/yvzx3wgDf+xZgj9YFAAA="
+}

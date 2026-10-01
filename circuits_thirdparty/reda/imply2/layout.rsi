@@ -1,0 +1,30 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__imply2",
+ "source": {
+  "file": "imply2.litematic",
+  "sha256": "832076e0c1ad0fe435b62b4b9d674118188f912a4dee0cf93e72fe0fd0a8e8ff",
+  "bytes": 510
+ },
+ "inputs": {
+  "a": [
+   14,
+   1,
+   29
+  ],
+  "b": [
+   23,
+   1,
+   25
+  ]
+ },
+ "outputs": {
+  "y": [
+   19,
+   0,
+   23
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v imply2` (tool_input.v = circuits/imply2/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps).",
+ "data_base64": "H4sIAAAAAAAA/+1UQW/TMBR+Ic6appvoAGkICamHSlw4DI6cNtYJcSiqVth18pKX1cKJI8ehdKf+Bv4Sf4znLFlCFDhwA/oOfsnn733+nm05AHDhyVykGGoemxk3/BJ1LlQK8PiFC4P7Pxi4ECyL6wZwAvDnaHhERT6wDzxB2BNJJjevfdg7LcxKaWAX57NTH0YzzEMtMmNLD99hipobjCbXm4kluDC6wBuaO1NFaqw2IR+V4fJSyYJ0YXxSI2+lCj/nxHnJCBEJnmm0WlAFg32LzlUkYtHAARycp6FUuUhvluIWXXC+EvyM8oayR/mW8sQyB3dm8qDuhzpdUKV1X9VBVQdVnS1jv9UdwmFpfWnI7YJLNAYDmvHrvTtI6mN4w4UOIFholaE2AqnbmvSwIeVGpfgL2lFD0xiVzKu10D/TffAytUYNznHvAhK/oO5UsJiHCF4sldJ0yvRH+wleqrRZ+TAo9WjTvZjLHBvV531+uJRXRulw1Vmjq+pKYYAZXbQEH7UFM3sBuk69CCXfgPOqEWRrzE3LZUezb9MkT7KOcGmn2+Cf+UHe52cfRs1NsTf9O/yrMZx+s+kYtm30QTlOS8ynx2AC1df9HNv2qTnwv8TRp6lN46rj7V1i5fi+HJ/Si3RSfo1bc8NeNRd2sYtd/I3xA70dMGHCCQAA"
+}

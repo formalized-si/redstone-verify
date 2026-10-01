@@ -1,0 +1,245 @@
+[
+ {
+  "layout": "circuits/alu4/seed.rsl",
+  "name": "alu4",
+  "offset": [
+   0,
+   -60,
+   2000
+  ],
+  "bbox": [
+   61,
+   4,
+   28
+  ],
+  "inputs": [
+   "a0",
+   "a1",
+   "a2",
+   "a3",
+   "b0",
+   "b1",
+   "b2",
+   "b3",
+   "op0",
+   "op1"
+  ],
+  "outputs": [
+   "cout",
+   "y0",
+   "y1",
+   "y2",
+   "y3"
+  ],
+  "steps": [
+   107
+  ],
+  "shots": [
+   "parts_alu4_z125",
+   "parts_alu4_z160"
+  ],
+  "engine": {
+   "107": {
+    "cout": 1,
+    "y0": 1,
+    "y1": 0,
+    "y2": 0,
+    "y3": 0
+   }
+  }
+ },
+ {
+  "layout": "circuits/alu8/seed.rsl",
+  "name": "alu8",
+  "offset": [
+   261,
+   -60,
+   2000
+  ],
+  "bbox": [
+   113,
+   4,
+   28
+  ],
+  "inputs": [
+   "a0",
+   "a1",
+   "a2",
+   "a3",
+   "a4",
+   "a5",
+   "a6",
+   "a7",
+   "b0",
+   "b1",
+   "b2",
+   "b3",
+   "b4",
+   "b5",
+   "b6",
+   "b7",
+   "op0",
+   "op1"
+  ],
+  "outputs": [
+   "cout",
+   "y0",
+   "y1",
+   "y2",
+   "y3",
+   "y4",
+   "y5",
+   "y6",
+   "y7"
+  ],
+  "steps": [
+   14180
+  ],
+  "shots": [
+   "parts_alu8_z125",
+   "parts_alu8_z160"
+  ],
+  "engine": {
+   "14180": {
+    "cout": 0,
+    "y0": 1,
+    "y1": 1,
+    "y2": 0,
+    "y3": 1,
+    "y4": 1,
+    "y5": 0,
+    "y6": 0,
+    "y7": 1
+   }
+  }
+ },
+ {
+  "layout": "circuits/sevenseg2/seed.rsl",
+  "name": "sevenseg2",
+  "offset": [
+   574,
+   -60,
+   2000
+  ],
+  "bbox": [
+   90,
+   4,
+   37
+  ],
+  "inputs": [
+   "x0",
+   "x1",
+   "x2",
+   "x3",
+   "x4",
+   "x5",
+   "x6",
+   "x7"
+  ],
+  "outputs": [
+   "a0",
+   "a1",
+   "b0",
+   "b1",
+   "c0",
+   "c1",
+   "d0",
+   "d1",
+   "e0",
+   "e1",
+   "f0",
+   "f1",
+   "g0",
+   "g1"
+  ],
+  "steps": [
+   66
+  ],
+  "shots": [
+   "parts_sevenseg2_z125",
+   "parts_sevenseg2_close"
+  ],
+  "engine": {
+   "66": {
+    "a0": 1,
+    "a1": 0,
+    "b0": 1,
+    "b1": 1,
+    "c0": 0,
+    "c1": 1,
+    "d0": 1,
+    "d1": 0,
+    "e0": 1,
+    "e1": 0,
+    "f0": 0,
+    "f1": 1,
+    "g0": 1,
+    "g1": 1
+   }
+  }
+ },
+ {
+  "layout": "seq/rs_latch.rsl",
+  "name": "rs_latch",
+  "offset": [
+   864,
+   -60,
+   2000
+  ],
+  "bbox": [
+   9,
+   2,
+   5
+  ],
+  "inputs": [
+   "r",
+   "s"
+  ],
+  "outputs": [
+   "q",
+   "qn"
+  ],
+  "steps": [
+   2,
+   0
+  ],
+  "shots": [
+   "parts_rs_latch_z100_s0",
+   "parts_rs_latch_z100_s1"
+  ],
+  "engine": null
+ },
+ {
+  "layout": "seq/counter2.rsl",
+  "name": "counter2",
+  "offset": [
+   1073,
+   -60,
+   2000
+  ],
+  "bbox": [
+   14,
+   2,
+   19
+  ],
+  "inputs": [
+   "t"
+  ],
+  "outputs": [
+   "q0",
+   "q1"
+  ],
+  "steps": [
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "shots": [
+   "parts_counter2_z100",
+   "parts_counter2_z130"
+  ],
+  "engine": null
+ }
+]

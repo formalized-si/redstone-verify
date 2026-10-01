@@ -1,0 +1,6 @@
+name: imply2_cand
+% y = !a | b : torch = !a faces the lamp; lever b stands on the lamp
+layer
+#   tE O:y
+layer
+L:a .  L:b

@@ -1,0 +1,27 @@
+{
+ "host": "ip-private",
+ "platform": "Linux-6.8.0-1044-aws-x86_64-with-glibc2.35",
+ "python": "3.10.12",
+ "numpy": "2.2.6",
+ "cpu": "AMD EPYC 7R13 Processor",
+ "yosys": "Yosys 0.64 (git sha1 6d2c445ae, g++ 11.4.0-1ubuntu1~22.04.3 -fPIC -O3)",
+ "verify_py_sha256": "71d25977a981b7d6208a2f4c2f3b6ba42df585bf9a483daade36db59b40ab28b",
+ "baselines_py_sha256": "6fe2792916caecd384d8ab3d0f00c01615dd90dc2314edae3c7730e3d6205ced",
+ "exp_weak_py_sha256": "22757b391a88cf63d824b231fcebea34273160e753d1169874218eef215d8ed6",
+ "gen_adder_skip_py_sha256": "74fe7cb242d1d32329bed492736612cfd668c4043ef51f352d81abdeae5d3537",
+ "rsv_sha256": "8528a7c41f72dd97b880da91db32efd2b541d68ea47d7329648ff6b63da3bd66",
+ "jobs": 4,
+ "repeat": 3,
+ "seeds": 5,
+ "budgets": [
+  100000,
+  1000000,
+  10000000
+ ],
+ "load_end": [
+  6.24,
+  8.83,
+  10.62
+ ],
+ "wall_s": 1145.2
+}

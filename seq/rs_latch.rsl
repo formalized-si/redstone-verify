@@ -1,0 +1,13 @@
+name: rs_latch
+% RS NOR latch from two cross-coupled torches.
+% torch A (tE, output q) sits on block BA; torch B (tW, output qn) sits on block BB.
+% q = NOR(r, qn): lever r and torch B's wire both point into BA.
+% qn = NOR(s, q): lever s and torch A's wire both point into BB.
+% The feedback wires are plain dust (no repeater), so each torch reads the other's new output
+% within the same tick; the two wires are kept two columns apart so they do not join.
+layer
+.    .    .    O:q  .    .    .    .    .
+L:r  w    #    tE   w    w    w    .    .
+.    .    w    .    .    .    w    .    .
+.    .    w    w    w    tW   #    w    L:s
+.    .    .    .    .    O:qn .    .    .

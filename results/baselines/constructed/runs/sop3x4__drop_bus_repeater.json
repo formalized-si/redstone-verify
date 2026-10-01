@@ -1,0 +1,141 @@
+{
+ "load_start": [
+  19.36,
+  22.85,
+  24.06
+ ],
+ "funnel": {
+  "verdict": "REJECT",
+  "prove_ok": false,
+  "counterexample": {
+   "a0": 1,
+   "a1": 1,
+   "a2": 1,
+   "b0_0": 0,
+   "b0_1": 1,
+   "b0_2": 0,
+   "b1_0": 1,
+   "b1_1": 1,
+   "b1_2": 0,
+   "b2_0": 0,
+   "b2_1": 1,
+   "b2_2": 1
+  },
+  "stage_times": {
+   "extract": 0.019,
+   "subset": 0.0598,
+   "ports": 0.0259,
+   "prove": 0.0674,
+   "certify": 0.2759,
+   "cosim_redstone": 1.0208,
+   "cosim_redpiler": 2.0754
+  },
+  "random_tests_pass": false,
+  "verify_py_s": 3.678
+ },
+ "n_inputs": 12,
+ "random": {
+  "verdict": "detect",
+  "vectors": 4096,
+  "failing": 343,
+  "first_cex": 7,
+  "unsettled": 0,
+  "engine_s": 1.0992,
+  "spec_s": 0.1053,
+  "time_s": 1.2045,
+  "exhaustive_flag": true
+ },
+ "struct1": {
+  "verdict": "pass",
+  "vectors": 26,
+  "failing": 0,
+  "first_cex": null,
+  "unsettled": 0,
+  "engine_s": 0.0161,
+  "spec_s": 0.0429,
+  "time_s": 0.059,
+  "exhaustive_flag": false,
+  "families": {
+   "zero": false,
+   "ones": false,
+   "walk1": false,
+   "walk0": false
+  }
+ },
+ "struct2": {
+  "verdict": "pass",
+  "vectors": 158,
+  "failing": 0,
+  "first_cex": null,
+  "unsettled": 0,
+  "engine_s": 0.0529,
+  "spec_s": 0.0499,
+  "time_s": 0.1027,
+  "exhaustive_flag": false,
+  "families": {
+   "zero": false,
+   "ones": false,
+   "walk1": false,
+   "walk0": false,
+   "hot2": false,
+   "cold2": false
+  }
+ },
+ "exh_engine": {
+  "verdict": "detect",
+  "vectors": 4096,
+  "failing": 343,
+  "first_cex": 7,
+  "unsettled": 0,
+  "engine_s": 1.0296,
+  "spec_s": 0.1053,
+  "time_s": 1.1349,
+  "exhaustive_flag": true
+ },
+ "bitsim": {
+  "verdict": "detect",
+  "first_cex_aig": 7,
+  "vectors_enumerated": 4096,
+  "failing_seen": 343,
+  "inputs": 12,
+  "ands_yosys": 566,
+  "ands_strashed": 137,
+  "depth": 36,
+  "rows": 24,
+  "build_s": 0.0014,
+  "time_s": 0.0019,
+  "first_cex_inputs_on": [
+   "a0",
+   "a1",
+   "a2"
+  ]
+ },
+ "abc_dcec": {
+  "verdict": "detect",
+  "time_s": 0.0618
+ },
+ "abc_cec": {
+  "verdict": "detect",
+  "time_s": 0.0536
+ },
+ "proof": {
+  "verdict": "detect",
+  "time_s": 0.0749
+ },
+ "cert": {
+  "verdict": "detect",
+  "cnf_vars_clauses": [
+   "34",
+   "79"
+  ],
+  "aiger_s": 0.1652,
+  "cnf_s": 0.0664,
+  "cadical_s": 0.0095,
+  "time_s": 0.2411
+ },
+ "load_end": [
+  18.69,
+  22.66,
+  23.98
+ ]
+}

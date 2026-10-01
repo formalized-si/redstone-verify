@@ -1,0 +1,6 @@
+name: and2_torch
+% classic torch AND: y = NOR(NOT a, NOT b)
+layer
+L:a w # tE w . . . . .
+.   . . .  w w # tE@y . .
+L:b w # tE w . . . . .

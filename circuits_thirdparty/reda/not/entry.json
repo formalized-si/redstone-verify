@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/not/spec.v",
+ "top": "not1",
+ "circuit": "not",
+ "tool_input": "circuits_thirdparty/reda/not/tool_input.v",
+ "io": "tool pinout"
+}

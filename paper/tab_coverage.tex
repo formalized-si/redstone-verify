@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\caption{Evidence by object set: layouts passing the stage/total, then refuted mutants/total. SAT: solver decided; LRAT: cake\_lpr-verified UNSAT (layouts that reach it); Lean: proved or refuted; cosim: MCHPRS engines agree with the model ($a$ exhaustive, $s$ sampled); vanilla: real Minecraft. A $\subset$ B $\subset$ C by layout path, so rows are not additive. -- not applicable; n/r not recorded.}
+\label{tab:coverage}
+\centering\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}p{0.21\textwidth}lllllllp{0.10\textwidth}@{}}
+\toprule
+object set & SAT & LRAT & Lean & cosim & a+s & vanilla & a+s & overlap \\
+\midrule
+A. Benchmark table (Tab.~\ref{tab:bench}): 25 circuits, 44 + 48 = 92 & 44/44+48/48 & 44/44 & 44/44+48/48 & 44/44+48/48 & 46a+46s & 44/44+3/48 & 31a+16s & $\subset$ B $\subset$ C \\
+B. Per-layout Lean run: 49 + 77 = 126 & 49/49+77/77 & 49/49 & 49/49+77/77 & 49/49+77/77 & 72a+54s & 48/49+3/77 & 32a+19s & $\supset$ A, $\subset$ C \\
+C. \texttt{make check} suite: 62 + 116 = 178 & 62/62+116/116 & 62/62 & 62/62+116/116 & 62/62+116/116 & 100a+78s & 48/62+3/116 & 32a+19s & $\supset$ A, B \\
+\midrule
+PBT: 20{,}000 generated layouts, 16{,}873 in the supported subset & -- & -- & -- & 16{,}873/20{,}000 & 16{,}873a+0s & 200/200 & 200a+0s & generated; none in A--C \\
+Third-party, compiled from our specifications: 99 layouts, 65 accepted & 69/99 & 69/99 & 65/99 & 66/99 & 60a+6s & -- & -- & tool outputs; specs from C \\
+Generator families (or, and, adder, eq) for every width $n$ & -- & -- & $\forall n$: 4/4 thm., 11/11 lay. & -- & -- & -- & -- & 11 layouts $\subset$ A \\
+Hard miters: 44 (layout, spec) pairs + 105 mutants & 41/44+105/105 & 41/44 & 24/44+42/105 & 20/44 & n/r & -- & -- & 26 layouts, 14 in C \\
+Exact tick-model runs: 10{,}282 (5{,}410 on generated layouts) & -- & -- & 20/41 lay. & 10{,}282/10{,}282 & vp 10{,}013 & -- & -- & 41 layouts $\subset$ C \\
+\bottomrule
+\end{tabular}
+\end{table*}

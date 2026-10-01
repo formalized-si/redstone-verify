@@ -1,0 +1,30 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__nand2",
+ "source": {
+  "file": "nand2.litematic",
+  "sha256": "b078283eada677fab3f7b982fc8a9030c84dbe98d6f56feccce3230b83c27454",
+  "bytes": 521
+ },
+ "inputs": {
+  "a": [
+   18,
+   1,
+   27
+  ],
+  "b": [
+   31,
+   1,
+   27
+  ]
+ },
+ "outputs": {
+  "y": [
+   26,
+   0,
+   19
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v nand2` (tool_input.v = circuits/nand2/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps).",
+ "data_base64": "H4sIAAAAAAAA/+1STW/TQBAdY6dxnVbELRInUJQL18KBAxcoTcUpKEpQr9XWHjcrNl5rvSakR34vP4LZxIm9Js2hEpz8Dtm8+Xj7ZtYBgAsvxjzFSLFEj5hmN6hyLlOA8zcudHcMui4Es+KuCjgB+GPULKYmH7yvbIHQSVkav/Ph6LLQc6nAm16PLn3ojTCPFM+06Qy/YIqKaYwHd6uBKXChN8V7yl3JItVGmiLfpGbiRoqCZOH89zbyWcjoe0417z2K8AVeKTRaUMKDExMdy5gnvAoHcHqdRkLmPL2f8Qd0wflJ4SGdKzo7dD7Q+dpUdjdm8qAch+acUKMxX7ZB2QZlm+nyDsoeQ7h2PtNkdsIEao0BZY63mztdbB/hA+MqgGCiZIZKc6Rht0XPq6JcyxQfKXtZlSmM15W3S67sch86mVyiAudi7wUCf6BqdHgJi+iREyGlokcmRuukLUml5z5013q0807CRI6V6qt9fpgQt1qqaN64o6nqCq7B06qoCZ7VBTPz/k2nnRgFW4HzthL0lpjrmsuG5r6lCbbIGsJrO80Bn+YH2SE/T1paOWN9ZyfQq748+kicj9DiX+Ao7NeYE9rUrjW0/1jW2fT/3VFP72ho0z60+F94ZlM1HQ7s7GH6qWLOL/oZ2sJnNq1uG9p0A3f37wJatGjRokULG38Aeh6eqPANAAA="
+}

@@ -1,0 +1,75 @@
+{
+ "layout": "circuits/add15_cla/mutants/xor_compare_mode_7.rsl",
+ "spec": "circuits/add15_cla/spec.v",
+ "top": "add15_cla",
+ "cap_s": 600,
+ "load_start": [
+  27.9,
+  19.0,
+  10.2
+ ],
+ "date": "2026-09-28 20:20",
+ "extract_s": 0.056,
+ "blocks": 2624,
+ "volume": 5880,
+ "bbox": [
+  196,
+  2,
+  15
+ ],
+ "inputs": 31,
+ "outputs": 16,
+ "graph_nodes": 1320,
+ "components": 225,
+ "nodes_non_wire": 272,
+ "critical_path_rt": 34,
+ "layout_sha256": "92a4ce37e810009a470cebb122cb87a74393010520f2e089e4f2a44bea077434",
+ "spec_sha256": "e616441bb544c1c2fcbfc523b31bddb1c54427a7034f05a453373931af9de4db",
+ "prove": {
+  "verdict": "refuted",
+  "s": 0.417,
+  "cpu": 0.417
+ },
+ "certify": {
+  "aig_inputs": 3439,
+  "aig_ands": 51048,
+  "cnf_vars": 54488,
+  "cnf_clauses": 153146,
+  "cnf_bytes": 2612037,
+  "verdict": "refuted",
+  "step": "cadical",
+  "step_s": {
+   "yosys_aiger": 3.331,
+   "aig2cnf": 0.399,
+   "cadical": 0.141
+  },
+  "step_cpu": {
+   "yosys_aiger": 3.822,
+   "aig2cnf": 0.398,
+   "cadical": 0.139
+  }
+ },
+ "abc": {
+  "verdict": "refuted",
+  "s": 0.06,
+  "cpu": 0.059,
+  "abc_reported_s": 0.0,
+  "message": "Networks are NOT EQUIVALENT.  Time =     0.00 sec"
+ },
+ "lean": {
+  "s": 24.583,
+  "cpu": 31.316,
+  "kernel_route": false,
+  "simp_s": 18.2,
+  "tactic_s": 6.02,
+  "kernel_s": 4.43,
+  "verdict": "refuted",
+  "message": "<host-home>/hm_h/work/add15_cla_xor_compare_mode_7/H_add15_cla.lean:298:2: error: The prover found a potentially spurious counterexample:"
+ },
+ "load_end": [
+  26.2,
+  19.4,
+  10.6
+ ],
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

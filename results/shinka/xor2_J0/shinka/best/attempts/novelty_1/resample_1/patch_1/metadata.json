@@ -1,0 +1,15 @@
+{
+  "generation": 3,
+  "novelty_attempt": 1,
+  "resample_attempt": 1,
+  "patch_attempt": 1,
+  "success": true,
+  "num_applied": 1,
+  "patch_name": "two_subtract_comparators",
+  "patch_description": "Replace the 3-torch NOR network with y = (a - b) | (b - a). Two subtract comparators (sE, sW) face the same lamp, so the lamp itself does the OR, with no merge wire. Each comparator's rear input is its own lever's signal. Its side input is the other lever's signal, lifted back to 15 by a repeater (r1S, r1N) so that a=b=1 gives exactly 0.\nThe seed has 20 wires and 3 torches. This layout has 8 wires, 2 sandstone blocks, 2 comparators and 2 repeaters. Floor blocks are counted under wires, levers, comparators and repeaters, so fewer wires save twice.\nI ran this layout through the repo's local gate (`make verify`). It returned ACCEPT: SAT proof, LRAT certificate, Lean proof, and cosimulation on both engines. It reports blocks = 31, down from the seed's 51.",
+  "error_msg": null,
+  "timestamp": "2026-09-30T13:22:39.247739",
+  "llm_cost": 0.5106896,
+  "llm_model": "headless/claude@claude-sonnet-5-5",
+  "headless_prompt_path": "<scratch>"
+}

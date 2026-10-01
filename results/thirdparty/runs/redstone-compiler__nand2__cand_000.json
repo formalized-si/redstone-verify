@@ -1,0 +1,23 @@
+{
+ "layout": "circuits_thirdparty/redstone-compiler/nand2/cand_000/layout.rsi",
+ "spec": "circuits/nand2/spec.v",
+ "stages": {
+  "extract": {
+   "ok": false,
+   "msg": "Error: layout does not settle with all inputs off (oscillator?)",
+   "time_s": 0.0525
+  }
+ },
+ "verdict": "REJECT",
+ "import_stats": null,
+ "entry": {
+  "tool": "redstone-compiler",
+  "kind": "compiled-candidate",
+  "spec": "circuits/nand2/spec.v",
+  "top": "nand2",
+  "circuit": "nand2",
+  "tool_input": "circuits_thirdparty/redstone-compiler/nand2/tool_input.v",
+  "io": "tool ports (candidate json) + test-bench levers"
+ },
+ "wall_s": 0.1
+}

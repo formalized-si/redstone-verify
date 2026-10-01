@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-09-29T21:04:05.930476+00:00",
+  "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+  "imports": {
+    "redstone-compiler__and2__final": {
+      "verdict": "REJECT",
+      "first_failure": "extract",
+      "report_sha256": "4520c11ffeef2d6dbfea6084b271660bcc5cc7cb23433f4ce84c7e82373dc3d0"
+    },
+    "reda__xor2": {
+      "verdict": "REJECT",
+      "first_failure": "extract",
+      "report_sha256": "d375f0d5ec19ba8e8656eaf385cc49e73762b3bffa24632bfa53ec6bf1706938"
+    },
+    "redstone-compiler__and2__final__diag_levers_at_ports": {
+      "verdict": "ACCEPT",
+      "first_failure": null,
+      "report_sha256": "69f5602fbabd1ecd890ea3ed2a5b7e53267fe18326837c475c439389195f887e"
+    },
+    "reda__not": {
+      "verdict": "ACCEPT",
+      "first_failure": null,
+      "report_sha256": "ca5f24016e57378c25f1fd0592470a85b467946b4e98ccfd197810da5b6aa5f2"
+    }
+  },
+  "frozen_source_count": 81,
+  "frozen_matches_initial_snapshot": true,
+  "site": {
+    "html_pages": 76,
+    "local_links_checked": 891,
+    "broken_links": [],
+    "paper_sha256": "11b5c55f9ec1aaed801622ec3c839585d50f05edbfa28bb6906b1950a2269ca2",
+    "http_status": 200,
+    "viewer_smoke": {
+      "pages": 74,
+      "ok": 74,
+      "failed": 0,
+      "with_tick_playback": 35
+    }
+  },
+  "site_semantic_check": {
+    "layouts": 74,
+    "passed": 74,
+    "failed": 0,
+    "engine_vectors_redstone": 13522,
+    "engine_vectors_redpiler": 13522,
+    "block_states_compared": 88656,
+    "trace_runs": 245,
+    "trace_runs_mismatch": 0,
+    "unsettled_rows": 0,
+    "controls_caught": 6,
+    "controls": 6
+  },
+  "scope": "Local preparation checks. Native full campaign and clean-container validation are separate; this is not evidence of their completion."
+}

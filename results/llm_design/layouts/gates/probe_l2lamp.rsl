@@ -1,0 +1,6 @@
+name: probe_l2lamp
+% probe: lamp at layer 2 directly above a wall torch (torch = NOT a)
+layer
+#   tE
+layer
+L:a O:y

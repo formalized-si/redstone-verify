@@ -1,0 +1,45 @@
+wrote output/eq16.blocks.txt
+wrote output/eq16.pinout.json
+circuit: eq16
+bounding box: 456 x 7 x 360
+non-air blocks: 51436
+gate count: 95
+wrote output/eq16.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a0           (12, 1, 356)
+    a1           (26, 1, 356)
+    a10          (40, 1, 356)
+    a11          (54, 1, 356)
+    a12          (68, 1, 356)
+    a13          (82, 1, 356)
+    a14          (96, 1, 356)
+    a15          (110, 1, 356)
+    a2           (124, 1, 356)
+    a3           (138, 1, 356)
+    a4           (152, 1, 356)
+    a5           (166, 1, 356)
+    a6           (180, 1, 356)
+    a7           (194, 1, 356)
+    a8           (208, 1, 356)
+    a9           (222, 1, 356)
+    b0           (236, 1, 356)
+    b1           (250, 1, 356)
+    b10          (264, 1, 356)
+    b11          (278, 1, 356)
+    b12          (292, 1, 356)
+    b13          (306, 1, 356)
+    b14          (320, 1, 356)
+    b15          (334, 1, 356)
+    b2           (348, 1, 356)
+    b3           (362, 1, 356)
+    b4           (376, 1, 356)
+    b5           (390, 1, 356)
+    b6           (404, 1, 356)
+    b7           (418, 1, 356)
+    b8           (432, 1, 356)
+    b9           (446, 1, 356)
+  outputs (lamp, unless pinned):
+    eq           (222, 0, 3)
+exit=0 seconds=26 top=eq16

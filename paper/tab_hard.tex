@@ -1,0 +1,18 @@
+\begin{table}[t]
+\caption{Hard miters: the smallest array multiplier (in inputs) at which a method needs more than 600\,s of CPU time on a 32-core server. Columns: specification of the same (array) architecture, Yosys' reading of
+\texttt{*}, and a Wallace tree with a Kogge--Stone adder. -- = never, up to 32 inputs (array) or 22 inputs (others). Adders never exceed 44\,s.}
+\label{tab:hard}
+\centering\footnotesize
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+method & array & \texttt{*} & Wallace \\
+\midrule
+Lean route (\texttt{bv\_decide}) & 14 & 14 & 14 \\
+Yosys \texttt{sat} (stage 4) & 18 & 18 & 18 \\
+ABC \texttt{\&cec} (unverified) & -- & 20 & 20 \\
+our RUP checker & -- & 20 & -- \\
+CaDiCaL LRAT & -- & 22 & 22 \\
+cake\_lpr (verified) & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

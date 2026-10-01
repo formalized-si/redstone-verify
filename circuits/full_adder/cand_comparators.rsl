@@ -1,0 +1,28 @@
+name: fa_cand_v1
+% HA1: comparator XOR(a,b) -> block X1, V dust exports s1 via repeater into block S1B
+% c1 = a - s1 (L2). HA2 = same XOR cell lifted one layer, fed by S1B, s lamp on L3
+% c2 = cin - s (L3) -> via block -> dust route -> block beside cout lamp
+layer
+.       .       .       .       .       .       .
+.       .       .       #       .       #       .
+.       .       #       #       .       #       #
+#       #       .       #       .       #       .
+#       r1E     #       w       .       .       .
+w       sE      #       sW      w       .       .
+.       w       #       r1W     L:b     .       .
+layer
+#       #       #       .       #       #       #
+#       .       .       w       #       r1W     #
+O:cout  .       w       sE      #       sW      w
+sN      w       #       r1E     #       w       .
+L:a     .       r1N     .       .       .       .
+.       .       w       .       .       .       .
+.       .       .       .       .       .       .
+layer
+w       w       w       #       sW      w       w
+w       .       .       .       r1N     .       L:cin
+.       .       .       .       w       .       .
+.       .       .       .       r1S     .       .
+.       .       .       .       O:s     .       .
+.       .       .       .       .       .       .
+.       .       .       .       .       .       .

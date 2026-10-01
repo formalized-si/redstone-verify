@@ -1,0 +1,1 @@
+{"backend":"redstone","exhaustive":false,"inputs":["i0","i1","i10","i11","i12","i13","i14","i15","i16","i2","i3","i4","i5","i6","i7","i8","i9"],"outputs":["y"],"rows":[{"glitches":0,"in":256,"out":{"y":0},"quiet":true,"settle_ticks":5},{"glitches":0,"in":128,"out":{"y":0},"quiet":true,"settle_ticks":4},{"glitches":0,"in":1,"out":{"y":1},"quiet":true,"settle_ticks":9}]}

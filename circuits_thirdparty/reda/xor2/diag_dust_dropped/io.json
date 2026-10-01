@@ -1,0 +1,24 @@
+{
+ "name": "reda__xor2__diag_dust_dropped",
+ "inputs": {
+  "a": [
+   23,
+   1,
+   38
+  ],
+  "b": [
+   26,
+   1,
+   39
+  ]
+ },
+ "outputs": {
+  "y": [
+   26,
+   0,
+   23
+  ]
+ },
+ "add_blocks": [],
+ "notes": "DIAGNOSTIC VARIANT, not the compiler's output: removed redstone_wire[power=0] at [26, 3, 28]"
+}

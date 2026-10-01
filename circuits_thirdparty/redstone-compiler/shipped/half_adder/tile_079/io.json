@@ -1,0 +1,28 @@
+{
+ "name": "rc__shipped__half_adder__tile_079",
+ "inputs": {
+  "a": [
+   6,
+   2,
+   0
+  ],
+  "b": [
+   9,
+   0,
+   0
+  ],
+  "cin": [
+   9,
+   3,
+   0
+  ]
+ },
+ "outputs": {
+  "s": [
+   2,
+   2,
+   2
+  ]
+ },
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d test/half-adder.nbt, sample 79 (NBT x 70..79, z 20..29), cut out unchanged. Outputs found by probe search (the tool records none): s: 1 matching positions (chosen [2, 2, 2] redstone_wire; all: [2, 2, 2])"
+}

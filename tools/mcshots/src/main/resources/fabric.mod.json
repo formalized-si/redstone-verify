@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "rsshots",
+  "version": "0.1.0",
+  "name": "Redstone PCE screenshots",
+  "description": "Runs a script of commands, lever uses, block probes and screenshots in a singleplayer world.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["rs.shots.RsShots"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "fabric-api": "*" }
+}

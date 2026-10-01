@@ -1,0 +1,16 @@
+wrote output/maj3.blocks.txt
+wrote output/maj3.pinout.json
+circuit: maj3
+bounding box: 64 x 7 x 65
+non-air blocks: 792
+gate count: 8
+wrote output/maj3.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a            (12, 1, 61)
+    b            (26, 1, 61)
+    c            (40, 1, 61)
+  outputs (lamp, unless pinned):
+    y            (26, 0, 4)
+exit=0 seconds=11 top=maj3

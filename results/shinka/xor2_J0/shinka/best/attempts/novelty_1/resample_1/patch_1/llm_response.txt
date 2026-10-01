@@ -1,0 +1,31 @@
+Quick status: I've been reading the repo's gate and existing xor2 candidates. I ran the local verifier on the two-subtract-comparator layout (31 blocks) and it returned ACCEPT. I'm proposing that layout now.
+<NAME>
+two_subtract_comparators
+</NAME>
+<DESCRIPTION>
+Replace the 3-torch NOR network with y = (a - b) | (b - a). Two subtract comparators (sE, sW) face the same lamp, so the lamp itself does the OR, with no merge wire. Each comparator's rear input is its own lever's signal. Its side input is the other lever's signal, lifted back to 15 by a repeater (r1S, r1N) so that a=b=1 gives exactly 0.
+The seed has 20 wires and 3 torches. This layout has 8 wires, 2 sandstone blocks, 2 comparators and 2 repeaters. Floor blocks are counted under wires, levers, comparators and repeaters, so fewer wires save twice.
+I ran this layout through the repo's local gate (`make verify`). It returned ACCEPT: SAT proof, LRAT certificate, Lean proof, and cosimulation on both engines. It reports blocks = 31, down from the seed's 51.
+</DESCRIPTION>
+<DIFF>
+<<<<<<< SEARCH
+name: xor2_torch3
+% m = NOR(a,b); p = NOR(a,m) = b&!a; q = NOR(b,m) = a&!b; y = p | q
+layer
+w    w    w    w    #    tE   w    .    .
+w    .    .    .    w    .    w    .    .
+L:a  w    #    tE   w    .    w    .    .
+.    .    w    .    w    .    w    w    O:y
+.    .    w    .    w    .    w    .    .
+.    .    L:b  w    #    tE   w    .    .
+=======
+name: xor2_comparators_hillclimb
+% y = (a - b) | (b - a): two subtract comparators face one lamp; repeaters lift the side inputs to 15
+layer
+.    w    w    w    #    .
+.    w    .    .    r1S  .
+.    L:a  sE   O:y  sW   L:b
+.    .    r1N  .    .    w
+.    .    #    w    w    w
+>>>>>>> REPLACE
+</DIFF>

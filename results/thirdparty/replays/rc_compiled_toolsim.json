@@ -1,0 +1,786 @@
+[
+ {
+  "entry": "redstone-compiler__and2__cand_000",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_001",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_002",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_003",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_004",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_005",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_006",
+  "funnel": "REJECT",
+  "funnel_reason": "feedback loop (sequential)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   },
+   {
+    "a": 1,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_007",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_008",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_009",
+  "funnel": "REJECT",
+  "funnel_reason": "feedback loop (sequential)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   },
+   {
+    "a": 1,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_010",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_011",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_012",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_013",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_014",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__and2__cand_015",
+  "funnel": "REJECT",
+  "funnel_reason": "feedback loop (sequential)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   },
+   {
+    "a": 1,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__and2__final",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_000",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_001",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 1,
+    "b": 0
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_002",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 1,
+    "b": 0
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_003",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 1,
+    "b": 0
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_004",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_005",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_006",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_007",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_008",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_009",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 1,
+    "b": 0
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_010",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_011",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_012",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_013",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_014",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__imply2__cand_015",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__imply2__final",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_000",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_001",
+  "funnel": "REJECT",
+  "funnel_reason": "feedback loop (sequential)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   },
+   {
+    "a": 1,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_002",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_003",
+  "funnel": "REJECT",
+  "funnel_reason": "feedback loop (sequential)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   },
+   {
+    "a": 1,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_004",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_005",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_006",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_007",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_008",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_009",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_010",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_011",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_012",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_013",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_014",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__nand2__cand_015",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__nand2__final",
+  "funnel": "REJECT",
+  "funnel_reason": "oscillates (all inputs off)",
+  "rc_simulator_wrong_vectors": [
+   {
+    "a": 0,
+    "b": 1
+   }
+  ],
+  "mchprs_unsettled_vectors": [
+   {
+    "a": 0,
+    "b": 0
+   },
+   {
+    "a": 0,
+    "b": 1
+   }
+  ]
+ },
+ {
+  "entry": "redstone-compiler__not__cand_000",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_001",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_002",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_003",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_004",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_005",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_006",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_007",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_008",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_009",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_010",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_011",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_012",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_013",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_014",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__cand_015",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ },
+ {
+  "entry": "redstone-compiler__not__final",
+  "funnel": "ACCEPT",
+  "funnel_reason": "in subset",
+  "rc_simulator_wrong_vectors": [],
+  "mchprs_unsettled_vectors": []
+ }
+]

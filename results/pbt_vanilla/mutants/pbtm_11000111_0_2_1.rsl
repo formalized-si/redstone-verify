@@ -1,0 +1,13 @@
+name: pbtm_11000111_0_2_1
+layer
+w r3W .
+# L:i0 .
+L:i2 w #
+L:i1 O:o0 r2N
+r4W O:o1 .
+layer
+. . #
+. . .
+. . w
+. w .
+. . .

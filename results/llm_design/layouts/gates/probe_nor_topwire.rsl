@@ -1,0 +1,10 @@
+name: probe_nor_topwire
+% probe: wire on top of the middle block between two levers-on-blocks; torch on that block = NOR(a,b)
+layer
+#   #   #
+.   tS  .
+.   O:y .
+layer
+L:a w   L:b
+.   .   .
+.   .   .

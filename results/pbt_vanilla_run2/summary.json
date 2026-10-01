@@ -1,0 +1,1813 @@
+{
+ "summary": {
+  "layouts": 200,
+  "vectors": 2074,
+  "layouts_without_probes": 0,
+  "exhaustive_layouts": 200,
+  "vanilla_vs_model_mismatch_vectors": 0,
+  "vanilla_vs_engine_mismatch_vectors": 0,
+  "layouts_with_mismatch": []
+ },
+ "rows": [
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000036.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000037.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000039.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000040.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000041.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000046.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000048.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000050.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000055.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000058.rsl",
+   "inputs": 1,
+   "outputs": 2,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000062.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000063.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000064.rsl",
+   "inputs": 1,
+   "outputs": 2,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000065.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000070.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000077.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000079.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000080.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000083.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000084.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000088.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000090.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000094.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000095.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000096.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000098.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000099.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000100.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000102.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000104.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000105.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000111.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000119.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000120.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000123.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000124.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000128.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000129.rsl",
+   "inputs": 1,
+   "outputs": 2,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000130.rsl",
+   "inputs": 1,
+   "outputs": 2,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000133.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000136.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000141.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000144.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000151.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000153.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000154.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000158.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000165.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000174.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000176.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000177.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000178.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000181.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000184.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000186.rsl",
+   "inputs": 1,
+   "outputs": 2,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000192.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000193.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000195.rsl",
+   "inputs": 1,
+   "outputs": 1,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000197.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000206.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000209.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000210.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000214.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000216.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000221.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000222.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000225.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000226.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000227.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000228.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000232.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000233.rsl",
+   "inputs": 1,
+   "outputs": 2,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000236.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000237.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000242.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000243.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000244.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000246.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000248.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000250.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000251.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000252.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000253.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000254.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000255.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000256.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000257.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000258.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000260.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000266.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000268.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000271.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000272.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000275.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000276.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000277.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000278.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000279.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000281.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000283.rsl",
+   "inputs": 1,
+   "outputs": 1,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000285.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000286.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000287.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000290.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000291.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000292.rsl",
+   "inputs": 1,
+   "outputs": 1,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000296.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000298.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000299.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000305.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000307.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000309.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000312.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000313.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000317.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000318.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000322.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000323.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000324.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000325.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000327.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000328.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000329.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000330.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000331.rsl",
+   "inputs": 1,
+   "outputs": 2,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000334.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000335.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000340.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000341.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000347.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000349.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000350.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000357.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000362.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000370.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000371.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000372.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000375.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000376.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000384.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000386.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000389.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000391.rsl",
+   "inputs": 1,
+   "outputs": 1,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000394.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000395.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000399.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000400.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000403.rsl",
+   "inputs": 1,
+   "outputs": 2,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000410.rsl",
+   "inputs": 1,
+   "outputs": 1,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000412.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000415.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000417.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000418.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000423.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000425.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000426.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000427.rsl",
+   "inputs": 1,
+   "outputs": 1,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000432.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000434.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000437.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000438.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000439.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000452.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000453.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000455.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000460.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000461.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000463.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000464.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000465.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000466.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000469.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000472.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000480.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000482.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000483.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000486.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000490.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000496.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000505.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000506.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000507.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000509.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000511.rsl",
+   "inputs": 3,
+   "outputs": 2,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000513.rsl",
+   "inputs": 1,
+   "outputs": 2,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000514.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000517.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000518.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000519.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000520.rsl",
+   "inputs": 3,
+   "outputs": 1,
+   "vectors": 8,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000523.rsl",
+   "inputs": 1,
+   "outputs": 2,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000524.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000525.rsl",
+   "inputs": 2,
+   "outputs": 2,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000526.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000527.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000528.rsl",
+   "inputs": 1,
+   "outputs": 1,
+   "vectors": 2,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000531.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000534.rsl",
+   "inputs": 4,
+   "outputs": 1,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000536.rsl",
+   "inputs": 2,
+   "outputs": 1,
+   "vectors": 4,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  },
+  {
+   "layout": "results/pbt_vanilla/layouts/pbt_11000538.rsl",
+   "inputs": 4,
+   "outputs": 2,
+   "vectors": 16,
+   "exhaustive": true,
+   "vanilla_vs_model": [],
+   "vanilla_vs_engine": []
+  }
+ ]
+}

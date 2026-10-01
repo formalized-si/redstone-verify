@@ -1,0 +1,16 @@
+{
+ "start": "circuits/and2/seed.rsl",
+ "steps": [],
+ "evaluated": 275,
+ "start_blocks": 25,
+ "end_blocks": 25,
+ "out": "and2_from_seed.rsl",
+ "seconds": 38.6,
+ "iters": [
+  {
+   "mutants": 275,
+   "accepted": 35,
+   "smaller": 0
+  }
+ ]
+}

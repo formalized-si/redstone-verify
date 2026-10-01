@@ -1,0 +1,6 @@
+{
+ "circuit": "xor2",
+ "judge": "J1",
+ "j0_root": "<scratch>",
+ "seed_blocks": 51
+}

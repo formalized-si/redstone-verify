@@ -1,0 +1,13 @@
+name: pbt_1001068_min
+layer
+. . w L:i0
+. . L:i2 .
+. L:i1 O:o0 .
+. w . .
+. . . .
+layer
+. . w .
+. w w .
+. w . .
+. w . .
+. . . .

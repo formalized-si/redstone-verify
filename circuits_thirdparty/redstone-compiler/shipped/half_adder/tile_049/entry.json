@@ -1,0 +1,8 @@
+{
+ "tool": "redstone-compiler",
+ "kind": "shipped-tile",
+ "spec": "circuits_thirdparty/redstone-compiler/shipped/xor3_spec.v",
+ "top": "xor3",
+ "source_file": "test/half-adder.nbt#49",
+ "io": "probe search"
+}

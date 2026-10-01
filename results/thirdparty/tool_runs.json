@@ -1,0 +1,631 @@
+[
+ {
+  "tool": "redstone-compiler",
+  "circuit": "and2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler and2.v and2.nbt (default config)",
+  "exit": 137,
+  "seconds": 300,
+  "status": "killed by the OS at ~4 GB RSS (memory pressure), twice (282 s, 253 s)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "add4",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler add4_s64.rcir (rc_lower add4.v, combinational-samples 64)",
+  "exit": 1,
+  "seconds": 1,
+  "peak_rss_mb": 4,
+  "status": "too large graph"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "and2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler and2_s64.rcir (rc_lower and2.v, combinational-samples 64)",
+  "exit": 0,
+  "seconds": 27,
+  "peak_rss_mb": 5107,
+  "status": "layout"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "c17",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler c17_s64.rcir (rc_lower c17.v, combinational-samples 64)",
+  "exit": 1,
+  "seconds": 100,
+  "peak_rss_mb": 2886,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "dec2to4",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler dec2to4_s128.rcir (rc_lower dec2to4.v, combinational-samples 128)",
+  "exit": 1,
+  "seconds": 114,
+  "peak_rss_mb": 4353,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "dec2to4",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler dec2to4_s64.rcir (rc_lower dec2to4.v, combinational-samples 64)",
+  "exit": 1,
+  "seconds": 58,
+  "peak_rss_mb": 2337,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "eq8",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler eq8_s64.rcir (rc_lower eq8.v, combinational-samples 64)",
+  "exit": 1,
+  "seconds": 1,
+  "peak_rss_mb": 5,
+  "status": "too large graph"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "full_adder",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler full_adder_s64.rcir (rc_lower full_adder.v, combinational-samples 64)",
+  "exit": 1,
+  "seconds": 111,
+  "peak_rss_mb": 1908,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "half_adder",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler half_adder_s128.rcir (rc_lower half_adder.v, combinational-samples 128)",
+  "exit": 1,
+  "seconds": 637,
+  "peak_rss_mb": 1962,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "half_adder",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler half_adder_s64.rcir (rc_lower half_adder.v, combinational-samples 64)",
+  "exit": 1,
+  "seconds": 73,
+  "peak_rss_mb": 2731,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "imply2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler imply2_s64.rcir (rc_lower imply2.v, combinational-samples 64)",
+  "exit": 0,
+  "seconds": 54,
+  "peak_rss_mb": 2216,
+  "status": "layout"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "maj3",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler maj3_s128.rcir (rc_lower maj3.v, combinational-samples 128)",
+  "exit": 1,
+  "seconds": 254,
+  "peak_rss_mb": 2477,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "maj3",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler maj3_s64.rcir (rc_lower maj3.v, combinational-samples 64)",
+  "exit": 1,
+  "seconds": 107,
+  "peak_rss_mb": 2357,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "mul2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler mul2_s64.rcir (rc_lower mul2.v, combinational-samples 64)",
+  "exit": 1,
+  "seconds": 101,
+  "peak_rss_mb": 2369,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "mux2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler mux2_s128.rcir (rc_lower mux2.v, combinational-samples 128)",
+  "exit": 1,
+  "seconds": 530,
+  "peak_rss_mb": 2327,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "mux2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler mux2_s64.rcir (rc_lower mux2.v, combinational-samples 64)",
+  "exit": 1,
+  "seconds": 104,
+  "peak_rss_mb": 2447,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "nand2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler nand2_s64.rcir (rc_lower nand2.v, combinational-samples 64)",
+  "exit": 0,
+  "seconds": 73,
+  "peak_rss_mb": 1928,
+  "status": "layout"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "not",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler not_s64.rcir (rc_lower not.v, combinational-samples 64)",
+  "exit": 0,
+  "seconds": 1,
+  "peak_rss_mb": 1,
+  "status": "layout"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "or17",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler or17_s64.rcir (rc_lower or17.v, combinational-samples 64)",
+  "exit": 1,
+  "seconds": 1,
+  "peak_rss_mb": 0,
+  "status": "too large graph"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "xnor2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler xnor2_s128.rcir (rc_lower xnor2.v, combinational-samples 128)",
+  "exit": 1,
+  "seconds": 614,
+  "peak_rss_mb": 2213,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "xnor2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler xnor2_s64.rcir (rc_lower xnor2.v, combinational-samples 64)",
+  "exit": 1,
+  "seconds": 74,
+  "peak_rss_mb": 2041,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "xor2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler xor2_s128.rcir (rc_lower xor2.v, combinational-samples 128)",
+  "exit": 1,
+  "seconds": 199,
+  "peak_rss_mb": 1944,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "xor2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler xor2_s256.rcir (rc_lower xor2.v, combinational-samples 256)",
+  "exit": 137,
+  "seconds": 583,
+  "peak_rss_mb": 1700,
+  "status": "killed: timeout"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "xor2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone-compiler xor2_s64.rcir (rc_lower xor2.v, combinational-samples 64)",
+  "exit": 1,
+  "seconds": 69,
+  "peak_rss_mb": 2027,
+  "status": "Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "and2",
+  "machine": "build-host (32 vCPU, 123 GB)",
+  "command": "redstone-compiler and2.v and2_default.nbt (default config)",
+  "exit": 137,
+  "seconds": 180,
+  "peak_rss_mb": 35972,
+  "status": "killed by us above the memory cap (peak 35 GB)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "half_adder",
+  "machine": "build-host (32 vCPU, 123 GB)",
+  "command": "redstone-compiler half_adder.v half_adder_default.nbt (default config)",
+  "exit": 137,
+  "seconds": 75,
+  "peak_rss_mb": 46161,
+  "status": "killed by us above the memory cap (peak 45 GB)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "half_adder",
+  "machine": "build-host (32 vCPU, 123 GB)",
+  "command": "redstone-compiler half_adder_s256.rcir (rc_lower half_adder.v, combinational-samples 256)",
+  "exit": 137,
+  "seconds": 21,
+  "peak_rss_mb": 19936,
+  "status": "killed by us above the memory cap (peak 19 GB)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "maj3",
+  "machine": "build-host (32 vCPU, 123 GB)",
+  "command": "redstone-compiler maj3_s512.rcir (rc_lower maj3.v, combinational-samples 512)",
+  "exit": 137,
+  "seconds": 126,
+  "peak_rss_mb": 31343,
+  "status": "killed by us above the memory cap (peak 30 GB)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "mux2",
+  "machine": "build-host (32 vCPU, 123 GB)",
+  "command": "redstone-compiler mux2.v mux2_default.nbt (default config)",
+  "exit": 137,
+  "seconds": 71,
+  "peak_rss_mb": 45988,
+  "status": "killed by us above the memory cap (peak 44 GB)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "mux2",
+  "machine": "build-host (32 vCPU, 123 GB)",
+  "command": "redstone-compiler mux2_s256.rcir (rc_lower mux2.v, combinational-samples 256)",
+  "exit": 137,
+  "seconds": 21,
+  "peak_rss_mb": 19914,
+  "status": "killed by us above the memory cap (peak 19 GB)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "xor2",
+  "machine": "build-host (32 vCPU, 123 GB)",
+  "command": "redstone-compiler xor2.v xor2_default.nbt (default config)",
+  "exit": 137,
+  "seconds": 74,
+  "peak_rss_mb": 47845,
+  "status": "killed by us above the memory cap (peak 46 GB)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "xor2",
+  "machine": "build-host (32 vCPU, 123 GB)",
+  "command": "redstone-compiler xor2_s256.rcir (rc_lower xor2.v, combinational-samples 256)",
+  "exit": 137,
+  "seconds": 22,
+  "peak_rss_mb": 19943,
+  "status": "killed by us above the memory cap (peak 19 GB)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "xor2",
+  "machine": "build-host (32 vCPU, 123 GB)",
+  "command": "redstone-compiler xor2_s512.rcir (rc_lower xor2.v, combinational-samples 512)",
+  "exit": 137,
+  "seconds": 125,
+  "peak_rss_mb": 39699,
+  "status": "killed by us above the memory cap (peak 38 GB)"
+ },
+ {
+  "tool": "reda",
+  "circuit": "add12",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog add12.v add12",
+  "exit": 0,
+  "seconds": 54,
+  "status": "layout",
+  "tool_reported_blocks": 93086
+ },
+ {
+  "tool": "reda",
+  "circuit": "add15",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog add15.v add15",
+  "exit": 0,
+  "seconds": 101,
+  "status": "layout",
+  "tool_reported_blocks": 147868
+ },
+ {
+  "tool": "reda",
+  "circuit": "add4",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog add4.v add4",
+  "exit": 0,
+  "seconds": 21,
+  "status": "layout",
+  "tool_reported_blocks": 16872
+ },
+ {
+  "tool": "reda",
+  "circuit": "add8",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog add8.v add8",
+  "exit": 0,
+  "seconds": 25,
+  "status": "layout",
+  "tool_reported_blocks": 52016
+ },
+ {
+  "tool": "reda",
+  "circuit": "and2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog and2.v and2",
+  "exit": 0,
+  "seconds": 11,
+  "status": "layout",
+  "tool_reported_blocks": 54
+ },
+ {
+  "tool": "reda",
+  "circuit": "and24",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog and24.v and24",
+  "exit": 0,
+  "seconds": 31,
+  "status": "layout",
+  "tool_reported_blocks": 11842
+ },
+ {
+  "tool": "reda",
+  "circuit": "and32",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog and32.v and32",
+  "exit": 0,
+  "seconds": 61,
+  "status": "layout",
+  "tool_reported_blocks": 23516
+ },
+ {
+  "tool": "reda",
+  "circuit": "c17",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog c17.v c17",
+  "exit": 0,
+  "seconds": 11,
+  "status": "layout",
+  "tool_reported_blocks": 1086
+ },
+ {
+  "tool": "reda",
+  "circuit": "dec2to4",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog dec2to4.v dec2to4",
+  "exit": 0,
+  "seconds": 11,
+  "status": "layout",
+  "tool_reported_blocks": 648
+ },
+ {
+  "tool": "reda",
+  "circuit": "eq12",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog eq12.v eq12",
+  "exit": 0,
+  "seconds": 21,
+  "status": "layout",
+  "tool_reported_blocks": 28954
+ },
+ {
+  "tool": "reda",
+  "circuit": "eq16",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog eq16.v eq16",
+  "exit": 0,
+  "seconds": 26,
+  "status": "layout",
+  "tool_reported_blocks": 51436
+ },
+ {
+  "tool": "reda",
+  "circuit": "eq8",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog eq8.v eq8",
+  "exit": 0,
+  "seconds": 23,
+  "status": "layout",
+  "tool_reported_blocks": 13806
+ },
+ {
+  "tool": "reda",
+  "circuit": "full_adder",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog full_adder.v full_adder",
+  "exit": 0,
+  "seconds": 11,
+  "status": "layout",
+  "tool_reported_blocks": 1636
+ },
+ {
+  "tool": "reda",
+  "circuit": "half_adder",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog half_adder.v half_adder",
+  "exit": 0,
+  "seconds": 11,
+  "status": "layout",
+  "tool_reported_blocks": 208
+ },
+ {
+  "tool": "reda",
+  "circuit": "imply2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog imply2.v imply2",
+  "exit": 0,
+  "seconds": 10,
+  "status": "layout",
+  "tool_reported_blocks": 44
+ },
+ {
+  "tool": "reda",
+  "circuit": "maj3",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog maj3.v maj3",
+  "exit": 0,
+  "seconds": 11,
+  "status": "layout",
+  "tool_reported_blocks": 792
+ },
+ {
+  "tool": "reda",
+  "circuit": "mul2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog mul2.v mul2",
+  "exit": 0,
+  "seconds": 11,
+  "status": "layout",
+  "tool_reported_blocks": 1880
+ },
+ {
+  "tool": "reda",
+  "circuit": "mul3",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog mul3.v mul3",
+  "exit": 0,
+  "seconds": 9,
+  "status": "layout",
+  "tool_reported_blocks": 12426
+ },
+ {
+  "tool": "reda",
+  "circuit": "mux2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog mux2.v mux2",
+  "exit": 0,
+  "seconds": 10,
+  "status": "layout",
+  "tool_reported_blocks": 174
+ },
+ {
+  "tool": "reda",
+  "circuit": "nand2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog nand2.v nand2",
+  "exit": 0,
+  "seconds": 10,
+  "status": "layout",
+  "tool_reported_blocks": 54
+ },
+ {
+  "tool": "reda",
+  "circuit": "not",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog not.v not1",
+  "exit": 0,
+  "seconds": 11,
+  "status": "layout",
+  "tool_reported_blocks": 12
+ },
+ {
+  "tool": "reda",
+  "circuit": "or17",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog or17.v or17",
+  "exit": 0,
+  "seconds": 14,
+  "status": "layout",
+  "tool_reported_blocks": 1761
+ },
+ {
+  "tool": "reda",
+  "circuit": "or24",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog or24.v or24",
+  "exit": 0,
+  "seconds": 45,
+  "status": "layout",
+  "tool_reported_blocks": 8250
+ },
+ {
+  "tool": "reda",
+  "circuit": "or32",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog or32.v or32",
+  "exit": 0,
+  "seconds": 42,
+  "status": "layout",
+  "tool_reported_blocks": 16196
+ },
+ {
+  "tool": "reda",
+  "circuit": "xnor2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog xnor2.v xnor2",
+  "exit": 0,
+  "seconds": 11,
+  "status": "layout",
+  "tool_reported_blocks": 193
+ },
+ {
+  "tool": "reda",
+  "circuit": "xor2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "build_circuit verilog xor2.v xor2",
+  "exit": 0,
+  "seconds": 11,
+  "status": "layout",
+  "tool_reported_blocks": 193
+ },
+ {
+  "tool": "rtl2mc",
+  "circuit": "and2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone_pdk.rtl.synthesize + redstone_pdk.router.route",
+  "exit": 0,
+  "status": "layout"
+ },
+ {
+  "tool": "rtl2mc",
+  "circuit": "full_adder",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone_pdk.rtl.synthesize + redstone_pdk.router.route",
+  "exit": 0,
+  "status": "layout"
+ },
+ {
+  "tool": "rtl2mc",
+  "circuit": "half_adder",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone_pdk.rtl.synthesize + redstone_pdk.router.route",
+  "exit": 0,
+  "status": "layout"
+ },
+ {
+  "tool": "rtl2mc",
+  "circuit": "mux2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone_pdk.rtl.synthesize + redstone_pdk.router.route",
+  "exit": 0,
+  "status": "layout"
+ },
+ {
+  "tool": "rtl2mc",
+  "circuit": "xor2",
+  "machine": "Mac (Apple M4, 16 GB, shared)",
+  "command": "redstone_pdk.rtl.synthesize + redstone_pdk.router.route",
+  "exit": 0,
+  "status": "layout"
+ }
+]

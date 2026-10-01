@@ -1,0 +1,170 @@
+[
+ {
+  "layout": "../../..<scratch>",
+  "offset": [
+   0,
+   -60,
+   0
+  ],
+  "bbox": [
+   4,
+   3,
+   2
+  ],
+  "inputs": [
+   "a",
+   "b"
+  ],
+  "outputs": [
+   "y"
+  ],
+  "vectors": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "showcase": 3,
+  "shot": "..__..__..__private__tmp__claude-501__-Users-user-redstone-pce__b6199ae8-cedc-475a-a829-b39822be8162__scratchpad__cand__and2_shinka_J1",
+  "engine": {
+   "0": {
+    "y": 0
+   },
+   "1": {
+    "y": 0
+   },
+   "2": {
+    "y": 0
+   },
+   "3": {
+    "y": 1
+   }
+  }
+ },
+ {
+  "layout": "../../..<scratch>",
+  "offset": [
+   28,
+   -60,
+   0
+  ],
+  "bbox": [
+   4,
+   3,
+   2
+  ],
+  "inputs": [
+   "a",
+   "b"
+  ],
+  "outputs": [
+   "y"
+  ],
+  "vectors": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "showcase": 3,
+  "shot": "..__..__..__private__tmp__claude-501__-Users-user-redstone-pce__b6199ae8-cedc-475a-a829-b39822be8162__scratchpad__cand__and2_shinka_J0",
+  "engine": {
+   "0": {
+    "y": 0
+   },
+   "1": {
+    "y": 0
+   },
+   "2": {
+    "y": 0
+   },
+   "3": {
+    "y": 1
+   }
+  }
+ },
+ {
+  "layout": "circuits/and2/cand_hillclimb.rsl",
+  "offset": [
+   56,
+   -60,
+   0
+  ],
+  "bbox": [
+   5,
+   2,
+   4
+  ],
+  "inputs": [
+   "a",
+   "b"
+  ],
+  "outputs": [
+   "y"
+  ],
+  "vectors": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "showcase": 3,
+  "shot": "and2__cand_hillclimb",
+  "engine": {
+   "0": {
+    "y": 0
+   },
+   "1": {
+    "y": 0
+   },
+   "2": {
+    "y": 0
+   },
+   "3": {
+    "y": 1
+   }
+  }
+ },
+ {
+  "layout": "circuits/and2/seed.rsl",
+  "offset": [
+   85,
+   -60,
+   0
+  ],
+  "bbox": [
+   10,
+   2,
+   3
+  ],
+  "inputs": [
+   "a",
+   "b"
+  ],
+  "outputs": [
+   "y"
+  ],
+  "vectors": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "showcase": 3,
+  "shot": "and2__seed",
+  "engine": {
+   "0": {
+    "y": 0
+   },
+   "1": {
+    "y": 0
+   },
+   "2": {
+    "y": 0
+   },
+   "3": {
+    "y": 1
+   }
+  }
+ }
+]

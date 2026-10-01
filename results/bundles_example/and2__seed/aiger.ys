@@ -1,0 +1,17 @@
+read_verilog -sv input_spec.v
+read_verilog -sv impl.v
+read_verilog -sv miter.v
+hierarchy -check -top _rsv_miter
+proc -noopt
+flatten
+techmap -map divzero_map.v
+chtype -map $__rsv_div $div
+chtype -map $__rsv_mod $mod
+chtype -map $__rsv_divfloor $divfloor
+chtype -map $__rsv_modfloor $modfloor
+setundef -undriven -anyseq
+techmap
+setundef -anyseq
+aigmap
+check -assert
+write_aiger -ascii -symbols miter.aag

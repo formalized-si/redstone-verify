@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/maj3/spec.v",
+ "top": "maj3",
+ "circuit": "maj3",
+ "tool_input": "circuits_thirdparty/reda/maj3/tool_input.v",
+ "io": "tool pinout"
+}

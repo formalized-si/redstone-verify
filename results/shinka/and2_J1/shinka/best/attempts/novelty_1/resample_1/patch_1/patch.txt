@@ -1,0 +1,24 @@
+--- a/original.py
++++ b/original.py
+@@ -1,13 +1,17 @@
+ # EVOLVE-BLOCK-START
+ LAYOUT = '''
+-name: and2_sub
+-% AND via subtract comparator: y = a - NOT b
++name: and2_stacked
++% lever b sits on top of sandstone (strongly powers it); wall torch on its side gives NOT b;
++% subtract comparator: y = a - NOT b
+ layer
+-L:b w # tE w .
+-.   . . L:a sE O:y
++# tE w .
++. L:a sE O:y
++layer
++L:b . . .
++. . . .
+ '''
+ # EVOLVE-BLOCK-END
+ 
+ 
+ def run_experiment():
+     return LAYOUT

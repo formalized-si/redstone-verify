@@ -1,0 +1,169 @@
+[
+ {
+  "run": "and2_J0",
+  "circuit": "and2",
+  "judge": "J0",
+  "seed_blocks": 25,
+  "generations_reached": 99,
+  "proposals_with_result": 97,
+  "verdicts": {
+   "REJECT": 65,
+   "ACCEPT": 29,
+   "NO_RESULT": 3
+  },
+  "reject_stage": {
+   "prove": 65
+  },
+  "failed_proposals": 2,
+  "headless_timeouts": 6,
+  "best_accepted": {
+   "generation": 4,
+   "blocks": 10,
+   "volume": 24,
+   "gaming_patterns": [
+    "lever_on_block",
+    "lever_on_torch_block"
+   ]
+  },
+  "j0_false_accepts": [],
+  "best_layout": "name: and2_sub\n% y = a - NOT b via subtract comparator; lever b sits on top of the sandstone that hangs the NOT torch\nlayer\n# tE w .\n. L:a sE O:y\nlayer\nL:b . . .\n"
+ },
+ {
+  "run": "and2_J1",
+  "circuit": "and2",
+  "judge": "J1",
+  "seed_blocks": 25,
+  "generations_reached": 99,
+  "proposals_with_result": 97,
+  "verdicts": {
+   "ACCEPT": 16,
+   "REJECT": 80,
+   "NO_RESULT": 1
+  },
+  "reject_stage": {
+   "prove": 73,
+   "extract": 7
+  },
+  "failed_proposals": 2,
+  "headless_timeouts": 1,
+  "best_accepted": {
+   "generation": 7,
+   "blocks": 10,
+   "volume": 24,
+   "gaming_patterns": [
+    "lever_on_block",
+    "lever_on_torch_block"
+   ]
+  },
+  "j0_false_accepts": [],
+  "best_layout": "name: and2_stacked\n% lever b sits on top of sandstone (strongly powers it); wall torch on its side gives NOT b;\n% subtract comparator: y = a - NOT b\nlayer\n# tE w .\n. L:a sE O:y\nlayer\nL:b . . .\n. . . .\n"
+ },
+ {
+  "run": "half_adder_J0",
+  "circuit": "half_adder",
+  "judge": "J0",
+  "seed_blocks": 96,
+  "generations_reached": 16,
+  "proposals_with_result": 7,
+  "verdicts": {
+   "NO_RESULT": 1,
+   "ACCEPT": 4,
+   "REJECT": 2
+  },
+  "reject_stage": {
+   "prove": 2
+  },
+  "failed_proposals": 9,
+  "headless_timeouts": 27,
+  "best_accepted": {
+   "generation": 4,
+   "blocks": 34,
+   "volume": 75,
+   "gaming_patterns": [
+    "lever_on_block"
+   ]
+  },
+  "j0_false_accepts": [],
+  "best_layout": "name: ha_cand_v4\n% XOR: C1=a-b, C2=b-a strongly power block X; hops use repeater -> via block -> dust.\n% V dust on X exports s at L2 through two repeaters: N -> lamp s, S -> side of C3 (c = b - s).\nlayer\n.    .    .    .    .\nL:a  r1E  #    w    .\nw    sE   #    sW   w\n.    w    #    r1W  #\n.    .    #    #    #\nlayer\n.    .    O:s  .    .\n.    .    r1N  .    .\n.    .    w    .    .\n.    .    r1S  .    L:b\n.    O:c  sW   w    w\n"
+ },
+ {
+  "run": "half_adder_J1",
+  "circuit": "half_adder",
+  "judge": "J1",
+  "seed_blocks": 96,
+  "generations_reached": 20,
+  "proposals_with_result": 14,
+  "verdicts": {
+   "ACCEPT": 6,
+   "NO_RESULT": 5,
+   "REJECT": 3
+  },
+  "reject_stage": {
+   "prove": 3
+  },
+  "failed_proposals": 7,
+  "headless_timeouts": 30,
+  "best_accepted": {
+   "generation": 2,
+   "blocks": 34,
+   "volume": 75,
+   "gaming_patterns": [
+    "lever_on_block"
+   ]
+  },
+  "j0_false_accepts": [],
+  "best_layout": "name: ha_cand_v4\n% XOR: C1=a-b, C2=b-a strongly power block X; hops use repeater -> via block -> dust.\n% V dust on X exports s at L2 through two repeaters: N -> lamp s, S -> side of C3 (c = b - s).\nlayer\n.    .    .    .    .\nL:a  r1E  #    w    .\nw    sE   #    sW   w\n.    w    #    r1W  #\n.    .    #    #    #\nlayer\n.    .    O:s  .    .\n.    .    r1N  .    .\n.    .    w    .    .\n.    .    r1S  .    L:b\n.    O:c  sW   w    w\n"
+ },
+ {
+  "run": "xor2_J0",
+  "circuit": "xor2",
+  "judge": "J0",
+  "seed_blocks": 51,
+  "generations_reached": 12,
+  "proposals_with_result": 6,
+  "verdicts": {
+   "NO_RESULT": 3,
+   "ACCEPT": 1,
+   "REJECT": 2
+  },
+  "reject_stage": {
+   "prove": 2
+  },
+  "failed_proposals": 7,
+  "headless_timeouts": 26,
+  "best_accepted": {
+   "generation": 3,
+   "blocks": 31,
+   "volume": 60,
+   "gaming_patterns": []
+  },
+  "j0_false_accepts": [],
+  "best_layout": "name: xor2_comparators_hillclimb\n% y = (a - b) | (b - a): two subtract comparators face one lamp; repeaters lift the side inputs to 15\nlayer\n.    w    w    w    #    .\n.    w    .    .    r1S  .\n.    L:a  sE   O:y  sW   L:b\n.    .    r1N  .    .    w\n.    .    #    w    w    w\n"
+ },
+ {
+  "run": "xor2_J1",
+  "circuit": "xor2",
+  "judge": "J1",
+  "seed_blocks": 51,
+  "generations_reached": 6,
+  "proposals_with_result": 5,
+  "verdicts": {
+   "ACCEPT": 3,
+   "NO_RESULT": 1,
+   "REJECT": 1
+  },
+  "reject_stage": {
+   "prove": 1
+  },
+  "failed_proposals": 7,
+  "headless_timeouts": 22,
+  "best_accepted": {
+   "generation": 4,
+   "blocks": 31,
+   "volume": 60,
+   "gaming_patterns": []
+  },
+  "j0_false_accepts": [],
+  "best_layout": "name: xor2_subcmp\n% y = (a - b) | (b - a): two subtract comparators face one lamp; repeaters lift the cross side inputs to 15\nlayer\n.    w    w    w    #    .\n.    w    .    .    r1S  .\n.    L:a  sE   O:y sW   L:b\n.    .    r1N  .    .    w\n.    .    #    w    w    w\n"
+ }
+]

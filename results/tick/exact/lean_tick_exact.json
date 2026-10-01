@@ -1,0 +1,2001 @@
+{
+ "circuits/not/seed.rsl": {
+  "layout": "circuits/not/seed.rsl",
+  "name": "not__seed",
+  "nodes": 3,
+  "inputs": 1,
+  "tables": 1,
+  "T_exact": 3,
+  "settle": {
+   "0": {
+    "T": 3,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "vanilla": {
+    "T": 3,
+    "pair": [
+     0,
+     1
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y": {
+     "pos": 2,
+     "free": true
+    }
+   },
+   "vanilla": {
+    "y": {
+     "pos": 2,
+     "free": true
+    }
+   }
+  },
+  "probe_s": 0.9,
+  "check_s": 0.7,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/nand2/seed.rsl": {
+  "layout": "circuits/nand2/seed.rsl",
+  "name": "nand2__seed",
+  "nodes": 5,
+  "inputs": 2,
+  "tables": 1,
+  "T_exact": 3,
+  "settle": {
+   "0": {
+    "T": 3,
+    "pair": [
+     0,
+     3
+    ]
+   },
+   "vanilla": {
+    "T": 3,
+    "pair": [
+     0,
+     3
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y": {
+     "pos": 4,
+     "free": true
+    }
+   },
+   "vanilla": {
+    "y": {
+     "pos": 4,
+     "free": true
+    }
+   }
+  },
+  "probe_s": 0.9,
+  "check_s": 0.8,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/imply2/seed.rsl": {
+  "layout": "circuits/imply2/seed.rsl",
+  "name": "imply2__seed",
+  "nodes": 4,
+  "inputs": 2,
+  "tables": 1,
+  "T_exact": 3,
+  "settle": {
+   "0": {
+    "T": 3,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "vanilla": {
+    "T": 3,
+    "pair": [
+     0,
+     1
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y": {
+     "pos": 3,
+     "free": true
+    }
+   },
+   "vanilla": {
+    "y": {
+     "pos": 3,
+     "free": true
+    }
+   }
+  },
+  "probe_s": 0.9,
+  "check_s": 0.8,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/and2/seed.rsl": {
+  "layout": "circuits/and2/seed.rsl",
+  "name": "and2__seed",
+  "nodes": 6,
+  "inputs": 2,
+  "tables": 1,
+  "T_exact": 4,
+  "settle": {
+   "0": {
+    "T": 4,
+    "pair": [
+     3,
+     0
+    ]
+   },
+   "vanilla": {
+    "T": 4,
+    "pair": [
+     3,
+     0
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y": {
+     "pos": 5,
+     "free": true
+    }
+   },
+   "vanilla": {
+    "y": {
+     "pos": 5,
+     "free": true
+    }
+   }
+  },
+  "probe_s": 1.0,
+  "check_s": 0.8,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/and2/cand_comparator.rsl": {
+  "layout": "circuits/and2/cand_comparator.rsl",
+  "name": "and2__cand_comparator",
+  "nodes": 5,
+  "inputs": 2,
+  "tables": 1,
+  "T_exact": 4,
+  "settle": {
+   "0": {
+    "T": 4,
+    "pair": [
+     2,
+     1
+    ]
+   },
+   "vanilla": {
+    "T": 4,
+    "pair": [
+     2,
+     1
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y": {
+     "pos": 4,
+     "pair": [
+      2,
+      1
+     ],
+     "trace": "001110"
+    }
+   },
+   "vanilla": {
+    "y": {
+     "pos": 4,
+     "pair": [
+      2,
+      1
+     ],
+     "trace": "001110"
+    }
+   }
+  },
+  "probe_s": 0.9,
+  "check_s": 0.8,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/xor2/seed.rsl": {
+  "layout": "circuits/xor2/seed.rsl",
+  "name": "xor2__seed",
+  "nodes": 6,
+  "inputs": 2,
+  "tables": 1,
+  "T_exact": 4,
+  "settle": {
+   "0": {
+    "T": 4,
+    "pair": [
+     1,
+     0
+    ]
+   },
+   "vanilla": {
+    "T": 4,
+    "pair": [
+     1,
+     0
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y": {
+     "pos": 5,
+     "pair": [
+      3,
+      0
+     ],
+     "trace": "001110"
+    }
+   },
+   "vanilla": {
+    "y": {
+     "pos": 5,
+     "pair": [
+      3,
+      0
+     ],
+     "trace": "001110"
+    }
+   }
+  },
+  "probe_s": 1.0,
+  "check_s": 0.8,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/xor2/cand_comparators.rsl": {
+  "layout": "circuits/xor2/cand_comparators.rsl",
+  "name": "xor2__cand_comparators",
+  "nodes": 7,
+  "inputs": 2,
+  "tables": 4,
+  "T_exact": 4,
+  "settle": {
+   "0": {
+    "T": 4,
+    "pair": [
+     1,
+     3
+    ]
+   },
+   "1": {
+    "T": 4,
+    "pair": [
+     1,
+     3
+    ]
+   },
+   "2": {
+    "T": 4,
+    "pair": [
+     1,
+     3
+    ]
+   },
+   "3": {
+    "T": 4,
+    "pair": [
+     1,
+     3
+    ]
+   },
+   "vanilla": {
+    "T": 4,
+    "pair": [
+     1,
+     3
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y": {
+     "pos": 3,
+     "free": true
+    }
+   },
+   "1": {
+    "y": {
+     "pos": 3,
+     "free": true
+    }
+   },
+   "2": {
+    "y": {
+     "pos": 3,
+     "free": true
+    }
+   },
+   "3": {
+    "y": {
+     "pos": 3,
+     "free": true
+    }
+   },
+   "vanilla": {
+    "y": {
+     "pos": 3,
+     "free": true
+    }
+   }
+  },
+  "probe_s": 1.2,
+  "check_s": 1.2,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/xnor2/seed.rsl": {
+  "layout": "circuits/xnor2/seed.rsl",
+  "name": "xnor2__seed",
+  "nodes": 7,
+  "inputs": 2,
+  "tables": 1,
+  "T_exact": 5,
+  "settle": {
+   "0": {
+    "T": 5,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "vanilla": {
+    "T": 5,
+    "pair": [
+     0,
+     1
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y": {
+     "pos": 6,
+     "free": true
+    }
+   },
+   "vanilla": {
+    "y": {
+     "pos": 6,
+     "free": true
+    }
+   }
+  },
+  "probe_s": 1.0,
+  "check_s": 0.7,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/mux2/seed.rsl": {
+  "layout": "circuits/mux2/seed.rsl",
+  "name": "mux2__seed",
+  "nodes": 8,
+  "inputs": 3,
+  "tables": 1,
+  "T_exact": 5,
+  "settle": {
+   "0": {
+    "T": 5,
+    "pair": [
+     0,
+     5
+    ]
+   },
+   "vanilla": {
+    "T": 5,
+    "pair": [
+     0,
+     5
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y": {
+     "pos": 7,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001110"
+    }
+   },
+   "vanilla": {
+    "y": {
+     "pos": 7,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001110"
+    }
+   }
+  },
+  "probe_s": 1.0,
+  "check_s": 1.0,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/mux2/cand_comparators.rsl": {
+  "layout": "circuits/mux2/cand_comparators.rsl",
+  "name": "mux2__cand_comparators",
+  "nodes": 9,
+  "inputs": 3,
+  "tables": 2,
+  "T_exact": 5,
+  "settle": {
+   "0": {
+    "T": 5,
+    "pair": [
+     4,
+     2
+    ]
+   },
+   "1": {
+    "T": 5,
+    "pair": [
+     4,
+     2
+    ]
+   },
+   "vanilla": {
+    "T": 5,
+    "pair": [
+     4,
+     2
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y": {
+     "pos": 3,
+     "pair": [
+      4,
+      2
+     ],
+     "trace": "0011110"
+    }
+   },
+   "1": {
+    "y": {
+     "pos": 3,
+     "pair": [
+      4,
+      2
+     ],
+     "trace": "0011110"
+    }
+   },
+   "vanilla": {
+    "y": {
+     "pos": 3,
+     "pair": [
+      4,
+      2
+     ],
+     "trace": "0011110"
+    }
+   }
+  },
+  "probe_s": 1.7,
+  "check_s": 1.2,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/maj3/seed.rsl": {
+  "layout": "circuits/maj3/seed.rsl",
+  "name": "maj3__seed",
+  "nodes": 8,
+  "inputs": 3,
+  "tables": 1,
+  "T_exact": 4,
+  "settle": {
+   "0": {
+    "T": 4,
+    "pair": [
+     3,
+     0
+    ]
+   },
+   "vanilla": {
+    "T": 4,
+    "pair": [
+     3,
+     0
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y": {
+     "pos": 3,
+     "free": true
+    }
+   },
+   "vanilla": {
+    "y": {
+     "pos": 3,
+     "free": true
+    }
+   }
+  },
+  "probe_s": 1.4,
+  "check_s": 1.5,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/maj3/cand_comparators.rsl": {
+  "layout": "circuits/maj3/cand_comparators.rsl",
+  "name": "maj3__cand_comparators",
+  "nodes": 13,
+  "inputs": 3,
+  "tables": 8,
+  "T_exact": 5,
+  "settle": {
+   "0": {
+    "T": 5,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "1": {
+    "T": 5,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "2": {
+    "T": 5,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "3": {
+    "T": 5,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "4": {
+    "T": 5,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "5": {
+    "T": 5,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "6": {
+    "T": 5,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "7": {
+    "T": 5,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "vanilla": {
+    "T": 5,
+    "pair": [
+     1,
+     4
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y": {
+     "pos": 6,
+     "pair": [
+      1,
+      4
+     ],
+     "trace": "0011110"
+    }
+   },
+   "1": {
+    "y": {
+     "pos": 6,
+     "pair": [
+      1,
+      4
+     ],
+     "trace": "0011110"
+    }
+   },
+   "2": {
+    "y": {
+     "pos": 6,
+     "pair": [
+      1,
+      4
+     ],
+     "trace": "0011110"
+    }
+   },
+   "3": {
+    "y": {
+     "pos": 6,
+     "pair": [
+      1,
+      4
+     ],
+     "trace": "0011110"
+    }
+   },
+   "4": {
+    "y": {
+     "pos": 6,
+     "pair": [
+      1,
+      4
+     ],
+     "trace": "0011110"
+    }
+   },
+   "5": {
+    "y": {
+     "pos": 6,
+     "pair": [
+      1,
+      4
+     ],
+     "trace": "0011110"
+    }
+   },
+   "6": {
+    "y": {
+     "pos": 6,
+     "pair": [
+      1,
+      4
+     ],
+     "trace": "0011110"
+    }
+   },
+   "7": {
+    "y": {
+     "pos": 6,
+     "pair": [
+      1,
+      4
+     ],
+     "trace": "0011110"
+    }
+   },
+   "vanilla": {
+    "y": {
+     "pos": 6,
+     "pair": [
+      1,
+      4
+     ],
+     "trace": "0011110"
+    }
+   }
+  },
+  "probe_s": 3.3,
+  "check_s": 3.4,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/half_adder/seed.rsl": {
+  "layout": "circuits/half_adder/seed.rsl",
+  "name": "half_adder__seed",
+  "nodes": 10,
+  "inputs": 2,
+  "tables": 1,
+  "T_exact": 4,
+  "settle": {
+   "0": {
+    "T": 4,
+    "pair": [
+     1,
+     0
+    ]
+   },
+   "vanilla": {
+    "T": 4,
+    "pair": [
+     1,
+     0
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "c": {
+     "pos": 9,
+     "free": true
+    },
+    "s": {
+     "pos": 7,
+     "pair": [
+      3,
+      0
+     ],
+     "trace": "001110"
+    }
+   },
+   "vanilla": {
+    "c": {
+     "pos": 9,
+     "free": true
+    },
+    "s": {
+     "pos": 7,
+     "pair": [
+      3,
+      0
+     ],
+     "trace": "001110"
+    }
+   }
+  },
+  "probe_s": 1.4,
+  "check_s": 1.1,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/half_adder/cand_comparators.rsl": {
+  "layout": "circuits/half_adder/cand_comparators.rsl",
+  "name": "half_adder__cand_comparators",
+  "nodes": 11,
+  "inputs": 2,
+  "tables": 4,
+  "T_exact": 6,
+  "settle": {
+   "0": {
+    "T": 6,
+    "pair": [
+     3,
+     2
+    ]
+   },
+   "1": {
+    "T": 6,
+    "pair": [
+     3,
+     2
+    ]
+   },
+   "2": {
+    "T": 6,
+    "pair": [
+     3,
+     2
+    ]
+   },
+   "3": {
+    "T": 6,
+    "pair": [
+     3,
+     2
+    ]
+   },
+   "vanilla": {
+    "T": 6,
+    "pair": [
+     3,
+     2
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "c": {
+     "pos": 3,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "00111100"
+    },
+    "s": {
+     "pos": 4,
+     "free": true
+    }
+   },
+   "1": {
+    "c": {
+     "pos": 3,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "00111100"
+    },
+    "s": {
+     "pos": 4,
+     "free": true
+    }
+   },
+   "2": {
+    "c": {
+     "pos": 3,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "00111100"
+    },
+    "s": {
+     "pos": 4,
+     "free": true
+    }
+   },
+   "3": {
+    "c": {
+     "pos": 3,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "00111100"
+    },
+    "s": {
+     "pos": 4,
+     "free": true
+    }
+   },
+   "vanilla": {
+    "c": {
+     "pos": 3,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "00111100"
+    },
+    "s": {
+     "pos": 4,
+     "free": true
+    }
+   }
+  },
+  "probe_s": 2.1,
+  "check_s": 1.7,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/dec2to4/seed.rsl": {
+  "layout": "circuits/dec2to4/seed.rsl",
+  "name": "dec2to4__seed",
+  "nodes": 14,
+  "inputs": 2,
+  "tables": 1,
+  "T_exact": 4,
+  "settle": {
+   "0": {
+    "T": 4,
+    "pair": [
+     1,
+     0
+    ]
+   },
+   "vanilla": {
+    "T": 4,
+    "pair": [
+     1,
+     0
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y0": {
+     "pos": 4,
+     "free": true
+    },
+    "y1": {
+     "pos": 6,
+     "free": true
+    },
+    "y2": {
+     "pos": 8,
+     "pair": [
+      3,
+      0
+     ],
+     "trace": "001110"
+    },
+    "y3": {
+     "pos": 10,
+     "free": true
+    }
+   },
+   "vanilla": {
+    "y0": {
+     "pos": 4,
+     "free": true
+    },
+    "y1": {
+     "pos": 6,
+     "free": true
+    },
+    "y2": {
+     "pos": 8,
+     "pair": [
+      3,
+      0
+     ],
+     "trace": "001110"
+    },
+    "y3": {
+     "pos": 10,
+     "free": true
+    }
+   }
+  },
+  "probe_s": 2.1,
+  "check_s": 2.1,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/dec2to4/cand_comparators.rsl": {
+  "layout": "circuits/dec2to4/cand_comparators.rsl",
+  "name": "dec2to4__cand_comparators",
+  "nodes": 13,
+  "inputs": 2,
+  "tables": 8,
+  "T_exact": 5,
+  "settle": {
+   "0": {
+    "T": 5,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "1": {
+    "T": 5,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "2": {
+    "T": 5,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "3": {
+    "T": 5,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "4": {
+    "T": 5,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "5": {
+    "T": 5,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "6": {
+    "T": 5,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "7": {
+    "T": 5,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "vanilla": {
+    "T": 5,
+    "pair": [
+     0,
+     1
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "y0": {
+     "pos": 12,
+     "pair": [
+      2,
+      1
+     ],
+     "trace": "0001110"
+    },
+    "y1": {
+     "pos": 8,
+     "free": true
+    },
+    "y2": {
+     "pos": 0,
+     "free": true
+    },
+    "y3": {
+     "pos": 6,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "0011110"
+    }
+   },
+   "1": {
+    "y0": {
+     "pos": 12,
+     "pair": [
+      2,
+      1
+     ],
+     "trace": "0001110"
+    },
+    "y1": {
+     "pos": 8,
+     "free": true
+    },
+    "y2": {
+     "pos": 0,
+     "free": true
+    },
+    "y3": {
+     "pos": 6,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "0011110"
+    }
+   },
+   "2": {
+    "y0": {
+     "pos": 12,
+     "pair": [
+      2,
+      1
+     ],
+     "trace": "0001110"
+    },
+    "y1": {
+     "pos": 8,
+     "free": true
+    },
+    "y2": {
+     "pos": 0,
+     "free": true
+    },
+    "y3": {
+     "pos": 6,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "0011110"
+    }
+   },
+   "3": {
+    "y0": {
+     "pos": 12,
+     "pair": [
+      2,
+      1
+     ],
+     "trace": "0001110"
+    },
+    "y1": {
+     "pos": 8,
+     "free": true
+    },
+    "y2": {
+     "pos": 0,
+     "free": true
+    },
+    "y3": {
+     "pos": 6,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "0011110"
+    }
+   },
+   "4": {
+    "y0": {
+     "pos": 12,
+     "pair": [
+      2,
+      1
+     ],
+     "trace": "0001110"
+    },
+    "y1": {
+     "pos": 8,
+     "free": true
+    },
+    "y2": {
+     "pos": 0,
+     "free": true
+    },
+    "y3": {
+     "pos": 6,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "0011110"
+    }
+   },
+   "5": {
+    "y0": {
+     "pos": 12,
+     "pair": [
+      2,
+      1
+     ],
+     "trace": "0001110"
+    },
+    "y1": {
+     "pos": 8,
+     "free": true
+    },
+    "y2": {
+     "pos": 0,
+     "free": true
+    },
+    "y3": {
+     "pos": 6,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "0011110"
+    }
+   },
+   "6": {
+    "y0": {
+     "pos": 12,
+     "pair": [
+      2,
+      1
+     ],
+     "trace": "0001110"
+    },
+    "y1": {
+     "pos": 8,
+     "free": true
+    },
+    "y2": {
+     "pos": 0,
+     "free": true
+    },
+    "y3": {
+     "pos": 6,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "0011110"
+    }
+   },
+   "7": {
+    "y0": {
+     "pos": 12,
+     "pair": [
+      2,
+      1
+     ],
+     "trace": "0001110"
+    },
+    "y1": {
+     "pos": 8,
+     "free": true
+    },
+    "y2": {
+     "pos": 0,
+     "free": true
+    },
+    "y3": {
+     "pos": 6,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "0011110"
+    }
+   },
+   "vanilla": {
+    "y0": {
+     "pos": 12,
+     "pair": [
+      2,
+      1
+     ],
+     "trace": "0001110"
+    },
+    "y1": {
+     "pos": 8,
+     "free": true
+    },
+    "y2": {
+     "pos": 0,
+     "free": true
+    },
+    "y3": {
+     "pos": 6,
+     "pair": [
+      0,
+      2
+     ],
+     "trace": "0011110"
+    }
+   }
+  },
+  "probe_s": 5.4,
+  "check_s": 5.2,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/full_adder/seed.rsl": {
+  "layout": "circuits/full_adder/seed.rsl",
+  "name": "full_adder__seed",
+  "nodes": 19,
+  "inputs": 3,
+  "tables": 1,
+  "T_exact": 7,
+  "settle": {
+   "0": {
+    "T": 7,
+    "pair": [
+     1,
+     0
+    ]
+   },
+   "vanilla": {
+    "T": 7,
+    "pair": [
+     1,
+     0
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "cout": {
+     "pos": 18,
+     "pair": [
+      1,
+      4
+     ],
+     "trace": "000111110"
+    },
+    "s": {
+     "pos": 16,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "000111100"
+    }
+   },
+   "vanilla": {
+    "cout": {
+     "pos": 18,
+     "pair": [
+      1,
+      4
+     ],
+     "trace": "000111110"
+    },
+    "s": {
+     "pos": 16,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "000111100"
+    }
+   }
+  },
+  "probe_s": 2.9,
+  "check_s": 2.6,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/full_adder/cand_comparators.rsl": {
+  "layout": "circuits/full_adder/cand_comparators.rsl",
+  "name": "full_adder__cand_comparators",
+  "nodes": 18,
+  "inputs": 3,
+  "tables": 16,
+  "T_exact": 8,
+  "settle": {
+   "0": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "1": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "2": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "3": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "4": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "5": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "6": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "7": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "8": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "9": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "10": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "11": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "12": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "13": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "14": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "15": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "vanilla": {
+    "T": 8,
+    "pair": [
+     1,
+     4
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "1": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "2": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "3": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "4": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "5": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "6": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "7": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "8": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "9": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "10": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "11": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "12": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "13": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "14": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "15": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   },
+   "vanilla": {
+    "cout": {
+     "pos": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "trace": "0011110000"
+    },
+    "s": {
+     "pos": 14,
+     "pair": [
+      0,
+      5
+     ],
+     "trace": "0001111100"
+    }
+   }
+  },
+  "probe_s": 8.7,
+  "check_s": 11.3,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/c17/seed.rsl": {
+  "layout": "circuits/c17/seed.rsl",
+  "name": "c17__seed",
+  "nodes": 19,
+  "inputs": 5,
+  "tables": 1,
+  "T_exact": 5,
+  "settle": {
+   "0": {
+    "T": 5,
+    "pair": [
+     0,
+     14
+    ]
+   },
+   "vanilla": {
+    "T": 5,
+    "pair": [
+     0,
+     14
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "N22": {
+     "pos": 17,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "0001110"
+    },
+    "N23": {
+     "pos": 18,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "0001110"
+    }
+   },
+   "vanilla": {
+    "N22": {
+     "pos": 17,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "0001110"
+    },
+    "N23": {
+     "pos": 18,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "0001110"
+    }
+   }
+  },
+  "probe_s": 11.0,
+  "check_s": 14.6,
+  "proved": true,
+  "route": "native_decide"
+ },
+ "circuits/c17/cand_comparators.rsl": {
+  "layout": "circuits/c17/cand_comparators.rsl",
+  "name": "c17__cand_comparators",
+  "nodes": 14,
+  "inputs": 5,
+  "tables": 4,
+  "T_exact": 6,
+  "settle": {
+   "0": {
+    "T": 6,
+    "pair": [
+     0,
+     14
+    ]
+   },
+   "1": {
+    "T": 6,
+    "pair": [
+     0,
+     14
+    ]
+   },
+   "2": {
+    "T": 6,
+    "pair": [
+     0,
+     14
+    ]
+   },
+   "3": {
+    "T": 6,
+    "pair": [
+     0,
+     14
+    ]
+   },
+   "vanilla": {
+    "T": 6,
+    "pair": [
+     0,
+     14
+    ]
+   }
+  },
+  "glitch": {
+   "0": {
+    "N22": {
+     "pos": 2,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "00111110"
+    },
+    "N23": {
+     "pos": 12,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "00011100"
+    }
+   },
+   "1": {
+    "N22": {
+     "pos": 2,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "00111110"
+    },
+    "N23": {
+     "pos": 12,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "00011100"
+    }
+   },
+   "2": {
+    "N22": {
+     "pos": 2,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "00111110"
+    },
+    "N23": {
+     "pos": 12,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "00011100"
+    }
+   },
+   "3": {
+    "N22": {
+     "pos": 2,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "00111110"
+    },
+    "N23": {
+     "pos": 12,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "00011100"
+    }
+   },
+   "vanilla": {
+    "N22": {
+     "pos": 2,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "00111110"
+    },
+    "N23": {
+     "pos": 12,
+     "pair": [
+      0,
+      14
+     ],
+     "trace": "00011100"
+    }
+   }
+  },
+  "probe_s": 10.1,
+  "check_s": 24.8,
+  "proved": true,
+  "route": "native_decide"
+ }
+}

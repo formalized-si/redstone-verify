@@ -1,0 +1,59 @@
+{
+ "load_start": [
+  42.65,
+  42.68,
+  33.49
+ ],
+ "funnel": {
+  "verdict": "REJECT",
+  "prove_ok": false,
+  "counterexample": {
+   "a0": 1,
+   "a1": 1,
+   "a10": 1,
+   "a11": 1,
+   "a2": 1,
+   "a3": 1,
+   "a4": 1,
+   "a5": 1,
+   "a6": 1,
+   "a7": 1,
+   "a8": 1,
+   "a9": 1,
+   "b0_0": 0,
+   "b0_1": 1,
+   "b1_0": 1,
+   "b1_1": 0,
+   "b2_0": 0,
+   "b2_1": 1
+  },
+  "stage_times": {
+   "extract": 0.0192,
+   "subset": 0.0631,
+   "ports": 0.0276,
+   "prove": 0.086,
+   "certify": 0.3524,
+   "cosim_redstone": 2.3514,
+   "cosim_redpiler": 4.0713
+  },
+  "random_tests_pass": true,
+  "verify_py_s": 7.104
+ },
+ "n_inputs": 18,
+ "exh_engine": {
+  "verdict": "detect",
+  "vectors": 262144,
+  "failing": 27,
+  "first_cex": 4095,
+  "unsettled": 0,
+  "engine_s": 97.3473,
+  "spec_s": 1.651,
+  "time_s": 98.9983,
+  "exhaustive_flag": true
+ },
+ "load_end": [
+  25.92,
+  36.42,
+  32.14
+ ]
+}

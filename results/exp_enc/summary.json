@@ -1,0 +1,267 @@
+{
+ "files_present": {
+  "run_all_accepted.json": true,
+  "run_all_refuted.json": true,
+  "run_all_examples.json": true,
+  "random.json": true,
+  "random_power.json": true,
+  "cnf_equal_mutation.json": true,
+  "reject.json": true
+ },
+ "bundles": {
+  "levels": {
+   "compared": 62,
+   "errors": 0,
+   "exact": 0,
+   "multiset": 0,
+   "dedup_set": 0,
+   "normalized": 62,
+   "different": 0,
+   "constvar_byte_identical": 62,
+   "python_reproduces_shipped_bytes": 62,
+   "bundle_encoder_is_tools_encoder": 62,
+   "set_equal_after_constant_elimination": 62,
+   "unequal": 0
+  },
+  "certificates": {
+   "solved": 62,
+   "unsat": 62,
+   "cake_verified_unsat": 62,
+   "sat": 0,
+   "sat_model_output_is_1": 0,
+   "sat_model_and_vars_agree": 0,
+   "shipped_cnf_same_answer": 62,
+   "other": 0,
+   "negative_control_rejected": 62
+  },
+  "timing": {
+   "cases": 62,
+   "total_rust_s": 0.499,
+   "total_python_s": 5.081,
+   "median_ratio_python_over_rust": 11.33,
+   "min_ratio": 9.43,
+   "max_ratio": 15.23,
+   "largest_case": {
+    "name": "mul4__seed",
+    "shipped_cnf_bytes": 3596592,
+    "rust_s": 0.0303,
+    "python_s": 0.2978
+   }
+  },
+  "sizes": {
+   "independent": {
+    "bytes": 39367439,
+    "vars": 1057491,
+    "clauses": 2537783
+   },
+   "shipped": {
+    "bytes": 49680633,
+    "vars": 1057553,
+    "clauses": 2976745
+   }
+  },
+  "tool_versions": {
+   "cadical": "3.0.1",
+   "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+   "python": "Python 3.10.12"
+  },
+  "loadavg_after_parallel_phase": [
+   7.66,
+   8.7,
+   6.75
+  ],
+  "unequal_cases": []
+ },
+ "refuted_miters": {
+  "levels": {
+   "compared": 116,
+   "errors": 0,
+   "exact": 0,
+   "multiset": 0,
+   "dedup_set": 0,
+   "normalized": 116,
+   "different": 0,
+   "constvar_byte_identical": 116,
+   "python_reproduces_shipped_bytes": 116,
+   "bundle_encoder_is_tools_encoder": 0,
+   "set_equal_after_constant_elimination": 116,
+   "unequal": 0
+  },
+  "certificates": {
+   "solved": 116,
+   "unsat": 0,
+   "cake_verified_unsat": 0,
+   "sat": 116,
+   "sat_model_output_is_1": 116,
+   "sat_model_and_vars_agree": 116,
+   "shipped_cnf_same_answer": 116,
+   "other": 0,
+   "negative_control_rejected": 0
+  },
+  "timing": {
+   "cases": 116,
+   "total_rust_s": 1.677,
+   "total_python_s": 16.496,
+   "median_ratio_python_over_rust": 9.86,
+   "min_ratio": 9.3,
+   "max_ratio": 15.62,
+   "largest_case": {
+    "name": "mul4__no_and_spur",
+    "shipped_cnf_bytes": 3585606,
+    "rust_s": 0.0308,
+    "python_s": 0.3037
+   }
+  },
+  "sizes": {
+   "independent": {
+    "bytes": 144965820,
+    "vars": 3861372,
+    "clauses": 9259085
+   },
+   "shipped": {
+    "bytes": 183088699,
+    "vars": 3861488,
+    "clauses": 10866067
+   }
+  },
+  "tool_versions": {
+   "cadical": "3.0.1",
+   "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+   "python": "Python 3.10.12"
+  },
+  "loadavg_after_parallel_phase": [
+   10.06,
+   9.43,
+   6.71
+  ],
+  "unequal_cases": []
+ },
+ "examples": {
+  "levels": {
+   "compared": 3,
+   "errors": 0,
+   "exact": 0,
+   "multiset": 0,
+   "dedup_set": 0,
+   "normalized": 3,
+   "different": 0,
+   "constvar_byte_identical": 3,
+   "python_reproduces_shipped_bytes": 3,
+   "bundle_encoder_is_tools_encoder": 3,
+   "set_equal_after_constant_elimination": 3,
+   "unequal": 0
+  },
+  "certificates": {
+   "solved": 3,
+   "unsat": 3,
+   "cake_verified_unsat": 3,
+   "sat": 0,
+   "sat_model_output_is_1": 0,
+   "sat_model_and_vars_agree": 0,
+   "shipped_cnf_same_answer": 3,
+   "other": 0,
+   "negative_control_rejected": 3
+  },
+  "timing": {
+   "cases": 3,
+   "total_rust_s": 0.013,
+   "total_python_s": 0.112,
+   "median_ratio_python_over_rust": 8.82,
+   "min_ratio": 8.08,
+   "max_ratio": 9.35,
+   "largest_case": {
+    "name": "xor2__seed",
+    "shipped_cnf_bytes": 51108,
+    "rust_s": 0.0049,
+    "python_s": 0.0396
+   }
+  },
+  "sizes": {
+   "independent": {
+    "bytes": 56578,
+    "vars": 1970,
+    "clauses": 4693
+   },
+   "shipped": {
+    "bytes": 72055,
+    "vars": 1973,
+    "clauses": 5529
+   }
+  },
+  "tool_versions": {
+   "cadical": "3.0.1",
+   "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+   "python": "Python 3.14.6"
+  },
+  "loadavg_after_parallel_phase": [
+   1.55,
+   2.2,
+   2.52
+  ],
+  "unequal_cases": []
+ },
+ "random_aigs": {
+  "aigs": 3000,
+  "seed": 1,
+  "sat": 2409,
+  "unsat": 591,
+  "inputs_range": [
+   3,
+   12
+  ],
+  "ands_range": [
+   0,
+   60
+  ],
+  "encoders": {
+   "rust": {
+    "aigs_checked": 3000,
+    "aigs_failed": 0,
+    "truth_table_checks": 3000,
+    "solver_calls": 24394
+   },
+   "rust_constvar": {
+    "aigs_checked": 3000,
+    "aigs_failed": 0,
+    "truth_table_checks": 3000,
+    "solver_calls": 24394
+   },
+   "shipped": {
+    "aigs_checked": 3000,
+    "aigs_failed": 0,
+    "truth_table_checks": 3000,
+    "solver_calls": 24394
+   }
+  },
+  "rust_vs_shipped": {
+   "normalized": 3000
+  },
+  "rust_constvar_vs_shipped": {
+   "exact": 3000
+  },
+  "solver_calls_per_encoder": 24394
+ },
+ "random_test_power": {
+  "broken_encoders": 11,
+  "detected": 11,
+  "aigs_per_variant": 300
+ },
+ "checker_mutation": {
+  "bug_mutants_that_differ": 4362,
+  "killed": 4362,
+  "missed": 0,
+  "false_alarms": 0,
+  "kills_only_visible_at_multiset_level": 900,
+  "bases": 9
+ },
+ "reject_and_golden": {
+  "golden": 18,
+  "golden_const_var": 5,
+  "reject": 46,
+  "fuzz": 3000,
+  "fuzz_accepted": 129,
+  "fuzz_rejected": 2871,
+  "fuzz_crashes": 0,
+  "problems": 0
+ }
+}

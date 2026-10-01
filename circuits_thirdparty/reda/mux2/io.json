@@ -1,0 +1,28 @@
+{
+ "name": "reda__mux2",
+ "inputs": {
+  "a": [
+   22,
+   1,
+   42
+  ],
+  "b": [
+   37,
+   1,
+   41
+  ],
+  "s": [
+   43,
+   1,
+   36
+  ]
+ },
+ "outputs": {
+  "y": [
+   42,
+   0,
+   25
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v mux2` (tool_input.v = circuits/mux2/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps)."
+}

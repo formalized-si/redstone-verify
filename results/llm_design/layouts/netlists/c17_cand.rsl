@@ -1,0 +1,19 @@
+name: c17_cand
+% N22 = N1&N3 | N2&~(N3&N6);  N23 = (N2|N7)&~(N3&N6);  A36 = N3&N6 from one comparator
+% all subtract comparators; repeaters lift side/back strengths
+layer
+L:N2  w     w     w     .
+w     .     .     w     L:N7
+sS    r1W   w     r1S   .
+O:N22 .     w     sS    .
+sN    w     sN    O:N23 .
+L:N1  tN    L:N6  .     .
+.     #     .     .     .
+layer
+.     .     .     .     .
+.     .     .     .     .
+.     .     .     .     .
+.     .     .     .     .
+.     .     .     .     .
+.     .     .     .     .
+.     L:N3  .     .     .

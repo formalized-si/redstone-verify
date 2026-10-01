@@ -1,0 +1,43 @@
+{
+ "layout": "build/hardmiters_layouts/mul7/seed.rsl",
+ "spec": "circuits/mul7_wallace/spec.v",
+ "top": "mul7_wallace",
+ "cap_s": 600,
+ "load_start": [
+  8.1,
+  7.4,
+  13.2
+ ],
+ "date": "2026-09-28 21:03",
+ "extract_s": 0.338,
+ "blocks": 14628,
+ "volume": 149396,
+ "bbox": [
+  221,
+  4,
+  169
+ ],
+ "inputs": 14,
+ "outputs": 14,
+ "graph_nodes": 7313,
+ "components": 1146,
+ "nodes_non_wire": 1174,
+ "critical_path_rt": 89,
+ "layout_sha256": "f952e1a6730bbed5d27fada3b2b30bb031dac15f72962e5a056786afba0c004a",
+ "spec_sha256": "16fc1fec37f6744dc892be051d946439e84675ac8f6c67b0dc239e9a8984a4bf",
+ "lean_long": {
+  "s": 475.411,
+  "cpu": 597.462,
+  "kernel_route": false,
+  "simp_s": 375.0,
+  "tactic_s": 120.0,
+  "kernel_s": 78.4,
+  "verdict": "proved"
+ },
+ "load_end": [
+  15.6,
+  14.6,
+  14.8
+ ],
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

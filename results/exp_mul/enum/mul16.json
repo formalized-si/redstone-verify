@@ -1,0 +1,40 @@
+{
+ "top": "mul16",
+ "fam": "star",
+ "n": 16,
+ "date": "2026-09-29 15:35:00",
+ "repeat": 1,
+ "runs": [
+  {
+   "ok": true,
+   "vectors": 4294967296,
+   "cone_inputs": 32,
+   "raw_inputs": 84716,
+   "ands_raw": 1360564,
+   "ands_strashed_cone": 77338,
+   "depth": 1546,
+   "buffer_rows": 134,
+   "failing_seen": 0,
+   "prep_s": 2.495,
+   "sim_s": 2468.9,
+   "wall_s": 2471.395,
+   "cpu_s": 2471.133,
+   "cpu_sim_s": 2468.639
+  }
+ ],
+ "min_cpu_s": 2471.133,
+ "min_sim_s": 2468.9,
+ "min_wall_s": 2471.395,
+ "max_wall_s": 2471.395,
+ "all_ok": true,
+ "cpu_affinity": [
+  2
+ ],
+ "words_per_chunk": 16384,
+ "load1_start": 4.28,
+ "load1_end": 3.0,
+ "load1_max": 4.28,
+ "load1_mean": 2.5,
+ "other_runnable_max": 3,
+ "other_runnable_mean": 2.46
+}

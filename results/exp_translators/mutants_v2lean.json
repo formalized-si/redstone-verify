@@ -1,0 +1,1655 @@
+{
+ "target": "v2lean",
+ "file": "v2lean.py",
+ "seed": 1,
+ "python": "3.10.12",
+ "stats": {
+  "sites_x_variants": 354,
+  "invalid": 0,
+  "duplicate": 0,
+  "accepted": 100
+ },
+ "identity": {
+  "id": 0,
+  "kind": "identity",
+  "op": "IDENTITY"
+ },
+ "controls": [
+  {
+   "id": "ctl_lit_negated",
+   "kind": "control",
+   "op": "CONTROL",
+   "old": "(\"!\" if l & 1 else \"\")",
+   "new": "(\"\" if l & 1 else \"!\")"
+  },
+  {
+   "id": "ctl_and_to_or",
+   "kind": "control",
+   "op": "CONTROL",
+   "old": "{lit(a)} && {lit(b)}",
+   "new": "{lit(a)} || {lit(b)}"
+  }
+ ],
+ "mutants": [
+  {
+   "id": 1,
+   "kind": "ast",
+   "k": 167,
+   "op": "INT_DEC",
+   "line": 113,
+   "stmt": [
+    113,
+    113
+   ],
+   "diff": [
+    "-        ands.append((lhs, int(t[1]), int(t[2])))",
+    "+        ands.append((lhs, int(t[0]), int(t[2])))"
+   ],
+   "sha": "2ba87e011da16d26"
+  },
+  {
+   "id": 2,
+   "kind": "ast",
+   "k": 39,
+   "op": "INT_DEC",
+   "line": 88,
+   "stmt": [
+    88,
+    88
+   ],
+   "diff": [
+    "-    h = lines[0].split()",
+    "+    h = lines[-1].split()"
+   ],
+   "sha": "faaba1de2b78ec92"
+  },
+  {
+   "id": 3,
+   "kind": "ast",
+   "k": 152,
+   "op": "CMP_FLIP",
+   "line": 111,
+   "stmt": [
+    110,
+    110
+   ],
+   "diff": [
+    "-        if len(t) != 3 or not all((x.isdigit() for x in t)) or int(t[0]) != lhs or (not (int(t[1]) < lhs and int(t[2]) < lhs)):",
+    "+        if len(t) != 3 or not all((x.isdigit() for x in t)) or int(t[0]) != lhs or (not (int(t[1]) <= lhs and int(t[2]) < lhs)):"
+   ],
+   "sha": "95e3808332c197cb"
+  },
+  {
+   "id": 4,
+   "kind": "ast",
+   "k": 92,
+   "op": "INT_DEC",
+   "line": 98,
+   "stmt": [
+    98,
+    98
+   ],
+   "diff": [
+    "-        if body[k].split() != [str(2 * (k + 1))]:",
+    "+        if body[k].split() != [str(2 * (k + 0))]:"
+   ],
+   "sha": "053a6634dd91217b"
+  },
+  {
+   "id": 5,
+   "kind": "ast",
+   "k": 272,
+   "op": "ARITH_SWAP",
+   "line": 152,
+   "stmt": [
+    152,
+    152
+   ],
+   "diff": [
+    "-        L.append(f'  let v{k + 1} := x{pos[k]}' + (f'  -- {in_names[k]}' if k in in_names else '  -- undefined value'))",
+    "+        L.append(f'  let v{k - 1} := x{pos[k]}' + (f'  -- {in_names[k]}' if k in in_names else '  -- undefined value'))"
+   ],
+   "sha": "6bbafe2e578c1141"
+  },
+  {
+   "id": 6,
+   "kind": "ast",
+   "k": 229,
+   "op": "STMT_DELETE",
+   "line": 140,
+   "stmt": [
+    140,
+    140
+   ],
+   "diff": [
+    "-    pos.update({k: len(ports) + j for (j, k) in enumerate(free)})",
+    "+    pass"
+   ],
+   "sha": "5d73fb787eb327e6"
+  },
+  {
+   "id": 7,
+   "kind": "ast",
+   "k": 89,
+   "op": "INT_DEC",
+   "line": 98,
+   "stmt": [
+    98,
+    98
+   ],
+   "diff": [
+    "-        if body[k].split() != [str(2 * (k + 1))]:",
+    "+        if body[k].split() != [str(1 * (k + 1))]:"
+   ],
+   "sha": "2d09fd20a2f7da77"
+  },
+  {
+   "id": 8,
+   "kind": "ast",
+   "k": 67,
+   "op": "SLICE_OFF",
+   "line": 94,
+   "stmt": [
+    94,
+    94
+   ],
+   "diff": [
+    "-    body = lines[1:1 + I + O + A]",
+    "+    body = lines[1:1 + I + O + A + 1]"
+   ],
+   "sha": "5b8d429663f645a5"
+  },
+  {
+   "id": 9,
+   "kind": "ast",
+   "k": 80,
+   "op": "ARITH_SWAP",
+   "line": 95,
+   "stmt": [
+    95,
+    95
+   ],
+   "diff": [
+    "-    if len(body) != I + O + A:",
+    "+    if len(body) != I - O + A:"
+   ],
+   "sha": "7477410e63ef5853"
+  },
+  {
+   "id": 10,
+   "kind": "ast",
+   "k": 133,
+   "op": "INT_INC",
+   "line": 109,
+   "stmt": [
+    109,
+    109
+   ],
+   "diff": [
+    "-        lhs = 2 * (I + 1 + k)",
+    "+        lhs = 3 * (I + 1 + k)"
+   ],
+   "sha": "87141465ec6cbb33"
+  },
+  {
+   "id": 11,
+   "kind": "ast",
+   "k": 309,
+   "op": "RANGE_OFF",
+   "line": 167,
+   "stmt": [
+    167,
+    167
+   ],
+   "diff": [
+    "-            L.append('  rw [' + ', '.join((f'h {j} (by decide)' for j in range(nargs))) + ']')",
+    "+            L.append('  rw [' + ', '.join((f'h {j} (by decide)' for j in range(nargs + 1))) + ']')"
+   ],
+   "sha": "b7fc2a1e20a95ae2"
+  },
+  {
+   "id": 12,
+   "kind": "ast",
+   "k": 218,
+   "op": "CMP_FLIP",
+   "line": 130,
+   "stmt": [
+    130,
+    130
+   ],
+   "diff": [
+    "-    if len(out_names) != O or len(set(out_names.values())) != O or len(set(in_names.values())) != len(in_names):",
+    "+    if len(out_names) != O or len(set(out_names.values())) != O or len(set(in_names.values())) == len(in_names):"
+   ],
+   "sha": "1f1c7f662350031f"
+  },
+  {
+   "id": 13,
+   "kind": "ast",
+   "k": 344,
+   "op": "STMT_DELETE",
+   "line": 192,
+   "stmt": [
+    192,
+    192
+   ],
+   "diff": [
+    "-    if not a.no_header:",
+    "-        body = 'import Redstone\\nopen Redstone\\n\\n' + body",
+    "+    pass"
+   ],
+   "sha": "0b557fda795e8561"
+  },
+  {
+   "id": 14,
+   "kind": "ast",
+   "k": 81,
+   "op": "STMT_DELETE",
+   "line": 96,
+   "stmt": [
+    96,
+    96
+   ],
+   "diff": [
+    "-        die(3, 'AIGER: truncated')",
+    "+        pass"
+   ],
+   "sha": "3ee0aafdd5ad8668"
+  },
+  {
+   "id": 15,
+   "kind": "ast",
+   "k": 16,
+   "op": "BOOL_FLIP",
+   "line": 75,
+   "stmt": [
+    74,
+    75
+   ],
+   "diff": [
+    "-    r = subprocess.run(['yosys', '-q', '-e', FATAL_WARNINGS, '-l', 'v2lean.log', 'v2lean.ys'], cwd=work, capture_output=True, text=True)",
+    "+    r = subprocess.run(['yosys', '-q', '-e', FATAL_WARNINGS, '-l', 'v2lean.log', 'v2lean.ys'], cwd=work, capture_output=False, text=True)"
+   ],
+   "sha": "4ab4760d996257d0"
+  },
+  {
+   "id": 16,
+   "kind": "ast",
+   "k": 251,
+   "op": "INT_DEC",
+   "line": 141,
+   "stmt": [
+    141,
+    141
+   ],
+   "diff": [
+    "-    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'",
+    "+    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if l & 0 else '') + f'v{l // 2}'"
+   ],
+   "sha": "94d58fb5ed5884ca"
+  },
+  {
+   "id": 17,
+   "kind": "ast",
+   "k": 264,
+   "op": "IF_NEG",
+   "line": 150,
+   "stmt": [
+    144,
+    150
+   ],
+   "diff": [
+    "-    L = [f'-- generated by tools/v2lean.py from {src} (module {top}) -- do not edit', f'-- spec sha256 {sha}; AIG: {len(ports)} port inputs, {len(free)} free inputs, {len(ands)} AND gates', '-- long let-chains (large specs need more than the default 512)', 'set_option maxRecDepth 100000', 'set_option maxHeartbeats 4000000', '', f'namespace {ns}', '', f'/-- `{top}` as Yosys elaborates it (AND-inverter graph; `x{len(ports)}` \u2026 are undefined values). -/', '@[rs_simp] def f ' + (' '.join((f'(x{j} : Bool)' for j in range(nargs))) if nargs else '') + ' : List Bool :=']",
+    "+    L = [f'-- generated by tools/v2lean.py from {src} (module {top}) -- do not edit', f'-- spec sha256 {sha}; AIG: {len(ports)} port inputs, {len(free)} free inputs, {len(ands)} AND gates', '-- long let-chains (large specs need more than the default 512)', 'set_option maxRecDepth 100000', 'set_option maxHeartbeats 4000000', '', f'namespace {ns}', '', f'/-- `{top}` as Yosys elaborates it (AND-inverter graph; `x{len(ports)}` \u2026 are undefined values). -/', '@[rs_simp] def f ' + (' '.join((f'(x{j} : Bool)' for j in range(nargs))) if not nargs else '') + ' : List Bool :=']"
+   ],
+   "sha": "172fc28909bc8687"
+  },
+  {
+   "id": 18,
+   "kind": "ast",
+   "k": 217,
+   "op": "CMP_FLIP",
+   "line": 130,
+   "stmt": [
+    130,
+    130
+   ],
+   "diff": [
+    "-    if len(out_names) != O or len(set(out_names.values())) != O or len(set(in_names.values())) != len(in_names):",
+    "+    if len(out_names) != O or len(set(out_names.values())) == O or len(set(in_names.values())) != len(in_names):"
+   ],
+   "sha": "260e00990c7fbc36"
+  },
+  {
+   "id": 19,
+   "kind": "ast",
+   "k": 301,
+   "op": "RANGE_OFF",
+   "line": 165,
+   "stmt": [
+    163,
+    165
+   ],
+   "diff": [
+    "-        L += ['', 'theorem spec_local : spec.Local := by', '  intro x y h', '  show f' + ''.join((f' (x {j})' for j in range(nargs))) + ' = f' + ''.join((f' (y {j})' for j in range(nargs)))]",
+    "+        L += ['', 'theorem spec_local : spec.Local := by', '  intro x y h', '  show f' + ''.join((f' (x {j})' for j in range(nargs - 1))) + ' = f' + ''.join((f' (y {j})' for j in range(nargs)))]"
+   ],
+   "sha": "1e9542777b9562f9"
+  },
+  {
+   "id": 20,
+   "kind": "ast",
+   "k": 334,
+   "op": "STMT_DELETE",
+   "line": 186,
+   "stmt": [
+    186,
+    186
+   ],
+   "diff": [
+    "-        die(1, f'bad --ns {ns!r}')",
+    "+        pass"
+   ],
+   "sha": "20f22f519dd90954"
+  },
+  {
+   "id": 21,
+   "kind": "ast",
+   "k": 233,
+   "op": "IF_NEG",
+   "line": 141,
+   "stmt": [
+    141,
+    141
+   ],
+   "diff": [
+    "-    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'",
+    "+    lit = lambda l: ('true' if l == 1 else 'false') if not l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'"
+   ],
+   "sha": "4296388d034cc2d1"
+  },
+  {
+   "id": 22,
+   "kind": "ast",
+   "k": 177,
+   "op": "INT_INC",
+   "line": 115,
+   "stmt": [
+    115,
+    115
+   ],
+   "diff": [
+    "-    for line in lines[1 + I + O + A:]:",
+    "+    for line in lines[2 + I + O + A:]:"
+   ],
+   "sha": "e82af434c0987916"
+  },
+  {
+   "id": 23,
+   "kind": "ast",
+   "k": 336,
+   "op": "BOOL_SWAP",
+   "line": 187,
+   "stmt": [
+    187,
+    187
+   ],
+   "diff": [
+    "-    work = a.work or tempfile.mkdtemp(prefix='v2lean_')",
+    "+    work = a.work and tempfile.mkdtemp(prefix='v2lean_')"
+   ],
+   "sha": "cc005822a488f70a"
+  },
+  {
+   "id": 24,
+   "kind": "ast",
+   "k": 166,
+   "op": "INT_INC",
+   "line": 113,
+   "stmt": [
+    113,
+    113
+   ],
+   "diff": [
+    "-        ands.append((lhs, int(t[1]), int(t[2])))",
+    "+        ands.append((lhs, int(t[2]), int(t[2])))"
+   ],
+   "sha": "c4bd69eecda02772"
+  },
+  {
+   "id": 25,
+   "kind": "ast",
+   "k": 324,
+   "op": "STMT_DELETE",
+   "line": 182,
+   "stmt": [
+    182,
+    182
+   ],
+   "diff": [
+    "-    if not NAME.fullmatch(a.top):",
+    "-        die(1, f'bad --top {a.top!r}')",
+    "+    pass"
+   ],
+   "sha": "bdadb6ab5cf3e52f"
+  },
+  {
+   "id": 26,
+   "kind": "ast",
+   "k": 332,
+   "op": "STR_OR_AND",
+   "line": 185,
+   "stmt": [
+    185,
+    185
+   ],
+   "diff": [
+    "-    if not re.fullmatch('(?:[A-Za-z_][A-Za-z0-9_]*|\u00ab[A-Za-z_][A-Za-z0-9_]*\u00bb)(\\\\.(?:[A-Za-z_][A-Za-z0-9_]*|\u00ab[A-Za-z_][A-Za-z0-9_]*\u00bb))*', ns):",
+    "+    if not re.fullmatch('(?:[A-Za-z_][A-Za-z0-9_]*&\u00ab[A-Za-z_][A-Za-z0-9_]*\u00bb)(\\\\.(?:[A-Za-z_][A-Za-z0-9_]*|\u00ab[A-Za-z_][A-Za-z0-9_]*\u00bb))*', ns):"
+   ],
+   "sha": "34d59ad881157c65"
+  },
+  {
+   "id": 27,
+   "kind": "ast",
+   "k": 308,
+   "op": "ARITH_SWAP",
+   "line": 167,
+   "stmt": [
+    167,
+    167
+   ],
+   "diff": [
+    "-            L.append('  rw [' + ', '.join((f'h {j} (by decide)' for j in range(nargs))) + ']')",
+    "+            L.append('  rw [' - ', '.join((f'h {j} (by decide)' for j in range(nargs))) + ']')"
+   ],
+   "sha": "fdf051be236878f0"
+  },
+  {
+   "id": 28,
+   "kind": "ast",
+   "k": 298,
+   "op": "ARITH_SWAP",
+   "line": 165,
+   "stmt": [
+    163,
+    165
+   ],
+   "diff": [
+    "-        L += ['', 'theorem spec_local : spec.Local := by', '  intro x y h', '  show f' + ''.join((f' (x {j})' for j in range(nargs))) + ' = f' + ''.join((f' (y {j})' for j in range(nargs)))]",
+    "+        L += ['', 'theorem spec_local : spec.Local := by', '  intro x y h', '  show f' + ''.join((f' (x {j})' for j in range(nargs))) - ' = f' + ''.join((f' (y {j})' for j in range(nargs)))]"
+   ],
+   "sha": "9f58ec3942cbdfd8"
+  },
+  {
+   "id": 29,
+   "kind": "ast",
+   "k": 126,
+   "op": "STMT_DELETE",
+   "line": 107,
+   "stmt": [
+    107,
+    107
+   ],
+   "diff": [
+    "-    for k in range(A):",
+    "-        t = body[I + O + k].split()",
+    "-        lhs = 2 * (I + 1 + k)",
+    "-        if len(t) != 3 or not all((x.isdigit() for x in t)) or int(t[0]) != lhs or (not (int(t[1]) < lhs and int(t[2]) < lhs)):",
+    "-            die(3, f'AIGER: AND gate {k} is {body[I + O + k]!r}, expected lhs {lhs} over smaller literals')",
+    "-        ands.append((lhs, int(t[1]), int(t[2])))",
+    "+    pass"
+   ],
+   "sha": "b97983e3439e802e"
+  },
+  {
+   "id": 30,
+   "kind": "ast",
+   "k": 125,
+   "op": "STMT_DELETE",
+   "line": 106,
+   "stmt": [
+    106,
+    106
+   ],
+   "diff": [
+    "-    ands = []",
+    "+    pass"
+   ],
+   "sha": "29a401dc6cb259b5"
+  },
+  {
+   "id": 31,
+   "kind": "ast",
+   "k": 198,
+   "op": "STMT_DELETE",
+   "line": 126,
+   "stmt": [
+    126,
+    126
+   ],
+   "diff": [
+    "-        (table, bound) = (in_names, I) if m.group(1) == 'i' else (out_names, O)",
+    "+        pass"
+   ],
+   "sha": "1f348c8c663f3597"
+  },
+  {
+   "id": 32,
+   "kind": "ast",
+   "k": 310,
+   "op": "RANGE_OFF",
+   "line": 167,
+   "stmt": [
+    167,
+    167
+   ],
+   "diff": [
+    "-            L.append('  rw [' + ', '.join((f'h {j} (by decide)' for j in range(nargs))) + ']')",
+    "+            L.append('  rw [' + ', '.join((f'h {j} (by decide)' for j in range(nargs - 1))) + ']')"
+   ],
+   "sha": "1631d9f42e02bdc3"
+  },
+  {
+   "id": 33,
+   "kind": "ast",
+   "k": 184,
+   "op": "STMT_DELETE",
+   "line": 119,
+   "stmt": [
+    119,
+    119
+   ],
+   "diff": [
+    "-        if not m:",
+    "-            if line:",
+    "-                die(3, f'AIGER: unexpected symbol line {line!r}')",
+    "-            continue",
+    "+        pass"
+   ],
+   "sha": "4bb3115033681c80"
+  },
+  {
+   "id": 34,
+   "kind": "ast",
+   "k": 173,
+   "op": "SLICE_OFF",
+   "line": 115,
+   "stmt": [
+    115,
+    115
+   ],
+   "diff": [
+    "-    for line in lines[1 + I + O + A:]:",
+    "+    for line in lines[1 + I + O + A - 1:]:"
+   ],
+   "sha": "7f7abd712a7f7f3b"
+  },
+  {
+   "id": 35,
+   "kind": "ast",
+   "k": 248,
+   "op": "IF_NEG",
+   "line": 141,
+   "stmt": [
+    141,
+    141
+   ],
+   "diff": [
+    "-    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'",
+    "+    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if not l & 1 else '') + f'v{l // 2}'"
+   ],
+   "sha": "ba4fa16613b0c5a2"
+  },
+  {
+   "id": 36,
+   "kind": "ast",
+   "k": 227,
+   "op": "IF_NEG",
+   "line": 137,
+   "stmt": [
+    137,
+    137
+   ],
+   "diff": [
+    "-    free = [k for k in range(I) if k not in in_names]",
+    "+    free = [k for k in range(I) if not k not in in_names]"
+   ],
+   "sha": "4bc1335899c0043a"
+  },
+  {
+   "id": 37,
+   "kind": "ast",
+   "k": 94,
+   "op": "ARITH_SWAP",
+   "line": 99,
+   "stmt": [
+    99,
+    99
+   ],
+   "diff": [
+    "-            die(3, f'AIGER: input {k} is {body[k]!r}, expected {2 * (k + 1)}')",
+    "+            die(3, f'AIGER: input {k} is {body[k]!r}, expected {2 * (k - 1)}')"
+   ],
+   "sha": "d77bf0a0a0693901"
+  },
+  {
+   "id": 38,
+   "kind": "ast",
+   "k": 146,
+   "op": "ANYALL_SWAP",
+   "line": 110,
+   "stmt": [
+    110,
+    110
+   ],
+   "diff": [
+    "-        if len(t) != 3 or not all((x.isdigit() for x in t)) or int(t[0]) != lhs or (not (int(t[1]) < lhs and int(t[2]) < lhs)):",
+    "+        if len(t) != 3 or not any((x.isdigit() for x in t)) or int(t[0]) != lhs or (not (int(t[1]) < lhs and int(t[2]) < lhs)):"
+   ],
+   "sha": "1fea688d9ce792b6"
+  },
+  {
+   "id": 39,
+   "kind": "ast",
+   "k": 50,
+   "op": "ANYALL_SWAP",
+   "line": 89,
+   "stmt": [
+    89,
+    89
+   ],
+   "diff": [
+    "-    if len(h) != 6 or h[0] != 'aag' or (not all((t.isdigit() for t in h[1:]))):",
+    "+    if len(h) != 6 or h[0] != 'aag' or (not any((t.isdigit() for t in h[1:]))):"
+   ],
+   "sha": "98bc6bb318847aa5"
+  },
+  {
+   "id": 40,
+   "kind": "ast",
+   "k": 59,
+   "op": "BOOL_SWAP",
+   "line": 92,
+   "stmt": [
+    92,
+    92
+   ],
+   "diff": [
+    "-    if L != 0 or M != I + A:",
+    "+    if L != 0 and M != I + A:"
+   ],
+   "sha": "2028c66134fb651d"
+  },
+  {
+   "id": 41,
+   "kind": "ast",
+   "k": 349,
+   "op": "STMT_DELETE",
+   "line": 194,
+   "stmt": [
+    194,
+    194
+   ],
+   "diff": [
+    "-    if a.out:",
+    "-        open(a.out, 'w').write(body)",
+    "-    else:",
+    "-        sys.stdout.write(body)",
+    "+    pass"
+   ],
+   "sha": "3dfdfc65c952cc45"
+  },
+  {
+   "id": 42,
+   "kind": "ast",
+   "k": 352,
+   "op": "IF_NEG",
+   "line": 200,
+   "stmt": [
+    200,
+    200
+   ],
+   "diff": [
+    "-if __name__ == '__main__':",
+    "+if not __name__ == '__main__':"
+   ],
+   "sha": "c3cd5dcfdd345669"
+  },
+  {
+   "id": 43,
+   "kind": "ast",
+   "k": 128,
+   "op": "RANGE_OFF",
+   "line": 107,
+   "stmt": [
+    107,
+    107
+   ],
+   "diff": [
+    "-    for k in range(A):",
+    "+    for k in range(A - 1):"
+   ],
+   "sha": "86804cbc3c482526"
+  },
+  {
+   "id": 44,
+   "kind": "ast",
+   "k": 104,
+   "op": "CMP_FLIP",
+   "line": 103,
+   "stmt": [
+    103,
+    103
+   ],
+   "diff": [
+    "-        if len(t) != 1 or not t[0].isdigit() or int(t[0]) > 2 * M + 1:",
+    "+        if len(t) == 1 or not t[0].isdigit() or int(t[0]) > 2 * M + 1:"
+   ],
+   "sha": "e6a1f1d4c35d2825"
+  },
+  {
+   "id": 45,
+   "kind": "ast",
+   "k": 335,
+   "op": "STMT_DELETE",
+   "line": 187,
+   "stmt": [
+    187,
+    187
+   ],
+   "diff": [
+    "-    work = a.work or tempfile.mkdtemp(prefix='v2lean_')",
+    "+    pass"
+   ],
+   "sha": "97432fc54916f269"
+  },
+  {
+   "id": 46,
+   "kind": "ast",
+   "k": 144,
+   "op": "INT_DEC",
+   "line": 110,
+   "stmt": [
+    110,
+    110
+   ],
+   "diff": [
+    "-        if len(t) != 3 or not all((x.isdigit() for x in t)) or int(t[0]) != lhs or (not (int(t[1]) < lhs and int(t[2]) < lhs)):",
+    "+        if len(t) != 2 or not all((x.isdigit() for x in t)) or int(t[0]) != lhs or (not (int(t[1]) < lhs and int(t[2]) < lhs)):"
+   ],
+   "sha": "a74220bbeb80ef2c"
+  },
+  {
+   "id": 47,
+   "kind": "ast",
+   "k": 236,
+   "op": "OPERAND_SWAP",
+   "line": 141,
+   "stmt": [
+    141,
+    141
+   ],
+   "diff": [
+    "-    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'",
+    "+    lit = lambda l: ('true' if l == 1 else 'false') if 2 < l else ('!' if l & 1 else '') + f'v{l // 2}'"
+   ],
+   "sha": "9cb057e314569946"
+  },
+  {
+   "id": 48,
+   "kind": "ast",
+   "k": 226,
+   "op": "CMP_FLIP",
+   "line": 137,
+   "stmt": [
+    137,
+    137
+   ],
+   "diff": [
+    "-    free = [k for k in range(I) if k not in in_names]",
+    "+    free = [k for k in range(I) if k in in_names]"
+   ],
+   "sha": "16ad951a0a18fb75"
+  },
+  {
+   "id": 49,
+   "kind": "ast",
+   "k": 261,
+   "op": "ARITH_SWAP",
+   "line": 150,
+   "stmt": [
+    144,
+    150
+   ],
+   "diff": [
+    "-    L = [f'-- generated by tools/v2lean.py from {src} (module {top}) -- do not edit', f'-- spec sha256 {sha}; AIG: {len(ports)} port inputs, {len(free)} free inputs, {len(ands)} AND gates', '-- long let-chains (large specs need more than the default 512)', 'set_option maxRecDepth 100000', 'set_option maxHeartbeats 4000000', '', f'namespace {ns}', '', f'/-- `{top}` as Yosys elaborates it (AND-inverter graph; `x{len(ports)}` \u2026 are undefined values). -/', '@[rs_simp] def f ' + (' '.join((f'(x{j} : Bool)' for j in range(nargs))) if nargs else '') + ' : List Bool :=']",
+    "+    L = [f'-- generated by tools/v2lean.py from {src} (module {top}) -- do not edit', f'-- spec sha256 {sha}; AIG: {len(ports)} port inputs, {len(free)} free inputs, {len(ands)} AND gates', '-- long let-chains (large specs need more than the default 512)', 'set_option maxRecDepth 100000', 'set_option maxHeartbeats 4000000', '', f'namespace {ns}', '', f'/-- `{top}` as Yosys elaborates it (AND-inverter graph; `x{len(ports)}` \u2026 are undefined values). -/', '@[rs_simp] def f ' + (' '.join((f'(x{j} : Bool)' for j in range(nargs))) if nargs else '') - ' : List Bool :=']"
+   ],
+   "sha": "169c2a8065bc6f98"
+  },
+  {
+   "id": 50,
+   "kind": "ast",
+   "k": 35,
+   "op": "STMT_DELETE",
+   "line": 86,
+   "stmt": [
+    86,
+    86
+   ],
+   "diff": [
+    "-        die(3, 'AIGER: CR characters')",
+    "+        pass"
+   ],
+   "sha": "e5edd19541082aa3"
+  },
+  {
+   "id": 51,
+   "kind": "ast",
+   "k": 263,
+   "op": "OPERAND_SWAP",
+   "line": 150,
+   "stmt": [
+    144,
+    150
+   ],
+   "diff": [
+    "-    L = [f'-- generated by tools/v2lean.py from {src} (module {top}) -- do not edit', f'-- spec sha256 {sha}; AIG: {len(ports)} port inputs, {len(free)} free inputs, {len(ands)} AND gates', '-- long let-chains (large specs need more than the default 512)', 'set_option maxRecDepth 100000', 'set_option maxHeartbeats 4000000', '', f'namespace {ns}', '', f'/-- `{top}` as Yosys elaborates it (AND-inverter graph; `x{len(ports)}` \u2026 are undefined values). -/', '@[rs_simp] def f ' + (' '.join((f'(x{j} : Bool)' for j in range(nargs))) if nargs else '') + ' : List Bool :=']",
+    "+    L = [f'-- generated by tools/v2lean.py from {src} (module {top}) -- do not edit', f'-- spec sha256 {sha}; AIG: {len(ports)} port inputs, {len(free)} free inputs, {len(ands)} AND gates', '-- long let-chains (large specs need more than the default 512)', 'set_option maxRecDepth 100000', 'set_option maxHeartbeats 4000000', '', f'namespace {ns}', '', f'/-- `{top}` as Yosys elaborates it (AND-inverter graph; `x{len(ports)}` \u2026 are undefined values). -/', '@[rs_simp] def f ' + ('' if nargs else ' '.join((f'(x{j} : Bool)' for j in range(nargs)))) + ' : List Bool :=']"
+   ],
+   "sha": "553ce78ab3074192"
+  },
+  {
+   "id": 52,
+   "kind": "ast",
+   "k": 108,
+   "op": "INT_INC",
+   "line": 103,
+   "stmt": [
+    103,
+    103
+   ],
+   "diff": [
+    "-        if len(t) != 1 or not t[0].isdigit() or int(t[0]) > 2 * M + 1:",
+    "+        if len(t) != 1 or not t[1].isdigit() or int(t[0]) > 2 * M + 1:"
+   ],
+   "sha": "77c3bfbfa5533638"
+  },
+  {
+   "id": 53,
+   "kind": "ast",
+   "k": 31,
+   "op": "STMT_DELETE",
+   "line": 80,
+   "stmt": [
+    80,
+    80
+   ],
+   "diff": [
+    "-    return (open(aag, encoding='ascii').read(), hashlib.sha256(data).hexdigest())",
+    "+    pass"
+   ],
+   "sha": "41040495d9b0a30d"
+  },
+  {
+   "id": 54,
+   "kind": "ast",
+   "k": 220,
+   "op": "STMT_DELETE",
+   "line": 132,
+   "stmt": [
+    132,
+    132
+   ],
+   "diff": [
+    "-    return (I, outs, ands, in_names, out_names)",
+    "+    pass"
+   ],
+   "sha": "385decefc2f50fd5"
+  },
+  {
+   "id": 55,
+   "kind": "ast",
+   "k": 100,
+   "op": "ARITH_SWAP",
+   "line": 102,
+   "stmt": [
+    102,
+    102
+   ],
+   "diff": [
+    "-        t = body[I + k].split()",
+    "+        t = body[I - k].split()"
+   ],
+   "sha": "f247ec87f8e9712a"
+  },
+  {
+   "id": 56,
+   "kind": "ast",
+   "k": 38,
+   "op": "INT_INC",
+   "line": 88,
+   "stmt": [
+    88,
+    88
+   ],
+   "diff": [
+    "-    h = lines[0].split()",
+    "+    h = lines[1].split()"
+   ],
+   "sha": "f7a9669730b7c115"
+  },
+  {
+   "id": 57,
+   "kind": "ast",
+   "k": 304,
+   "op": "IF_NEG",
+   "line": 166,
+   "stmt": [
+    166,
+    166
+   ],
+   "diff": [
+    "-        if nargs:",
+    "+        if not nargs:"
+   ],
+   "sha": "9d6982a6ce2caec5"
+  },
+  {
+   "id": 58,
+   "kind": "ast",
+   "k": 252,
+   "op": "OPERAND_SWAP",
+   "line": 141,
+   "stmt": [
+    141,
+    141
+   ],
+   "diff": [
+    "-    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'",
+    "+    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{2 // l}'"
+   ],
+   "sha": "9ecbeb3db883d92f"
+  },
+  {
+   "id": 59,
+   "kind": "ast",
+   "k": 232,
+   "op": "OPERAND_SWAP",
+   "line": 141,
+   "stmt": [
+    141,
+    141
+   ],
+   "diff": [
+    "-    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'",
+    "+    lit = lambda l: ('!' if l & 1 else '') + f'v{l // 2}' if l < 2 else 'true' if l == 1 else 'false'"
+   ],
+   "sha": "d1614b3e5f122ce1"
+  },
+  {
+   "id": 60,
+   "kind": "ast",
+   "k": 147,
+   "op": "CMP_FLIP",
+   "line": 110,
+   "stmt": [
+    110,
+    110
+   ],
+   "diff": [
+    "-        if len(t) != 3 or not all((x.isdigit() for x in t)) or int(t[0]) != lhs or (not (int(t[1]) < lhs and int(t[2]) < lhs)):",
+    "+        if len(t) != 3 or not all((x.isdigit() for x in t)) or int(t[0]) == lhs or (not (int(t[1]) < lhs and int(t[2]) < lhs)):"
+   ],
+   "sha": "85d1604c59fa72c8"
+  },
+  {
+   "id": 61,
+   "kind": "ast",
+   "k": 303,
+   "op": "RANGE_OFF",
+   "line": 165,
+   "stmt": [
+    163,
+    165
+   ],
+   "diff": [
+    "-        L += ['', 'theorem spec_local : spec.Local := by', '  intro x y h', '  show f' + ''.join((f' (x {j})' for j in range(nargs))) + ' = f' + ''.join((f' (y {j})' for j in range(nargs)))]",
+    "+        L += ['', 'theorem spec_local : spec.Local := by', '  intro x y h', '  show f' + ''.join((f' (x {j})' for j in range(nargs))) + ' = f' + ''.join((f' (y {j})' for j in range(nargs - 1)))]"
+   ],
+   "sha": "bc0905448a8747e5"
+  },
+  {
+   "id": 62,
+   "kind": "ast",
+   "k": 178,
+   "op": "INT_DEC",
+   "line": 115,
+   "stmt": [
+    115,
+    115
+   ],
+   "diff": [
+    "-    for line in lines[1 + I + O + A:]:",
+    "+    for line in lines[0 + I + O + A:]:"
+   ],
+   "sha": "3d7b0abd9665b229"
+  },
+  {
+   "id": 63,
+   "kind": "ast",
+   "k": 300,
+   "op": "RANGE_OFF",
+   "line": 165,
+   "stmt": [
+    163,
+    165
+   ],
+   "diff": [
+    "-        L += ['', 'theorem spec_local : spec.Local := by', '  intro x y h', '  show f' + ''.join((f' (x {j})' for j in range(nargs))) + ' = f' + ''.join((f' (y {j})' for j in range(nargs)))]",
+    "+        L += ['', 'theorem spec_local : spec.Local := by', '  intro x y h', '  show f' + ''.join((f' (x {j})' for j in range(nargs + 1))) + ' = f' + ''.join((f' (y {j})' for j in range(nargs)))]"
+   ],
+   "sha": "d76568bbaa2b2a1e"
+  },
+  {
+   "id": 64,
+   "kind": "ast",
+   "k": 214,
+   "op": "STMT_DELETE",
+   "line": 130,
+   "stmt": [
+    130,
+    130
+   ],
+   "diff": [
+    "-    if len(out_names) != O or len(set(out_names.values())) != O or len(set(in_names.values())) != len(in_names):",
+    "-        die(3, 'AIGER: every output needs one distinct name, input names must be distinct')",
+    "+    pass"
+   ],
+   "sha": "bfda90beabf08866"
+  },
+  {
+   "id": 65,
+   "kind": "ast",
+   "k": 174,
+   "op": "ARITH_SWAP",
+   "line": 115,
+   "stmt": [
+    115,
+    115
+   ],
+   "diff": [
+    "-    for line in lines[1 + I + O + A:]:",
+    "+    for line in lines[1 + I + O - A:]:"
+   ],
+   "sha": "01fb1fd7fe87439f"
+  },
+  {
+   "id": 66,
+   "kind": "ast",
+   "k": 192,
+   "op": "INT_INC",
+   "line": 123,
+   "stmt": [
+    123,
+    123
+   ],
+   "diff": [
+    "-        (k, name) = (int(m.group(2)), m.group(3))",
+    "+        (k, name) = (int(m.group(2)), m.group(4))"
+   ],
+   "sha": "f1e4748de8f30e09"
+  },
+  {
+   "id": 67,
+   "kind": "ast",
+   "k": 244,
+   "op": "STR_TRUE_FALSE",
+   "line": 141,
+   "stmt": [
+    141,
+    141
+   ],
+   "diff": [
+    "-    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'",
+    "+    lit = lambda l: ('false' if l == 1 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'"
+   ],
+   "sha": "941566d7e794e76f"
+  },
+  {
+   "id": 68,
+   "kind": "ast",
+   "k": 279,
+   "op": "STMT_DELETE",
+   "line": 154,
+   "stmt": [
+    154,
+    154
+   ],
+   "diff": [
+    "-        L.append(f'  let v{lhs // 2} := {lit(a)} && {lit(b)}')",
+    "+        pass"
+   ],
+   "sha": "e926ebef8454730a"
+  },
+  {
+   "id": 69,
+   "kind": "ast",
+   "k": 186,
+   "op": "IF_NEG",
+   "line": 120,
+   "stmt": [
+    120,
+    120
+   ],
+   "diff": [
+    "-            if line:",
+    "+            if not line:"
+   ],
+   "sha": "661bcdfe4db07d77"
+  },
+  {
+   "id": 70,
+   "kind": "ast",
+   "k": 122,
+   "op": "STMT_DELETE",
+   "line": 105,
+   "stmt": [
+    105,
+    105
+   ],
+   "diff": [
+    "-        outs.append(int(t[0]))",
+    "+        pass"
+   ],
+   "sha": "953874fb1bef7d15"
+  },
+  {
+   "id": 71,
+   "kind": "ast",
+   "k": 288,
+   "op": "ARITH_SWAP",
+   "line": 156,
+   "stmt": [
+    156,
+    156
+   ],
+   "diff": [
+    "-    q = lambda xs: '[' + ', '.join((f'\"{x}\"' for x in xs)) + ']'",
+    "+    q = lambda xs: '[' - ', '.join((f'\"{x}\"' for x in xs)) + ']'"
+   ],
+   "sha": "1b9cdabab2bae097"
+  },
+  {
+   "id": 72,
+   "kind": "ast",
+   "k": 10,
+   "op": "STMT_DELETE",
+   "line": 70,
+   "stmt": [
+    70,
+    70
+   ],
+   "diff": [
+    "-    open(os.path.join(work, 'v2lean.ys'), 'w').write(SCRIPT.format(top=top))",
+    "+    pass"
+   ],
+   "sha": "e0a3f862bd191037"
+  },
+  {
+   "id": 73,
+   "kind": "ast",
+   "k": 163,
+   "op": "ARITH_SWAP",
+   "line": 112,
+   "stmt": [
+    112,
+    112
+   ],
+   "diff": [
+    "-            die(3, f'AIGER: AND gate {k} is {body[I + O + k]!r}, expected lhs {lhs} over smaller literals')",
+    "+            die(3, f'AIGER: AND gate {k} is {body[I + O - k]!r}, expected lhs {lhs} over smaller literals')"
+   ],
+   "sha": "b6653e4888c39a79"
+  },
+  {
+   "id": 74,
+   "kind": "ast",
+   "k": 210,
+   "op": "CMP_FLIP",
+   "line": 127,
+   "stmt": [
+    127,
+    127
+   ],
+   "diff": [
+    "-        if k >= bound or k in table:",
+    "+        if k >= bound or k not in table:"
+   ],
+   "sha": "1827d43a6707469b"
+  },
+  {
+   "id": 75,
+   "kind": "ast",
+   "k": 30,
+   "op": "ARITH_SWAP",
+   "line": 79,
+   "stmt": [
+    79,
+    79
+   ],
+   "diff": [
+    "-        die(2, 'yosys: ' + err)",
+    "+        die(2, 'yosys: ' - err)"
+   ],
+   "sha": "3fcc5d03930d0712"
+  },
+  {
+   "id": 76,
+   "kind": "ast",
+   "k": 77,
+   "op": "STMT_DELETE",
+   "line": 95,
+   "stmt": [
+    95,
+    95
+   ],
+   "diff": [
+    "-    if len(body) != I + O + A:",
+    "-        die(3, 'AIGER: truncated')",
+    "+    pass"
+   ],
+   "sha": "4ca3a355e9bab04d"
+  },
+  {
+   "id": 77,
+   "kind": "ast",
+   "k": 62,
+   "op": "INT_DEC",
+   "line": 92,
+   "stmt": [
+    92,
+    92
+   ],
+   "diff": [
+    "-    if L != 0 or M != I + A:",
+    "+    if L != -1 or M != I + A:"
+   ],
+   "sha": "50716becbab09f98"
+  },
+  {
+   "id": 78,
+   "kind": "ast",
+   "k": 317,
+   "op": "STMT_DELETE",
+   "line": 176,
+   "stmt": [
+    176,
+    176
+   ],
+   "diff": [
+    "-    ap.add_argument('--ns', help='Lean namespace (default V2L.\u00ab<top>\u00bb)')",
+    "+    pass"
+   ],
+   "sha": "73f5b159d5fecc79"
+  },
+  {
+   "id": 79,
+   "kind": "ast",
+   "k": 315,
+   "op": "STMT_DELETE",
+   "line": 175,
+   "stmt": [
+    175,
+    175
+   ],
+   "diff": [
+    "-    ap.add_argument('--top', required=True)",
+    "+    pass"
+   ],
+   "sha": "67b683ec183e928f"
+  },
+  {
+   "id": 80,
+   "kind": "ast",
+   "k": 70,
+   "op": "INT_DEC",
+   "line": 94,
+   "stmt": [
+    94,
+    94
+   ],
+   "diff": [
+    "-    body = lines[1:1 + I + O + A]",
+    "+    body = lines[0:1 + I + O + A]"
+   ],
+   "sha": "1302d2cc4cc728cc"
+  },
+  {
+   "id": 81,
+   "kind": "ast",
+   "k": 319,
+   "op": "STMT_DELETE",
+   "line": 178,
+   "stmt": [
+    178,
+    178
+   ],
+   "diff": [
+    "-    ap.add_argument('--no-header', action='store_true', help='omit the import/open lines (to embed the output)')",
+    "+    pass"
+   ],
+   "sha": "daa7606a113df543"
+  },
+  {
+   "id": 82,
+   "kind": "ast",
+   "k": 164,
+   "op": "ARITH_SWAP",
+   "line": 112,
+   "stmt": [
+    112,
+    112
+   ],
+   "diff": [
+    "-            die(3, f'AIGER: AND gate {k} is {body[I + O + k]!r}, expected lhs {lhs} over smaller literals')",
+    "+            die(3, f'AIGER: AND gate {k} is {body[I - O + k]!r}, expected lhs {lhs} over smaller literals')"
+   ],
+   "sha": "f3ccf3e4b545b61f"
+  },
+  {
+   "id": 83,
+   "kind": "ast",
+   "k": 34,
+   "op": "CMP_FLIP",
+   "line": 85,
+   "stmt": [
+    85,
+    85
+   ],
+   "diff": [
+    "-    if '\\r' in text:",
+    "+    if '\\r' not in text:"
+   ],
+   "sha": "9ae1aa3d0966e83a"
+  },
+  {
+   "id": 84,
+   "kind": "ast",
+   "k": 169,
+   "op": "INT_DEC",
+   "line": 113,
+   "stmt": [
+    113,
+    113
+   ],
+   "diff": [
+    "-        ands.append((lhs, int(t[1]), int(t[2])))",
+    "+        ands.append((lhs, int(t[1]), int(t[1])))"
+   ],
+   "sha": "9485cc3c68f17de4"
+  },
+  {
+   "id": 85,
+   "kind": "ast",
+   "k": 219,
+   "op": "STMT_DELETE",
+   "line": 131,
+   "stmt": [
+    131,
+    131
+   ],
+   "diff": [
+    "-        die(3, 'AIGER: every output needs one distinct name, input names must be distinct')",
+    "+        pass"
+   ],
+   "sha": "6adaba2759891b0f"
+  },
+  {
+   "id": 86,
+   "kind": "ast",
+   "k": 188,
+   "op": "STMT_DELETE",
+   "line": 121,
+   "stmt": [
+    121,
+    121
+   ],
+   "diff": [
+    "-                die(3, f'AIGER: unexpected symbol line {line!r}')",
+    "+                pass"
+   ],
+   "sha": "8fa972b90180eac1"
+  },
+  {
+   "id": 87,
+   "kind": "ast",
+   "k": 202,
+   "op": "INT_INC",
+   "line": 126,
+   "stmt": [
+    126,
+    126
+   ],
+   "diff": [
+    "-        (table, bound) = (in_names, I) if m.group(1) == 'i' else (out_names, O)",
+    "+        (table, bound) = (in_names, I) if m.group(2) == 'i' else (out_names, O)"
+   ],
+   "sha": "c3f0bc6b2f8e53b5"
+  },
+  {
+   "id": 88,
+   "kind": "ast",
+   "k": 238,
+   "op": "INT_DEC",
+   "line": 141,
+   "stmt": [
+    141,
+    141
+   ],
+   "diff": [
+    "-    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'",
+    "+    lit = lambda l: ('true' if l == 1 else 'false') if l < 1 else ('!' if l & 1 else '') + f'v{l // 2}'"
+   ],
+   "sha": "84cc04091f49629b"
+  },
+  {
+   "id": 89,
+   "kind": "ast",
+   "k": 305,
+   "op": "STMT_DELETE",
+   "line": 166,
+   "stmt": [
+    166,
+    166
+   ],
+   "diff": [
+    "-        if nargs:",
+    "-            L.append('  rw [' + ', '.join((f'h {j} (by decide)' for j in range(nargs))) + ']')",
+    "+        pass"
+   ],
+   "sha": "1d02fa44ac50b85d"
+  },
+  {
+   "id": 90,
+   "kind": "ast",
+   "k": 312,
+   "op": "STMT_DELETE",
+   "line": 169,
+   "stmt": [
+    169,
+    169
+   ],
+   "diff": [
+    "-    return '\\n'.join(L)",
+    "+    pass"
+   ],
+   "sha": "82f44ff667d8aaee"
+  },
+  {
+   "id": 91,
+   "kind": "ast",
+   "k": 20,
+   "op": "BOOL_SWAP",
+   "line": 76,
+   "stmt": [
+    76,
+    76
+   ],
+   "diff": [
+    "-    if r.returncode or not os.path.exists(aag):",
+    "+    if r.returncode and (not os.path.exists(aag)):"
+   ],
+   "sha": "1b58dd99e7eec789"
+  },
+  {
+   "id": 92,
+   "kind": "ast",
+   "k": 96,
+   "op": "STMT_DELETE",
+   "line": 101,
+   "stmt": [
+    101,
+    101
+   ],
+   "diff": [
+    "-    for k in range(O):",
+    "-        t = body[I + k].split()",
+    "-        if len(t) != 1 or not t[0].isdigit() or int(t[0]) > 2 * M + 1:",
+    "-            die(3, f'AIGER: bad output line {body[I + k]!r}')",
+    "-        outs.append(int(t[0]))",
+    "+    pass"
+   ],
+   "sha": "8dfed999d2a76dba"
+  },
+  {
+   "id": 93,
+   "kind": "ast",
+   "k": 36,
+   "op": "STMT_DELETE",
+   "line": 87,
+   "stmt": [
+    87,
+    87
+   ],
+   "diff": [
+    "-    lines = text.split('\\n')",
+    "+    pass"
+   ],
+   "sha": "ef0565f1efe1b77d"
+  },
+  {
+   "id": 94,
+   "kind": "ast",
+   "k": 242,
+   "op": "INT_INC",
+   "line": 141,
+   "stmt": [
+    141,
+    141
+   ],
+   "diff": [
+    "-    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'",
+    "+    lit = lambda l: ('true' if l == 2 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'"
+   ],
+   "sha": "0216bd7a2bbbb2de"
+  },
+  {
+   "id": 95,
+   "kind": "ast",
+   "k": 231,
+   "op": "STMT_DELETE",
+   "line": 141,
+   "stmt": [
+    141,
+    141
+   ],
+   "diff": [
+    "-    lit = lambda l: ('true' if l == 1 else 'false') if l < 2 else ('!' if l & 1 else '') + f'v{l // 2}'",
+    "+    pass"
+   ],
+   "sha": "7c6a070b6aa6fd1f"
+  },
+  {
+   "id": 96,
+   "kind": "ast",
+   "k": 271,
+   "op": "ARITH_SWAP",
+   "line": 152,
+   "stmt": [
+    152,
+    152
+   ],
+   "diff": [
+    "-        L.append(f'  let v{k + 1} := x{pos[k]}' + (f'  -- {in_names[k]}' if k in in_names else '  -- undefined value'))",
+    "+        L.append(f'  let v{k + 1} := x{pos[k]}' - (f'  -- {in_names[k]}' if k in in_names else '  -- undefined value'))"
+   ],
+   "sha": "b965f92a0fa4902b"
+  },
+  {
+   "id": 97,
+   "kind": "ast",
+   "k": 185,
+   "op": "NOT_REMOVE",
+   "line": 119,
+   "stmt": [
+    119,
+    119
+   ],
+   "diff": [
+    "-        if not m:",
+    "+        if m:"
+   ],
+   "sha": "33955263391c5164"
+  },
+  {
+   "id": 98,
+   "kind": "ast",
+   "k": 103,
+   "op": "BOOL_SWAP",
+   "line": 103,
+   "stmt": [
+    103,
+    103
+   ],
+   "diff": [
+    "-        if len(t) != 1 or not t[0].isdigit() or int(t[0]) > 2 * M + 1:",
+    "+        if len(t) != 1 and (not t[0].isdigit()) and (int(t[0]) > 2 * M + 1):"
+   ],
+   "sha": "dd25ec3482b2b8c2"
+  },
+  {
+   "id": 99,
+   "kind": "ast",
+   "k": 131,
+   "op": "ARITH_SWAP",
+   "line": 108,
+   "stmt": [
+    108,
+    108
+   ],
+   "diff": [
+    "-        t = body[I + O + k].split()",
+    "+        t = body[I - O + k].split()"
+   ],
+   "sha": "b10370d3c36058ac"
+  },
+  {
+   "id": 100,
+   "kind": "ast",
+   "k": 197,
+   "op": "STMT_DELETE",
+   "line": 125,
+   "stmt": [
+    125,
+    125
+   ],
+   "diff": [
+    "-            die(3, f'port {name!r} is not a 1-bit port with a plain name')",
+    "+            pass"
+   ],
+   "sha": "ac91f37ceafc8755"
+  }
+ ]
+}

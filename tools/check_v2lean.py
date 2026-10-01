@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+"""Regression for tools/v2lean.py: the mechanical Lean spec of every circuits/*/spec.v equals the
+hand-written one in lean/Redstone/Specs.lean.
+
+  check_v2lean.py [--kernel-max 10] [--json lean/v2lean_check.json]
+
+For each circuit it writes lean/V2L/<module>.lean = v2lean.py output + a theorem
+
+  theorem eq_hand : spec.inputs = Specs.<m>.inputs ∧ spec.outputs = Specs.<m>.outputs ∧
+      ∀ x, spec.eval x = Specs.<m>.eval x
+
+proved by `decide +kernel` over all 2^n input vectors (Spec.eval_eq_of_check) when both specs have
+a locality proof and n <= --kernel-max; for the wide OR/AND specs by De Morgan + AC normalisation
+(simp, ac_rfl; kernel only); and by `bv_decide` otherwise (then the native-code axiom of bv_decide
+is part of that regression proof; it is not used by the gate). lean/V2L.lean imports
+them all, so `lake build V2L` re-checks everything.
+"""
+import argparse
+import glob
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LEAN = os.path.join(ROOT, "lean")
+OUT = os.path.join(LEAN, "V2L")
+# hand-written specs that have a locality proof (Specs.<m>_local)
+LOCAL = {"not1", "and2", "nand2", "xor2", "xnor2", "imply2", "mux2", "maj3", "half_adder", "full_adder",
+         "dec2to4", "c17", "or17", "or24", "or32", "and24", "and32", "add4", "eq8", "mul2", "mul3"}
+
+
+def run(cmd, **kw):
+    return subprocess.run(cmd, capture_output=True, text=True, **kw)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--kernel-max", type=int, default=10)
+    ap.add_argument("--json")
+    a = ap.parse_args()
+    r = run(["lake", "build", "Redstone"], cwd=LEAN)
+    if r.returncode:
+        sys.exit("lake build Redstone failed:\n" + (r.stdout + r.stderr)[-2000:])
+    os.makedirs(OUT, exist_ok=True)
+    rows, bad, mods = [], 0, []
+    for spec in sorted(glob.glob(os.path.join(ROOT, "circuits", "*", "spec.v"))):
+        top = re.search(r"^\s*module\s+([A-Za-z_][A-Za-z0-9_]*)", open(spec).read(), re.M).group(1)
+        rel = os.path.relpath(spec, ROOT)
+        path = os.path.join(OUT, f"{top}.lean")
+        r = run([sys.executable, os.path.join(ROOT, "tools", "v2lean.py"), spec, "--top", top, "--source", rel,
+                 "--ns", f"V2L.{top}"])
+        if r.returncode:
+            print(f"FAILED  {rel}: v2lean: {r.stderr.strip()}")
+            bad += 1
+            continue
+        text = r.stdout
+        n = len(re.search(r"inputs := \[(.*)\]", text).group(1).split(","))
+        wide = re.fullmatch(r"(or|and)\d+", top)
+        if top in LOCAL and "theorem spec_local" in text and n <= a.kernel_max:
+            route, what = "kernel", f"kernel: all 2^{n} vectors"
+            proof = ("  ⟨rfl, rfl, Spec.eval_eq_of_check spec_local Specs." + top + "_local rfl (by decide +kernel)⟩")
+        elif wide:   # OR/AND of all inputs: Boolean AC-normalisation, kernel only
+            route, what = "kernel-ac", "kernel: De Morgan + AC normalisation"
+            fold = "anyN, Bool.false_or" if wide.group(1) == "or" else "allN, Bool.true_and"
+            proof = ("  ⟨rfl, rfl, by\n    intro x\n    simp only [spec, f, Specs." + top + ", Specs." + fold +
+                     ", List.cons.injEq, and_true,\n      Bool.not_and, Bool.not_not, Bool.and_assoc, Bool.or_assoc]\n"
+                     "    ac_rfl⟩")
+        else:
+            route, what = "bv_decide", "bv_decide"
+            proof = ("  ⟨rfl, rfl, by\n    intro x\n    simp only [rs_simp, spec, Specs." + top + "]\n    bv_decide⟩")
+        text = text.replace("import Redstone\n", "import Redstone\nimport Redstone.SpecEq\n", 1)
+        if text.count(f"end V2L.{top}\n") != 1:
+            sys.exit(f"unexpected v2lean output for {rel}")
+        text = text.replace(f"end V2L.{top}\n", (
+            "/-- The mechanical spec equals the hand-written one (" + what + "). -/\n"
+            f"theorem eq_hand : spec.inputs = Specs.{top}.inputs ∧ spec.outputs = Specs.{top}.outputs ∧\n"
+            f"    ∀ x, spec.eval x = Specs.{top}.eval x :=\n{proof}\n\nend V2L.{top}\n"))
+        open(path, "w").write(text)
+        t0 = time.perf_counter()
+        r = run(["lake", "env", "lean", os.path.relpath(path, LEAN)], cwd=LEAN)
+        dt = time.perf_counter() - t0
+        out = r.stdout + r.stderr
+        ok = r.returncode == 0 and "error" not in out and "sorry" not in out
+        gates = int(re.search(r"(\d+) AND gates", text).group(1))
+        print(f"{'EQUAL' if ok else 'FAILED':7s} {rel:28s} {n:2d} inputs, {gates:4d} AND gates, "
+              f"{route}, {dt:5.1f} s")
+        if not ok:
+            print("        " + "\n        ".join(out.strip().splitlines()[-8:]))
+            bad += 1
+        else:
+            mods.append(top)
+        rows.append({"spec": rel, "module": top, "inputs": n, "and_gates": gates,
+                     "route": route, "equal": ok, "lean_s": round(dt, 2)})
+    with open(os.path.join(LEAN, "V2L.lean"), "w") as f:
+        f.write("-- generated by tools/check_v2lean.py: v2lean specs proved equal to lean/Redstone/Specs.lean\n")
+        f.write("".join(f"import V2L.{m}\n" for m in mods))
+    if a.json:
+        json.dump(rows, open(a.json, "w"), indent=1)
+    print(f"\n{len(rows) - bad}/{len(rows)} mechanical specs equal to the hand-written ones")
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    main()

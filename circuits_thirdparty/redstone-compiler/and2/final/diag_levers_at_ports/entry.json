@@ -1,0 +1,13 @@
+{
+ "tool": "redstone-compiler",
+ "kind": "diagnostic",
+ "spec": "circuits/and2/spec.v",
+ "top": "and2",
+ "circuit": "and2",
+ "tool_input": "circuits_thirdparty/redstone-compiler/and2/tool_input.v",
+ "io": "tool ports (candidate json) + test-bench levers",
+ "diagnostic_of": "circuits_thirdparty/redstone-compiler/and2/final",
+ "ops": [
+  "levers-at-ports"
+ ]
+}

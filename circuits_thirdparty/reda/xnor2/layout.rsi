@@ -1,0 +1,30 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__xnor2",
+ "source": {
+  "file": "xnor2.litematic",
+  "sha256": "271b5a4c8183563ab757eeed75451450aeb16de2dd4d464cecc418c02c5103dd",
+  "bytes": 648
+ },
+ "inputs": {
+  "a": [
+   23,
+   1,
+   38
+  ],
+  "b": [
+   26,
+   1,
+   39
+  ]
+ },
+ "outputs": {
+  "y": [
+   26,
+   0,
+   22
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v xnor2` (tool_input.v = circuits/xnor2/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps).",
+ "data_base64": "H4sIAAAAAAAA/+1WTU/bMBh+naS0BNASNmmnSSaHgXZiO+40Bmgnpgomrsi0Lo3mxp3jrpR/t382p7TEr/txWadNwo8qpe/H8/jxR6zEACG8usgL3lGsp8+YZtdclbksAF4ehtB8iqAZQnw1uq0TJIbWBdesa0gtiL6yAYfGfSHVhxZsnYx0XyqILs/PTlqwc8bLjsqHumKmX3jBFdO8S28ntGoIYeeS35naqRwVupI2mW9SM3EtxcjIwuHuPPNZyM730vT8ikwmH/BTxSstmCGC3Sp7Ibt5L6/TMeydFx0hy7y4u8ofeAjk3qQz85w8To48mOe7qrP5aKaMZ9Mx82wbYmV+RoMZDWa0ihWtld2GdOr8ShuzbSa41jw2le35yu0N5pvwkeUqhrit5JArnXMz2XnTi7qp1LLgK9pe122Kd6edN+Nc4fYWNIZyzBWQ45r5ZhmTCXGjper0Hf5Wj3XMckLDLJLutyAUuYZIqxGvBfdtwWG1U8p10eWCTYC8twRLOaoEm1ODZhMdUWsZBP+5oBgZGXMUe0JKtejySbTRY6L8U6sRZ6Ve7XTZTgg2GDrC05XbjJ8xX+ZnF3bq42dOSvADPP45muuKJElTO5z+AGdWBFWYpDhBkPJCu10241phWmXqMEnAhT2SKdvaCUkI6kS2SIpdEizumPT4PxHgMMThQZbh5mBtiJUJUgtJcFCLmf82mzhiQXbryAW2kQz7pAfErtJjxKX7NEFc+gmNRNEcA9q2pRvg8bwRrA0doEsfAnxTJ26vc5EH7r3uECh4eGwE+ygi+GsDR5BkR+h2xe/AUZatf0MCCh4efx/BW2qHGa5S8PDw8PDw2CB+A5VX8BaFFwAA"
+}

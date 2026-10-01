@@ -1,0 +1,562 @@
+{
+ "layouts": [
+  {
+   "layout": "skip15_ok1",
+   "gate": {
+    "verdict": "ACCEPT",
+    "wall_s": 69.6,
+    "stage_ok": {
+     "extract": true,
+     "subset": true,
+     "ports": true,
+     "prove": true,
+     "certify": true,
+     "lean": true,
+     "cosim_redstone": true,
+     "cosim_redpiler": true
+    },
+    "stage_time_s": {
+     "extract": 0.0385,
+     "subset": 0.0283,
+     "ports": 0.008,
+     "prove": 0.505,
+     "certify": 5.8321,
+     "lean": 27.8387,
+     "cosim_redstone": 13.6226,
+     "cosim_redpiler": 21.6754
+    },
+    "first_fail": null,
+    "prove": {
+     "ok": true,
+     "msg": "SAT: miter output unreachable for all inputs",
+     "counterexample": null,
+     "replay": null
+    },
+    "certify": {
+     "ok": true,
+     "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+     "step_time_s": {
+      "yosys": 2.5451,
+      "aig2cnf": 0.2579,
+      "cadical": 0.6096,
+      "rup_check": 1.0912,
+      "lrat-check": 0.1285,
+      "cake_lpr": 0.6356
+     },
+     "cnf": [
+      "64042",
+      "180032"
+     ],
+     "aig_ands": 60010,
+     "proof_bytes": 5254926,
+     "checkers": [
+      "cake_lpr",
+      "lrat-check",
+      "rup_check"
+     ]
+    },
+    "lean": {
+     "ok": true,
+     "msg": "PROVED (bv_decide route; axioms: propext, Classical.choice, Quot.sound, Generated.cert.steady_correct._native.bv_decide.ax_1_9)"
+    },
+    "cosim": {
+     "redstone": {
+      "ok": true,
+      "tests_vs_spec_pass": true,
+      "vectors": 4160,
+      "msg": "4160 (64 structured + 4096 random) vectors, model==engine; engine vs spec: agree"
+     },
+     "redpiler": {
+      "ok": true,
+      "tests_vs_spec_pass": true,
+      "vectors": 4160,
+      "msg": "4160 (64 structured + 4096 random) vectors, model==engine; engine vs spec: agree"
+     }
+    },
+    "metrics": {
+     "blocks": 3079,
+     "volume": 12060,
+     "components": 259,
+     "max_settle_ticks": 30,
+     "glitches": 24756
+    }
+   },
+   "flags": [],
+   "times_s": {
+    "gate_cosim": 11.1197,
+    "s1": 0.103,
+    "s2": 1.4403,
+    "s3": 0.8164,
+    "r1e5": 0.0077,
+    "r1e6": 0.0394,
+    "r1e7": 0.3903,
+    "enum_first": 77.9207,
+    "enum_full": 77.7036,
+    "abc_cec": 0.313,
+    "abc_dcec": 0.0701,
+    "yosys_sat": 0.5703,
+    "funnel": 0.5798
+   }
+  },
+  {
+   "layout": "skip16_ok1",
+   "gate": {
+    "verdict": "REJECT",
+    "wall_s": 36.45,
+    "stage_ok": {
+     "extract": true,
+     "subset": true,
+     "ports": true,
+     "prove": true,
+     "certify": true,
+     "lean": true,
+     "cosim_redstone": false,
+     "cosim_redpiler": false
+    },
+    "stage_time_s": {
+     "extract": 0.0403,
+     "subset": 0.0283,
+     "ports": 0.0072,
+     "prove": 0.5413,
+     "certify": 6.5186,
+     "lean": 29.2533,
+     "cosim_redstone": 0.0092,
+     "cosim_redpiler": 0.0086
+    },
+    "first_fail": "cosim_redstone",
+    "prove": {
+     "ok": true,
+     "msg": "SAT: miter output unreachable for all inputs",
+     "counterexample": null,
+     "replay": null
+    },
+    "certify": {
+     "ok": true,
+     "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+     "step_time_s": {
+      "yosys": 2.8627,
+      "aig2cnf": 0.2739,
+      "cadical": 0.7141,
+      "rup_check": 1.2079,
+      "lrat-check": 0.1401,
+      "cake_lpr": 0.7043
+     },
+     "cnf": [
+      "68283",
+      "191957"
+     ],
+     "aig_ands": 63985,
+     "proof_bytes": 5933109,
+     "checkers": [
+      "cake_lpr",
+      "lrat-check",
+      "rup_check"
+     ]
+    },
+    "lean": {
+     "ok": true,
+     "msg": "PROVED (bv_decide route; axioms: propext, Classical.choice, Quot.sound, Generated.cert.steady_correct._native.bv_decide.ax_1_9)"
+    },
+    "cosim": {
+     "redstone": {
+      "ok": false,
+      "tests_vs_spec_pass": null,
+      "vectors": null,
+      "msg": "Error: 33 inputs: at most 32 supported"
+     },
+     "redpiler": {
+      "ok": false,
+      "tests_vs_spec_pass": null,
+      "vectors": null,
+      "msg": "Error: 33 inputs: at most 32 supported"
+     }
+    },
+    "metrics": {
+     "blocks": 3282,
+     "volume": 12840,
+     "components": 276,
+     "max_settle_ticks": null,
+     "glitches": 0
+    }
+   },
+   "flags": [],
+   "times_s": {
+    "r1e5": 0.0083,
+    "r1e6": 0.043,
+    "r1e7": 0.4234,
+    "abc_cec": 0.3164,
+    "abc_dcec": 0.0707,
+    "yosys_sat": 0.4996,
+    "funnel": 0.6171
+   }
+  },
+  {
+   "layout": "skip18_ok1",
+   "gate": {
+    "verdict": "REJECT",
+    "wall_s": 46.91,
+    "stage_ok": {
+     "extract": true,
+     "subset": true,
+     "ports": true,
+     "prove": true,
+     "certify": true,
+     "lean": true,
+     "cosim_redstone": false,
+     "cosim_redpiler": false
+    },
+    "stage_time_s": {
+     "extract": 0.0473,
+     "subset": 0.0299,
+     "ports": 0.0076,
+     "prove": 0.64,
+     "certify": 7.2114,
+     "lean": 38.9077,
+     "cosim_redstone": 0.0096,
+     "cosim_redpiler": 0.009
+    },
+    "first_fail": "cosim_redstone",
+    "prove": {
+     "ok": true,
+     "msg": "SAT: miter output unreachable for all inputs",
+     "counterexample": null,
+     "replay": null
+    },
+    "certify": {
+     "ok": true,
+     "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+     "step_time_s": {
+      "yosys": 3.098,
+      "aig2cnf": 0.3108,
+      "cadical": 0.7491,
+      "rup_check": 1.4106,
+      "lrat-check": 0.157,
+      "cake_lpr": 0.7935
+     },
+     "cnf": [
+      "76735",
+      "215717"
+     ],
+     "aig_ands": 71905,
+     "proof_bytes": 6954763,
+     "checkers": [
+      "cake_lpr",
+      "lrat-check",
+      "rup_check"
+     ]
+    },
+    "lean": {
+     "ok": true,
+     "msg": "PROVED (bv_decide route; axioms: propext, Classical.choice, Quot.sound, Generated.cert.steady_correct._native.bv_decide.ax_1_9)"
+    },
+    "cosim": {
+     "redstone": {
+      "ok": false,
+      "tests_vs_spec_pass": null,
+      "vectors": null,
+      "msg": "Error: 37 inputs: at most 32 supported"
+     },
+     "redpiler": {
+      "ok": false,
+      "tests_vs_spec_pass": null,
+      "vectors": null,
+      "msg": "Error: 37 inputs: at most 32 supported"
+     }
+    },
+    "metrics": {
+     "blocks": 3688,
+     "volume": 14400,
+     "components": 310,
+     "max_settle_ticks": null,
+     "glitches": 0
+    }
+   },
+   "flags": [],
+   "times_s": {
+    "r1e5": 0.0093,
+    "r1e6": 0.0473,
+    "r1e7": 0.4682,
+    "abc_cec": 0.3611,
+    "abc_dcec": 0.078,
+    "yosys_sat": 0.6047,
+    "funnel": 0.7248
+   }
+  },
+  {
+   "layout": "skip20_ok1",
+   "gate": {
+    "verdict": "REJECT",
+    "wall_s": 55.89,
+    "stage_ok": {
+     "extract": true,
+     "subset": true,
+     "ports": true,
+     "prove": true,
+     "certify": true,
+     "lean": true,
+     "cosim_redstone": false,
+     "cosim_redpiler": false
+    },
+    "stage_time_s": {
+     "extract": 0.051,
+     "subset": 0.031,
+     "ports": 0.0071,
+     "prove": 0.7463,
+     "certify": 11.8349,
+     "lean": 43.1501,
+     "cosim_redstone": 0.0109,
+     "cosim_redpiler": 0.0111
+    },
+    "first_fail": "cosim_redstone",
+    "prove": {
+     "ok": true,
+     "msg": "SAT: miter output unreachable for all inputs",
+     "counterexample": null,
+     "replay": null
+    },
+    "certify": {
+     "ok": true,
+     "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+     "step_time_s": {
+      "yosys": 3.7216,
+      "aig2cnf": 0.3436,
+      "cadical": 1.5607,
+      "rup_check": 3.3559,
+      "lrat-check": 0.3441,
+      "cake_lpr": 1.6041
+     },
+     "cnf": [
+      "85193",
+      "239495"
+     ],
+     "aig_ands": 79831,
+     "proof_bytes": 20333730,
+     "checkers": [
+      "cake_lpr",
+      "lrat-check",
+      "rup_check"
+     ]
+    },
+    "lean": {
+     "ok": true,
+     "msg": "PROVED (bv_decide route; axioms: propext, Classical.choice, Quot.sound, Generated.cert.steady_correct._native.bv_decide.ax_1_9)"
+    },
+    "cosim": {
+     "redstone": {
+      "ok": false,
+      "tests_vs_spec_pass": null,
+      "vectors": null,
+      "msg": "Error: 41 inputs: at most 32 supported"
+     },
+     "redpiler": {
+      "ok": false,
+      "tests_vs_spec_pass": null,
+      "vectors": null,
+      "msg": "Error: 41 inputs: at most 32 supported"
+     }
+    },
+    "metrics": {
+     "blocks": 4094,
+     "volume": 15960,
+     "components": 344,
+     "max_settle_ticks": null,
+     "glitches": 0
+    }
+   },
+   "flags": [],
+   "times_s": {
+    "r1e5": 0.0105,
+    "r1e6": 0.0548,
+    "r1e7": 0.5334,
+    "abc_cec": 0.4093,
+    "abc_dcec": 0.0847,
+    "yosys_sat": 0.8296,
+    "funnel": 0.8354
+   }
+  },
+  {
+   "layout": "skip22_ok1",
+   "gate": {
+    "verdict": "REJECT",
+    "wall_s": 64.141,
+    "stage_ok": {
+     "extract": true,
+     "subset": true,
+     "ports": true,
+     "prove": true,
+     "certify": true,
+     "lean": true,
+     "cosim_redstone": false,
+     "cosim_redpiler": false
+    },
+    "stage_time_s": {
+     "extract": 0.0523,
+     "subset": 0.0314,
+     "ports": 0.0085,
+     "prove": 0.7394,
+     "certify": 12.096,
+     "lean": 51.1417,
+     "cosim_redstone": 0.0118,
+     "cosim_redpiler": 0.0118
+    },
+    "first_fail": "cosim_redstone",
+    "prove": {
+     "ok": true,
+     "msg": "SAT: miter output unreachable for all inputs",
+     "counterexample": null,
+     "replay": null
+    },
+    "certify": {
+     "ok": true,
+     "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+     "step_time_s": {
+      "yosys": 3.5789,
+      "aig2cnf": 0.374,
+      "cadical": 1.475,
+      "rup_check": 3.5729,
+      "lrat-check": 0.3756,
+      "cake_lpr": 1.7196
+     },
+     "cnf": [
+      "93645",
+      "263255"
+     ],
+     "aig_ands": 87751,
+     "proof_bytes": 22524773,
+     "checkers": [
+      "cake_lpr",
+      "lrat-check",
+      "rup_check"
+     ]
+    },
+    "lean": {
+     "ok": true,
+     "msg": "PROVED (bv_decide route; axioms: propext, Classical.choice, Quot.sound, Generated.cert.steady_correct._native.bv_decide.ax_1_9)"
+    },
+    "cosim": {
+     "redstone": {
+      "ok": false,
+      "tests_vs_spec_pass": null,
+      "vectors": null,
+      "msg": "Error: 45 inputs: at most 32 supported"
+     },
+     "redpiler": {
+      "ok": false,
+      "tests_vs_spec_pass": null,
+      "vectors": null,
+      "msg": "Error: 45 inputs: at most 32 supported"
+     }
+    },
+    "metrics": {
+     "blocks": 4500,
+     "volume": 17520,
+     "components": 378,
+     "max_settle_ticks": null,
+     "glitches": 0
+    }
+   },
+   "flags": [],
+   "times_s": {
+    "r1e5": 0.0113,
+    "r1e6": 0.0588,
+    "r1e7": 0.5794,
+    "abc_cec": 0.453,
+    "abc_dcec": 0.09,
+    "yosys_sat": 0.7982,
+    "funnel": 0.8316
+   }
+  },
+  {
+   "layout": "skip24_ok1",
+   "gate": {
+    "verdict": "REJECT",
+    "wall_s": 76.253,
+    "stage_ok": {
+     "extract": true,
+     "subset": true,
+     "ports": true,
+     "prove": true,
+     "certify": true,
+     "lean": true,
+     "cosim_redstone": false,
+     "cosim_redpiler": false
+    },
+    "stage_time_s": {
+     "extract": 0.0576,
+     "subset": 0.0325,
+     "ports": 0.0088,
+     "prove": 0.8661,
+     "certify": 12.7751,
+     "lean": 62.4416,
+     "cosim_redstone": 0.0128,
+     "cosim_redpiler": 0.0123
+    },
+    "first_fail": "cosim_redstone",
+    "prove": {
+     "ok": true,
+     "msg": "SAT: miter output unreachable for all inputs",
+     "counterexample": null,
+     "replay": null
+    },
+    "certify": {
+     "ok": true,
+     "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+     "step_time_s": {
+      "yosys": 4.0417,
+      "aig2cnf": 0.4199,
+      "cadical": 1.3125,
+      "rup_check": 3.6665,
+      "lrat-check": 0.404,
+      "cake_lpr": 1.8801
+     },
+     "cnf": [
+      "102109",
+      "287051"
+     ],
+     "aig_ands": 95683,
+     "proof_bytes": 25006882,
+     "checkers": [
+      "cake_lpr",
+      "lrat-check",
+      "rup_check"
+     ]
+    },
+    "lean": {
+     "ok": true,
+     "msg": "PROVED (bv_decide route; axioms: propext, Classical.choice, Quot.sound, Generated.cert.steady_correct._native.bv_decide.ax_1_9)"
+    },
+    "cosim": {
+     "redstone": {
+      "ok": false,
+      "tests_vs_spec_pass": null,
+      "vectors": null,
+      "msg": "Error: 49 inputs: at most 32 supported"
+     },
+     "redpiler": {
+      "ok": false,
+      "tests_vs_spec_pass": null,
+      "vectors": null,
+      "msg": "Error: 49 inputs: at most 32 supported"
+     }
+    },
+    "metrics": {
+     "blocks": 4906,
+     "volume": 19080,
+     "components": 412,
+     "max_settle_ticks": null,
+     "glitches": 0
+    }
+   },
+   "flags": [],
+   "times_s": {
+    "r1e5": 0.0124,
+    "r1e6": 0.065,
+    "r1e7": 0.6518,
+    "abc_cec": 0.5141,
+    "abc_dcec": 0.1072,
+    "yosys_sat": 1.084,
+    "funnel": 0.965
+   }
+  }
+ ]
+}

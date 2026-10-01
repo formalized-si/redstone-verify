@@ -1,0 +1,2138 @@
+{
+ "summary": {
+  "layout": "circuits/and2/cand_comparator.rsl",
+  "mutants_total": 149,
+  "sampled": 149,
+  "classes": {
+   "killed": 79,
+   "equivalent": 27,
+   "invalid": 43
+  },
+  "killed_tests_pass": 0,
+  "killed_tests_fail": 79,
+  "exhaustive_tests": true,
+  "model_engine_mismatch": 0,
+  "proved_but_engine_differs": 0,
+  "smaller_equivalent": [
+   16,
+   17,
+   18,
+   19
+  ]
+ },
+ "records": [
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "cN",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "t",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    0
+   ],
+   "from": ".",
+   "to": "#",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 18
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "tS",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "r1E",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 17
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "sS",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "tS",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "cW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "r1S",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "r1E",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "tE",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "#",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "tE",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "sW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "sW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "sW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "w",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "tN",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "w",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    1
+   ],
+   "from": ".",
+   "to": "#",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 18
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "tE",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "tW",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "cE",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "sN",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "sN",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 17
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "cE",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "sW",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "#",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "w",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "r1S",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "cN",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 17
+  },
+  {
+   "cell": [
+    0,
+    2,
+    0
+   ],
+   "from": ".",
+   "to": "#",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 18
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "sW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "sE",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 17
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "sE",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "cS",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "r1S",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "cW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    1
+   ],
+   "from": ".",
+   "to": "w",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 19
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "tE",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "sE",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 17
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "sN",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    3
+   ],
+   "from": ".",
+   "to": "w",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 19
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "r1N",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "tE",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "cW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "cS",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "r1W",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "r1W",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "tN",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "tE",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "cW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "t",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "#",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 16
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "r1E",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 17
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "r1N",
+   "first_fail": "subset",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": ".",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "r1N",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "sS",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "cE",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 17
+  },
+  {
+   "cell": [
+    0,
+    2,
+    3
+   ],
+   "from": ".",
+   "to": "w",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 19
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "cE",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "tW",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "sE",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "#",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "cE",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 17
+  },
+  {
+   "cell": [
+    0,
+    3,
+    3
+   ],
+   "from": ".",
+   "to": "#",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 18
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "tW",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "cN",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "r1E",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 17
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "r1S",
+   "first_fail": "subset",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "t",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "r1W",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "cE",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 17
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "cN",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": ".",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "tS",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": ".",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "cS",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "sS",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": ".",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "cW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "sS",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": ".",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "r1W",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    0
+   ],
+   "from": ".",
+   "to": "w",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 19
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": ".",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "r1N",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "tN",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "tS",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "sN",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "cS",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "cW",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    3
+   ],
+   "from": ".",
+   "to": "#",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 18
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "tN",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "cS",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    4
+   ],
+   "from": ".",
+   "to": "#",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 18
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "r1W",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "cN",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "sN",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "sW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "t",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "t",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "cS",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    1
+   ],
+   "from": ".",
+   "to": "#",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 18
+  },
+  {
+   "cell": [
+    0,
+    2,
+    3
+   ],
+   "from": ".",
+   "to": "#",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 18
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "tW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "r1E",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "r1E",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "t",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "sW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "cS",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "r1S",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "tW",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "sS",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "tS",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "sS",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "r1N",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    1
+   ],
+   "from": ".",
+   "to": "w",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "r1W",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "tN",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "cE",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "#",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "r1S",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    4
+   ],
+   "from": ".",
+   "to": "w",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 19
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "tN",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "t",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "r1S",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    3
+   ],
+   "from": ".",
+   "to": "w",
+   "first_fail": "subset",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "tW",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    0
+   ],
+   "from": ".",
+   "to": "w",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 19
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "r1N",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 17
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "tE",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": ".",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "#",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "cN",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "r1N",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "sN",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "tS",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    3
+   ],
+   "from": "w",
+   "to": "sN",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "tN",
+   "to": "r1E",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "cN",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "tW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    1
+   ],
+   "from": "w",
+   "to": "sE",
+   "first_fail": null,
+   "tests_pass": true,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "equivalent",
+   "blocks": 17
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "r1W",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    1,
+    2
+   ],
+   "from": "w",
+   "to": "tS",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    1
+   ],
+   "from": "w",
+   "to": "sS",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  },
+  {
+   "cell": [
+    0,
+    3,
+    2
+   ],
+   "from": "#",
+   "to": "sE",
+   "first_fail": "extract",
+   "tests_pass": null,
+   "exhaustive": null,
+   "model_engine_mismatch": false,
+   "class": "invalid"
+  },
+  {
+   "cell": [
+    0,
+    0,
+    2
+   ],
+   "from": "sE",
+   "to": "cW",
+   "first_fail": "prove",
+   "tests_pass": false,
+   "exhaustive": true,
+   "model_engine_mismatch": false,
+   "class": "killed"
+  }
+ ]
+}

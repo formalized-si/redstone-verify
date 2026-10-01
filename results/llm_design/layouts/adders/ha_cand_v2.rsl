@@ -1,0 +1,6 @@
+name: ha_cand_v2
+% probe: XOR only; repeater hops next to the lamp (a wire there would be fed back by the strongly powered lamp)
+layer
+w    L:a  r1E  w    .
+w    sE   O:s  sW   w
+.    w    r1W  L:b  w

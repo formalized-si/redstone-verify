@@ -1,0 +1,26 @@
+wrote output/add4.blocks.txt
+wrote output/add4.pinout.json
+circuit: add4
+bounding box: 160 x 7 x 384
+non-air blocks: 16872
+gate count: 67
+wrote output/add4.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a0           (26, 1, 380)
+    a1           (40, 1, 380)
+    a2           (54, 1, 380)
+    a3           (68, 1, 380)
+    b0           (82, 1, 380)
+    b1           (96, 1, 380)
+    b2           (110, 1, 380)
+    b3           (124, 1, 380)
+    cin          (138, 1, 380)
+  outputs (lamp, unless pinned):
+    cout         (68, 0, 4)
+    s0           (82, 0, 150)
+    s1           (82, 0, 33)
+    s2           (54, 0, 34)
+    s3           (82, 0, 4)
+exit=0 seconds=21 top=add4

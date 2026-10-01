@@ -1,0 +1,23 @@
+{
+ "name": "reda__nand2",
+ "inputs": {
+  "a": [
+   18,
+   1,
+   27
+  ],
+  "b": [
+   31,
+   1,
+   27
+  ]
+ },
+ "outputs": {
+  "y": [
+   26,
+   0,
+   19
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v nand2` (tool_input.v = circuits/nand2/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps)."
+}

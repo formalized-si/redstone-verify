@@ -1,0 +1,493 @@
+{
+ "layout": "skip15_no_rep_0",
+ "n": 15,
+ "family": "no_rep",
+ "j": 0,
+ "kind": "faulty",
+ "pred_log2p": 15,
+ "load_start": [
+  12.69,
+  10.26,
+  10.75
+ ],
+ "host": "ip-private",
+ "layout_sha256": "6e1444b9b805c853ff0417df568280e0c7ae4c3139bff8166fae764fe93d1a7c",
+ "spec": "circuits/add15/spec.v",
+ "started": "2026-09-29 13:17:48",
+ "gate": {
+  "verdict": "REJECT",
+  "wall_s": 66.802,
+  "stage_ok": {
+   "extract": true,
+   "subset": true,
+   "ports": true,
+   "prove": false,
+   "certify": false,
+   "lean": false,
+   "cosim_redstone": true,
+   "cosim_redpiler": true
+  },
+  "stage_time_s": {
+   "extract": 0.0415,
+   "subset": 0.0287,
+   "ports": 0.0084,
+   "prove": 0.5067,
+   "certify": 3.2472,
+   "lean": 25.9306,
+   "cosim_redstone": 14.0761,
+   "cosim_redpiler": 22.9155
+  },
+  "first_fail": "prove",
+  "prove": {
+   "ok": false,
+   "msg": "counterexample: a10=1, a12=1, a14=1, a5=1, a7=1, a8=1, b0=1, b1=1, b11=1, b13=1, b2=1, b3=1, b4=1, b6=1, b9=1",
+   "counterexample": {
+    "a0": 0,
+    "a1": 0,
+    "a10": 1,
+    "a11": 0,
+    "a12": 1,
+    "a13": 0,
+    "a14": 1,
+    "a2": 0,
+    "a3": 0,
+    "a4": 0,
+    "a5": 1,
+    "a6": 0,
+    "a7": 1,
+    "a8": 1,
+    "a9": 0,
+    "b0": 1,
+    "b1": 1,
+    "b10": 0,
+    "b11": 1,
+    "b12": 0,
+    "b13": 1,
+    "b14": 0,
+    "b2": 1,
+    "b3": 1,
+    "b4": 1,
+    "b5": 0,
+    "b6": 1,
+    "b7": 0,
+    "b8": 0,
+    "b9": 1,
+    "cin": 0
+   },
+   "replay": {
+    "engine": {
+     "cout": 1,
+     "s0": 1,
+     "s1": 1,
+     "s10": 1,
+     "s11": 1,
+     "s12": 1,
+     "s13": 1,
+     "s14": 1,
+     "s2": 1,
+     "s3": 1,
+     "s4": 1,
+     "s5": 1,
+     "s6": 1,
+     "s7": 1,
+     "s8": 1,
+     "s9": 1
+    },
+    "spec": {
+     "cout": 0,
+     "s0": 1,
+     "s1": 1,
+     "s10": 1,
+     "s11": 1,
+     "s12": 1,
+     "s13": 1,
+     "s14": 1,
+     "s2": 1,
+     "s3": 1,
+     "s4": 1,
+     "s5": 1,
+     "s6": 1,
+     "s7": 1,
+     "s8": 1,
+     "s9": 1
+    }
+   }
+  },
+  "certify": {
+   "ok": false,
+   "msg": "CNF is SAT (not equivalent)",
+   "step_time_s": {
+    "yosys": 2.8531,
+    "aig2cnf": 0.2702,
+    "cadical": 0.0881
+   },
+   "cnf": [
+    "63033",
+    "177149"
+   ],
+   "aig_ands": 59049,
+   "proof_bytes": null,
+   "checkers": []
+  },
+  "lean": {
+   "ok": false,
+   "msg": "NOT PROVED (bv_decide route): cert.lean:969:2: error: The prover found a potentially spurious counterexample:; counterexample: a1=1, a10=1, a12=1, a13=1, a2=1, a4=1, a6=1, a7=1, a9=1, b0=1, b11=1, b14"
+  },
+  "cosim": {
+   "redstone": {
+    "ok": true,
+    "tests_vs_spec_pass": true,
+    "vectors": 4160,
+    "msg": "4160 (64 structured + 4096 random) vectors, model==engine; engine vs spec: agree"
+   },
+   "redpiler": {
+    "ok": true,
+    "tests_vs_spec_pass": true,
+    "vectors": 4160,
+    "msg": "4160 (64 structured + 4096 random) vectors, model==engine; engine vs spec: agree"
+   }
+  },
+  "metrics": {
+   "blocks": 3079,
+   "volume": 12060,
+   "components": 258,
+   "max_settle_ticks": 30,
+   "glitches": 24756
+  }
+ },
+ "n_inputs": 31,
+ "frontend_s": 0.0786,
+ "engine": true,
+ "cosim": {
+  "verdict": "pass",
+  "vectors": 4160,
+  "failing": 0,
+  "first_cex": null,
+  "unsettled": 0,
+  "engine_s": 11.4812,
+  "spec_s": 0.0893,
+  "time_s": 11.5705,
+  "exhaustive_flag": false,
+  "structured": 64,
+  "random": 4096,
+  "failing_by_part": {
+   "structured": 0,
+   "random": 0
+  }
+ },
+ "s1": {
+  "verdict": "pass",
+  "vectors": 64,
+  "failing": 0,
+  "first_cex": null,
+  "unsettled": 0,
+  "engine_s": 0.0915,
+  "spec_s": 0.0141,
+  "time_s": 0.1056,
+  "exhaustive_flag": false,
+  "families": {
+   "zero": false,
+   "ones": false,
+   "walk1": false,
+   "walk0": false
+  }
+ },
+ "s2": {
+  "verdict": "pass",
+  "vectors": 994,
+  "failing": 0,
+  "first_cex": null,
+  "unsettled": 0,
+  "engine_s": 1.4408,
+  "spec_s": 0.0262,
+  "time_s": 1.467,
+  "exhaustive_flag": false,
+  "families": {
+   "zero": false,
+   "ones": false,
+   "walk1": false,
+   "walk0": false,
+   "hot2": false,
+   "cold2": false
+  }
+ },
+ "s3": {
+  "verdict": "detect",
+  "vectors": 128,
+  "failing": 8,
+  "first_cex": 32766,
+  "unsettled": 0,
+  "engine_s": 0.8869,
+  "spec_s": 0.0152,
+  "time_s": 0.9021,
+  "exhaustive_flag": false
+ },
+ "cosim_agrees_with_gate": true,
+ "aig": {
+  "inputs": 31,
+  "ands_cone": 4644,
+  "ands_raw": 59049,
+  "free_inputs": 0,
+  "build_s": 0.0948,
+  "yosys_aiger_s": 2.8531,
+  "compile_s": 0.0048
+ },
+ "random": {
+  "100000": {
+   "seeds": [
+    {
+     "vectors": 100000,
+     "hits": 1,
+     "first_hit_index": 61253,
+     "time_s": 0.0079
+    },
+    {
+     "vectors": 100000,
+     "hits": 3,
+     "first_hit_index": 60793,
+     "time_s": 0.0082
+    },
+    {
+     "vectors": 100000,
+     "hits": 2,
+     "first_hit_index": 74483,
+     "time_s": 0.0091
+    },
+    {
+     "vectors": 100000,
+     "hits": 1,
+     "first_hit_index": 55976,
+     "time_s": 0.008
+    },
+    {
+     "vectors": 100000,
+     "hits": 4,
+     "first_hit_index": 18594,
+     "time_s": 0.008
+    }
+   ],
+   "time_s": 0.008,
+   "hits_seed0": 1,
+   "detect_seed0": true
+  },
+  "1000000": {
+   "seeds": [
+    {
+     "vectors": 1000000,
+     "hits": 26,
+     "first_hit_index": 11590,
+     "time_s": 0.0401
+    },
+    {
+     "vectors": 1000000,
+     "hits": 22,
+     "first_hit_index": 41148,
+     "time_s": 0.0405
+    },
+    {
+     "vectors": 1000000,
+     "hits": 18,
+     "first_hit_index": 75472,
+     "time_s": 0.0402
+    },
+    {
+     "vectors": 1000000,
+     "hits": 39,
+     "first_hit_index": 2420,
+     "time_s": 0.04
+    },
+    {
+     "vectors": 1000000,
+     "hits": 36,
+     "first_hit_index": 47877,
+     "time_s": 0.04
+    }
+   ],
+   "time_s": 0.0401,
+   "hits_seed0": 26,
+   "detect_seed0": true
+  },
+  "10000000": {
+   "seeds": [
+    {
+     "vectors": 10000000,
+     "hits": 307,
+     "first_hit_index": 52890,
+     "time_s": 0.4062
+    },
+    {
+     "vectors": 10000000,
+     "hits": 293,
+     "first_hit_index": 12635,
+     "time_s": 0.4063
+    },
+    {
+     "vectors": 10000000,
+     "hits": 314,
+     "first_hit_index": 59220,
+     "time_s": 0.4023
+    },
+    {
+     "vectors": 10000000,
+     "hits": 334,
+     "first_hit_index": 17567,
+     "time_s": 0.409
+    },
+    {
+     "vectors": 10000000,
+     "hits": 287,
+     "first_hit_index": 90435,
+     "time_s": 0.4095
+    }
+   ],
+   "time_s": 0.4063,
+   "hits_seed0": 307,
+   "detect_seed0": true
+  }
+ },
+ "enum_first": {
+  "verdict": "detect",
+  "first_cex_aig": 32766,
+  "first_cex_inputs_on": [
+   "a1",
+   "a2",
+   "a3",
+   "a4",
+   "a5",
+   "a6",
+   "a7",
+   "a8",
+   "a9",
+   "a10",
+   "a11",
+   "a12",
+   "a13",
+   "a14"
+  ],
+  "vectors_enumerated": 1048576,
+  "failing_seen": 48,
+  "inputs": 31,
+  "free_inputs_in_cone": 0,
+  "ands_certificate_aig": 59049,
+  "ands_strashed_cone": 4644,
+  "depth": 439,
+  "rows": 74,
+  "aig_build_s": 0.0948,
+  "build_s": 0.0058,
+  "time_s": 0.0468
+ },
+ "enum_full": {
+  "verdict": "detect",
+  "first_cex_aig": 32766,
+  "first_cex_inputs_on": [
+   "a1",
+   "a2",
+   "a3",
+   "a4",
+   "a5",
+   "a6",
+   "a7",
+   "a8",
+   "a9",
+   "a10",
+   "a11",
+   "a12",
+   "a13",
+   "a14"
+  ],
+  "vectors_enumerated": 2147483648,
+  "failing_seen": 65536,
+  "inputs": 31,
+  "free_inputs_in_cone": 0,
+  "ands_certificate_aig": 59049,
+  "ands_strashed_cone": 4644,
+  "depth": 439,
+  "rows": 74,
+  "aig_build_s": 0.0948,
+  "build_s": 0.0056,
+  "time_s": 79.6902
+ },
+ "p_exact": 3.0517578125e-05,
+ "failing_vectors": 65536,
+ "abc_cec": {
+  "verdict": "detect",
+  "time_s": 0.2908,
+  "times": [
+   0.294,
+   0.2908,
+   0.29
+  ],
+  "verdicts": [
+   "detect"
+  ]
+ },
+ "abc_dcec": {
+  "verdict": "detect",
+  "time_s": 0.0462,
+  "times": [
+   0.0609,
+   0.0462,
+   0.0455
+  ],
+  "verdicts": [
+   "detect"
+  ]
+ },
+ "yosys_sat": {
+  "verdict": "detect",
+  "time_s": 0.5484,
+  "times": [
+   0.5419,
+   0.5993,
+   0.5484
+  ],
+  "verdicts": [
+   "detect"
+  ]
+ },
+ "cert": {
+  "verdict": "detect",
+  "msg": "CNF is SAT (not equivalent)",
+  "cnf_vars_clauses": [
+   "63033",
+   "177149"
+  ],
+  "aig_ands": 59049,
+  "step_time_s": {
+   "yosys": 2.8922,
+   "aig2cnf": 0.2546,
+   "cadical": 0.0866
+  },
+  "time_s": 3.1907,
+  "times": [
+   3.2401,
+   3.1413
+  ],
+  "verdicts": [
+   "detect"
+  ]
+ },
+ "replay": {
+  "vectors": 10,
+  "engine_neq_spec": 10,
+  "sources": [
+   "enum_first",
+   "prove",
+   "random_hit0",
+   "random_hit1",
+   "random_hit2",
+   "random_hit3",
+   "random_hit4",
+   "random_hit5",
+   "random_hit6",
+   "random_hit7"
+  ],
+  "all_confirmed": true
+ },
+ "load_end": [
+  13.79,
+  11.73,
+  11.23
+ ],
+ "finished": "2026-09-29 13:20:40"
+}

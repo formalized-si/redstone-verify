@@ -1,0 +1,58 @@
+{
+ "layout": "build/hardmiters_layouts/mul11/seed.rsl",
+ "spec": "circuits/mul11/spec.v",
+ "top": "mul11",
+ "cap_s": 600,
+ "load_start": [
+  14.3,
+  13.8,
+  14.5
+ ],
+ "date": "2026-09-28 21:09",
+ "extract_s": 0.868,
+ "blocks": 37496,
+ "volume": 358772,
+ "bbox": [
+  349,
+  4,
+  257
+ ],
+ "inputs": 22,
+ "outputs": 22,
+ "graph_nodes": 18725,
+ "components": 2946,
+ "nodes_non_wire": 2990,
+ "critical_path_rt": 145,
+ "layout_sha256": "6c8a50766d28e42343943222adccecc84e0badc23ebc2dd68f9cf9f11ab3dadf",
+ "spec_sha256": "0d14c02978cff5a11fcf988e32d212ba829685432231e285ce2451966ca247c1",
+ "certify": {
+  "aig_inputs": 38886,
+  "aig_ands": 625650,
+  "cnf_vars": 664537,
+  "cnf_clauses": 1876952,
+  "cnf_bytes": 36534716,
+  "verdict": "timeout",
+  "step": "cadical",
+  "step_s": {
+   "yosys_aiger": 37.964,
+   "aig2cnf": 3.01,
+   "cadical": 630.503
+  },
+  "step_cpu": {
+   "yosys_aiger": 45.295,
+   "aig2cnf": 3.007,
+   "cadical": 599.926
+  },
+  "lrat_bytes_at_timeout": 7030792192
+ },
+ "load_end": [
+  9.0,
+  10.8,
+  12.8
+ ],
+ "skipped": {
+  "prove": "timed out at mul9",
+  "abc": "timed out at mul10"
+ },
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

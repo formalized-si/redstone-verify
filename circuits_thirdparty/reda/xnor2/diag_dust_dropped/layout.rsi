@@ -1,0 +1,30 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__xnor2__diag_dust_dropped",
+ "source": {
+  "file": "variant.nbt",
+  "sha256": "1de5b38ad91a762422c7ca02afe44605c84184c34b758dbc099e95b9df4865ed",
+  "bytes": 933
+ },
+ "inputs": {
+  "a": [
+   23,
+   1,
+   38
+  ],
+  "b": [
+   26,
+   1,
+   39
+  ]
+ },
+ "outputs": {
+  "y": [
+   26,
+   0,
+   22
+  ]
+ },
+ "notes": "DIAGNOSTIC VARIANT, not the compiler's output: removed redstone_wire[power=0] at [26, 3, 28]",
+ "data_base64": "H4sIAAAAAAAC/62ZS2/TQBRGJ7HTJmFRCZHGjxk7L7csYcuaNWLFtjLplEa4cWS7RPDr+Gm4bawG1/YcISJFaZTjO/fx3TtjdyyEJV59jIv4i87yTboV4iwfCTvf/NKWePhRiFn5HpTvtyNxuosTXRR6XH4dDoX9Kb7T4uxus9XrLL4pPiT6h87GYvw5S3c6KzY6L6GbeK3F4CZJ02woTspvm+03MdimWXE7LC2me53p6xKIk1yXZg9Wp89Wy5/zIt3qqyS+29WsW8mmeHGtarh2HyfJVZFm69uahbpHjxbtIrs3OLPfZLpmavAYjOi9e77y9fGVOx0XL/IzuNZJ/FP03j+7Yus4L45yU/Pmn2wO8vT+r4T/D6P2Xnc5eqSMx5yJkTj5mqTr7/mDgH6PhLVL80pmb8TTS1qlr0W5fvn3qWhmFGACwISAmQFmAZglYFaAiQxMr5ZDq4VRgAkAEwJmBpgFYJaAWQEm6mAmQIcToI0J0MYE1HQCajoBeZ6APE9Afs4PPjsdPleMCxgPMDPARAamV/PZamFcwHiA8Y+Yfgsjgc8zsNYcrLUAa3XVfQrqPgW9MwWzbgpqWjEXBsZU9ynor2nD/Glb6ziuQQsTgbWO4xINTN9Q04pZGtayDDPBAXV3QN0dsHc7YO92wN7tgLo7oO4O2CsdsFc6YK90DvUyxd4HsfcNM7Ni5oBZGBgLxG6B2C3DrKuYOWC69OwCPbtAYy4417lg1rlg1rlg1rlA826DDu0WZgnsrAATAebCwJj6wgU69A45PD9iei1M14zygDY8oA0P1N0Dda+YSwPTq8VutTDTjrOE16CxtrV8wEjAKOBzCJg5WGsJ7ESAuQDMZcf+7h007xvs9A37lwd6xwP7hdewXzStVe/Bkxama877YD77oE990KcVMwdMZGBMs9cHevaBnv0GPbcxi45e9sGZ1gea94HGfKAx//ApARMY/CEasw29I4EOJbjPleA+t2J8wISAmQFmBZjIwJg0L8E9tQT31LJhT2ljZIfmZUMPtsUVgrVmgFkBJjIwpv6SoL8k6C8J+kuC/pIN/VU/ZyowwxXQswIzXIFncQqc2RToHQXmvAL6UWDOK/BMT4GzjQJaVUCHCuhQAR0qoEMFdKjAnA+ADgNQ06DhOUCTnb4hrgDkMAA5rBgFmFnHmS2AObQN+QnBs4sQxB6CuMIG/bQxocFnk8ZCGLvdUPeh3habh/+uPUnwD4ZddqWOHQAA"
+}

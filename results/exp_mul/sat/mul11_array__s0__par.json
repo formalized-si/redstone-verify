@@ -1,0 +1,107 @@
+{
+ "top": "mul11_array",
+ "fam": "array",
+ "n": 11,
+ "inputs": 22,
+ "seed": 0,
+ "tag": "par",
+ "date": "2026-09-29 16:47:46",
+ "cnf_vars": 660800,
+ "cnf_clauses": 1865741,
+ "miter_cnf_sha256": "009526c188e9e9960cc0723c191c40a10f5ef8c1bb1b5feeccdc17f760be3594",
+ "cpu_affinity": [
+  0
+ ],
+ "load_start": [
+  7.48,
+  5.62,
+  3.08
+ ],
+ "lrat_bytes": 184468426,
+ "lrat_lines": 2859593,
+ "bigcheck_wait_s": 0.0,
+ "checkers": {
+  "rup_check": "VERIFIED",
+  "lrat-check": "VERIFIED",
+  "cake_lpr": "VERIFIED"
+ },
+ "verdict": "unsat",
+ "step": "done",
+ "steps": {
+  "cadical": {
+   "rc": 20,
+   "s": 10.604,
+   "cpu": 10.593,
+   "cpu_over_wall": 0.999,
+   "timeout": false,
+   "killed_other": false,
+   "load1_start": 7.47,
+   "load1_end": 7.48,
+   "load1_max": 7.48,
+   "load1_mean": 7.48,
+   "other_runnable_max": 7,
+   "other_runnable_mean": 7.0,
+   "concurrent_runs_max": 7,
+   "concurrent_runs_mean": 7.0
+  },
+  "rup_check": {
+   "rc": 0,
+   "s": 26.666,
+   "cpu": 26.647,
+   "cpu_over_wall": 0.999,
+   "timeout": false,
+   "killed_other": false,
+   "load1_start": 7.48,
+   "load1_end": 7.31,
+   "load1_max": 7.48,
+   "load1_mean": 7.38,
+   "other_runnable_max": 7,
+   "other_runnable_mean": 7.0,
+   "concurrent_runs_max": 7,
+   "concurrent_runs_mean": 7.0
+  },
+  "lrat-check": {
+   "rc": 0,
+   "s": 2.831,
+   "cpu": 2.827,
+   "cpu_over_wall": 0.999,
+   "timeout": false,
+   "killed_other": false,
+   "load1_start": 7.31,
+   "load1_end": 7.29,
+   "load1_max": 7.31,
+   "load1_mean": 7.3,
+   "other_runnable_max": 7,
+   "other_runnable_mean": 6.5,
+   "concurrent_runs_max": 7,
+   "concurrent_runs_mean": 7.0
+  },
+  "cake_lpr": {
+   "rc": 0,
+   "s": 10.591,
+   "cpu": 10.582,
+   "cpu_over_wall": 0.999,
+   "timeout": false,
+   "killed_other": false,
+   "load1_start": 7.29,
+   "load1_end": 7.24,
+   "load1_max": 7.29,
+   "load1_mean": 7.26,
+   "other_runnable_max": 7,
+   "other_runnable_mean": 6.67,
+   "concurrent_runs_max": 7,
+   "concurrent_runs_mean": 7.0
+  }
+ },
+ "cpu": {
+  "cadical": 10.593,
+  "rup_check": 26.647,
+  "lrat-check": 2.827,
+  "cake_lpr": 10.582
+ },
+ "load_end": [
+  7.24,
+  5.85,
+  3.29
+ ]
+}

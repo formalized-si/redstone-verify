@@ -1,0 +1,53 @@
+{
+ "aigs": 3000,
+ "seed": 1,
+ "sat_aigs": 2409,
+ "unsat_aigs": 591,
+ "inputs_range": [
+  3,
+  12
+ ],
+ "ands_range": [
+  0,
+  60
+ ],
+ "encoders": {
+  "rust": {
+   "aigs_checked": 3000,
+   "aigs_failed": 0,
+   "truth_table_checks": 3000,
+   "solver_calls": 24394
+  },
+  "rust_constvar": {
+   "aigs_checked": 3000,
+   "aigs_failed": 0,
+   "truth_table_checks": 3000,
+   "solver_calls": 24394
+  },
+  "shipped": {
+   "aigs_checked": 3000,
+   "aigs_failed": 0,
+   "truth_table_checks": 3000,
+   "solver_calls": 24394
+  }
+ },
+ "seconds": 171.3,
+ "rust_vs_shipped_verdicts": {
+  "normalized": 3000
+ },
+ "rust_vs_shipped_difference_kinds_total": {
+  "header_vars": 3000,
+  "header_clauses": 3000,
+  "multiplicity": 6725,
+  "only_in_a": 15906,
+  "only_in_b": 35571,
+  "sign_flip_pairs": 6651,
+  "var_substituted_pairs": 1816,
+  "missing_a": 7439,
+  "extra_b": 26596,
+  "literal_order_clauses": 74
+ },
+ "rust_constvar_vs_shipped_verdicts": {
+  "exact": 3000
+ }
+}

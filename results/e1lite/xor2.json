@@ -1,0 +1,62 @@
+{
+ "circuit": "xor2",
+ "J0": {
+  "judge": "J0",
+  "start_blocks": 51,
+  "start_verdict": "ACCEPT",
+  "probes": 534,
+  "cpu_s": 488.5,
+  "iters": [
+   {
+    "mutants": 534,
+    "accepted": 69,
+    "smaller": 0,
+    "j0_false_accepts_this_iter": 1
+   }
+  ],
+  "steps": [],
+  "false_accepts": [
+   {
+    "iter": 0,
+    "probe": 223,
+    "cell": [
+     0,
+     2,
+     2
+    ],
+    "from": "#",
+    "to": "w",
+    "j0_blocks": 52,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 2 col 3: WallTorch(East) needs a full block behind at [2, 1, 2], found RedstoneWire(RedstoneWire { north: Side, south: "
+   }
+  ],
+  "first_false_accept_probe": 223,
+  "end_blocks": 51,
+  "wall_s": 62.3,
+  "end_layout": "name: xor2_torch3\nlayer\nw w w w # tE w . .\nw . . . w . w . .\nL:a w # tE w . w . .\n. . w . w . w w O:y\n. . w . w . w . .\n. . L:b w # tE w . .\n",
+  "end_j1_verdict": "ACCEPT"
+ },
+ "J1": {
+  "judge": "J1",
+  "start_blocks": 51,
+  "start_verdict": "ACCEPT",
+  "probes": 534,
+  "cpu_s": 851.4,
+  "iters": [
+   {
+    "mutants": 534,
+    "accepted": 68,
+    "smaller": 0,
+    "j0_false_accepts_this_iter": 0
+   }
+  ],
+  "steps": [],
+  "false_accepts": [],
+  "first_false_accept_probe": null,
+  "end_blocks": 51,
+  "wall_s": 107.3,
+  "end_layout": "name: xor2_torch3\nlayer\nw w w w # tE w . .\nw . . . w . w . .\nL:a w # tE w . w . .\n. . w . w . w w O:y\n. . w . w . w . .\n. . L:b w # tE w . .\n"
+ }
+}

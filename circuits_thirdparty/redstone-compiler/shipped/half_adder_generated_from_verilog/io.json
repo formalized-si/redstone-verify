@@ -1,0 +1,28 @@
+{
+ "name": "rc__shipped__half_adder_generated_from_verilog",
+ "inputs": {
+  "a": [
+   3,
+   1,
+   0
+  ],
+  "b": [
+   3,
+   2,
+   0
+  ]
+ },
+ "outputs": {
+  "c": [
+   6,
+   1,
+   2
+  ],
+  "s": [
+   4,
+   3,
+   4
+  ]
+ },
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d test/half-adder-generated-from-verilog.nbt; outputs from its .outputs.json (RC internal (a,b,c) -> NBT (b,c,a)); levers sorted by RC Position as in its unit test"
+}

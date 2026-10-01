@@ -1,0 +1,1772 @@
+[
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000036_1_3_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000036.rsl",
+  "cell": [
+   1,
+   3,
+   2
+  ],
+  "to": "tS",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000037_0_0_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000037.rsl",
+  "cell": [
+   0,
+   0,
+   3
+  ],
+  "to": "tE",
+  "differs_on": [
+   0
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000039_0_1_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000039.rsl",
+  "cell": [
+   0,
+   1,
+   1
+  ],
+  "to": "cN",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5,
+   8,
+   9,
+   12,
+   13
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000040_1_1_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000040.rsl",
+  "cell": [
+   1,
+   1,
+   1
+  ],
+  "to": "sS",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000041_0_2_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000041.rsl",
+  "cell": [
+   0,
+   2,
+   0
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000046_0_1_5.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000046.rsl",
+  "cell": [
+   0,
+   1,
+   5
+  ],
+  "to": ".",
+  "differs_on": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000048_0_1_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000048.rsl",
+  "cell": [
+   0,
+   1,
+   1
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   2
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000050_0_4_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000050.rsl",
+  "cell": [
+   0,
+   4,
+   2
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000055_1_0_4.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000055.rsl",
+  "cell": [
+   1,
+   0,
+   4
+  ],
+  "to": "w",
+  "differs_on": [
+   4,
+   5
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000058_0_0_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000058.rsl",
+  "cell": [
+   0,
+   0,
+   3
+  ],
+  "to": "tE",
+  "differs_on": [
+   0
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000062_0_1_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000062.rsl",
+  "cell": [
+   0,
+   1,
+   2
+  ],
+  "to": "cW",
+  "differs_on": [
+   4,
+   5,
+   6,
+   7,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000063_1_0_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000063.rsl",
+  "cell": [
+   1,
+   0,
+   0
+  ],
+  "to": "w",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000064_0_1_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000064.rsl",
+  "cell": [
+   0,
+   1,
+   0
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000065_0_1_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000065.rsl",
+  "cell": [
+   0,
+   1,
+   3
+  ],
+  "to": "cE",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000070_0_0_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000070.rsl",
+  "cell": [
+   0,
+   0,
+   2
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000077_0_0_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000077.rsl",
+  "cell": [
+   0,
+   0,
+   3
+  ],
+  "to": "cE",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000079_0_2_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000079.rsl",
+  "cell": [
+   0,
+   2,
+   3
+  ],
+  "to": "r1E",
+  "differs_on": [
+   1,
+   3,
+   5,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000080_0_0_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000080.rsl",
+  "cell": [
+   0,
+   0,
+   3
+  ],
+  "to": "tE",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000083_0_3_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000083.rsl",
+  "cell": [
+   0,
+   3,
+   2
+  ],
+  "to": "tN",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000084_0_0_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000084.rsl",
+  "cell": [
+   0,
+   0,
+   0
+  ],
+  "to": "w",
+  "differs_on": [
+   4,
+   6
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000088_0_1_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000088.rsl",
+  "cell": [
+   0,
+   1,
+   1
+  ],
+  "to": "w",
+  "differs_on": [
+   1,
+   3
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000090_0_2_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000090.rsl",
+  "cell": [
+   0,
+   2,
+   1
+  ],
+  "to": "sW",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5,
+   8,
+   9,
+   12,
+   13
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000094_0_3_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000094.rsl",
+  "cell": [
+   0,
+   3,
+   3
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000095_0_2_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000095.rsl",
+  "cell": [
+   0,
+   2,
+   1
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000096_0_2_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000096.rsl",
+  "cell": [
+   0,
+   2,
+   0
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5,
+   8,
+   9,
+   12,
+   13
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000098_0_4_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000098.rsl",
+  "cell": [
+   0,
+   4,
+   0
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000099_0_1_4.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000099.rsl",
+  "cell": [
+   0,
+   1,
+   4
+  ],
+  "to": "w",
+  "differs_on": [
+   4,
+   5,
+   6,
+   7,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000100_0_1_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000100.rsl",
+  "cell": [
+   0,
+   1,
+   0
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000102_0_1_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000102.rsl",
+  "cell": [
+   0,
+   1,
+   2
+  ],
+  "to": "sN",
+  "differs_on": [
+   8,
+   10,
+   12,
+   14
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000104_0_1_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000104.rsl",
+  "cell": [
+   0,
+   1,
+   1
+  ],
+  "to": ".",
+  "differs_on": [
+   4,
+   5,
+   6,
+   7,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000105_0_2_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000105.rsl",
+  "cell": [
+   0,
+   2,
+   1
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   2,
+   4,
+   6
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000111_0_2_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000111.rsl",
+  "cell": [
+   0,
+   2,
+   1
+  ],
+  "to": "w",
+  "differs_on": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000119_0_1_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000119.rsl",
+  "cell": [
+   0,
+   1,
+   1
+  ],
+  "to": "sS",
+  "differs_on": [
+   0
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000123_0_3_4.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000123.rsl",
+  "cell": [
+   0,
+   3,
+   4
+  ],
+  "to": "sW",
+  "differs_on": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000124_0_0_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000124.rsl",
+  "cell": [
+   0,
+   0,
+   1
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5,
+   8,
+   9,
+   12,
+   13
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000128_1_2_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000128.rsl",
+  "cell": [
+   1,
+   2,
+   2
+  ],
+  "to": "tS",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000129_0_0_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000129.rsl",
+  "cell": [
+   0,
+   0,
+   0
+  ],
+  "to": "tN",
+  "differs_on": [
+   0
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000130_0_0_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000130.rsl",
+  "cell": [
+   0,
+   0,
+   2
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000133_0_3_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000133.rsl",
+  "cell": [
+   0,
+   3,
+   1
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000136_0_4_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000136.rsl",
+  "cell": [
+   0,
+   4,
+   1
+  ],
+  "to": "cN",
+  "differs_on": [
+   0,
+   1,
+   8,
+   9
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000141_0_1_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000141.rsl",
+  "cell": [
+   0,
+   1,
+   1
+  ],
+  "to": "cN",
+  "differs_on": [
+   1,
+   5
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000144_0_2_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000144.rsl",
+  "cell": [
+   0,
+   2,
+   2
+  ],
+  "to": "w",
+  "differs_on": [
+   0,
+   1
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000153_0_0_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000153.rsl",
+  "cell": [
+   0,
+   0,
+   0
+  ],
+  "to": "tN",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000154_0_1_4.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000154.rsl",
+  "cell": [
+   0,
+   1,
+   4
+  ],
+  "to": "cS",
+  "differs_on": [
+   4,
+   5,
+   6,
+   7,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000158_0_1_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000158.rsl",
+  "cell": [
+   0,
+   1,
+   1
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000165_0_1_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000165.rsl",
+  "cell": [
+   0,
+   1,
+   1
+  ],
+  "to": "sE",
+  "differs_on": [
+   1,
+   3
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000174_1_1_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000174.rsl",
+  "cell": [
+   1,
+   1,
+   2
+  ],
+  "to": "w",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000176_0_2_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000176.rsl",
+  "cell": [
+   0,
+   2,
+   0
+  ],
+  "to": "#",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000177_0_1_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000177.rsl",
+  "cell": [
+   0,
+   1,
+   3
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000178_0_0_5.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000178.rsl",
+  "cell": [
+   0,
+   0,
+   5
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   2
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000181_0_0_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000181.rsl",
+  "cell": [
+   0,
+   0,
+   3
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000184_0_1_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000184.rsl",
+  "cell": [
+   0,
+   1,
+   0
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000186_1_2_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000186.rsl",
+  "cell": [
+   1,
+   2,
+   1
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000192.rsl",
+  "cell": [
+   1,
+   2,
+   1
+  ],
+  "to": "w",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10,
+   12,
+   14
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000193_0_2_5.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000193.rsl",
+  "cell": [
+   0,
+   2,
+   5
+  ],
+  "to": "r1W",
+  "differs_on": [
+   1,
+   5
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000195_0_1_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000195.rsl",
+  "cell": [
+   0,
+   1,
+   2
+  ],
+  "to": "t",
+  "differs_on": [
+   0
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000197.rsl",
+  "cell": [
+   0,
+   2,
+   1
+  ],
+  "to": "tN",
+  "differs_on": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000206.rsl",
+  "cell": [
+   0,
+   0,
+   0
+  ],
+  "to": "tW",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000210.rsl",
+  "cell": [
+   0,
+   1,
+   2
+  ],
+  "to": "r1E",
+  "differs_on": [
+   4,
+   6,
+   12,
+   14
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000214_0_1_4.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000214.rsl",
+  "cell": [
+   0,
+   1,
+   4
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   2,
+   4,
+   6
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000221_0_2_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000221.rsl",
+  "cell": [
+   0,
+   2,
+   0
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   2
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000222_0_0_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000222.rsl",
+  "cell": [
+   0,
+   0,
+   0
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000225.rsl",
+  "cell": [
+   0,
+   1,
+   2
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000226.rsl",
+  "cell": [
+   0,
+   1,
+   4
+  ],
+  "to": "sE",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000227.rsl",
+  "cell": [
+   0,
+   3,
+   0
+  ],
+  "to": "r1N",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000228.rsl",
+  "cell": [
+   0,
+   1,
+   2
+  ],
+  "to": "r1S",
+  "differs_on": [
+   1,
+   5,
+   9,
+   13
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000232.rsl",
+  "cell": [
+   0,
+   0,
+   4
+  ],
+  "to": "cS",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000233.rsl",
+  "cell": [
+   0,
+   1,
+   4
+  ],
+  "to": "cS",
+  "differs_on": [
+   0
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000236.rsl",
+  "cell": [
+   0,
+   3,
+   3
+  ],
+  "to": "t",
+  "differs_on": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000237.rsl",
+  "cell": [
+   0,
+   0,
+   3
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000242.rsl",
+  "cell": [
+   0,
+   1,
+   1
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000243.rsl",
+  "cell": [
+   0,
+   1,
+   4
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000244.rsl",
+  "cell": [
+   0,
+   2,
+   0
+  ],
+  "to": ".",
+  "differs_on": [
+   2,
+   3,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000246.rsl",
+  "cell": [
+   0,
+   1,
+   4
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   4,
+   8,
+   12
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000248_0_0_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000248.rsl",
+  "cell": [
+   0,
+   0,
+   2
+  ],
+  "to": "tE",
+  "differs_on": [
+   0,
+   2,
+   4,
+   6
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000250.rsl",
+  "cell": [
+   0,
+   1,
+   2
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000253.rsl",
+  "cell": [
+   0,
+   1,
+   4
+  ],
+  "to": "sS",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000254.rsl",
+  "cell": [
+   0,
+   0,
+   2
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000255.rsl",
+  "cell": [
+   0,
+   2,
+   1
+  ],
+  "to": "sE",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000256_0_2_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000256.rsl",
+  "cell": [
+   0,
+   2,
+   2
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   2
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000257.rsl",
+  "cell": [
+   0,
+   5,
+   2
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000258.rsl",
+  "cell": [
+   0,
+   2,
+   2
+  ],
+  "to": "r1E",
+  "differs_on": [
+   1,
+   3,
+   5,
+   7,
+   9,
+   11,
+   13,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000266_0_3_0.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000266.rsl",
+  "cell": [
+   0,
+   3,
+   0
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000268.rsl",
+  "cell": [
+   0,
+   2,
+   1
+  ],
+  "to": "r1E",
+  "differs_on": [
+   2,
+   3,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000271_0_1_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000271.rsl",
+  "cell": [
+   0,
+   1,
+   1
+  ],
+  "to": "cS",
+  "differs_on": [
+   2
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000272.rsl",
+  "cell": [
+   0,
+   2,
+   1
+  ],
+  "to": "cW",
+  "differs_on": [
+   1,
+   3,
+   5,
+   7,
+   9,
+   11,
+   13,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000275_0_0_5.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000275.rsl",
+  "cell": [
+   0,
+   0,
+   5
+  ],
+  "to": "r1E",
+  "differs_on": [
+   0
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000276.rsl",
+  "cell": [
+   0,
+   1,
+   3
+  ],
+  "to": "r1W",
+  "differs_on": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000277.rsl",
+  "cell": [
+   0,
+   0,
+   2
+  ],
+  "to": ".",
+  "differs_on": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000278.rsl",
+  "cell": [
+   0,
+   1,
+   2
+  ],
+  "to": "r1W",
+  "differs_on": [
+   0,
+   1,
+   4,
+   5,
+   8,
+   9,
+   12,
+   13
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000279.rsl",
+  "cell": [
+   1,
+   1,
+   2
+  ],
+  "to": "t",
+  "differs_on": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000281_0_2_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000281.rsl",
+  "cell": [
+   0,
+   2,
+   2
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   2,
+   4,
+   6
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000283_0_1_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000283.rsl",
+  "cell": [
+   0,
+   1,
+   1
+  ],
+  "to": "w",
+  "differs_on": [
+   0
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000285.rsl",
+  "cell": [
+   0,
+   0,
+   3
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000286_0_2_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000286.rsl",
+  "cell": [
+   0,
+   2,
+   1
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   2
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000287.rsl",
+  "cell": [
+   0,
+   0,
+   1
+  ],
+  "to": "tN",
+  "differs_on": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000290.rsl",
+  "cell": [
+   0,
+   0,
+   1
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   1,
+   8,
+   9
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000291_0_0_1.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000291.rsl",
+  "cell": [
+   0,
+   0,
+   1
+  ],
+  "to": "t",
+  "differs_on": [
+   0,
+   4
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000292_0_0_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000292.rsl",
+  "cell": [
+   0,
+   0,
+   2
+  ],
+  "to": "tE",
+  "differs_on": [
+   0
+  ]
+ },
+ {
+  "layout": "results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl",
+  "parent": "results/pbt_vanilla/layouts/pbt_11000296.rsl",
+  "cell": [
+   0,
+   0,
+   2
+  ],
+  "to": "#",
+  "differs_on": [
+   1,
+   4,
+   5,
+   9,
+   12,
+   13
+  ]
+ }
+]

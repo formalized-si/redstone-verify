@@ -1,0 +1,127 @@
+hud off
+fov 50
+cmd gamemode spectator
+cmd time set 6000
+cmd gamerule doDaylightCycle false
+cmd weather clear
+cmd gamerule doWeatherCycle false
+cmd gamerule doMobSpawning false
+cmd kill @e[type=!player]
+cmd tick rate 20
+cmd forceload add -8 -8 14 12
+cmd forceload add 22 -8 44 12
+wait 40
+cmd fill -3 -61 -3 8 -61 6 minecraft:smooth_stone
+cmd fill -3 -60 -3 8 -56 6 minecraft:air
+cmd setblock 0 -60 0 minecraft:sandstone
+cmd setblock 1 -60 0 minecraft:sandstone
+cmd setblock 2 -60 0 minecraft:sandstone
+cmd setblock 3 -60 0 minecraft:sandstone
+cmd setblock 4 -60 0 minecraft:sandstone
+cmd setblock 5 -60 0 minecraft:sandstone
+cmd setblock 3 -60 1 minecraft:sandstone
+cmd setblock 4 -60 1 minecraft:sandstone
+cmd setblock 5 -60 1 minecraft:sandstone
+cmd setblock 0 -60 3 minecraft:sandstone
+cmd setblock 1 -60 3 minecraft:sandstone
+cmd setblock 2 -60 3 minecraft:sandstone
+cmd setblock 3 -60 3 minecraft:sandstone
+cmd setblock 4 -60 3 minecraft:sandstone
+cmd setblock 5 -60 3 minecraft:sandstone
+cmd setblock 2 -59 2 minecraft:sandstone
+cmd setblock 2 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 4 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 4 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 1 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 4 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 5 -59 1 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 3 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 4 -59 1 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 1 -59 3 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 2 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 0 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 2 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 3 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 5 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 0 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 3 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 5 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 27 -61 -3 38 -61 6 minecraft:smooth_stone
+cmd fill 27 -60 -3 38 -56 6 minecraft:air
+cmd setblock 30 -60 0 minecraft:sandstone
+cmd setblock 31 -60 0 minecraft:sandstone
+cmd setblock 32 -60 0 minecraft:sandstone
+cmd setblock 33 -60 0 minecraft:sandstone
+cmd setblock 34 -60 0 minecraft:sandstone
+cmd setblock 35 -60 0 minecraft:sandstone
+cmd setblock 33 -60 1 minecraft:sandstone
+cmd setblock 34 -60 1 minecraft:sandstone
+cmd setblock 35 -60 1 minecraft:sandstone
+cmd setblock 30 -60 3 minecraft:sandstone
+cmd setblock 31 -60 3 minecraft:sandstone
+cmd setblock 32 -60 3 minecraft:sandstone
+cmd setblock 33 -60 3 minecraft:sandstone
+cmd setblock 34 -60 3 minecraft:sandstone
+cmd setblock 35 -60 3 minecraft:sandstone
+cmd setblock 32 -59 2 minecraft:sandstone
+cmd setblock 32 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 34 -59 2 minecraft:redstone_lamp[lit=false]
+cmd setblock 34 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 31 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 34 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 35 -59 1 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 33 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 34 -59 1 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 31 -59 3 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 32 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 30 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 32 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 33 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 35 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 30 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 33 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 35 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+wait 20
+use 3 -59 1
+use 3 -59 1
+use 4 -59 1
+use 4 -59 1
+use 1 -59 3
+use 1 -59 3
+use 2 -59 3
+use 2 -59 3
+use 33 -59 1
+use 33 -59 1
+use 34 -59 1
+use 34 -59 1
+use 31 -59 3
+use 31 -59 3
+use 32 -59 3
+use 32 -59 3
+wait 60
+mark layout results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl
+use 4 -59 3
+wait 200
+probe results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|1|o0 4 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|1|o1 2 -59 1
+use 4 -59 3
+wait 200
+probe results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|0|o0 4 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|0|o1 2 -59 1
+wait 200
+probe results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|0|o0 4 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|0|o1 2 -59 1
+mark layout results/pbt_vanilla/layouts/pbt_11000233.rsl
+use 34 -59 3
+wait 200
+probe results/pbt_vanilla/layouts/pbt_11000233.rsl|1|o0 34 -59 2
+probe results/pbt_vanilla/layouts/pbt_11000233.rsl|1|o1 32 -59 1
+use 34 -59 3
+wait 200
+probe results/pbt_vanilla/layouts/pbt_11000233.rsl|0|o0 34 -59 2
+probe results/pbt_vanilla/layouts/pbt_11000233.rsl|0|o1 32 -59 1
+use 34 -59 3
+wait 200
+probe results/pbt_vanilla/layouts/pbt_11000233.rsl|1|o0 34 -59 2
+probe results/pbt_vanilla/layouts/pbt_11000233.rsl|1|o1 32 -59 1
+quit

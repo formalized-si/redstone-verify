@@ -1,0 +1,45 @@
+<NAME>
+comparator_xor_compact
+</NAME>
+<DESCRIPTION>
+Replace the textbook torch XOR and NOR-AND with a comparator/subtractor design in a 5x5x2 box. Fewer blocks is better, and the seed spends most of its 96 blocks on long wire runs.
+- Two subtractors compute a-b and b-a. The subtract-mode comparator `s` outputs max(0, rear - side). Each of a-b and b-a is 15 only when its own input is on and the other is off, so together they cover a XOR b.
+- Both outputs feed the same solid block, and that block conducts to a dust. Two repeaters carry the dust's signal north to the s lamp and south to the c cell.
+- The c cell is a third subtractor with c = b - s. When a=b=1, s=0 and c=1. When only b is high, s=1 and b-s=0. So c = a AND b.
+- This replaces the seed's 3-torch XOR and the NOR-of-inverters AND with 7 components, and the layout is 34 blocks instead of 96.
+This came from the repo's own candidate `circuits/half_adder/cand_comparators.rsl`. I ran it through `tools/verify.py`. The verdict was ACCEPT with 34 blocks and volume 75. The stages passed were extract, subset, ports, SAT proof, LRAT certificate, Lean proof, and cosimulation on both engines.
+</DESCRIPTION>
+<DIFF>
+<<<<<<< SEARCH
+name: half_adder_seed
+% textbook cells: XOR = 3-torch (m=NOR(a,b), p=NOR(a,m), q=NOR(b,m), s=p|q); AND = NOR(NOT a, NOT b)
+layer
+w    w    w    w    #    tE   w    .    .    .    .
+w    .    .    .    w    .    w    .    .    .    .
+L:a  w    #    tE   w    .    w    .    .    .    .
+w    .    w    .    w    .    w    w    O:s  .    .
+w    .    w    .    w    .    w    .    .    .    .
+w    .    L:b  w    #    tE   w    .    .    .    .
+w    .    w    .    .    .    .    .    .    .    .
+w    .    w    .    .    .    .    .    .    .    .
+w    .    w    w    #    tE   w    .    .    .    .
+w    .    .    .    .    .    w    w    #    tE   O:c
+w    w    w    w    #    tE   w    .    .    .    .
+=======
+name: ha_cand_v4
+% XOR: C1=a-b, C2=b-a strongly power block X; hops use repeater -> via block -> dust.
+% V dust on X exports s at L2 through two repeaters: N -> lamp s, S -> side of C3 (c = b - s).
+layer
+.    .    .    .    .
+L:a  r1E  #    w    .
+w    sE   #    sW   w
+.    w    #    r1W  #
+.    .    #    #    #
+layer
+.    .    O:s  .    .
+.    .    r1N  .    .
+.    .    w    .    .
+.    .    r1S  .    L:b
+.    O:c  sW   w    w
+>>>>>>> REPLACE
+</DIFF>

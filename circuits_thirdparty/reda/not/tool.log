@@ -1,0 +1,14 @@
+wrote output/not1.blocks.txt
+wrote output/not1.pinout.json
+circuit: not1
+bounding box: 16 x 5 x 18
+non-air blocks: 12
+gate count: 1
+wrote output/not1.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a            (13, 1, 15)
+  outputs (lamp, unless pinned):
+    y            (11, 0, 11)
+exit=0 seconds=11 top=not1

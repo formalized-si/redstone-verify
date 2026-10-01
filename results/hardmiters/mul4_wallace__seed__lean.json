@@ -1,0 +1,44 @@
+{
+ "layout": "circuits/mul4/seed.rsl",
+ "spec": "circuits/mul4_wallace/spec.v",
+ "top": "mul4_wallace",
+ "cap_s": 600,
+ "load_start": [
+  8.2,
+  5.9,
+  4.2
+ ],
+ "date": "2026-09-28 20:16",
+ "extract_s": 0.101,
+ "blocks": 4386,
+ "volume": 51500,
+ "bbox": [
+  125,
+  4,
+  103
+ ],
+ "inputs": 8,
+ "outputs": 8,
+ "graph_nodes": 2198,
+ "components": 342,
+ "nodes_non_wire": 358,
+ "critical_path_rt": 47,
+ "layout_sha256": "8f437879d068ce44dd07d60080bb1f060655e370fae587978c0d60d8a2be72cf",
+ "spec_sha256": "deac71fa8429af5b4287be3ce46e167afeb426d2529b249b0f4f78e90b6ad07c",
+ "lean": {
+  "s": 197.211,
+  "cpu": 201.075,
+  "kernel_route": true,
+  "simp_s": 52.7,
+  "tactic_s": 16.8,
+  "kernel_s": 136.0,
+  "verdict": "proved"
+ },
+ "load_end": [
+  24.6,
+  16.6,
+  8.9
+ ],
+ "skipped": {},
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

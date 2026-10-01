@@ -1,0 +1,142 @@
+{
+  "state": "complete",
+  "pid": 1404870,
+  "started": 1790786810.1142502,
+  "steps": [
+    {
+      "name": "build",
+      "command": [
+        "docker",
+        "build",
+        "--platform",
+        "linux/amd64",
+        "--build-arg",
+        "BUILD_JOBS=8",
+        "-f",
+        "artifact/Dockerfile",
+        "-t",
+        "redstone-artifact-check:7594bdbed54d",
+        "."
+      ],
+      "started": 1790786810.7532973,
+      "returncode": 0,
+      "elapsed_s": 183.2798833847046
+    },
+    {
+      "name": "image",
+      "command": [
+        "docker",
+        "image",
+        "inspect",
+        "redstone-artifact-check:7594bdbed54d"
+      ],
+      "started": 1790786994.0335817,
+      "returncode": 0,
+      "elapsed_s": 0.03766226768493652
+    },
+    {
+      "name": "base-image",
+      "command": [
+        "docker",
+        "image",
+        "inspect",
+        "ubuntu:22.04"
+      ],
+      "started": 1790786994.0714867,
+      "returncode": 0,
+      "elapsed_s": 0.03647136688232422
+    },
+    {
+      "name": "smoke",
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--platform",
+        "linux/amd64",
+        "--network",
+        "none",
+        "redstone-artifact-check:7594bdbed54d",
+        "sh",
+        "artifact/smoke.sh"
+      ],
+      "started": 1790786994.1082582,
+      "returncode": 0,
+      "elapsed_s": 46.24960374832153
+    },
+    {
+      "name": "bundles",
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--platform",
+        "linux/amd64",
+        "--network",
+        "none",
+        "--mount",
+        "type=bind,source=<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles,target=/bundles,readonly",
+        "-e",
+        "CAKE_LPR=/artifact/third_party/cake_lpr/cake_lpr",
+        "redstone-artifact-check:7594bdbed54d",
+        "sh",
+        "/bundles/check_all.sh"
+      ],
+      "started": 1790787040.358961,
+      "returncode": 0,
+      "elapsed_s": 17.706828832626343
+    },
+    {
+      "name": "bundle-encodings",
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--platform",
+        "linux/amd64",
+        "--network",
+        "none",
+        "--mount",
+        "type=bind,source=<host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles,target=/bundles,readonly",
+        "-e",
+        "CAKE_LPR=/artifact/third_party/cake_lpr/cake_lpr",
+        "redstone-artifact-check:7594bdbed54d",
+        "sh",
+        "-c",
+        "set -eu; for p in /bundles/*/check.sh; do sh \"$p\" --encoding; done"
+      ],
+      "started": 1790787058.0662768,
+      "returncode": 0,
+      "elapsed_s": 23.036173820495605
+    },
+    {
+      "name": "packages",
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--platform",
+        "linux/amd64",
+        "--network",
+        "none",
+        "redstone-artifact-check:7594bdbed54d",
+        "cat",
+        "/opt/tool-sources/debian-packages.txt",
+        "/opt/tool-sources/python-packages.txt"
+      ],
+      "started": 1790787081.1029007,
+      "returncode": 0,
+      "elapsed_s": 0.2449784278869629
+    }
+  ],
+  "runner_sha256": "8a0914b3627b4fa2d8fd38e84aafc76d4bb22c551ea2a59c739967cb9b6dcb11",
+  "source": {
+    "revision": "cb952bd19dc1fd54a0c492b233c1e70c2fc4ad73",
+    "release": false,
+    "full_bundles_included": true,
+    "note": "File hashes identify this archive; source files are read from the current tracked working tree."
+  },
+  "manifest_sha256": "7594bdbed54d943b66be5741f87b7b382f5a90fa785db629d4b3b79297208360",
+  "image": "redstone-artifact-check:7594bdbed54d",
+  "finished": 1790787081.3483293
+}

@@ -1,0 +1,50 @@
+{
+ "seq/rs_latch.rsl rsLatch redstone": {
+  "runs": 75,
+  "ok": 75,
+  "checked_holds": 1032,
+  "first_bad": null
+ },
+ "seq/rs_latch.rsl rsLatchFull redstone": {
+  "runs": 150,
+  "ok": 150,
+  "checked_holds": 2062,
+  "first_bad": null
+ },
+ "seq/rs_latch.rsl rsLatch redpiler": {
+  "runs": 75,
+  "ok": 75,
+  "checked_holds": 1032,
+  "first_bad": null
+ },
+ "seq/rs_latch.rsl rsLatchFull redpiler": {
+  "runs": 150,
+  "ok": 150,
+  "checked_holds": 2062,
+  "first_bad": null
+ },
+ "seq/tff.rsl tff redstone": {
+  "runs": 150,
+  "ok": 150,
+  "checked_holds": 1441,
+  "first_bad": null
+ },
+ "seq/tff.rsl tff redpiler": {
+  "runs": 150,
+  "ok": 150,
+  "checked_holds": 1441,
+  "first_bad": null
+ },
+ "seq/counter2.rsl counter2 redstone": {
+  "runs": 150,
+  "ok": 150,
+  "checked_holds": 766,
+  "first_bad": null
+ },
+ "seq/counter2.rsl counter2 redpiler": {
+  "runs": 150,
+  "ok": 150,
+  "checked_holds": 766,
+  "first_bad": null
+ }
+}

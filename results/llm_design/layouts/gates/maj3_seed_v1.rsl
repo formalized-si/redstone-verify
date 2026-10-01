@@ -1,0 +1,11 @@
+name: maj3_seed
+% textbook: y = NOR(NOR(a,b), NOR(a,c), NOR(b,c)) ; levers on a ring, NOR torches face the centre block
+layer
+.    .    w    w    w    w    L:a  w    w    w    w    .    .
+.    .    w    .    .    .    .    .    .    .    w    .    .
+.    .    w    .    .    .    O:y  .    .    .    w    .    .
+.    .    w    .    .    .    tN   .    .    .    w    .    .
+L:b  w    #    tE   w    w    #    w    w    tW   #    w    L:c
+w    .    .    .    .    .    w    .    .    .    .    .    w
+w    .    .    .    .    .    tN   .    .    .    .    .    w
+w    w    w    w    w    w    #    w    w    w    w    w    w

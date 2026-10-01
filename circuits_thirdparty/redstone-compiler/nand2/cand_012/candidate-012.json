@@ -1,0 +1,66 @@
+{
+  "blocked_cells": [],
+  "format": "redstone-compiler.candidate.v1",
+  "id": "fnv1a64:14c46b9dbc4fa4b3",
+  "module_name": "nand2",
+  "ports": [
+    {
+      "access_points": [
+        [
+          0,
+          12,
+          2
+        ]
+      ],
+      "connection": "input_diode",
+      "direction": "input",
+      "name": "a",
+      "position": [
+        0,
+        12,
+        2
+      ],
+      "route_position": null
+    },
+    {
+      "access_points": [
+        [
+          0,
+          6,
+          4
+        ]
+      ],
+      "connection": "input_diode",
+      "direction": "input",
+      "name": "b",
+      "position": [
+        0,
+        6,
+        4
+      ],
+      "route_position": null
+    },
+    {
+      "access_points": [
+        [
+          1,
+          8,
+          4
+        ]
+      ],
+      "connection": "direct",
+      "direction": "output",
+      "name": "y",
+      "position": [
+        1,
+        8,
+        4
+      ],
+      "route_position": [
+        1,
+        8,
+        4
+      ]
+    }
+  ]
+}

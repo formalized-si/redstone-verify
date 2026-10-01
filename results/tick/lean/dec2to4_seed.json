@@ -1,0 +1,67 @@
+{
+  "layout": "circuits/dec2to4/seed.rsl",
+  "name": "dec2to4__seed",
+  "nodes": 14,
+  "T_bound": 4,
+  "settle": {
+    "T": 4,
+    "proved": true,
+    "seconds": 92.26
+  },
+  "glitch": {
+    "y0": {
+      "glitch_free": true
+    },
+    "y1": {
+      "glitch_free": false,
+      "error": "The prover found a potentially spurious counterexample:",
+      "old": 3,
+      "new": 0,
+      "witness_theorem": true,
+      "witness_seconds": 33.48,
+      "lean_trace": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "engine_trace": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "y2": {
+      "glitch_free": false,
+      "error": "The prover found a potentially spurious counterexample:",
+      "old": 3,
+      "new": 0,
+      "witness_theorem": true,
+      "witness_seconds": 28.59,
+      "lean_trace": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "engine_trace": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "y3": {
+      "glitch_free": true
+    }
+  }
+}

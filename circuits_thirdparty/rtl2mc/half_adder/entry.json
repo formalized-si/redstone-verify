@@ -1,0 +1,9 @@
+{
+ "tool": "rtl2mc",
+ "kind": "compiled",
+ "spec": "circuits/half_adder/spec.v",
+ "top": "half_adder",
+ "circuit": "half_adder",
+ "tool_input": "circuits_thirdparty/rtl2mc/half_adder/tool_input.v",
+ "io": "tool source/output positions"
+}

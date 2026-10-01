@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/dec2to4/spec.v",
+ "top": "dec2to4",
+ "circuit": "dec2to4",
+ "tool_input": "circuits_thirdparty/reda/dec2to4/tool_input.v",
+ "io": "tool pinout"
+}

@@ -1,0 +1,23 @@
+{
+ "layout": "<host-home>/wt/t/circuits_thirdparty/reda/xnor2/layout.rsi",
+ "spec": "<host-home>/wt/t/circuits/xnor2/spec.v",
+ "stages": {
+  "extract": {
+   "ok": false,
+   "msg": "Error: bad import:\n  RedstoneWire(RedstoneWire { north: Side, south: Side, east: Side, west: Side, power: 0 }) at BlockPos { x: 26, y: 3, z: 28 } needs a full block at [26, 2, 28]",
+   "time_s": 0.0045
+  }
+ },
+ "verdict": "REJECT",
+ "import_stats": null,
+ "entry": {
+  "tool": "reda",
+  "kind": "compiled",
+  "spec": "circuits/xnor2/spec.v",
+  "top": "xnor2",
+  "circuit": "xnor2",
+  "tool_input": "circuits_thirdparty/reda/xnor2/tool_input.v",
+  "io": "tool pinout"
+ },
+ "wall_s": 0.11
+}

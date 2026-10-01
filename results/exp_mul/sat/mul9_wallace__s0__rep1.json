@@ -1,0 +1,48 @@
+{
+ "top": "mul9_wallace",
+ "fam": "wallace",
+ "n": 9,
+ "inputs": 18,
+ "seed": 0,
+ "tag": "rep1",
+ "date": "2026-09-29 12:31:25",
+ "cnf_vars": 434690,
+ "cnf_clauses": 1227623,
+ "miter_cnf_sha256": "6d648e794fb113f1fac5681e296671251d622457eb4ea6d7c6a3b8e9d45178f6",
+ "cpu_affinity": [
+  0
+ ],
+ "load_start": [
+  13.67,
+  12.89,
+  10.1
+ ],
+ "lrat_bytes": 674809911,
+ "lrat_lines": 2679226,
+ "verdict": "unsat",
+ "step": "done",
+ "steps": {
+  "cadical": {
+   "rc": 20,
+   "s": 44.148,
+   "cpu": 44.129,
+   "cpu_over_wall": 1.0,
+   "timeout": false,
+   "killed_other": false,
+   "load1_start": 13.67,
+   "load1_end": 14.9,
+   "load1_max": 16.11,
+   "load1_mean": 15.18,
+   "other_runnable_max": 14,
+   "other_runnable_mean": 12.67
+  }
+ },
+ "cpu": {
+  "cadical": 44.129
+ },
+ "load_end": [
+  14.9,
+  13.42,
+  10.43
+ ]
+}

@@ -1,0 +1,14 @@
+name: maj3_cand_hillclimb
+% certified greedy local search from circuits/maj3/cand_comparators.rsl: 30 -> 29 blocks in 1 steps (676 funnel runs)
+layer
+. tW # . .
+. r1S sS r1W tN
+# sE O:y sW #
+tS . . r1N .
+w w w # .
+layer
+. . L:b . .
+. . . . .
+L:a . . . L:c
+. . . . .
+. . . . .

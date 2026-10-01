@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/and24/spec.v",
+ "top": "and24",
+ "circuit": "and24",
+ "tool_input": "circuits_thirdparty/reda/and24/tool_input.v",
+ "io": "tool pinout"
+}

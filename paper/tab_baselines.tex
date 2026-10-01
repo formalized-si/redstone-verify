@@ -1,0 +1,28 @@
+\begin{table}[t]
+\caption{Detection of mutants that the proof refutes, by method. Bus: single-block mutants of the OR-17,
+OR-24 and AND-24 seeds; add31, eq32: the first 60 refuted single-block mutants of the 31-input ripple adder
+and the 32-input equality comparator; ship.: the 48 hand-made mutants. All methods also detect a sample of
+210 refuted mutants of the $\le$5-input circuits. Engine methods run on the vanilla-port engine. Structured:
+all-zero, all-one, walking one and walking zero ($2n{+}2$ vectors). Co-simulation: the structured set, then
+4096 random vectors. Median time per mutant, single runs on an Apple M4 under load.}
+\label{tab:baselines}
+\centering\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{detected} & \multicolumn{2}{c}{median s} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-7}
+method & bus & add31 & eq32 & ship. & bus & 31--32 \\
+ & 289 & 60 & 60 & 48 & & \\
+\midrule
+4096 random (engine) & 125 & 60 & 13 & 34 & 2.0 & 18--47 \\
+0, 1, walking 1/0 (engine) & 289 & 58 & 60 & 48 & 0.08 & 0.13--0.28 \\
++ 2-hot/2-cold (engine) & 289 & 60 & 60 & 48 & 0.18 & 3.2--6.7 \\
+co-simulation: both sets & 289 & 60 & 60 & 48 & 2.0 & 17--49 \\
+bit-parallel enum. (model) & 289 & 60 & 60 & 48 & 0.01 & 0.42--1.0 \\
+ABC \texttt{\&cec} (unverified) & 289 & 60 & 60 & 48 & 0.06 & 0.07--0.10 \\
+SAT proof (Yosys) & 289 & 60 & 60 & 48 & 0.08 & 0.59--2.0 \\
+certify: CNF + LRAT & 289 & 60 & 60 & 48 & 0.44 & 2.3--8.2 \\
+\bottomrule
+\end{tabular}
+\end{table}

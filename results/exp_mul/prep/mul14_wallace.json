@@ -1,0 +1,31 @@
+{
+ "top": "mul14_wallace",
+ "fam": "wallace",
+ "n": 14,
+ "date": "2026-09-29 12:55:39",
+ "extract_s": 1.472,
+ "blocks": 61556,
+ "volume": 574940,
+ "bbox": [
+  445,
+  4,
+  323
+ ],
+ "inputs": 28,
+ "outputs": 28,
+ "graph_nodes": 30728,
+ "components": 4842,
+ "nodes_non_wire": 4898,
+ "critical_path_rt": 187,
+ "layout_sha256": "5e5351bf326b85833bc75020608fab43176d20142dfccb9983d9432f0720ddbd",
+ "spec_sha256": "82a9378eba8a97b7fbd1dc21937c9fe25e6ac8e4104420e819c18f239d7bf46d",
+ "yosys_aiger_cpu": 63.106,
+ "aig2cnf_cpu": 5.064,
+ "aig_inputs": 64272,
+ "aig_ands": 1029622,
+ "cnf_vars": 1093895,
+ "cnf_clauses": 3088868,
+ "miter_aag_bytes": 21216271,
+ "miter_aag_sha256": "4e1bb52b94953efa0c0f51501a15deb0da4e5f41494e5508b4bff925f5ecb85a",
+ "miter_cnf_sha256": "095458eeda8165a59bd3fa10e311de8c9a958ea4055b9668b3e7bfb29b930500"
+}

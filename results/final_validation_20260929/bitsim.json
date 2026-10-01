@@ -1,0 +1,2102 @@
+[
+  {
+    "layout": "build/final-scaling-layouts/and4/seed.rsl",
+    "n_inputs": 4,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.0668,
+        0.0648,
+        0.0648,
+        0.067,
+        0.0652
+      ],
+      "bitsim": [
+        0.0026,
+        0.002,
+        0.002,
+        0.002,
+        0.002
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.25,
+        1.07,
+        0.85
+      ],
+      [
+        1.25,
+        1.07,
+        0.85
+      ],
+      [
+        1.25,
+        1.07,
+        0.85
+      ],
+      [
+        1.25,
+        1.07,
+        0.85
+      ],
+      [
+        1.25,
+        1.07,
+        0.85
+      ],
+      [
+        1.25,
+        1.07,
+        0.85
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0218,
+        "aiger_s": 0.0433,
+        "time_s": 0.0652,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 16,
+        "failing_seen": 0,
+        "inputs": 4,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 994,
+        "ands_strashed_cone": 71,
+        "depth": 33,
+        "rows": 16,
+        "aig_build_s": 0.0017,
+        "build_s": 0.0018,
+        "time_s": 0.002
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.0652,
+        "q1": 0.0648,
+        "q3": 0.0668,
+        "iqr": 0.002,
+        "min": 0.0648,
+        "max": 0.067,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.002,
+        "q1": 0.002,
+        "q3": 0.002,
+        "iqr": 0.0,
+        "min": 0.002,
+        "max": 0.0026,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/and8/seed.rsl",
+    "n_inputs": 8,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.0979,
+        0.0962,
+        0.095,
+        0.0945,
+        0.0938
+      ],
+      "bitsim": [
+        0.0041,
+        0.0037,
+        0.0038,
+        0.0037,
+        0.0038
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.23,
+        1.07,
+        0.85
+      ],
+      [
+        1.23,
+        1.07,
+        0.85
+      ],
+      [
+        1.23,
+        1.07,
+        0.85
+      ],
+      [
+        1.23,
+        1.07,
+        0.85
+      ],
+      [
+        1.23,
+        1.07,
+        0.85
+      ],
+      [
+        1.23,
+        1.07,
+        0.85
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0224,
+        "aiger_s": 0.0714,
+        "time_s": 0.0938,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 256,
+        "failing_seen": 0,
+        "inputs": 8,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 2017,
+        "ands_strashed_cone": 157,
+        "depth": 72,
+        "rows": 21,
+        "aig_build_s": 0.0033,
+        "build_s": 0.0036,
+        "time_s": 0.0038
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.095,
+        "q1": 0.0945,
+        "q3": 0.0962,
+        "iqr": 0.0017,
+        "min": 0.0938,
+        "max": 0.0979,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0038,
+        "q1": 0.0037,
+        "q3": 0.0038,
+        "iqr": 0.0001,
+        "min": 0.0037,
+        "max": 0.0041,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/and12/seed.rsl",
+    "n_inputs": 12,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.1233,
+        0.1215,
+        0.1214,
+        0.1215,
+        0.121
+      ],
+      "bitsim": [
+        0.0058,
+        0.0055,
+        0.0059,
+        0.0056,
+        0.0056
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.23,
+        1.07,
+        0.85
+      ],
+      [
+        1.23,
+        1.07,
+        0.85
+      ],
+      [
+        1.23,
+        1.07,
+        0.85
+      ],
+      [
+        1.23,
+        1.07,
+        0.85
+      ],
+      [
+        1.23,
+        1.07,
+        0.85
+      ],
+      [
+        1.23,
+        1.07,
+        0.85
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0232,
+        "aiger_s": 0.0978,
+        "time_s": 0.121,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 4096,
+        "failing_seen": 0,
+        "inputs": 12,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 3013,
+        "ands_strashed_cone": 262,
+        "depth": 76,
+        "rows": 25,
+        "aig_build_s": 0.0048,
+        "build_s": 0.0052,
+        "time_s": 0.0056
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.1215,
+        "q1": 0.1214,
+        "q3": 0.1215,
+        "iqr": 0.0001,
+        "min": 0.121,
+        "max": 0.1233,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0056,
+        "q1": 0.0056,
+        "q3": 0.0058,
+        "iqr": 0.0002,
+        "min": 0.0055,
+        "max": 0.0059,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/and16/seed.rsl",
+    "n_inputs": 16,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.1527,
+        0.152,
+        0.1522,
+        0.1523,
+        0.1518
+      ],
+      "bitsim": [
+        0.0077,
+        0.0076,
+        0.0076,
+        0.0076,
+        0.0076
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.21,
+        1.07,
+        0.85
+      ],
+      [
+        1.21,
+        1.07,
+        0.85
+      ],
+      [
+        1.21,
+        1.07,
+        0.85
+      ],
+      [
+        1.21,
+        1.07,
+        0.85
+      ],
+      [
+        1.21,
+        1.07,
+        0.85
+      ],
+      [
+        1.21,
+        1.07,
+        0.85
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0235,
+        "aiger_s": 0.1283,
+        "time_s": 0.1518,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 65536,
+        "failing_seen": 0,
+        "inputs": 16,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 4036,
+        "ands_strashed_cone": 354,
+        "depth": 88,
+        "rows": 30,
+        "aig_build_s": 0.0063,
+        "build_s": 0.0068,
+        "time_s": 0.0076
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.1522,
+        "q1": 0.152,
+        "q3": 0.1523,
+        "iqr": 0.0003,
+        "min": 0.1518,
+        "max": 0.1527,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0076,
+        "q1": 0.0076,
+        "q3": 0.0076,
+        "iqr": 0.0,
+        "min": 0.0076,
+        "max": 0.0077,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/and18/seed.rsl",
+    "n_inputs": 18,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.1707,
+        0.1681,
+        0.168,
+        0.1668,
+        0.1657
+      ],
+      "bitsim": [
+        0.0099,
+        0.0097,
+        0.0093,
+        0.0094,
+        0.0092
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.2,
+        1.06,
+        0.85
+      ],
+      [
+        1.2,
+        1.06,
+        0.85
+      ],
+      [
+        1.2,
+        1.06,
+        0.85
+      ],
+      [
+        1.2,
+        1.06,
+        0.85
+      ],
+      [
+        1.2,
+        1.06,
+        0.85
+      ],
+      [
+        1.2,
+        1.06,
+        0.85
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0239,
+        "aiger_s": 0.1418,
+        "time_s": 0.1657,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 262144,
+        "failing_seen": 0,
+        "inputs": 18,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 4534,
+        "ands_strashed_cone": 407,
+        "depth": 88,
+        "rows": 32,
+        "aig_build_s": 0.0072,
+        "build_s": 0.0077,
+        "time_s": 0.0092
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.168,
+        "q1": 0.1668,
+        "q3": 0.1681,
+        "iqr": 0.0013,
+        "min": 0.1657,
+        "max": 0.1707,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0094,
+        "q1": 0.0093,
+        "q3": 0.0097,
+        "iqr": 0.0004,
+        "min": 0.0092,
+        "max": 0.0099,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/and20/seed.rsl",
+    "n_inputs": 20,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.1811,
+        0.1864,
+        0.1851,
+        0.1876,
+        0.1813
+      ],
+      "bitsim": [
+        0.0146,
+        0.0148,
+        0.0137,
+        0.018,
+        0.0134
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.2,
+        1.06,
+        0.85
+      ],
+      [
+        1.2,
+        1.06,
+        0.85
+      ],
+      [
+        1.2,
+        1.06,
+        0.85
+      ],
+      [
+        1.2,
+        1.06,
+        0.85
+      ],
+      [
+        1.2,
+        1.06,
+        0.85
+      ],
+      [
+        1.2,
+        1.06,
+        0.85
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0244,
+        "aiger_s": 0.1569,
+        "time_s": 0.1813,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 1048576,
+        "failing_seen": 0,
+        "inputs": 20,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 5032,
+        "ands_strashed_cone": 453,
+        "depth": 88,
+        "rows": 34,
+        "aig_build_s": 0.008,
+        "build_s": 0.0086,
+        "time_s": 0.0134
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.1851,
+        "q1": 0.1813,
+        "q3": 0.1864,
+        "iqr": 0.0051,
+        "min": 0.1811,
+        "max": 0.1876,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0146,
+        "q1": 0.0137,
+        "q3": 0.0148,
+        "iqr": 0.0011,
+        "min": 0.0134,
+        "max": 0.018,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/and22/seed.rsl",
+    "n_inputs": 22,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.2008,
+        0.2022,
+        0.2026,
+        0.2044,
+        0.1991
+      ],
+      "bitsim": [
+        0.0283,
+        0.0274,
+        0.0267,
+        0.0273,
+        0.0272
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.18,
+        1.06,
+        0.86
+      ],
+      [
+        1.18,
+        1.06,
+        0.86
+      ],
+      [
+        1.18,
+        1.06,
+        0.86
+      ],
+      [
+        1.18,
+        1.06,
+        0.86
+      ],
+      [
+        1.18,
+        1.06,
+        0.86
+      ],
+      [
+        1.18,
+        1.06,
+        0.86
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0246,
+        "aiger_s": 0.1745,
+        "time_s": 0.1991,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 4194304,
+        "failing_seen": 0,
+        "inputs": 22,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 5557,
+        "ands_strashed_cone": 489,
+        "depth": 96,
+        "rows": 36,
+        "aig_build_s": 0.0089,
+        "build_s": 0.0096,
+        "time_s": 0.0272
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.2022,
+        "q1": 0.2008,
+        "q3": 0.2026,
+        "iqr": 0.0018,
+        "min": 0.1991,
+        "max": 0.2044,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0273,
+        "q1": 0.0272,
+        "q3": 0.0274,
+        "iqr": 0.0002,
+        "min": 0.0267,
+        "max": 0.0283,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/and24/seed.rsl",
+    "n_inputs": 24,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.2179,
+        0.2175,
+        0.2175,
+        0.2214,
+        0.2176
+      ],
+      "bitsim": [
+        0.0842,
+        0.082,
+        0.0821,
+        0.082,
+        0.0821
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.17,
+        1.06,
+        0.86
+      ],
+      [
+        1.17,
+        1.06,
+        0.86
+      ],
+      [
+        1.17,
+        1.06,
+        0.86
+      ],
+      [
+        1.17,
+        1.06,
+        0.86
+      ],
+      [
+        1.17,
+        1.06,
+        0.86
+      ],
+      [
+        1.17,
+        1.06,
+        0.86
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0246,
+        "aiger_s": 0.193,
+        "time_s": 0.2176,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 16777216,
+        "failing_seen": 0,
+        "inputs": 24,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 6055,
+        "ands_strashed_cone": 536,
+        "depth": 100,
+        "rows": 38,
+        "aig_build_s": 0.0098,
+        "build_s": 0.0106,
+        "time_s": 0.0821
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.2176,
+        "q1": 0.2175,
+        "q3": 0.2179,
+        "iqr": 0.0004,
+        "min": 0.2175,
+        "max": 0.2214,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0821,
+        "q1": 0.082,
+        "q3": 0.0821,
+        "iqr": 0.0001,
+        "min": 0.082,
+        "max": 0.0842,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/and28/seed.rsl",
+    "n_inputs": 28,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.2491,
+        0.2327,
+        0.2315,
+        0.231,
+        0.2316
+      ],
+      "bitsim": [
+        1.3307,
+        1.3611,
+        1.3467,
+        1.344,
+        1.3401
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.15,
+        1.06,
+        0.86
+      ],
+      [
+        1.15,
+        1.06,
+        0.86
+      ],
+      [
+        1.15,
+        1.06,
+        0.86
+      ],
+      [
+        1.14,
+        1.06,
+        0.86
+      ],
+      [
+        1.14,
+        1.06,
+        0.86
+      ],
+      [
+        1.14,
+        1.06,
+        0.86
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0253,
+        "aiger_s": 0.2064,
+        "time_s": 0.2316,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 268435456,
+        "failing_seen": 0,
+        "inputs": 28,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 6942,
+        "ands_strashed_cone": 642,
+        "depth": 100,
+        "rows": 42,
+        "aig_build_s": 0.011,
+        "build_s": 0.0119,
+        "time_s": 1.3401
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.2316,
+        "q1": 0.2315,
+        "q3": 0.2327,
+        "iqr": 0.0012,
+        "min": 0.231,
+        "max": 0.2491,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 1.344,
+        "q1": 1.3401,
+        "q3": 1.3467,
+        "iqr": 0.0066,
+        "min": 1.3307,
+        "max": 1.3611,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/and32/seed.rsl",
+    "n_inputs": 32,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.2672,
+        0.2693,
+        0.2728,
+        0.2711,
+        0.2685
+      ],
+      "bitsim": [
+        23.8023,
+        24.1934,
+        24.1825,
+        24.1711,
+        24.1801
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.13,
+        1.06,
+        0.86
+      ],
+      [
+        1.16,
+        1.07,
+        0.87
+      ],
+      [
+        1.11,
+        1.06,
+        0.88
+      ],
+      [
+        1.07,
+        1.06,
+        0.88
+      ],
+      [
+        1.05,
+        1.05,
+        0.88
+      ],
+      [
+        1.03,
+        1.05,
+        0.89
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0267,
+        "aiger_s": 0.2418,
+        "time_s": 0.2685,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 4294967296,
+        "failing_seen": 0,
+        "inputs": 32,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 8074,
+        "ands_strashed_cone": 739,
+        "depth": 112,
+        "rows": 46,
+        "aig_build_s": 0.0137,
+        "build_s": 0.0147,
+        "time_s": 24.1801
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.2693,
+        "q1": 0.2685,
+        "q3": 0.2711,
+        "iqr": 0.0026,
+        "min": 0.2672,
+        "max": 0.2728,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 24.1801,
+        "q1": 24.1711,
+        "q3": 24.1825,
+        "iqr": 0.0114,
+        "min": 23.8023,
+        "max": 24.1934,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/or4/seed.rsl",
+    "n_inputs": 4,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.0641,
+        0.063,
+        0.0627,
+        0.0621,
+        0.0627
+      ],
+      "bitsim": [
+        0.002,
+        0.0019,
+        0.0017,
+        0.0018,
+        0.0019
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.03,
+        1.05,
+        0.89
+      ],
+      [
+        1.03,
+        1.05,
+        0.89
+      ],
+      [
+        1.03,
+        1.05,
+        0.89
+      ],
+      [
+        1.03,
+        1.05,
+        0.89
+      ],
+      [
+        1.03,
+        1.05,
+        0.89
+      ],
+      [
+        1.03,
+        1.05,
+        0.89
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0217,
+        "aiger_s": 0.0409,
+        "time_s": 0.0627,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 16,
+        "failing_seen": 0,
+        "inputs": 4,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 859,
+        "ands_strashed_cone": 60,
+        "depth": 31,
+        "rows": 16,
+        "aig_build_s": 0.0016,
+        "build_s": 0.0017,
+        "time_s": 0.0019
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.0627,
+        "q1": 0.0627,
+        "q3": 0.063,
+        "iqr": 0.0003,
+        "min": 0.0621,
+        "max": 0.0641,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0019,
+        "q1": 0.0018,
+        "q3": 0.0019,
+        "iqr": 0.0001,
+        "min": 0.0017,
+        "max": 0.002,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/or8/seed.rsl",
+    "n_inputs": 8,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.0866,
+        0.0853,
+        0.0847,
+        0.086,
+        0.0867
+      ],
+      "bitsim": [
+        0.0037,
+        0.0035,
+        0.0033,
+        0.0035,
+        0.0036
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.03,
+        1.05,
+        0.89
+      ],
+      [
+        1.03,
+        1.05,
+        0.89
+      ],
+      [
+        1.03,
+        1.05,
+        0.89
+      ],
+      [
+        1.03,
+        1.05,
+        0.89
+      ],
+      [
+        1.03,
+        1.05,
+        0.89
+      ],
+      [
+        1.03,
+        1.05,
+        0.89
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0218,
+        "aiger_s": 0.0648,
+        "time_s": 0.0867,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 256,
+        "failing_seen": 0,
+        "inputs": 8,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 1747,
+        "ands_strashed_cone": 157,
+        "depth": 71,
+        "rows": 21,
+        "aig_build_s": 0.003,
+        "build_s": 0.0033,
+        "time_s": 0.0036
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.086,
+        "q1": 0.0853,
+        "q3": 0.0866,
+        "iqr": 0.0013,
+        "min": 0.0847,
+        "max": 0.0867,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0035,
+        "q1": 0.0035,
+        "q3": 0.0036,
+        "iqr": 0.0001,
+        "min": 0.0033,
+        "max": 0.0037,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/or12/seed.rsl",
+    "n_inputs": 12,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.1108,
+        0.1136,
+        0.1106,
+        0.1108,
+        0.1104
+      ],
+      "bitsim": [
+        0.0054,
+        0.0053,
+        0.0053,
+        0.0053,
+        0.0053
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.03,
+        1.05,
+        0.89
+      ],
+      [
+        1.03,
+        1.05,
+        0.89
+      ],
+      [
+        1.11,
+        1.06,
+        0.9
+      ],
+      [
+        1.11,
+        1.06,
+        0.9
+      ],
+      [
+        1.11,
+        1.06,
+        0.9
+      ],
+      [
+        1.11,
+        1.06,
+        0.9
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.023,
+        "aiger_s": 0.0874,
+        "time_s": 0.1104,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 4096,
+        "failing_seen": 0,
+        "inputs": 12,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 2635,
+        "ands_strashed_cone": 257,
+        "depth": 111,
+        "rows": 25,
+        "aig_build_s": 0.0045,
+        "build_s": 0.0049,
+        "time_s": 0.0053
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.1108,
+        "q1": 0.1106,
+        "q3": 0.1108,
+        "iqr": 0.0002,
+        "min": 0.1104,
+        "max": 0.1136,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0053,
+        "q1": 0.0053,
+        "q3": 0.0053,
+        "iqr": 0.0,
+        "min": 0.0053,
+        "max": 0.0054,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/or16/seed.rsl",
+    "n_inputs": 16,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.1307,
+        0.1293,
+        0.1311,
+        0.1294,
+        0.1287
+      ],
+      "bitsim": [
+        0.007,
+        0.0068,
+        0.0069,
+        0.007,
+        0.0069
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.11,
+        1.06,
+        0.9
+      ],
+      [
+        1.11,
+        1.06,
+        0.9
+      ],
+      [
+        1.11,
+        1.06,
+        0.9
+      ],
+      [
+        1.11,
+        1.06,
+        0.9
+      ],
+      [
+        1.11,
+        1.06,
+        0.9
+      ],
+      [
+        1.11,
+        1.06,
+        0.9
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0228,
+        "aiger_s": 0.1059,
+        "time_s": 0.1287,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 65536,
+        "failing_seen": 0,
+        "inputs": 16,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 3414,
+        "ands_strashed_cone": 326,
+        "depth": 142,
+        "rows": 29,
+        "aig_build_s": 0.0057,
+        "build_s": 0.0062,
+        "time_s": 0.0069
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.1294,
+        "q1": 0.1293,
+        "q3": 0.1307,
+        "iqr": 0.0014,
+        "min": 0.1287,
+        "max": 0.1311,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0069,
+        "q1": 0.0069,
+        "q3": 0.007,
+        "iqr": 0.0001,
+        "min": 0.0068,
+        "max": 0.007,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/or18/seed.rsl",
+    "n_inputs": 18,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.145,
+        0.1451,
+        0.1439,
+        0.1457,
+        0.1435
+      ],
+      "bitsim": [
+        0.0085,
+        0.0084,
+        0.0084,
+        0.0085,
+        0.0085
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.11,
+        1.06,
+        0.9
+      ],
+      [
+        1.11,
+        1.06,
+        0.9
+      ],
+      [
+        1.11,
+        1.06,
+        0.9
+      ],
+      [
+        1.11,
+        1.06,
+        0.9
+      ],
+      [
+        1.1,
+        1.06,
+        0.9
+      ],
+      [
+        1.1,
+        1.06,
+        0.9
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0227,
+        "aiger_s": 0.1208,
+        "time_s": 0.1435,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 262144,
+        "failing_seen": 0,
+        "inputs": 18,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 3858,
+        "ands_strashed_cone": 381,
+        "depth": 146,
+        "rows": 31,
+        "aig_build_s": 0.0066,
+        "build_s": 0.0072,
+        "time_s": 0.0085
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.145,
+        "q1": 0.1439,
+        "q3": 0.1451,
+        "iqr": 0.0012,
+        "min": 0.1435,
+        "max": 0.1457,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0085,
+        "q1": 0.0084,
+        "q3": 0.0085,
+        "iqr": 0.0001,
+        "min": 0.0084,
+        "max": 0.0085,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/or20/seed.rsl",
+    "n_inputs": 20,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.1581,
+        0.1584,
+        0.1562,
+        0.1568,
+        0.1544
+      ],
+      "bitsim": [
+        0.0124,
+        0.0126,
+        0.0125,
+        0.0124,
+        0.0125
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.1,
+        1.06,
+        0.9
+      ],
+      [
+        1.1,
+        1.06,
+        0.9
+      ],
+      [
+        1.1,
+        1.06,
+        0.9
+      ],
+      [
+        1.1,
+        1.06,
+        0.9
+      ],
+      [
+        1.1,
+        1.06,
+        0.9
+      ],
+      [
+        1.1,
+        1.06,
+        0.9
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0235,
+        "aiger_s": 0.1308,
+        "time_s": 0.1544,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 1048576,
+        "failing_seen": 0,
+        "inputs": 20,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 4302,
+        "ands_strashed_cone": 417,
+        "depth": 146,
+        "rows": 33,
+        "aig_build_s": 0.0072,
+        "build_s": 0.0079,
+        "time_s": 0.0125
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.1568,
+        "q1": 0.1562,
+        "q3": 0.1581,
+        "iqr": 0.0019,
+        "min": 0.1544,
+        "max": 0.1584,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0125,
+        "q1": 0.0124,
+        "q3": 0.0125,
+        "iqr": 0.0001,
+        "min": 0.0124,
+        "max": 0.0126,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/or22/seed.rsl",
+    "n_inputs": 22,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.1685,
+        0.1697,
+        0.1696,
+        0.1689,
+        0.1685
+      ],
+      "bitsim": [
+        0.0261,
+        0.0265,
+        0.0264,
+        0.0263,
+        0.0264
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.1,
+        1.06,
+        0.9
+      ],
+      [
+        1.17,
+        1.08,
+        0.9
+      ],
+      [
+        1.17,
+        1.08,
+        0.9
+      ],
+      [
+        1.17,
+        1.08,
+        0.9
+      ],
+      [
+        1.17,
+        1.08,
+        0.9
+      ],
+      [
+        1.17,
+        1.08,
+        0.9
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0235,
+        "aiger_s": 0.1451,
+        "time_s": 0.1685,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 4194304,
+        "failing_seen": 0,
+        "inputs": 22,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 4746,
+        "ands_strashed_cone": 483,
+        "depth": 146,
+        "rows": 36,
+        "aig_build_s": 0.0081,
+        "build_s": 0.0088,
+        "time_s": 0.0264
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.1689,
+        "q1": 0.1685,
+        "q3": 0.1696,
+        "iqr": 0.0011,
+        "min": 0.1685,
+        "max": 0.1697,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0264,
+        "q1": 0.0263,
+        "q3": 0.0264,
+        "iqr": 0.0001,
+        "min": 0.0261,
+        "max": 0.0265,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/or24/seed.rsl",
+    "n_inputs": 24,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.1894,
+        0.1884,
+        0.1856,
+        0.1866,
+        0.1849
+      ],
+      "bitsim": [
+        0.0812,
+        0.0827,
+        0.0826,
+        0.0824,
+        0.081
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.17,
+        1.08,
+        0.9
+      ],
+      [
+        1.17,
+        1.08,
+        0.9
+      ],
+      [
+        1.17,
+        1.08,
+        0.9
+      ],
+      [
+        1.17,
+        1.08,
+        0.9
+      ],
+      [
+        1.17,
+        1.08,
+        0.9
+      ],
+      [
+        1.17,
+        1.08,
+        0.9
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0235,
+        "aiger_s": 0.1614,
+        "time_s": 0.1849,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 16777216,
+        "failing_seen": 0,
+        "inputs": 24,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 5190,
+        "ands_strashed_cone": 529,
+        "depth": 146,
+        "rows": 38,
+        "aig_build_s": 0.0087,
+        "build_s": 0.0095,
+        "time_s": 0.081
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.1866,
+        "q1": 0.1856,
+        "q3": 0.1884,
+        "iqr": 0.0028,
+        "min": 0.1849,
+        "max": 0.1894,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 0.0824,
+        "q1": 0.0812,
+        "q3": 0.0826,
+        "iqr": 0.0014,
+        "min": 0.081,
+        "max": 0.0827,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/or28/seed.rsl",
+    "n_inputs": 28,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.2024,
+        0.2062,
+        0.2068,
+        0.2056,
+        0.206
+      ],
+      "bitsim": [
+        1.2915,
+        1.3199,
+        1.3169,
+        1.2916,
+        1.2987
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.16,
+        1.08,
+        0.9
+      ],
+      [
+        1.16,
+        1.08,
+        0.9
+      ],
+      [
+        1.16,
+        1.08,
+        0.9
+      ],
+      [
+        1.14,
+        1.07,
+        0.91
+      ],
+      [
+        1.14,
+        1.07,
+        0.91
+      ],
+      [
+        1.14,
+        1.07,
+        0.91
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0237,
+        "aiger_s": 0.1823,
+        "time_s": 0.206,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 268435456,
+        "failing_seen": 0,
+        "inputs": 28,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 5833,
+        "ands_strashed_cone": 622,
+        "depth": 146,
+        "rows": 42,
+        "aig_build_s": 0.0099,
+        "build_s": 0.0108,
+        "time_s": 1.2987
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.206,
+        "q1": 0.2056,
+        "q3": 0.2062,
+        "iqr": 0.0006,
+        "min": 0.2024,
+        "max": 0.2068,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 1.2987,
+        "q1": 1.2916,
+        "q3": 1.3169,
+        "iqr": 0.0253,
+        "min": 1.2915,
+        "max": 1.3199,
+        "n": 5
+      }
+    }
+  },
+  {
+    "layout": "build/final-scaling-layouts/or32/seed.rsl",
+    "n_inputs": 32,
+    "funnel_verdict": "ACCEPT",
+    "samples": {
+      "frontend": [
+        0.2335,
+        0.239,
+        0.2393,
+        0.2368,
+        0.2386
+      ],
+      "bitsim": [
+        22.9557,
+        22.9587,
+        22.9681,
+        23.416,
+        22.9591
+      ]
+    },
+    "verdicts": {
+      "frontend": [
+        "-"
+      ],
+      "bitsim": [
+        "pass"
+      ]
+    },
+    "loads": [
+      [
+        1.13,
+        1.07,
+        0.91
+      ],
+      [
+        1.09,
+        1.07,
+        0.91
+      ],
+      [
+        1.06,
+        1.06,
+        0.91
+      ],
+      [
+        1.04,
+        1.05,
+        0.91
+      ],
+      [
+        1.1,
+        1.07,
+        0.92
+      ],
+      [
+        1.07,
+        1.06,
+        0.92
+      ]
+    ],
+    "last": {
+      "frontend": {
+        "extract_s": 0.0243,
+        "aiger_s": 0.2143,
+        "time_s": 0.2386,
+        "verdict": "-"
+      },
+      "bitsim": {
+        "verdict": "pass",
+        "first_cex_aig": null,
+        "first_cex_inputs_on": null,
+        "vectors_enumerated": 4294967296,
+        "failing_seen": 0,
+        "inputs": 32,
+        "free_inputs_in_cone": 0,
+        "ands_certificate_aig": 6857,
+        "ands_strashed_cone": 703,
+        "depth": 158,
+        "rows": 46,
+        "aig_build_s": 0.0113,
+        "build_s": 0.0123,
+        "time_s": 22.9591
+      }
+    },
+    "stats": {
+      "frontend": {
+        "median": 0.2386,
+        "q1": 0.2368,
+        "q3": 0.239,
+        "iqr": 0.0022,
+        "min": 0.2335,
+        "max": 0.2393,
+        "n": 5
+      },
+      "bitsim": {
+        "median": 22.9591,
+        "q1": 22.9587,
+        "q3": 22.9681,
+        "iqr": 0.0094,
+        "min": 22.9557,
+        "max": 23.416,
+        "n": 5
+      }
+    }
+  }
+]

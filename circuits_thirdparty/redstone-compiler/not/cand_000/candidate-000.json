@@ -1,0 +1,48 @@
+{
+  "blocked_cells": [],
+  "format": "redstone-compiler.candidate.v1",
+  "id": "fnv1a64:24363eb176e32b79",
+  "module_name": "not1",
+  "ports": [
+    {
+      "access_points": [
+        [
+          0,
+          5,
+          5
+        ]
+      ],
+      "connection": "direct",
+      "direction": "input",
+      "name": "a",
+      "position": [
+        0,
+        5,
+        5
+      ],
+      "route_position": null
+    },
+    {
+      "access_points": [
+        [
+          1,
+          5,
+          5
+        ]
+      ],
+      "connection": "direct",
+      "direction": "output",
+      "name": "y",
+      "position": [
+        1,
+        5,
+        5
+      ],
+      "route_position": [
+        1,
+        5,
+        5
+      ]
+    }
+  ]
+}

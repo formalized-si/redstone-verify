@@ -1,0 +1,16 @@
+{
+ "start": "circuits/nand2/cand_levers_on_blocks.rsl",
+ "steps": [],
+ "evaluated": 80,
+ "start_blocks": 7,
+ "iters": [
+  {
+   "mutants": 80,
+   "accepted": 2,
+   "smaller": 0
+  }
+ ],
+ "end_blocks": 7,
+ "out": "nand2_from_cand.rsl",
+ "seconds": 6.1
+}

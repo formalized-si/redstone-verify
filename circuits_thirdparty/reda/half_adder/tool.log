@@ -1,0 +1,16 @@
+wrote output/half_adder.blocks.txt
+wrote output/half_adder.pinout.json
+circuit: half_adder
+bounding box: 40 x 6 x 40
+non-air blocks: 208
+gate count: 6
+wrote output/half_adder.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a            (26, 1, 37)
+    b            (29, 1, 34)
+  outputs (lamp, unless pinned):
+    c            (29, 0, 28)
+    s            (29, 0, 23)
+exit=0 seconds=11 top=half_adder

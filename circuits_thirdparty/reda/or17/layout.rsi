@@ -1,0 +1,105 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__or17",
+ "source": {
+  "file": "or17.litematic",
+  "sha256": "34c57e2a02f96efcba3701df93e3a126e984535d4d85434bff3ae8f804c81fa5",
+  "bytes": 2221
+ },
+ "inputs": {
+  "i0": [
+   90,
+   1,
+   73
+  ],
+  "i1": [
+   101,
+   1,
+   89
+  ],
+  "i10": [
+   170,
+   1,
+   89
+  ],
+  "i11": [
+   81,
+   1,
+   90
+  ],
+  "i12": [
+   85,
+   1,
+   90
+  ],
+  "i13": [
+   115,
+   1,
+   90
+  ],
+  "i14": [
+   119,
+   1,
+   90
+  ],
+  "i15": [
+   153,
+   1,
+   88
+  ],
+  "i16": [
+   157,
+   1,
+   88
+  ],
+  "i2": [
+   137,
+   1,
+   89
+  ],
+  "i3": [
+   219,
+   1,
+   90
+  ],
+  "i4": [
+   222,
+   1,
+   90
+  ],
+  "i5": [
+   252,
+   1,
+   91
+  ],
+  "i6": [
+   257,
+   1,
+   90
+  ],
+  "i7": [
+   288,
+   1,
+   89
+  ],
+  "i8": [
+   293,
+   1,
+   90
+  ],
+  "i9": [
+   230,
+   1,
+   89
+  ]
+ },
+ "outputs": {
+  "y": [
+   148,
+   0,
+   48
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v or17` (tool_input.v = circuits/or17/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps).",
+ "data_base64": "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"
+}

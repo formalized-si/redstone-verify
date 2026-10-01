@@ -1,0 +1,55 @@
+{
+ "name": "rc__shipped__and_gate",
+ "inputs": {
+  "a": [
+   0,
+   0,
+   0
+  ],
+  "b": [
+   0,
+   0,
+   2
+  ]
+ },
+ "outputs": {
+  "y": [
+   3,
+   0,
+   1
+  ]
+ },
+ "add_blocks": [
+  [
+   0,
+   -1,
+   0,
+   "minecraft:sandstone"
+  ],
+  [
+   0,
+   -1,
+   2,
+   "minecraft:sandstone"
+  ],
+  [
+   1,
+   -1,
+   0,
+   "minecraft:sandstone"
+  ],
+  [
+   1,
+   -1,
+   2,
+   "minecraft:sandstone"
+  ],
+  [
+   4,
+   -1,
+   1,
+   "minecraft:sandstone"
+  ]
+ ],
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d test/and-gate.nbt: a hand-written mock world from the nbt unit test (not placer output), drawn at y = 0; add_blocks = a sandstone block under each floor component with nothing below. Outputs found by probe search (the tool records none): y: 2 matching positions (chosen [3, 0, 1] redstone_wall_torch; all: [3, 0, 1], [4, 0, 1])"
+}

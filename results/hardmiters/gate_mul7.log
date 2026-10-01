@@ -1,0 +1,12 @@
+== build/m7/mul7/seed.rsl
+  [ok] extract  7313 graph nodes
+  [ok] subset  combinational, supported components
+  [ok] ports  14 inputs, 14 outputs, all 1-bit
+  [ok] prove  SAT: miter output unreachable for all inputs
+  [ok] certify  LRAT proof checked by rup_check, lrat-check, cake_lpr
+  [FAIL] lean  NOT PROVED (bv_decide route): cert.lean:3160:0: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (4000000) has been reached
+  [ok] cosim_redstone  16384 exhaustive vectors, model==engine; engine vs spec: agree
+  [ok] cosim_redpiler  16384 exhaustive vectors, model==engine; engine vs spec: agree
+  metrics: blocks=14628, volume=149396, bbox=[221, 4, 169], components=1146, critical_path_rt={'p0': 5, 'p1': 15, 'p10': 83, 'p11': 86, 'p12': 89, 'p13': 89, 'p2': 26, 'p3': 37, 'p4': 48, 'p5': 59, 'p6': 70, 'p7': 74, 'p8': 77, 'p9': 80}, max_settle_ticks=85, glitches=319244
+== REJECT: build/m7/mul7/seed.rsl
+RC=0

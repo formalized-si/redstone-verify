@@ -1,0 +1,50 @@
+wrote output/add12.blocks.txt
+wrote output/add12.pinout.json
+circuit: add12
+bounding box: 468 x 7 x 1024
+non-air blocks: 93086
+gate count: 222
+wrote output/add12.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a0           (68, 1, 1020)
+    a1           (82, 1, 1020)
+    a10          (96, 1, 1020)
+    a11          (110, 1, 1020)
+    a2           (124, 1, 1020)
+    a3           (138, 1, 1020)
+    a4           (152, 1, 1020)
+    a5           (166, 1, 1020)
+    a6           (180, 1, 1020)
+    a7           (194, 1, 1020)
+    a8           (208, 1, 1020)
+    a9           (222, 1, 1020)
+    b0           (236, 1, 1020)
+    b1           (250, 1, 1020)
+    b10          (264, 1, 1020)
+    b11          (278, 1, 1020)
+    b2           (292, 1, 1020)
+    b3           (306, 1, 1020)
+    b4           (320, 1, 1020)
+    b5           (334, 1, 1020)
+    b6           (348, 1, 1020)
+    b7           (362, 1, 1020)
+    b8           (376, 1, 1020)
+    b9           (390, 1, 1020)
+    cin          (404, 1, 1020)
+  outputs (lamp, unless pinned):
+    cout         (222, 0, 15)
+    s0           (222, 0, 724)
+    s1           (252, 0, 661)
+    s10          (252, 0, 39)
+    s11          (238, 0, 4)
+    s2           (250, 0, 593)
+    s3           (252, 0, 534)
+    s4           (236, 0, 461)
+    s5           (210, 0, 393)
+    s6           (236, 0, 315)
+    s7           (224, 0, 252)
+    s8           (208, 0, 175)
+    s9           (224, 0, 83)
+exit=0 seconds=54 top=add12

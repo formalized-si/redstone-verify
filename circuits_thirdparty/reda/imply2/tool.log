@@ -1,0 +1,15 @@
+wrote output/imply2.blocks.txt
+wrote output/imply2.pinout.json
+circuit: imply2
+bounding box: 26 x 5 x 32
+non-air blocks: 44
+gate count: 2
+wrote output/imply2.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a            (14, 1, 29)
+    b            (23, 1, 25)
+  outputs (lamp, unless pinned):
+    y            (19, 0, 23)
+exit=0 seconds=10 top=imply2

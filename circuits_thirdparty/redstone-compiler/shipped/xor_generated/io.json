@@ -1,0 +1,23 @@
+{
+ "name": "rc__shipped__xor_generated",
+ "inputs": {
+  "a": [
+   6,
+   0,
+   0
+  ],
+  "b": [
+   6,
+   3,
+   0
+  ]
+ },
+ "outputs": {
+  "y": [
+   7,
+   2,
+   4
+  ]
+ },
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d test/xor-generated.nbt; switches Position(0,6,0), Position(0,6,3) and output Position(4,7,2) from unittest_simulator_xor_generated_truth_table, in NBT coordinates"
+}

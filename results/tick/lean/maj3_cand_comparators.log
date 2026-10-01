@@ -1,0 +1,3 @@
+circuits/maj3/cand_comparators.rsl: settle within 5 rt: PROVED  (87.74 s for the file)
+  lamp y: GLITCH x'=1 -> x=4: lean [0, 0, 1, 1, 1, 1, 0] (theorem proved), engine [0, 0, 1, 1, 1, 1, 0]
+  settle within 4 rt: fails (bound is tight)

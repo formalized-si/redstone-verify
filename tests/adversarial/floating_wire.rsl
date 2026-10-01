@@ -1,0 +1,6 @@
+name: floating_wire
+% the wire climbs to layer 2 and runs over air: a player cannot build this
+layer
+L:a w . . . O:y
+layer
+. . w w w w

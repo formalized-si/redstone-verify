@@ -1,0 +1,15 @@
+wrote output/nand2.blocks.txt
+wrote output/nand2.pinout.json
+circuit: nand2
+bounding box: 34 x 5 x 30
+non-air blocks: 54
+gate count: 3
+wrote output/nand2.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a            (18, 1, 27)
+    b            (31, 1, 27)
+  outputs (lamp, unless pinned):
+    y            (26, 0, 19)
+exit=0 seconds=10 top=nand2

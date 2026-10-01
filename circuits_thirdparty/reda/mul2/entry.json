@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/mul2/spec.v",
+ "top": "mul2",
+ "circuit": "mul2",
+ "tool_input": "circuits_thirdparty/reda/mul2/tool_input.v",
+ "io": "tool pinout"
+}

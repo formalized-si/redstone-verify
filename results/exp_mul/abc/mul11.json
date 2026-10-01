@@ -1,0 +1,21 @@
+{
+ "verdict": "undecided",
+ "s": 2639.815,
+ "cpu": 2639.509,
+ "abc_reported_s": 2639.73,
+ "message": "Networks are UNDECIDED.  Time =  2639.73 sec",
+ "top": "mul11",
+ "fam": "star",
+ "n": 11,
+ "cap_cpu_s": 3600,
+ "date": "2026-09-29 15:59:36",
+ "cpu_affinity": [
+  4
+ ],
+ "load1_start": 2.0,
+ "load1_end": 3.0,
+ "load1_max": 3.26,
+ "load1_mean": 2.95,
+ "other_runnable_max": 5,
+ "other_runnable_mean": 2.95
+}

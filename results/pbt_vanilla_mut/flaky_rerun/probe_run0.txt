@@ -1,0 +1,15 @@
+#layout results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl
+results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|1|o0	Block{minecraft:redstone_lamp}[lit=true]
+results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|1|o1	Block{minecraft:redstone_lamp}[lit=false]
+results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|0|o0	Block{minecraft:redstone_lamp}[lit=false]
+results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|0|o1	Block{minecraft:redstone_lamp}[lit=false]
+results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|0|o0	Block{minecraft:redstone_lamp}[lit=false]
+results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|0|o1	Block{minecraft:redstone_lamp}[lit=false]
+#layout results/pbt_vanilla/layouts/pbt_11000233.rsl
+results/pbt_vanilla/layouts/pbt_11000233.rsl|1|o0	Block{minecraft:redstone_lamp}[lit=true]
+results/pbt_vanilla/layouts/pbt_11000233.rsl|1|o1	Block{minecraft:redstone_lamp}[lit=false]
+results/pbt_vanilla/layouts/pbt_11000233.rsl|0|o0	Block{minecraft:redstone_lamp}[lit=false]
+results/pbt_vanilla/layouts/pbt_11000233.rsl|0|o1	Block{minecraft:redstone_lamp}[lit=false]
+results/pbt_vanilla/layouts/pbt_11000233.rsl|1|o0	Block{minecraft:redstone_lamp}[lit=true]
+results/pbt_vanilla/layouts/pbt_11000233.rsl|1|o1	Block{minecraft:redstone_lamp}[lit=false]
+#done

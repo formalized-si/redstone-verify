@@ -1,0 +1,6 @@
+name: imply2_seed
+% textbook: y = NOT a OR b ; inverter for a, wire-OR with b into the lamp
+layer
+L:a w # tE w . .
+.   . . .  w w O:y
+L:b w w w  w . .

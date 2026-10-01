@@ -1,0 +1,24 @@
+{
+ "name": "rc__nand2__final__diag_levers_at_ports",
+ "inputs": {
+  "a": [
+   7,
+   3,
+   4
+  ],
+  "b": [
+   5,
+   4,
+   4
+  ]
+ },
+ "outputs": {
+  "y": [
+   6,
+   3,
+   5
+  ]
+ },
+ "add_blocks": [],
+ "notes": "DIAGNOSTIC VARIANT, not the compiler's output: input a: wire at [7, 3, 4] -> floor lever; input b: wire at [5, 4, 4] -> floor lever"
+}

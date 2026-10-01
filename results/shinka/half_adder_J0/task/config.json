@@ -1,0 +1,6 @@
+{
+ "circuit": "half_adder",
+ "judge": "J0",
+ "j0_root": "<scratch>",
+ "seed_blocks": 96
+}

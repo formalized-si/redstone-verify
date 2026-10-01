@@ -1,0 +1,38 @@
+wrote output/add8.blocks.txt
+wrote output/add8.pinout.json
+circuit: add8
+bounding box: 314 x 7 x 742
+non-air blocks: 52016
+gate count: 143
+wrote output/add8.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a0           (40, 1, 738)
+    a1           (54, 1, 738)
+    a2           (68, 1, 738)
+    a3           (82, 1, 738)
+    a4           (96, 1, 738)
+    a5           (110, 1, 738)
+    a6           (124, 1, 738)
+    a7           (138, 1, 738)
+    b0           (152, 1, 738)
+    b1           (166, 1, 738)
+    b2           (180, 1, 738)
+    b3           (194, 1, 738)
+    b4           (208, 1, 738)
+    b5           (222, 1, 738)
+    b6           (236, 1, 738)
+    b7           (250, 1, 738)
+    cin          (264, 1, 738)
+  outputs (lamp, unless pinned):
+    cout         (168, 0, 19)
+    s0           (166, 0, 418)
+    s1           (194, 0, 316)
+    s2           (110, 0, 317)
+    s3           (166, 0, 263)
+    s4           (140, 0, 204)
+    s5           (166, 0, 112)
+    s6           (140, 0, 58)
+    s7           (152, 0, 4)
+exit=0 seconds=25 top=add8

@@ -1,0 +1,129 @@
+{
+  "inputs": [
+    "a"
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "inputs": [],
+      "name": "a",
+      "params": {},
+      "pos": [
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "lever"
+    },
+    {
+      "id": 1,
+      "inputs": [
+        {
+          "side": false,
+          "src": 0,
+          "ss": 0
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 0,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 2,
+      "inputs": [
+        {
+          "side": false,
+          "src": 0,
+          "ss": 0
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 15,
+        "powered": true
+      },
+      "type": "torch"
+    },
+    {
+      "id": 3,
+      "inputs": [
+        {
+          "side": false,
+          "src": 2,
+          "ss": 0
+        }
+      ],
+      "name": null,
+      "params": {},
+      "pos": [
+        [
+          4,
+          1,
+          0
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 15,
+        "powered": false
+      },
+      "type": "wire"
+    },
+    {
+      "id": 4,
+      "inputs": [
+        {
+          "side": false,
+          "src": 2,
+          "ss": 0
+        }
+      ],
+      "name": "y",
+      "params": {},
+      "pos": [
+        [
+          5,
+          1,
+          0
+        ]
+      ],
+      "state": {
+        "locked": false,
+        "output_strength": 15,
+        "powered": true
+      },
+      "type": "lamp"
+    }
+  ],
+  "outputs": [
+    "y"
+  ]
+}

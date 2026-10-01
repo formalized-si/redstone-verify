@@ -1,0 +1,15 @@
+{
+  "generation": 7,
+  "novelty_attempt": 1,
+  "resample_attempt": 1,
+  "patch_attempt": 1,
+  "success": true,
+  "num_applied": 1,
+  "patch_name": "stacked_lever_torch_sub",
+  "patch_description": "The 13-block design spends 6 blocks on carrying b to the torch and back: lever, wire, sandstone, wall torch, wire. Wire and floor-supported parts each cost an extra floor block.\nThe new layout puts lever b on layer 2, on top of a sandstone block. A lever strongly powers the block it sits on, so that sandstone is powered directly. The wire that used to lead from the lever to the sandstone and its floor block are both gone. The wall torch hangs on the side of the sandstone and outputs NOT b onto one wire. That wire is the side input of a subtract comparator. Lever a sits directly behind the comparator as its rear input, and the comparator drives the lamp: y = a - NOT b, which is a AND b.\nI ran this layout through the local `rsv cosim --exhaustive` check. y is 1 only for a=b=1. `rsv stats` reports 10 blocks, down from 13, and the volume is still 24.",
+  "error_msg": null,
+  "timestamp": "2026-09-30T12:25:28.371421",
+  "llm_cost": 0.5215791999999999,
+  "llm_model": "headless/claude@claude-sonnet-5-5",
+  "headless_prompt_path": "<scratch>"
+}

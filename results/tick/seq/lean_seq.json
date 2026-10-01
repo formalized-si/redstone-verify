@@ -1,0 +1,128 @@
+{
+ "seq/rs_latch.rsl": {
+  "layout": "seq/rs_latch.rsl",
+  "tables": 4,
+  "representatives": 1,
+  "route": "native_decide",
+  "machines": {
+   "rsLatch": {
+    "0": {
+     "T": 3,
+     "R": 4,
+     "table": 0
+    },
+    "vanilla": {
+     "T": 3,
+     "R": 4,
+     "table": 0
+    }
+   },
+   "rsLatchFull": {
+    "0": {
+     "T": 3,
+     "R": 5,
+     "table": 0
+    },
+    "vanilla": {
+     "T": 3,
+     "R": 5,
+     "table": 0
+    }
+   }
+  },
+  "tight_witness": {
+   "rsLatch": {
+    "0": [
+     2
+    ],
+    "vanilla": [
+     2
+    ]
+   },
+   "rsLatchFull": {
+    "0": [
+     2
+    ],
+    "vanilla": [
+     2
+    ]
+   }
+  },
+  "nodes": 6,
+  "probe_s": 2.3,
+  "check_s": 2.0,
+  "proved": true
+ },
+ "seq/tff.rsl": {
+  "layout": "seq/tff.rsl",
+  "tables": 288,
+  "representatives": 1,
+  "route": "native_decide",
+  "machines": {
+   "tff": {
+    "0": {
+     "T": 5,
+     "R": 4,
+     "table": 0
+    },
+    "vanilla": {
+     "T": 5,
+     "R": 4,
+     "table": 0
+    }
+   }
+  },
+  "tight_witness": {
+   "tff": {
+    "0": [
+     1
+    ],
+    "vanilla": [
+     1
+    ]
+   }
+  },
+  "nodes": 11,
+  "probe_s": 2.4,
+  "check_s": 1.1,
+  "proved": true
+ },
+ "seq/counter2.rsl": {
+  "layout": "seq/counter2.rsl",
+  "tables": 18432,
+  "representatives": 1,
+  "route": "native_decide",
+  "machines": {
+   "counter2": {
+    "0": {
+     "T": 11,
+     "R": 8,
+     "table": 0
+    },
+    "vanilla": {
+     "T": 11,
+     "R": 8,
+     "table": 0
+    }
+   }
+  },
+  "tight_witness": {
+   "counter2": {
+    "0": [
+     1,
+     0,
+     1
+    ],
+    "vanilla": [
+     1,
+     0,
+     1
+    ]
+   }
+  },
+  "nodes": 22,
+  "probe_s": 139.9,
+  "check_s": 46.0,
+  "proved": true
+ }
+}

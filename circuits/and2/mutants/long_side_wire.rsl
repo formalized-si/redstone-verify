@@ -1,0 +1,9 @@
+name: and2_comparator_long_side
+% MUTANT: same topology as cand_comparator, but the NOT-b wire is one block longer.
+% Signal strength decays 1 per wire block: side = 14 < back = 15, so a - side = 1 when b = 0.
+layer
+L:a w sE w O:y
+.   . w  . .
+.   . w  . .
+.   . tN . .
+L:b w #  . .

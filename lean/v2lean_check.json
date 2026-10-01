@@ -1,0 +1,236 @@
+[
+ {
+  "spec": "circuits/add12/spec.v",
+  "module": "add12",
+  "inputs": 25,
+  "and_gates": 474,
+  "route": "bv_decide",
+  "equal": true,
+  "lean_s": 5.86
+ },
+ {
+  "spec": "circuits/add15/spec.v",
+  "module": "add15",
+  "inputs": 31,
+  "and_gates": 582,
+  "route": "bv_decide",
+  "equal": true,
+  "lean_s": 7.41
+ },
+ {
+  "spec": "circuits/add4/spec.v",
+  "module": "add4",
+  "inputs": 9,
+  "and_gates": 166,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 14.95
+ },
+ {
+  "spec": "circuits/add8/spec.v",
+  "module": "add8",
+  "inputs": 17,
+  "and_gates": 320,
+  "route": "bv_decide",
+  "equal": true,
+  "lean_s": 3.86
+ },
+ {
+  "spec": "circuits/and2/spec.v",
+  "module": "and2",
+  "inputs": 2,
+  "and_gates": 1,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 1.42
+ },
+ {
+  "spec": "circuits/and24/spec.v",
+  "module": "and24",
+  "inputs": 24,
+  "and_gates": 23,
+  "route": "kernel-ac",
+  "equal": true,
+  "lean_s": 1.67
+ },
+ {
+  "spec": "circuits/and32/spec.v",
+  "module": "and32",
+  "inputs": 32,
+  "and_gates": 31,
+  "route": "kernel-ac",
+  "equal": true,
+  "lean_s": 2.38
+ },
+ {
+  "spec": "circuits/c17/spec.v",
+  "module": "c17",
+  "inputs": 5,
+  "and_gates": 6,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 1.17
+ },
+ {
+  "spec": "circuits/dec2to4/spec.v",
+  "module": "dec2to4",
+  "inputs": 2,
+  "and_gates": 4,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 1.6
+ },
+ {
+  "spec": "circuits/eq12/spec.v",
+  "module": "eq12",
+  "inputs": 24,
+  "and_gates": 47,
+  "route": "bv_decide",
+  "equal": true,
+  "lean_s": 2.39
+ },
+ {
+  "spec": "circuits/eq16/spec.v",
+  "module": "eq16",
+  "inputs": 32,
+  "and_gates": 63,
+  "route": "bv_decide",
+  "equal": true,
+  "lean_s": 1.98
+ },
+ {
+  "spec": "circuits/eq8/spec.v",
+  "module": "eq8",
+  "inputs": 16,
+  "and_gates": 31,
+  "route": "bv_decide",
+  "equal": true,
+  "lean_s": 2.48
+ },
+ {
+  "spec": "circuits/full_adder/spec.v",
+  "module": "full_adder",
+  "inputs": 3,
+  "and_gates": 11,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 1.9
+ },
+ {
+  "spec": "circuits/half_adder/spec.v",
+  "module": "half_adder",
+  "inputs": 2,
+  "and_gates": 4,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 1.44
+ },
+ {
+  "spec": "circuits/imply2/spec.v",
+  "module": "imply2",
+  "inputs": 2,
+  "and_gates": 1,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 1.88
+ },
+ {
+  "spec": "circuits/maj3/spec.v",
+  "module": "maj3",
+  "inputs": 3,
+  "and_gates": 5,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 1.59
+ },
+ {
+  "spec": "circuits/mul2/spec.v",
+  "module": "mul2",
+  "inputs": 4,
+  "and_gates": 145,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 2.17
+ },
+ {
+  "spec": "circuits/mul3/spec.v",
+  "module": "mul3",
+  "inputs": 6,
+  "and_gates": 340,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 5.73
+ },
+ {
+  "spec": "circuits/mux2/spec.v",
+  "module": "mux2",
+  "inputs": 3,
+  "and_gates": 3,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 1.42
+ },
+ {
+  "spec": "circuits/nand2/spec.v",
+  "module": "nand2",
+  "inputs": 2,
+  "and_gates": 1,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 1.45
+ },
+ {
+  "spec": "circuits/not/spec.v",
+  "module": "not1",
+  "inputs": 1,
+  "and_gates": 0,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 2.13
+ },
+ {
+  "spec": "circuits/or17/spec.v",
+  "module": "or17",
+  "inputs": 17,
+  "and_gates": 16,
+  "route": "kernel-ac",
+  "equal": true,
+  "lean_s": 1.54
+ },
+ {
+  "spec": "circuits/or24/spec.v",
+  "module": "or24",
+  "inputs": 24,
+  "and_gates": 23,
+  "route": "kernel-ac",
+  "equal": true,
+  "lean_s": 1.94
+ },
+ {
+  "spec": "circuits/or32/spec.v",
+  "module": "or32",
+  "inputs": 32,
+  "and_gates": 31,
+  "route": "kernel-ac",
+  "equal": true,
+  "lean_s": 2.69
+ },
+ {
+  "spec": "circuits/xnor2/spec.v",
+  "module": "xnor2",
+  "inputs": 2,
+  "and_gates": 3,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 1.62
+ },
+ {
+  "spec": "circuits/xor2/spec.v",
+  "module": "xor2",
+  "inputs": 2,
+  "and_gates": 3,
+  "route": "kernel",
+  "equal": true,
+  "lean_s": 1.8
+ }
+]

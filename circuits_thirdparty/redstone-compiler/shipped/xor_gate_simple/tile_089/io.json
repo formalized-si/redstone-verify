@@ -1,0 +1,23 @@
+{
+ "name": "rc__shipped__xor_gate_simple__tile_089",
+ "inputs": {
+  "a": [
+   5,
+   2,
+   0
+  ],
+  "b": [
+   7,
+   3,
+   0
+  ]
+ },
+ "outputs": {
+  "y": [
+   4,
+   1,
+   2
+  ]
+ },
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d test/xor-gate-simple.nbt, sample 89 (NBT x 80..89, z 10..19), cut out unchanged. Outputs found by probe search (the tool records none): y: 4 matching positions (chosen [4, 1, 2] redstone_wire; all: [4, 1, 2], [5, 1, 2], [6, 2, 2], [7, 3, 2])"
+}

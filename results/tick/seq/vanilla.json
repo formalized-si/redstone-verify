@@ -1,0 +1,13 @@
+{
+ "layouts": 3,
+ "inconsistent_orders": [],
+ "per_campaign": {
+  "cases": {
+   "runs": 900,
+   "exact (redpiler order) = vanilla": 900,
+   "exact (vanilla order) = vanilla": 900
+  }
+ },
+ "residual_by_layout": {},
+ "residual": []
+}

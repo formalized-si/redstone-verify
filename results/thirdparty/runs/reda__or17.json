@@ -1,0 +1,23 @@
+{
+ "layout": "circuits_thirdparty/reda/or17/layout.rsi",
+ "spec": "circuits/or17/spec.v",
+ "stages": {
+  "extract": {
+   "ok": false,
+   "msg": "Error: bad import:\n  RedstoneWire(RedstoneWire { north: Side, south: Side, east: Side, west: Side, power: 0 }) at BlockPos { x: 137, y: 2, z: 57 } needs a full block at [137, 1, 57]",
+   "time_s": 0.0042
+  }
+ },
+ "verdict": "REJECT",
+ "import_stats": null,
+ "entry": {
+  "tool": "reda",
+  "kind": "compiled",
+  "spec": "circuits/or17/spec.v",
+  "top": "or17",
+  "circuit": "or17",
+  "tool_input": "circuits_thirdparty/reda/or17/tool_input.v",
+  "io": "tool pinout"
+ },
+ "wall_s": 0.05
+}

@@ -1,0 +1,18 @@
+wrote output/dec2to4.blocks.txt
+wrote output/dec2to4.pinout.json
+circuit: dec2to4
+bounding box: 50 x 7 x 48
+non-air blocks: 648
+gate count: 6
+wrote output/dec2to4.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a0           (12, 1, 44)
+    a1           (26, 1, 44)
+  outputs (lamp, unless pinned):
+    y0           (28, 0, 27)
+    y1           (12, 0, 3)
+    y2           (40, 0, 3)
+    y3           (26, 0, 3)
+exit=0 seconds=11 top=dec2to4

@@ -1,0 +1,82 @@
+rcir 1;
+stage routable;
+target "redstone-v1";
+top "and2";
+
+profile pnr.candidate "and2-cell-search" {
+  search-box [16, 16, 6];
+  retain 16;
+  combinational-samples 64;
+  local-placer {
+    random-seed 42;
+    greedy-input-generation false;
+    input-placement boundary;
+    input-candidate-limit none;
+    step-sampling none;
+    placement-sampling step-policy;
+    leak-sampling false;
+    route-torch-directly true;
+    materialize-outputs false;
+    torch-placement direct-only;
+    not-route-strategy direct-only;
+    max-not-route-step 0;
+    not-route-step-sampling none;
+    max-route-step 0;
+    route-step-sampling none;
+  }
+}
+
+profile pnr.design "and2-design" {
+  placement {
+    initial-spacing 2;
+    shelf-width 64;
+    max-attempts 16;
+    heuristic shelf;
+    heuristic grid;
+    heuristic register-carry-chain;
+    heuristic register-carry-aligned-slices;
+    heuristic register-grid;
+    heuristic register-triangles;
+    heuristic register-slices;
+    congestion {
+      bin-size-xy 8;
+      bin-size-z 4;
+    }
+    objective {
+      placement-volume 1;
+      xy-footprint 0;
+      height-span 0;
+      estimated-wire-length 8;
+      vertical-distance 16;
+      routing-congestion 0;
+    }
+  }
+
+  routing {
+    primary {
+      strategy astar;
+      validation incremental;
+    }
+    net-order [criticality, highest-fanout-first, reverse-criticality];
+  }
+
+  search {
+    candidates-per-child 4;
+    layout-combinations 16;
+    detailed-routing-attempts 16;
+    refined-routing-attempts 4;
+    refinement-rounds 2;
+  }
+}
+
+@pnr.design(profile = "and2-design")
+@pnr.candidate(profile = "and2-cell-search")
+leaf "and2" {
+  port input "a";
+  port input "b";
+  port output "y";
+  node 0 input "a" inputs [];
+  node 1 input "b" inputs [];
+  node 2 logic and inputs [0, 1] tag "y";
+  node 3 output "y" inputs [2];
+}

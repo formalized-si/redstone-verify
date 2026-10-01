@@ -1,0 +1,3903 @@
+hud off
+fov 50
+cmd gamemode spectator
+cmd time set 6000
+cmd gamerule doDaylightCycle false
+cmd weather clear
+cmd gamerule doWeatherCycle false
+cmd gamerule doMobSpawning false
+cmd kill @e[type=!player]
+cmd tick rate 20
+cmd forceload add -8 -8 12 12
+cmd forceload add 20 -8 39 11
+cmd forceload add 47 -8 68 11
+cmd forceload add 76 -8 96 11
+cmd forceload add 104 -8 127 12
+cmd forceload add 135 -8 154 10
+cmd forceload add 162 -8 185 14
+cmd forceload add 193 -8 215 12
+cmd forceload add 223 -8 243 11
+cmd forceload add 251 -8 273 10
+cmd forceload add 281 -8 300 11
+cmd forceload add -8 22 13 43
+cmd forceload add 21 22 40 41
+cmd forceload add 48 22 69 43
+cmd forceload add 77 22 96 44
+cmd forceload add 104 22 126 44
+cmd forceload add 134 22 155 41
+cmd forceload add 163 22 185 42
+cmd forceload add 193 22 216 43
+cmd forceload add 224 22 244 41
+cmd forceload add 252 22 274 41
+cmd forceload add 282 22 305 41
+cmd forceload add -8 52 14 73
+cmd forceload add 22 52 45 70
+cmd forceload add 53 52 74 71
+cmd forceload add 82 52 101 73
+cmd forceload add 109 52 130 73
+cmd forceload add 138 52 161 71
+cmd forceload add 169 52 192 74
+cmd forceload add 200 52 219 72
+cmd forceload add 227 52 246 74
+cmd forceload add 254 52 275 71
+cmd forceload add 283 52 306 73
+cmd forceload add -8 82 13 103
+cmd forceload add 21 82 40 102
+cmd forceload add 48 82 67 102
+cmd forceload add 75 82 98 102
+cmd forceload add 106 82 129 102
+cmd forceload add 137 82 157 102
+cmd forceload add 165 82 187 102
+cmd forceload add 195 82 215 101
+cmd forceload add 223 82 244 101
+cmd forceload add 252 82 274 101
+cmd forceload add 282 82 303 101
+cmd forceload add -8 111 15 130
+cmd forceload add 23 111 42 130
+cmd forceload add 50 111 69 130
+cmd forceload add 77 111 99 129
+cmd forceload add 107 111 130 129
+cmd forceload add 138 111 159 129
+wait 40
+cmd fill -3 -61 -3 6 -61 6 minecraft:smooth_stone
+cmd fill -3 -60 -3 6 -56 6 minecraft:air
+cmd setblock 1 -60 0 minecraft:sandstone
+cmd setblock 2 -60 0 minecraft:sandstone
+cmd setblock 3 -60 0 minecraft:sandstone
+cmd setblock 1 -60 2 minecraft:sandstone
+cmd setblock 3 -60 2 minecraft:sandstone
+cmd setblock 0 -60 3 minecraft:sandstone
+cmd setblock 1 -60 3 minecraft:sandstone
+cmd setblock 2 -60 3 minecraft:sandstone
+cmd setblock 0 -59 1 minecraft:sandstone
+cmd setblock 2 -59 1 minecraft:sandstone
+cmd setblock 0 -59 2 minecraft:sandstone
+cmd setblock 2 -59 2 minecraft:sandstone
+cmd setblock 3 -59 1 minecraft:redstone_lamp[lit=true]
+cmd setblock 3 -59 2 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 1 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 2 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 3 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 1 -59 1 minecraft:redstone_wall_torch[facing=west,lit=true]
+cmd setblock 1 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=none]
+cmd setblock 2 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 1 -59 2 minecraft:redstone_wire[east=none,north=side,power=15,south=side,west=none]
+cmd setblock 0 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 25 -61 -3 33 -61 5 minecraft:smooth_stone
+cmd fill 25 -60 -3 33 -56 5 minecraft:air
+cmd setblock 30 -60 0 minecraft:sandstone
+cmd setblock 28 -60 1 minecraft:sandstone
+cmd setblock 30 -60 1 minecraft:sandstone
+cmd setblock 28 -60 2 minecraft:sandstone
+cmd setblock 29 -60 2 minecraft:sandstone
+cmd setblock 30 -60 2 minecraft:sandstone
+cmd setblock 29 -59 0 minecraft:redstone_lamp[lit=false]
+cmd setblock 29 -59 1 minecraft:redstone_lamp[lit=true]
+cmd setblock 30 -59 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 30 -59 1 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 28 -59 1 minecraft:redstone_torch[lit=true]
+cmd setblock 30 -59 2 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 28 -59 2 minecraft:redstone_wire[east=side,north=side,power=15,south=none,west=none]
+cmd setblock 29 -59 2 minecraft:redstone_wire[east=side,north=none,power=14,south=none,west=side]
+cmd fill 52 -61 -3 62 -61 5 minecraft:smooth_stone
+cmd fill 52 -60 -3 62 -55 5 minecraft:air
+cmd setblock 55 -60 1 minecraft:sandstone
+cmd setblock 59 -60 1 minecraft:sandstone
+cmd setblock 57 -60 2 minecraft:sandstone
+cmd setblock 59 -60 2 minecraft:sandstone
+cmd setblock 58 -59 0 minecraft:sandstone
+cmd setblock 59 -59 0 minecraft:sandstone
+cmd setblock 56 -59 1 minecraft:sandstone
+cmd setblock 55 -59 2 minecraft:sandstone
+cmd setblock 56 -59 2 minecraft:sandstone
+cmd setblock 58 -59 2 minecraft:sandstone
+cmd setblock 56 -59 0 minecraft:redstone_lamp[lit=true]
+cmd setblock 57 -59 1 minecraft:redstone_lamp[lit=true]
+cmd setblock 57 -59 2 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 59 -59 1 minecraft:redstone_torch[lit=true]
+cmd setblock 59 -59 2 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 55 -59 1 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 55 -58 0 minecraft:sandstone
+cmd setblock 56 -58 2 minecraft:redstone_torch[lit=true]
+cmd setblock 59 -58 0 minecraft:repeater[delay=3,facing=west,locked=false,powered=false]
+cmd setblock 58 -58 0 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 56 -58 1 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=none]
+cmd setblock 57 -58 1 minecraft:redstone_wire[east=side,north=none,power=14,south=none,west=side]
+cmd setblock 55 -58 2 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd fill 81 -61 -3 90 -61 5 minecraft:smooth_stone
+cmd fill 81 -60 -3 90 -55 5 minecraft:air
+cmd setblock 84 -60 0 minecraft:sandstone
+cmd setblock 87 -60 0 minecraft:sandstone
+cmd setblock 86 -60 1 minecraft:sandstone
+cmd setblock 87 -60 1 minecraft:sandstone
+cmd setblock 84 -60 2 minecraft:sandstone
+cmd setblock 85 -59 1 minecraft:sandstone
+cmd setblock 86 -59 2 minecraft:sandstone
+cmd setblock 87 -59 2 minecraft:sandstone
+cmd setblock 85 -59 0 minecraft:redstone_lamp[lit=true]
+cmd setblock 85 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 84 -59 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 87 -59 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 86 -59 1 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 84 -59 2 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 87 -59 1 minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]
+cmd setblock 85 -58 0 minecraft:sandstone
+cmd setblock 86 -58 2 minecraft:redstone_torch[lit=true]
+cmd setblock 87 -58 2 minecraft:repeater[delay=1,facing=east,locked=false,powered=false]
+cmd setblock 85 -58 1 minecraft:redstone_wire[east=none,north=side,power=14,south=side,west=none]
+cmd setblock 85 -58 2 minecraft:redstone_wire[east=side,north=side,power=15,south=none,west=none]
+cmd fill 109 -61 -3 121 -61 6 minecraft:smooth_stone
+cmd fill 109 -60 -3 121 -56 6 minecraft:air
+cmd setblock 116 -60 0 minecraft:sandstone
+cmd setblock 113 -60 1 minecraft:sandstone
+cmd setblock 118 -60 1 minecraft:sandstone
+cmd setblock 112 -60 2 minecraft:sandstone
+cmd setblock 113 -60 2 minecraft:sandstone
+cmd setblock 114 -60 2 minecraft:sandstone
+cmd setblock 115 -60 2 minecraft:sandstone
+cmd setblock 117 -60 2 minecraft:sandstone
+cmd setblock 118 -60 2 minecraft:sandstone
+cmd setblock 112 -60 3 minecraft:sandstone
+cmd setblock 114 -60 3 minecraft:sandstone
+cmd setblock 117 -60 3 minecraft:sandstone
+cmd setblock 118 -60 3 minecraft:sandstone
+cmd setblock 112 -59 0 minecraft:sandstone
+cmd setblock 114 -59 0 minecraft:sandstone
+cmd setblock 115 -59 1 minecraft:sandstone
+cmd setblock 116 -59 1 minecraft:sandstone
+cmd setblock 113 -59 3 minecraft:sandstone
+cmd setblock 116 -59 2 minecraft:redstone_lamp[lit=false]
+cmd setblock 116 -59 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 115 -59 2 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 118 -59 2 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 114 -59 1 minecraft:redstone_wall_torch[facing=west,lit=true]
+cmd setblock 117 -59 1 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 117 -59 2 minecraft:repeater[delay=1,facing=east,locked=false,powered=false]
+cmd setblock 117 -59 3 minecraft:repeater[delay=1,facing=east,locked=false,powered=false]
+cmd setblock 112 -59 2 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 112 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 118 -59 3 minecraft:comparator[facing=south,mode=compare,powered=false]
+cmd setblock 113 -59 1 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=none]
+cmd setblock 118 -59 1 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 113 -59 2 minecraft:redstone_wire[east=side,north=side,power=14,south=none,west=side]
+cmd setblock 114 -59 2 minecraft:redstone_wire[east=side,north=side,power=15,south=side,west=side]
+cmd setblock 114 -59 3 minecraft:redstone_wire[east=none,north=side,power=14,south=side,west=none]
+cmd fill 140 -61 -3 148 -61 4 minecraft:smooth_stone
+cmd fill 140 -60 -3 148 -55 4 minecraft:air
+cmd setblock 145 -60 0 minecraft:sandstone
+cmd setblock 143 -60 1 minecraft:sandstone
+cmd setblock 144 -60 1 minecraft:sandstone
+cmd setblock 145 -60 1 minecraft:sandstone
+cmd setblock 144 -59 0 minecraft:redstone_lamp[lit=true]
+cmd setblock 145 -59 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 145 -59 1 minecraft:redstone_torch[lit=true]
+cmd setblock 143 -59 1 minecraft:comparator[facing=south,mode=subtract,powered=false]
+cmd setblock 144 -59 1 minecraft:redstone_wire[east=side,north=up,power=15,south=none,west=side]
+cmd setblock 144 -58 0 minecraft:redstone_wire[east=none,north=side,power=14,south=side,west=none]
+cmd fill 167 -61 -3 179 -61 8 minecraft:smooth_stone
+cmd fill 167 -60 -3 179 -56 8 minecraft:air
+cmd setblock 170 -60 0 minecraft:sandstone
+cmd setblock 173 -60 0 minecraft:sandstone
+cmd setblock 174 -60 0 minecraft:sandstone
+cmd setblock 175 -60 0 minecraft:sandstone
+cmd setblock 172 -60 1 minecraft:sandstone
+cmd setblock 174 -60 1 minecraft:sandstone
+cmd setblock 175 -60 1 minecraft:sandstone
+cmd setblock 176 -60 1 minecraft:sandstone
+cmd setblock 176 -60 2 minecraft:sandstone
+cmd setblock 170 -60 3 minecraft:sandstone
+cmd setblock 173 -60 3 minecraft:sandstone
+cmd setblock 174 -60 3 minecraft:sandstone
+cmd setblock 175 -60 3 minecraft:sandstone
+cmd setblock 176 -60 3 minecraft:sandstone
+cmd setblock 170 -60 4 minecraft:sandstone
+cmd setblock 175 -60 4 minecraft:sandstone
+cmd setblock 176 -60 4 minecraft:sandstone
+cmd setblock 170 -60 5 minecraft:sandstone
+cmd setblock 171 -60 5 minecraft:sandstone
+cmd setblock 174 -60 5 minecraft:sandstone
+cmd setblock 175 -60 5 minecraft:sandstone
+cmd setblock 176 -60 5 minecraft:sandstone
+cmd setblock 171 -59 0 minecraft:sandstone
+cmd setblock 172 -59 0 minecraft:sandstone
+cmd setblock 173 -59 1 minecraft:sandstone
+cmd setblock 170 -59 2 minecraft:sandstone
+cmd setblock 175 -59 2 minecraft:sandstone
+cmd setblock 171 -59 3 minecraft:sandstone
+cmd setblock 172 -59 3 minecraft:sandstone
+cmd setblock 173 -59 4 minecraft:sandstone
+cmd setblock 173 -59 5 minecraft:sandstone
+cmd setblock 172 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 174 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 176 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 170 -59 4 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 175 -59 5 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 176 -59 2 minecraft:redstone_torch[lit=true]
+cmd setblock 171 -59 2 minecraft:redstone_wall_torch[facing=north,lit=true]
+cmd setblock 174 -59 2 minecraft:redstone_wall_torch[facing=west,lit=true]
+cmd setblock 172 -59 4 minecraft:redstone_wall_torch[facing=south,lit=true]
+cmd setblock 174 -59 4 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 170 -59 5 minecraft:repeater[delay=1,facing=north,locked=false,powered=false]
+cmd setblock 171 -59 5 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]
+cmd setblock 170 -59 0 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 173 -59 0 minecraft:comparator[facing=south,mode=compare,powered=false]
+cmd setblock 174 -59 0 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 176 -59 5 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 175 -59 0 minecraft:redstone_wire[east=none,north=none,power=13,south=side,west=side]
+cmd setblock 172 -59 1 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 174 -59 1 minecraft:redstone_wire[east=side,north=side,power=15,south=side,west=none]
+cmd setblock 175 -59 1 minecraft:redstone_wire[east=side,north=side,power=14,south=none,west=side]
+cmd setblock 176 -59 1 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 170 -59 3 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 173 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 175 -59 3 minecraft:redstone_wire[east=side,north=none,power=14,south=side,west=side]
+cmd setblock 175 -59 4 minecraft:redstone_wire[east=side,north=side,power=15,south=side,west=side]
+cmd setblock 176 -59 4 minecraft:redstone_wire[east=none,north=side,power=14,south=side,west=side]
+cmd setblock 174 -59 5 minecraft:redstone_wire[east=side,north=side,power=15,south=none,west=none]
+cmd fill 198 -61 -3 209 -61 6 minecraft:smooth_stone
+cmd fill 198 -60 -3 209 -56 6 minecraft:air
+cmd setblock 203 -60 0 minecraft:sandstone
+cmd setblock 205 -60 0 minecraft:sandstone
+cmd setblock 201 -60 1 minecraft:sandstone
+cmd setblock 206 -60 1 minecraft:sandstone
+cmd setblock 202 -60 2 minecraft:sandstone
+cmd setblock 204 -60 2 minecraft:sandstone
+cmd setblock 205 -60 2 minecraft:sandstone
+cmd setblock 206 -60 2 minecraft:sandstone
+cmd setblock 201 -60 3 minecraft:sandstone
+cmd setblock 202 -60 3 minecraft:sandstone
+cmd setblock 203 -60 3 minecraft:sandstone
+cmd setblock 206 -60 3 minecraft:sandstone
+cmd setblock 202 -59 0 minecraft:sandstone
+cmd setblock 203 -59 1 minecraft:sandstone
+cmd setblock 204 -59 1 minecraft:sandstone
+cmd setblock 204 -59 3 minecraft:sandstone
+cmd setblock 205 -59 3 minecraft:sandstone
+cmd setblock 206 -59 0 minecraft:redstone_lamp[lit=false]
+cmd setblock 201 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 205 -59 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 204 -59 2 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 203 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 203 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 201 -59 0 minecraft:redstone_wall_torch[facing=west,lit=true]
+cmd setblock 205 -59 1 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 202 -59 2 minecraft:repeater[delay=2,facing=east,locked=false,powered=false]
+cmd setblock 206 -59 3 minecraft:comparator[facing=north,mode=subtract,powered=true]
+cmd setblock 201 -59 1 minecraft:redstone_wire[east=none,north=side,power=15,south=side,west=none]
+cmd setblock 206 -59 1 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 205 -59 2 minecraft:redstone_wire[east=side,north=side,power=15,south=none,west=side]
+cmd setblock 206 -59 2 minecraft:redstone_wire[east=none,north=side,power=14,south=side,west=side]
+cmd setblock 201 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 202 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 228 -61 -3 237 -61 5 minecraft:smooth_stone
+cmd fill 228 -60 -3 237 -56 5 minecraft:air
+cmd setblock 231 -60 0 minecraft:sandstone
+cmd setblock 234 -60 0 minecraft:sandstone
+cmd setblock 231 -60 1 minecraft:sandstone
+cmd setblock 232 -60 1 minecraft:sandstone
+cmd setblock 233 -60 1 minecraft:sandstone
+cmd setblock 234 -60 1 minecraft:sandstone
+cmd setblock 232 -60 2 minecraft:sandstone
+cmd setblock 233 -60 2 minecraft:sandstone
+cmd setblock 232 -59 0 minecraft:sandstone
+cmd setblock 233 -59 0 minecraft:sandstone
+cmd setblock 231 -59 2 minecraft:redstone_lamp[lit=false]
+cmd setblock 234 -59 2 minecraft:redstone_lamp[lit=false]
+cmd setblock 234 -59 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 232 -59 1 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 234 -59 1 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 232 -59 2 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 231 -59 1 minecraft:repeater[delay=3,facing=east,locked=false,powered=false]
+cmd setblock 233 -59 1 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]
+cmd setblock 231 -59 0 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 233 -59 2 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 256 -61 -3 267 -61 4 minecraft:smooth_stone
+cmd fill 256 -60 -3 267 -56 4 minecraft:air
+cmd setblock 260 -60 0 minecraft:sandstone
+cmd setblock 261 -60 0 minecraft:sandstone
+cmd setblock 263 -60 0 minecraft:sandstone
+cmd setblock 264 -60 0 minecraft:sandstone
+cmd setblock 259 -60 1 minecraft:sandstone
+cmd setblock 261 -60 1 minecraft:sandstone
+cmd setblock 263 -60 1 minecraft:sandstone
+cmd setblock 264 -60 1 minecraft:sandstone
+cmd setblock 262 -59 1 minecraft:redstone_lamp[lit=true]
+cmd setblock 261 -59 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 263 -59 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 261 -59 1 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 263 -59 1 minecraft:redstone_torch[lit=true]
+cmd setblock 264 -59 0 minecraft:repeater[delay=3,facing=south,locked=false,powered=true]
+cmd setblock 260 -59 0 minecraft:comparator[facing=south,mode=subtract,powered=false]
+cmd setblock 259 -59 1 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 264 -59 1 minecraft:redstone_wire[east=none,north=side,power=15,south=none,west=side]
+cmd fill 286 -61 -3 294 -61 5 minecraft:smooth_stone
+cmd fill 286 -60 -3 294 -56 5 minecraft:air
+cmd setblock 290 -60 0 minecraft:sandstone
+cmd setblock 291 -60 0 minecraft:sandstone
+cmd setblock 289 -60 1 minecraft:sandstone
+cmd setblock 290 -60 1 minecraft:sandstone
+cmd setblock 291 -60 1 minecraft:sandstone
+cmd setblock 289 -60 2 minecraft:sandstone
+cmd setblock 291 -60 2 minecraft:sandstone
+cmd setblock 289 -59 0 minecraft:redstone_lamp[lit=true]
+cmd setblock 290 -59 0 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 290 -59 1 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 289 -59 2 minecraft:redstone_torch[lit=true]
+cmd setblock 289 -59 1 minecraft:repeater[delay=4,facing=south,locked=false,powered=true]
+cmd setblock 291 -59 1 minecraft:repeater[delay=2,facing=east,locked=false,powered=false]
+cmd setblock 291 -59 0 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 291 -59 2 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd fill -3 -61 27 7 -61 37 minecraft:smooth_stone
+cmd fill -3 -60 27 7 -55 37 minecraft:air
+cmd setblock 0 -60 30 minecraft:sandstone
+cmd setblock 2 -60 30 minecraft:sandstone
+cmd setblock 0 -60 31 minecraft:sandstone
+cmd setblock 1 -60 31 minecraft:sandstone
+cmd setblock 2 -60 31 minecraft:sandstone
+cmd setblock 3 -60 31 minecraft:sandstone
+cmd setblock 0 -60 32 minecraft:sandstone
+cmd setblock 1 -60 32 minecraft:sandstone
+cmd setblock 0 -60 33 minecraft:sandstone
+cmd setblock 2 -60 33 minecraft:sandstone
+cmd setblock 4 -60 33 minecraft:sandstone
+cmd setblock 0 -60 34 minecraft:sandstone
+cmd setblock 1 -60 34 minecraft:sandstone
+cmd setblock 4 -59 30 minecraft:sandstone
+cmd setblock 4 -59 31 minecraft:sandstone
+cmd setblock 3 -59 32 minecraft:sandstone
+cmd setblock 1 -59 33 minecraft:sandstone
+cmd setblock 3 -59 33 minecraft:sandstone
+cmd setblock 3 -59 34 minecraft:sandstone
+cmd setblock 4 -59 34 minecraft:sandstone
+cmd setblock 1 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 2 -59 30 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 0 -59 33 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 1 -59 34 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 0 -59 30 minecraft:redstone_torch[lit=true]
+cmd setblock 2 -59 34 minecraft:redstone_wall_torch[facing=west,lit=true]
+cmd setblock 0 -59 32 minecraft:repeater[delay=4,facing=north,locked=false,powered=true]
+cmd setblock 0 -59 31 minecraft:redstone_wire[east=side,north=side,power=15,south=side,west=none]
+cmd setblock 1 -59 31 minecraft:redstone_wire[east=side,north=none,power=14,south=side,west=side]
+cmd setblock 2 -59 31 minecraft:redstone_wire[east=side,north=side,power=13,south=none,west=side]
+cmd setblock 3 -59 31 minecraft:redstone_wire[east=up,north=none,power=12,south=up,west=side]
+cmd setblock 1 -59 32 minecraft:redstone_wire[east=none,north=side,power=13,south=side,west=none]
+cmd setblock 2 -59 33 minecraft:redstone_wire[east=none,north=side,power=15,south=side,west=none]
+cmd setblock 4 -59 33 minecraft:redstone_wire[east=none,north=side,power=0,south=up,west=none]
+cmd setblock 0 -59 34 minecraft:redstone_wire[east=side,north=side,power=0,south=none,west=none]
+cmd setblock 0 -58 31 minecraft:sandstone
+cmd setblock 2 -58 34 minecraft:sandstone
+cmd setblock 1 -58 33 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 3 -58 33 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 4 -58 31 minecraft:redstone_wire[east=side,north=none,power=11,south=none,west=side]
+cmd setblock 3 -58 32 minecraft:redstone_wire[east=none,north=side,power=11,south=side,west=none]
+cmd setblock 4 -58 34 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd fill 26 -61 27 34 -61 35 minecraft:smooth_stone
+cmd fill 26 -60 27 34 -56 35 minecraft:air
+cmd setblock 29 -60 30 minecraft:sandstone
+cmd setblock 30 -60 30 minecraft:sandstone
+cmd setblock 29 -60 31 minecraft:sandstone
+cmd setblock 31 -60 31 minecraft:sandstone
+cmd setblock 30 -60 32 minecraft:sandstone
+cmd setblock 31 -60 32 minecraft:sandstone
+cmd setblock 31 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 30 -59 31 minecraft:redstone_lamp[lit=true]
+cmd setblock 29 -59 30 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 29 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 31 -59 32 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 31 -59 31 minecraft:redstone_torch[lit=true]
+cmd setblock 30 -59 30 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 30 -59 32 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 53 -61 27 63 -61 37 minecraft:smooth_stone
+cmd fill 53 -60 27 63 -56 37 minecraft:air
+cmd setblock 57 -60 30 minecraft:sandstone
+cmd setblock 59 -60 30 minecraft:sandstone
+cmd setblock 60 -60 30 minecraft:sandstone
+cmd setblock 57 -60 31 minecraft:sandstone
+cmd setblock 58 -60 31 minecraft:sandstone
+cmd setblock 60 -60 31 minecraft:sandstone
+cmd setblock 57 -60 32 minecraft:sandstone
+cmd setblock 59 -60 32 minecraft:sandstone
+cmd setblock 60 -60 32 minecraft:sandstone
+cmd setblock 56 -60 33 minecraft:sandstone
+cmd setblock 56 -60 34 minecraft:sandstone
+cmd setblock 57 -60 34 minecraft:sandstone
+cmd setblock 58 -60 34 minecraft:sandstone
+cmd setblock 59 -60 34 minecraft:sandstone
+cmd setblock 60 -60 34 minecraft:sandstone
+cmd setblock 56 -59 31 minecraft:sandstone
+cmd setblock 60 -59 33 minecraft:sandstone
+cmd setblock 59 -59 31 minecraft:redstone_lamp[lit=false]
+cmd setblock 57 -59 33 minecraft:redstone_lamp[lit=false]
+cmd setblock 60 -59 30 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 57 -59 34 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 60 -59 34 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 56 -59 32 minecraft:redstone_wall_torch[facing=south,lit=true]
+cmd setblock 59 -59 33 minecraft:redstone_wall_torch[facing=west,lit=true]
+cmd setblock 57 -59 31 minecraft:repeater[delay=1,facing=north,locked=false,powered=false]
+cmd setblock 60 -59 32 minecraft:repeater[delay=4,facing=west,locked=false,powered=false]
+cmd setblock 56 -59 33 minecraft:repeater[delay=2,facing=east,locked=false,powered=false]
+cmd setblock 58 -59 34 minecraft:repeater[delay=3,facing=south,locked=false,powered=false]
+cmd setblock 59 -59 30 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 60 -59 31 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 57 -59 32 minecraft:comparator[facing=west,mode=subtract,powered=true]
+cmd setblock 59 -59 32 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 59 -59 34 minecraft:comparator[facing=north,mode=subtract,powered=true]
+cmd setblock 57 -59 30 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 58 -59 31 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 56 -59 34 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 82 -61 27 90 -61 38 minecraft:smooth_stone
+cmd fill 82 -60 27 90 -56 38 minecraft:air
+cmd setblock 85 -60 30 minecraft:sandstone
+cmd setblock 86 -60 30 minecraft:sandstone
+cmd setblock 87 -60 30 minecraft:sandstone
+cmd setblock 85 -60 31 minecraft:sandstone
+cmd setblock 87 -60 31 minecraft:sandstone
+cmd setblock 85 -60 32 minecraft:sandstone
+cmd setblock 86 -60 32 minecraft:sandstone
+cmd setblock 85 -60 33 minecraft:sandstone
+cmd setblock 86 -60 34 minecraft:sandstone
+cmd setblock 87 -60 34 minecraft:sandstone
+cmd setblock 85 -60 35 minecraft:sandstone
+cmd setblock 86 -60 35 minecraft:sandstone
+cmd setblock 87 -60 35 minecraft:sandstone
+cmd setblock 86 -59 33 minecraft:redstone_lamp[lit=false]
+cmd setblock 85 -59 34 minecraft:redstone_lamp[lit=false]
+cmd setblock 85 -59 30 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 85 -59 32 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 85 -59 35 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 86 -59 35 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 85 -59 31 minecraft:repeater[delay=3,facing=south,locked=false,powered=false]
+cmd setblock 87 -59 31 minecraft:repeater[delay=3,facing=south,locked=false,powered=false]
+cmd setblock 85 -59 33 minecraft:repeater[delay=1,facing=south,locked=false,powered=false]
+cmd setblock 86 -59 30 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 87 -59 30 minecraft:redstone_wire[east=none,north=none,power=0,south=side,west=side]
+cmd setblock 86 -59 32 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 86 -59 34 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]
+cmd setblock 87 -59 34 minecraft:redstone_wire[east=none,north=none,power=0,south=side,west=side]
+cmd setblock 87 -59 35 minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]
+cmd fill 109 -61 27 120 -61 38 minecraft:smooth_stone
+cmd fill 109 -60 27 120 -56 38 minecraft:air
+cmd setblock 112 -60 30 minecraft:sandstone
+cmd setblock 113 -60 30 minecraft:sandstone
+cmd setblock 114 -60 30 minecraft:sandstone
+cmd setblock 115 -60 30 minecraft:sandstone
+cmd setblock 116 -60 30 minecraft:sandstone
+cmd setblock 117 -60 30 minecraft:sandstone
+cmd setblock 112 -60 31 minecraft:sandstone
+cmd setblock 114 -60 31 minecraft:sandstone
+cmd setblock 115 -60 31 minecraft:sandstone
+cmd setblock 116 -60 31 minecraft:sandstone
+cmd setblock 117 -60 31 minecraft:sandstone
+cmd setblock 112 -60 32 minecraft:sandstone
+cmd setblock 113 -60 32 minecraft:sandstone
+cmd setblock 114 -60 32 minecraft:sandstone
+cmd setblock 115 -60 32 minecraft:sandstone
+cmd setblock 117 -60 32 minecraft:sandstone
+cmd setblock 112 -60 33 minecraft:sandstone
+cmd setblock 116 -60 33 minecraft:sandstone
+cmd setblock 114 -60 34 minecraft:sandstone
+cmd setblock 116 -60 34 minecraft:sandstone
+cmd setblock 112 -60 35 minecraft:sandstone
+cmd setblock 113 -60 35 minecraft:sandstone
+cmd setblock 114 -60 35 minecraft:sandstone
+cmd setblock 116 -60 35 minecraft:sandstone
+cmd setblock 117 -60 35 minecraft:sandstone
+cmd setblock 114 -59 33 minecraft:sandstone
+cmd setblock 112 -59 34 minecraft:sandstone
+cmd setblock 115 -59 34 minecraft:sandstone
+cmd setblock 115 -59 35 minecraft:sandstone
+cmd setblock 113 -59 31 minecraft:redstone_lamp[lit=false]
+cmd setblock 116 -59 30 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 115 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 113 -59 32 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 114 -59 34 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 117 -59 30 minecraft:redstone_torch[lit=true]
+cmd setblock 113 -59 30 minecraft:repeater[delay=3,facing=north,locked=false,powered=false]
+cmd setblock 112 -59 31 minecraft:repeater[delay=4,facing=south,locked=false,powered=false]
+cmd setblock 114 -59 31 minecraft:repeater[delay=1,facing=north,locked=false,powered=false]
+cmd setblock 117 -59 31 minecraft:repeater[delay=3,facing=east,locked=false,powered=false]
+cmd setblock 114 -59 35 minecraft:repeater[delay=2,facing=west,locked=false,powered=false]
+cmd setblock 114 -59 32 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 112 -59 30 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 114 -59 30 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]
+cmd setblock 115 -59 30 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=side]
+cmd setblock 116 -59 31 minecraft:redstone_wire[east=side,north=side,power=0,south=none,west=side]
+cmd setblock 112 -59 32 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=none]
+cmd setblock 115 -59 32 minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]
+cmd setblock 117 -59 32 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 112 -59 33 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 116 -59 33 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 116 -59 34 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 112 -59 35 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 113 -59 35 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 116 -59 35 minecraft:redstone_wire[east=side,north=side,power=0,south=none,west=none]
+cmd setblock 117 -59 35 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 139 -61 27 149 -61 35 minecraft:smooth_stone
+cmd fill 139 -60 27 149 -56 35 minecraft:air
+cmd setblock 142 -60 30 minecraft:sandstone
+cmd setblock 143 -60 30 minecraft:sandstone
+cmd setblock 146 -60 30 minecraft:sandstone
+cmd setblock 142 -60 31 minecraft:sandstone
+cmd setblock 146 -60 31 minecraft:sandstone
+cmd setblock 142 -60 32 minecraft:sandstone
+cmd setblock 143 -60 32 minecraft:sandstone
+cmd setblock 144 -60 32 minecraft:sandstone
+cmd setblock 145 -60 32 minecraft:sandstone
+cmd setblock 146 -60 32 minecraft:sandstone
+cmd setblock 144 -59 30 minecraft:sandstone
+cmd setblock 144 -59 31 minecraft:sandstone
+cmd setblock 145 -59 30 minecraft:redstone_lamp[lit=false]
+cmd setblock 143 -59 31 minecraft:redstone_lamp[lit=false]
+cmd setblock 142 -59 30 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 143 -59 30 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 144 -59 32 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 146 -59 32 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 146 -59 31 minecraft:redstone_torch[lit=true]
+cmd setblock 145 -59 32 minecraft:redstone_torch[lit=true]
+cmd setblock 142 -59 31 minecraft:repeater[delay=3,facing=east,locked=false,powered=false]
+cmd setblock 146 -59 30 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 143 -59 32 minecraft:comparator[facing=north,mode=subtract,powered=false]
+cmd setblock 142 -59 32 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 168 -61 27 179 -61 36 minecraft:smooth_stone
+cmd fill 168 -60 27 179 -56 36 minecraft:air
+cmd setblock 171 -60 30 minecraft:sandstone
+cmd setblock 172 -60 30 minecraft:sandstone
+cmd setblock 173 -60 30 minecraft:sandstone
+cmd setblock 174 -60 30 minecraft:sandstone
+cmd setblock 175 -60 30 minecraft:sandstone
+cmd setblock 176 -60 30 minecraft:sandstone
+cmd setblock 174 -60 31 minecraft:sandstone
+cmd setblock 175 -60 31 minecraft:sandstone
+cmd setblock 176 -60 31 minecraft:sandstone
+cmd setblock 171 -60 33 minecraft:sandstone
+cmd setblock 172 -60 33 minecraft:sandstone
+cmd setblock 173 -60 33 minecraft:sandstone
+cmd setblock 174 -60 33 minecraft:sandstone
+cmd setblock 175 -60 33 minecraft:sandstone
+cmd setblock 176 -60 33 minecraft:sandstone
+cmd setblock 173 -59 32 minecraft:sandstone
+cmd setblock 173 -59 31 minecraft:redstone_lamp[lit=false]
+cmd setblock 175 -59 32 minecraft:redstone_lamp[lit=true]
+cmd setblock 175 -59 33 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 172 -59 30 minecraft:redstone_torch[lit=true]
+cmd setblock 175 -59 30 minecraft:redstone_torch[lit=true]
+cmd setblock 176 -59 31 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 174 -59 31 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 175 -59 31 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 172 -59 33 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 173 -59 33 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 171 -59 30 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 173 -59 30 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 174 -59 30 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 176 -59 30 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 171 -59 33 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 174 -59 33 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 176 -59 33 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 198 -61 27 210 -61 37 minecraft:smooth_stone
+cmd fill 198 -60 27 210 -55 37 minecraft:air
+cmd setblock 204 -60 30 minecraft:sandstone
+cmd setblock 201 -60 31 minecraft:sandstone
+cmd setblock 202 -60 31 minecraft:sandstone
+cmd setblock 204 -60 31 minecraft:sandstone
+cmd setblock 206 -60 31 minecraft:sandstone
+cmd setblock 201 -60 32 minecraft:sandstone
+cmd setblock 202 -60 32 minecraft:sandstone
+cmd setblock 204 -60 32 minecraft:sandstone
+cmd setblock 205 -60 32 minecraft:sandstone
+cmd setblock 206 -60 32 minecraft:sandstone
+cmd setblock 207 -60 32 minecraft:sandstone
+cmd setblock 201 -60 33 minecraft:sandstone
+cmd setblock 202 -60 33 minecraft:sandstone
+cmd setblock 204 -60 33 minecraft:sandstone
+cmd setblock 205 -60 34 minecraft:sandstone
+cmd setblock 206 -60 34 minecraft:sandstone
+cmd setblock 207 -60 34 minecraft:sandstone
+cmd setblock 201 -59 30 minecraft:sandstone
+cmd setblock 202 -59 30 minecraft:sandstone
+cmd setblock 203 -59 30 minecraft:sandstone
+cmd setblock 205 -59 30 minecraft:sandstone
+cmd setblock 206 -59 30 minecraft:sandstone
+cmd setblock 203 -59 33 minecraft:sandstone
+cmd setblock 205 -59 33 minecraft:sandstone
+cmd setblock 207 -59 33 minecraft:sandstone
+cmd setblock 202 -59 34 minecraft:sandstone
+cmd setblock 203 -59 34 minecraft:sandstone
+cmd setblock 204 -59 34 minecraft:sandstone
+cmd setblock 207 -59 31 minecraft:redstone_lamp[lit=false]
+cmd setblock 203 -59 32 minecraft:redstone_lamp[lit=false]
+cmd setblock 204 -59 30 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 201 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 201 -59 33 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 207 -59 34 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 202 -59 31 minecraft:redstone_torch[lit=true]
+cmd setblock 204 -59 33 minecraft:redstone_torch[lit=true]
+cmd setblock 206 -59 33 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 206 -59 31 minecraft:repeater[delay=4,facing=south,locked=false,powered=false]
+cmd setblock 202 -59 32 minecraft:repeater[delay=4,facing=south,locked=false,powered=false]
+cmd setblock 204 -59 32 minecraft:repeater[delay=1,facing=east,locked=false,powered=false]
+cmd setblock 207 -59 32 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]
+cmd setblock 202 -59 33 minecraft:repeater[delay=4,facing=east,locked=false,powered=false]
+cmd setblock 206 -59 32 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 205 -59 34 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 206 -59 34 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 204 -59 31 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 201 -59 32 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 205 -59 32 minecraft:redstone_wire[east=side,north=none,power=0,south=up,west=side]
+cmd setblock 204 -58 32 minecraft:sandstone
+cmd setblock 206 -58 30 minecraft:redstone_torch[lit=true]
+cmd setblock 207 -58 33 minecraft:repeater[delay=4,facing=west,locked=false,powered=false]
+cmd setblock 204 -58 34 minecraft:repeater[delay=1,facing=east,locked=false,powered=false]
+cmd setblock 203 -58 30 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 203 -58 34 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 202 -58 30 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 205 -58 30 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 203 -58 33 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 205 -58 33 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd fill 229 -61 27 238 -61 35 minecraft:smooth_stone
+cmd fill 229 -60 27 238 -56 35 minecraft:air
+cmd setblock 232 -60 30 minecraft:sandstone
+cmd setblock 233 -60 30 minecraft:sandstone
+cmd setblock 235 -60 30 minecraft:sandstone
+cmd setblock 232 -60 31 minecraft:sandstone
+cmd setblock 233 -60 31 minecraft:sandstone
+cmd setblock 235 -60 31 minecraft:sandstone
+cmd setblock 233 -60 32 minecraft:sandstone
+cmd setblock 234 -60 32 minecraft:sandstone
+cmd setblock 235 -60 32 minecraft:sandstone
+cmd setblock 234 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 233 -59 30 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 232 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 235 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 235 -59 32 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 235 -59 30 minecraft:redstone_torch[lit=true]
+cmd setblock 233 -59 32 minecraft:comparator[facing=north,mode=subtract,powered=false]
+cmd setblock 234 -59 32 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 232 -59 30 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]
+cmd setblock 233 -59 31 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=side]
+cmd fill 257 -61 27 268 -61 35 minecraft:smooth_stone
+cmd fill 257 -60 27 268 -56 35 minecraft:air
+cmd setblock 263 -60 30 minecraft:sandstone
+cmd setblock 264 -60 30 minecraft:sandstone
+cmd setblock 265 -60 30 minecraft:sandstone
+cmd setblock 261 -60 31 minecraft:sandstone
+cmd setblock 263 -60 31 minecraft:sandstone
+cmd setblock 264 -60 31 minecraft:sandstone
+cmd setblock 260 -60 32 minecraft:sandstone
+cmd setblock 261 -60 32 minecraft:sandstone
+cmd setblock 263 -60 32 minecraft:sandstone
+cmd setblock 264 -60 32 minecraft:sandstone
+cmd setblock 265 -60 32 minecraft:sandstone
+cmd setblock 260 -59 30 minecraft:sandstone
+cmd setblock 265 -59 31 minecraft:sandstone
+cmd setblock 260 -59 31 minecraft:redstone_lamp[lit=true]
+cmd setblock 262 -59 31 minecraft:redstone_lamp[lit=true]
+cmd setblock 263 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 260 -59 32 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 263 -59 32 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 264 -59 32 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 261 -59 31 minecraft:redstone_torch[lit=true]
+cmd setblock 265 -59 30 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 265 -59 32 minecraft:repeater[delay=1,facing=east,locked=false,powered=false]
+cmd setblock 264 -59 31 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 263 -59 30 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]
+cmd setblock 264 -59 30 minecraft:redstone_wire[east=none,north=none,power=0,south=side,west=side]
+cmd setblock 261 -59 32 minecraft:redstone_wire[east=none,north=side,power=15,south=none,west=side]
+cmd fill 287 -61 27 299 -61 35 minecraft:smooth_stone
+cmd fill 287 -60 27 299 -55 35 minecraft:air
+cmd setblock 290 -60 30 minecraft:sandstone
+cmd setblock 291 -60 30 minecraft:sandstone
+cmd setblock 292 -60 30 minecraft:sandstone
+cmd setblock 293 -60 30 minecraft:sandstone
+cmd setblock 296 -60 30 minecraft:sandstone
+cmd setblock 290 -60 31 minecraft:sandstone
+cmd setblock 293 -60 31 minecraft:sandstone
+cmd setblock 294 -60 31 minecraft:sandstone
+cmd setblock 296 -60 31 minecraft:sandstone
+cmd setblock 290 -60 32 minecraft:sandstone
+cmd setblock 291 -60 32 minecraft:sandstone
+cmd setblock 293 -60 32 minecraft:sandstone
+cmd setblock 294 -60 32 minecraft:sandstone
+cmd setblock 295 -60 32 minecraft:sandstone
+cmd setblock 296 -60 32 minecraft:sandstone
+cmd setblock 294 -59 30 minecraft:sandstone
+cmd setblock 291 -59 31 minecraft:sandstone
+cmd setblock 292 -59 31 minecraft:sandstone
+cmd setblock 295 -59 31 minecraft:redstone_lamp[lit=true]
+cmd setblock 292 -59 32 minecraft:redstone_lamp[lit=false]
+cmd setblock 296 -59 30 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 291 -59 32 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 296 -59 32 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 294 -59 31 minecraft:redstone_torch[lit=true]
+cmd setblock 290 -59 32 minecraft:redstone_torch[lit=true]
+cmd setblock 291 -59 30 minecraft:repeater[delay=2,facing=east,locked=false,powered=true]
+cmd setblock 296 -59 31 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]
+cmd setblock 295 -59 32 minecraft:comparator[facing=west,mode=subtract,powered=true]
+cmd setblock 290 -59 30 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=none]
+cmd setblock 292 -59 30 minecraft:redstone_wire[east=side,north=none,power=13,south=none,west=side]
+cmd setblock 293 -59 30 minecraft:redstone_wire[east=none,north=none,power=14,south=side,west=side]
+cmd setblock 290 -59 31 minecraft:redstone_wire[east=none,north=side,power=15,south=side,west=none]
+cmd setblock 293 -59 31 minecraft:redstone_wire[east=side,north=side,power=15,south=side,west=none]
+cmd setblock 293 -59 32 minecraft:redstone_wire[east=side,north=side,power=14,south=none,west=none]
+cmd setblock 294 -59 32 minecraft:redstone_wire[east=side,north=side,power=15,south=none,west=side]
+cmd setblock 291 -58 30 minecraft:sandstone
+cmd setblock 292 -58 31 minecraft:repeater[delay=1,facing=east,locked=false,powered=false]
+cmd fill -3 -61 57 8 -61 67 minecraft:smooth_stone
+cmd fill -3 -60 57 8 -56 67 minecraft:air
+cmd setblock 0 -60 60 minecraft:sandstone
+cmd setblock 4 -60 60 minecraft:sandstone
+cmd setblock 5 -60 60 minecraft:sandstone
+cmd setblock 1 -60 61 minecraft:sandstone
+cmd setblock 4 -60 61 minecraft:sandstone
+cmd setblock 5 -60 61 minecraft:sandstone
+cmd setblock 2 -60 62 minecraft:sandstone
+cmd setblock 3 -60 62 minecraft:sandstone
+cmd setblock 5 -60 62 minecraft:sandstone
+cmd setblock 0 -60 63 minecraft:sandstone
+cmd setblock 1 -60 63 minecraft:sandstone
+cmd setblock 5 -60 63 minecraft:sandstone
+cmd setblock 0 -60 64 minecraft:sandstone
+cmd setblock 5 -60 64 minecraft:sandstone
+cmd setblock 3 -59 61 minecraft:sandstone
+cmd setblock 4 -59 62 minecraft:sandstone
+cmd setblock 3 -59 63 minecraft:sandstone
+cmd setblock 2 -59 64 minecraft:sandstone
+cmd setblock 0 -59 61 minecraft:redstone_lamp[lit=false]
+cmd setblock 4 -59 60 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 3 -59 62 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 1 -59 63 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 0 -59 64 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 2 -59 63 minecraft:redstone_wall_torch[facing=west,lit=true]
+cmd setblock 0 -59 60 minecraft:repeater[delay=3,facing=west,locked=false,powered=false]
+cmd setblock 4 -59 61 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 5 -59 63 minecraft:repeater[delay=4,facing=west,locked=false,powered=false]
+cmd setblock 5 -59 64 minecraft:repeater[delay=2,facing=north,locked=false,powered=false]
+cmd setblock 1 -59 61 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 5 -59 61 minecraft:comparator[facing=west,mode=compare,powered=false]
+cmd setblock 5 -59 60 minecraft:redstone_wire[east=none,north=none,power=0,south=side,west=side]
+cmd setblock 2 -59 62 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=none]
+cmd setblock 5 -59 62 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 0 -59 63 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]
+cmd fill 27 -61 57 39 -61 64 minecraft:smooth_stone
+cmd fill 27 -60 57 39 -56 64 minecraft:air
+cmd setblock 30 -60 60 minecraft:sandstone
+cmd setblock 31 -60 60 minecraft:sandstone
+cmd setblock 33 -60 60 minecraft:sandstone
+cmd setblock 35 -60 60 minecraft:sandstone
+cmd setblock 30 -60 61 minecraft:sandstone
+cmd setblock 31 -60 61 minecraft:sandstone
+cmd setblock 33 -60 61 minecraft:sandstone
+cmd setblock 34 -60 61 minecraft:sandstone
+cmd setblock 35 -60 61 minecraft:sandstone
+cmd setblock 34 -59 60 minecraft:redstone_lamp[lit=true]
+cmd setblock 30 -59 60 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 33 -59 60 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 35 -59 60 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 31 -59 61 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 34 -59 61 minecraft:redstone_torch[lit=true]
+cmd setblock 31 -59 60 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 30 -59 61 minecraft:comparator[facing=west,mode=compare,powered=false]
+cmd setblock 35 -59 61 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 33 -59 61 minecraft:redstone_wire[east=side,north=side,power=15,south=none,west=none]
+cmd fill 58 -61 57 68 -61 65 minecraft:smooth_stone
+cmd fill 58 -60 57 68 -55 65 minecraft:air
+cmd setblock 65 -60 60 minecraft:sandstone
+cmd setblock 63 -60 61 minecraft:sandstone
+cmd setblock 64 -60 61 minecraft:sandstone
+cmd setblock 65 -60 61 minecraft:sandstone
+cmd setblock 64 -60 62 minecraft:sandstone
+cmd setblock 65 -60 62 minecraft:sandstone
+cmd setblock 61 -59 60 minecraft:sandstone
+cmd setblock 62 -59 60 minecraft:sandstone
+cmd setblock 62 -59 61 minecraft:sandstone
+cmd setblock 62 -59 62 minecraft:sandstone
+cmd setblock 63 -59 62 minecraft:sandstone
+cmd setblock 64 -59 60 minecraft:redstone_lamp[lit=true]
+cmd setblock 65 -59 60 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 65 -59 61 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 64 -59 62 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 63 -59 60 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 63 -59 61 minecraft:redstone_wire[east=side,north=side,power=15,south=up,west=none]
+cmd setblock 64 -59 61 minecraft:redstone_wire[east=side,north=none,power=14,south=side,west=side]
+cmd setblock 65 -59 62 minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]
+cmd setblock 64 -58 60 minecraft:sandstone
+cmd setblock 64 -58 61 minecraft:sandstone
+cmd setblock 65 -58 60 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 62 -58 60 minecraft:repeater[delay=4,facing=west,locked=false,powered=false]
+cmd setblock 62 -58 61 minecraft:repeater[delay=3,facing=east,locked=false,powered=false]
+cmd setblock 61 -58 60 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 62 -58 62 minecraft:redstone_wire[east=side,north=none,power=13,south=none,west=side]
+cmd setblock 63 -58 62 minecraft:redstone_wire[east=none,north=side,power=14,south=none,west=side]
+cmd fill 87 -61 57 95 -61 67 minecraft:smooth_stone
+cmd fill 87 -60 57 95 -55 67 minecraft:air
+cmd setblock 90 -60 60 minecraft:sandstone
+cmd setblock 91 -60 60 minecraft:sandstone
+cmd setblock 92 -60 60 minecraft:sandstone
+cmd setblock 92 -60 61 minecraft:sandstone
+cmd setblock 90 -60 62 minecraft:sandstone
+cmd setblock 92 -60 62 minecraft:sandstone
+cmd setblock 90 -60 63 minecraft:sandstone
+cmd setblock 92 -60 63 minecraft:sandstone
+cmd setblock 90 -60 64 minecraft:sandstone
+cmd setblock 92 -60 64 minecraft:sandstone
+cmd setblock 90 -59 61 minecraft:sandstone
+cmd setblock 91 -59 64 minecraft:sandstone
+cmd setblock 91 -59 61 minecraft:redstone_lamp[lit=true]
+cmd setblock 91 -59 63 minecraft:redstone_lamp[lit=false]
+cmd setblock 90 -59 62 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 92 -59 62 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 90 -59 63 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 92 -59 63 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 92 -59 61 minecraft:redstone_torch[lit=true]
+cmd setblock 90 -59 64 minecraft:redstone_torch[lit=true]
+cmd setblock 90 -59 60 minecraft:repeater[delay=4,facing=north,locked=false,powered=false]
+cmd setblock 91 -59 60 minecraft:repeater[delay=1,facing=north,locked=false,powered=false]
+cmd setblock 92 -59 64 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 92 -59 60 minecraft:redstone_wire[east=none,north=side,power=15,south=side,west=none]
+cmd setblock 92 -58 64 minecraft:sandstone
+cmd setblock 91 -58 64 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 90 -58 61 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd fill 114 -61 57 124 -61 67 minecraft:smooth_stone
+cmd fill 114 -60 57 124 -55 67 minecraft:air
+cmd setblock 118 -60 60 minecraft:sandstone
+cmd setblock 119 -60 60 minecraft:sandstone
+cmd setblock 120 -60 60 minecraft:sandstone
+cmd setblock 121 -60 61 minecraft:sandstone
+cmd setblock 118 -60 62 minecraft:sandstone
+cmd setblock 118 -60 63 minecraft:sandstone
+cmd setblock 119 -60 63 minecraft:sandstone
+cmd setblock 117 -60 64 minecraft:sandstone
+cmd setblock 121 -60 64 minecraft:sandstone
+cmd setblock 117 -59 60 minecraft:sandstone
+cmd setblock 117 -59 61 minecraft:sandstone
+cmd setblock 119 -59 61 minecraft:sandstone
+cmd setblock 120 -59 61 minecraft:sandstone
+cmd setblock 117 -59 62 minecraft:sandstone
+cmd setblock 119 -59 62 minecraft:sandstone
+cmd setblock 120 -59 62 minecraft:sandstone
+cmd setblock 121 -59 62 minecraft:sandstone
+cmd setblock 121 -59 63 minecraft:sandstone
+cmd setblock 118 -59 64 minecraft:sandstone
+cmd setblock 119 -59 64 minecraft:sandstone
+cmd setblock 120 -59 64 minecraft:sandstone
+cmd setblock 121 -59 60 minecraft:redstone_lamp[lit=false]
+cmd setblock 118 -59 61 minecraft:redstone_lamp[lit=false]
+cmd setblock 119 -59 60 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 118 -59 62 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 117 -59 64 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 121 -59 64 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 117 -59 63 minecraft:redstone_wall_torch[facing=south,lit=true]
+cmd setblock 121 -59 61 minecraft:comparator[facing=north,mode=subtract,powered=false]
+cmd setblock 118 -59 60 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 120 -59 60 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 118 -59 63 minecraft:redstone_wire[east=side,north=side,power=15,south=none,west=side]
+cmd setblock 119 -59 63 minecraft:redstone_wire[east=none,north=none,power=14,south=up,west=side]
+cmd setblock 117 -58 60 minecraft:sandstone
+cmd setblock 120 -58 60 minecraft:sandstone
+cmd setblock 118 -58 62 minecraft:sandstone
+cmd setblock 121 -58 60 minecraft:repeater[delay=1,facing=north,locked=false,powered=false]
+cmd setblock 119 -58 62 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 121 -58 63 minecraft:repeater[delay=1,facing=south,locked=false,powered=false]
+cmd setblock 117 -58 61 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 119 -58 61 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]
+cmd setblock 120 -58 61 minecraft:redstone_wire[east=none,north=none,power=0,south=side,west=side]
+cmd setblock 120 -58 62 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 119 -58 64 minecraft:redstone_wire[east=none,north=side,power=13,south=side,west=none]
+cmd fill 143 -61 57 155 -61 65 minecraft:smooth_stone
+cmd fill 143 -60 57 155 -55 65 minecraft:air
+cmd setblock 146 -60 60 minecraft:sandstone
+cmd setblock 148 -60 60 minecraft:sandstone
+cmd setblock 149 -60 60 minecraft:sandstone
+cmd setblock 150 -60 60 minecraft:sandstone
+cmd setblock 147 -60 61 minecraft:sandstone
+cmd setblock 148 -60 61 minecraft:sandstone
+cmd setblock 149 -60 61 minecraft:sandstone
+cmd setblock 152 -60 61 minecraft:sandstone
+cmd setblock 146 -60 62 minecraft:sandstone
+cmd setblock 148 -60 62 minecraft:sandstone
+cmd setblock 150 -60 62 minecraft:sandstone
+cmd setblock 152 -60 62 minecraft:sandstone
+cmd setblock 147 -59 60 minecraft:sandstone
+cmd setblock 151 -59 60 minecraft:sandstone
+cmd setblock 150 -59 61 minecraft:sandstone
+cmd setblock 151 -59 61 minecraft:sandstone
+cmd setblock 147 -59 62 minecraft:sandstone
+cmd setblock 149 -59 62 minecraft:sandstone
+cmd setblock 146 -59 61 minecraft:redstone_lamp[lit=true]
+cmd setblock 150 -59 60 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 149 -59 61 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 152 -59 61 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 150 -59 62 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 148 -59 60 minecraft:redstone_torch[lit=true]
+cmd setblock 146 -59 60 minecraft:repeater[delay=4,facing=north,locked=false,powered=false]
+cmd setblock 149 -59 60 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 147 -59 61 minecraft:redstone_wire[east=side,north=none,power=14,south=none,west=side]
+cmd setblock 148 -59 61 minecraft:redstone_wire[east=side,north=side,power=15,south=side,west=side]
+cmd setblock 146 -59 62 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 148 -59 62 minecraft:redstone_wire[east=up,north=side,power=14,south=none,west=none]
+cmd setblock 152 -59 62 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 147 -58 60 minecraft:sandstone
+cmd setblock 151 -58 60 minecraft:comparator[facing=west,mode=compare,powered=false]
+cmd setblock 150 -58 61 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 151 -58 61 minecraft:comparator[facing=south,mode=subtract,powered=false]
+cmd setblock 149 -58 62 minecraft:redstone_wire[east=side,north=none,power=13,south=none,west=side]
+cmd fill 174 -61 57 186 -61 68 minecraft:smooth_stone
+cmd fill 174 -60 57 186 -56 68 minecraft:air
+cmd setblock 177 -60 60 minecraft:sandstone
+cmd setblock 178 -60 60 minecraft:sandstone
+cmd setblock 182 -60 60 minecraft:sandstone
+cmd setblock 183 -60 60 minecraft:sandstone
+cmd setblock 177 -60 61 minecraft:sandstone
+cmd setblock 180 -60 61 minecraft:sandstone
+cmd setblock 182 -60 61 minecraft:sandstone
+cmd setblock 177 -60 62 minecraft:sandstone
+cmd setblock 178 -60 62 minecraft:sandstone
+cmd setblock 180 -60 62 minecraft:sandstone
+cmd setblock 182 -60 62 minecraft:sandstone
+cmd setblock 183 -60 62 minecraft:sandstone
+cmd setblock 177 -60 63 minecraft:sandstone
+cmd setblock 178 -60 63 minecraft:sandstone
+cmd setblock 179 -60 63 minecraft:sandstone
+cmd setblock 181 -60 63 minecraft:sandstone
+cmd setblock 180 -60 64 minecraft:sandstone
+cmd setblock 181 -60 64 minecraft:sandstone
+cmd setblock 183 -60 64 minecraft:sandstone
+cmd setblock 177 -60 65 minecraft:sandstone
+cmd setblock 179 -60 65 minecraft:sandstone
+cmd setblock 180 -60 65 minecraft:sandstone
+cmd setblock 181 -60 65 minecraft:sandstone
+cmd setblock 182 -60 65 minecraft:sandstone
+cmd setblock 179 -59 60 minecraft:sandstone
+cmd setblock 181 -59 60 minecraft:sandstone
+cmd setblock 180 -59 63 minecraft:sandstone
+cmd setblock 182 -59 63 minecraft:sandstone
+cmd setblock 183 -59 63 minecraft:sandstone
+cmd setblock 178 -59 64 minecraft:sandstone
+cmd setblock 183 -59 65 minecraft:sandstone
+cmd setblock 183 -59 61 minecraft:redstone_lamp[lit=false]
+cmd setblock 179 -59 62 minecraft:redstone_lamp[lit=true]
+cmd setblock 180 -59 62 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 182 -59 62 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 180 -59 65 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 182 -59 65 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 177 -59 61 minecraft:redstone_torch[lit=true]
+cmd setblock 177 -59 65 minecraft:redstone_torch[lit=true]
+cmd setblock 179 -59 61 minecraft:redstone_wall_torch[facing=south,lit=false]
+cmd setblock 179 -59 64 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 180 -59 61 minecraft:repeater[delay=3,facing=south,locked=false,powered=false]
+cmd setblock 179 -59 63 minecraft:repeater[delay=3,facing=north,locked=false,powered=true]
+cmd setblock 180 -59 64 minecraft:repeater[delay=4,facing=west,locked=false,powered=true]
+cmd setblock 179 -59 65 minecraft:repeater[delay=2,facing=north,locked=false,powered=true]
+cmd setblock 182 -59 61 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 178 -59 62 minecraft:comparator[facing=west,mode=subtract,powered=true]
+cmd setblock 183 -59 62 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 177 -59 63 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 181 -59 64 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 177 -59 60 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=none]
+cmd setblock 178 -59 60 minecraft:redstone_wire[east=side,north=none,power=14,south=none,west=side]
+cmd setblock 182 -59 60 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]
+cmd setblock 183 -59 60 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 177 -59 62 minecraft:redstone_wire[east=side,north=side,power=15,south=side,west=none]
+cmd setblock 178 -59 63 minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]
+cmd setblock 181 -59 63 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 183 -59 64 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 181 -59 65 minecraft:redstone_wire[east=side,north=side,power=0,south=none,west=side]
+cmd fill 205 -61 57 213 -61 66 minecraft:smooth_stone
+cmd fill 205 -60 57 213 -56 66 minecraft:air
+cmd setblock 208 -60 60 minecraft:sandstone
+cmd setblock 209 -60 60 minecraft:sandstone
+cmd setblock 210 -60 60 minecraft:sandstone
+cmd setblock 208 -60 61 minecraft:sandstone
+cmd setblock 208 -60 62 minecraft:sandstone
+cmd setblock 210 -60 62 minecraft:sandstone
+cmd setblock 209 -60 63 minecraft:sandstone
+cmd setblock 210 -59 63 minecraft:redstone_lamp[lit=true]
+cmd setblock 208 -59 62 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 209 -59 63 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 208 -59 60 minecraft:redstone_torch[lit=true]
+cmd setblock 208 -59 61 minecraft:redstone_torch[lit=true]
+cmd setblock 210 -59 62 minecraft:redstone_torch[lit=true]
+cmd setblock 210 -59 60 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 209 -59 60 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd fill 232 -61 57 240 -61 68 minecraft:smooth_stone
+cmd fill 232 -60 57 240 -56 68 minecraft:air
+cmd setblock 236 -60 60 minecraft:sandstone
+cmd setblock 237 -60 60 minecraft:sandstone
+cmd setblock 235 -60 61 minecraft:sandstone
+cmd setblock 236 -60 61 minecraft:sandstone
+cmd setblock 237 -60 61 minecraft:sandstone
+cmd setblock 235 -60 62 minecraft:sandstone
+cmd setblock 237 -60 62 minecraft:sandstone
+cmd setblock 235 -60 63 minecraft:sandstone
+cmd setblock 237 -60 63 minecraft:sandstone
+cmd setblock 236 -60 64 minecraft:sandstone
+cmd setblock 235 -60 65 minecraft:sandstone
+cmd setblock 236 -60 65 minecraft:sandstone
+cmd setblock 237 -60 65 minecraft:sandstone
+cmd setblock 237 -59 64 minecraft:sandstone
+cmd setblock 236 -59 63 minecraft:redstone_lamp[lit=true]
+cmd setblock 237 -59 60 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 237 -59 61 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 235 -59 63 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 237 -59 63 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 237 -59 65 minecraft:redstone_torch[lit=true]
+cmd setblock 236 -59 61 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 236 -59 60 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]
+cmd setblock 235 -59 61 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]
+cmd setblock 235 -59 62 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 237 -59 62 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 236 -59 64 minecraft:redstone_wire[east=none,north=side,power=14,south=side,west=none]
+cmd setblock 235 -59 65 minecraft:redstone_wire[east=side,north=none,power=14,south=none,west=side]
+cmd setblock 236 -59 65 minecraft:redstone_wire[east=side,north=side,power=15,south=none,west=side]
+cmd fill 259 -61 57 269 -61 65 minecraft:smooth_stone
+cmd fill 259 -60 57 269 -56 65 minecraft:air
+cmd setblock 263 -60 60 minecraft:sandstone
+cmd setblock 265 -60 60 minecraft:sandstone
+cmd setblock 266 -60 60 minecraft:sandstone
+cmd setblock 262 -60 61 minecraft:sandstone
+cmd setblock 264 -60 61 minecraft:sandstone
+cmd setblock 266 -60 61 minecraft:sandstone
+cmd setblock 263 -60 62 minecraft:sandstone
+cmd setblock 264 -60 62 minecraft:sandstone
+cmd setblock 262 -59 60 minecraft:sandstone
+cmd setblock 262 -59 62 minecraft:sandstone
+cmd setblock 265 -59 62 minecraft:sandstone
+cmd setblock 263 -59 61 minecraft:redstone_lamp[lit=false]
+cmd setblock 265 -59 61 minecraft:redstone_lamp[lit=false]
+cmd setblock 263 -59 60 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 266 -59 60 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 262 -59 61 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 263 -59 62 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 266 -59 62 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 264 -59 62 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]
+cmd setblock 265 -59 60 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 264 -59 61 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 266 -59 61 minecraft:redstone_wire[east=none,north=side,power=15,south=side,west=none]
+cmd fill 288 -61 57 300 -61 67 minecraft:smooth_stone
+cmd fill 288 -60 57 300 -55 67 minecraft:air
+cmd setblock 291 -60 60 minecraft:sandstone
+cmd setblock 293 -60 60 minecraft:sandstone
+cmd setblock 294 -60 60 minecraft:sandstone
+cmd setblock 295 -60 60 minecraft:sandstone
+cmd setblock 296 -60 60 minecraft:sandstone
+cmd setblock 297 -60 61 minecraft:sandstone
+cmd setblock 291 -60 62 minecraft:sandstone
+cmd setblock 293 -60 62 minecraft:sandstone
+cmd setblock 294 -60 62 minecraft:sandstone
+cmd setblock 296 -60 62 minecraft:sandstone
+cmd setblock 291 -60 63 minecraft:sandstone
+cmd setblock 293 -60 63 minecraft:sandstone
+cmd setblock 297 -60 63 minecraft:sandstone
+cmd setblock 292 -60 64 minecraft:sandstone
+cmd setblock 297 -60 64 minecraft:sandstone
+cmd setblock 292 -59 60 minecraft:sandstone
+cmd setblock 297 -59 60 minecraft:sandstone
+cmd setblock 291 -59 61 minecraft:sandstone
+cmd setblock 293 -59 61 minecraft:sandstone
+cmd setblock 295 -59 61 minecraft:sandstone
+cmd setblock 292 -59 62 minecraft:sandstone
+cmd setblock 294 -59 63 minecraft:sandstone
+cmd setblock 295 -59 63 minecraft:sandstone
+cmd setblock 291 -59 64 minecraft:sandstone
+cmd setblock 294 -59 64 minecraft:sandstone
+cmd setblock 292 -59 63 minecraft:redstone_lamp[lit=true]
+cmd setblock 293 -59 60 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 294 -59 62 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 292 -59 64 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 297 -59 61 minecraft:redstone_torch[lit=true]
+cmd setblock 291 -59 63 minecraft:redstone_torch[lit=true]
+cmd setblock 296 -59 63 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 295 -59 64 minecraft:redstone_wall_torch[facing=south,lit=true]
+cmd setblock 291 -59 60 minecraft:repeater[delay=1,facing=south,locked=false,powered=true]
+cmd setblock 295 -59 60 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]
+cmd setblock 294 -59 60 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 296 -59 60 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 291 -59 62 minecraft:redstone_wire[east=none,north=side,power=15,south=side,west=none]
+cmd setblock 293 -59 62 minecraft:redstone_wire[east=side,north=up,power=0,south=side,west=none]
+cmd setblock 296 -59 62 minecraft:redstone_wire[east=none,north=side,power=15,south=side,west=none]
+cmd setblock 293 -59 63 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 297 -59 63 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 297 -59 64 minecraft:redstone_wire[east=none,north=side,power=14,south=side,west=none]
+cmd setblock 294 -58 60 minecraft:sandstone
+cmd setblock 292 -58 63 minecraft:sandstone
+cmd setblock 296 -58 64 minecraft:sandstone
+cmd setblock 297 -58 64 minecraft:sandstone
+cmd setblock 291 -58 63 minecraft:redstone_wall_torch[facing=west,lit=true]
+cmd setblock 294 -58 64 minecraft:repeater[delay=4,facing=west,locked=false,powered=false]
+cmd setblock 291 -58 61 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 294 -58 63 minecraft:comparator[facing=south,mode=subtract,powered=false]
+cmd setblock 292 -58 60 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 293 -58 61 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 295 -58 61 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 291 -58 64 minecraft:redstone_wire[east=none,north=side,power=15,south=side,west=none]
+cmd fill -3 -61 87 7 -61 97 minecraft:smooth_stone
+cmd fill -3 -60 87 7 -55 97 minecraft:air
+cmd setblock 0 -60 90 minecraft:sandstone
+cmd setblock 4 -60 90 minecraft:sandstone
+cmd setblock 1 -60 91 minecraft:sandstone
+cmd setblock 2 -60 91 minecraft:sandstone
+cmd setblock 1 -60 92 minecraft:sandstone
+cmd setblock 0 -60 93 minecraft:sandstone
+cmd setblock 4 -60 93 minecraft:sandstone
+cmd setblock 4 -60 94 minecraft:sandstone
+cmd setblock 1 -59 90 minecraft:sandstone
+cmd setblock 2 -59 90 minecraft:sandstone
+cmd setblock 3 -59 90 minecraft:sandstone
+cmd setblock 3 -59 91 minecraft:sandstone
+cmd setblock 4 -59 91 minecraft:sandstone
+cmd setblock 3 -59 92 minecraft:sandstone
+cmd setblock 4 -59 92 minecraft:sandstone
+cmd setblock 1 -59 93 minecraft:sandstone
+cmd setblock 2 -59 93 minecraft:sandstone
+cmd setblock 3 -59 93 minecraft:sandstone
+cmd setblock 3 -59 94 minecraft:sandstone
+cmd setblock 0 -59 92 minecraft:redstone_lamp[lit=false]
+cmd setblock 1 -59 94 minecraft:redstone_lamp[lit=false]
+cmd setblock 1 -59 91 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 2 -59 91 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 0 -59 93 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 1 -59 92 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]
+cmd setblock 0 -59 90 minecraft:redstone_wire[east=up,north=none,power=0,south=none,west=side]
+cmd setblock 4 -59 90 minecraft:redstone_wire[east=none,north=side,power=0,south=up,west=none]
+cmd setblock 4 -59 93 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 4 -59 94 minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=up]
+cmd setblock 2 -58 91 minecraft:sandstone
+cmd setblock 3 -58 93 minecraft:repeater[delay=4,facing=south,locked=false,powered=false]
+cmd setblock 3 -58 90 minecraft:comparator[facing=west,mode=compare,powered=false]
+cmd setblock 1 -58 90 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 3 -58 91 minecraft:redstone_wire[east=side,north=side,power=0,south=none,west=none]
+cmd setblock 4 -58 91 minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]
+cmd setblock 3 -58 94 minecraft:redstone_wire[east=side,north=side,power=0,south=none,west=none]
+cmd fill 26 -61 87 34 -61 96 minecraft:smooth_stone
+cmd fill 26 -60 87 34 -56 96 minecraft:air
+cmd setblock 30 -60 90 minecraft:sandstone
+cmd setblock 31 -60 90 minecraft:sandstone
+cmd setblock 29 -60 91 minecraft:sandstone
+cmd setblock 30 -60 91 minecraft:sandstone
+cmd setblock 31 -60 91 minecraft:sandstone
+cmd setblock 29 -60 92 minecraft:sandstone
+cmd setblock 30 -59 92 minecraft:sandstone
+cmd setblock 29 -59 93 minecraft:sandstone
+cmd setblock 31 -59 92 minecraft:redstone_lamp[lit=false]
+cmd setblock 31 -59 93 minecraft:redstone_lamp[lit=false]
+cmd setblock 31 -59 90 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 31 -59 91 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 30 -59 93 minecraft:redstone_wall_torch[facing=west,lit=true]
+cmd setblock 29 -59 91 minecraft:repeater[delay=4,facing=south,locked=false,powered=false]
+cmd setblock 30 -59 91 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 30 -59 90 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]
+cmd setblock 29 -59 92 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd fill 53 -61 87 61 -61 96 minecraft:smooth_stone
+cmd fill 53 -60 87 61 -55 96 minecraft:air
+cmd setblock 56 -60 90 minecraft:sandstone
+cmd setblock 58 -60 90 minecraft:sandstone
+cmd setblock 57 -60 91 minecraft:sandstone
+cmd setblock 58 -60 91 minecraft:sandstone
+cmd setblock 56 -60 92 minecraft:sandstone
+cmd setblock 57 -60 92 minecraft:sandstone
+cmd setblock 56 -60 93 minecraft:sandstone
+cmd setblock 57 -59 90 minecraft:sandstone
+cmd setblock 57 -59 93 minecraft:sandstone
+cmd setblock 58 -59 92 minecraft:redstone_lamp[lit=false]
+cmd setblock 58 -59 93 minecraft:redstone_lamp[lit=false]
+cmd setblock 56 -59 90 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 57 -59 91 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 56 -59 92 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 56 -59 93 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 57 -59 92 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 58 -59 90 minecraft:redstone_wire[east=none,north=none,power=0,south=side,west=up]
+cmd setblock 58 -59 91 minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]
+cmd setblock 58 -58 92 minecraft:comparator[facing=north,mode=subtract,powered=false]
+cmd setblock 57 -58 93 minecraft:comparator[facing=north,mode=subtract,powered=false]
+cmd setblock 57 -58 90 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 80 -61 87 92 -61 96 minecraft:smooth_stone
+cmd fill 80 -60 87 92 -56 96 minecraft:air
+cmd setblock 84 -60 90 minecraft:sandstone
+cmd setblock 85 -60 90 minecraft:sandstone
+cmd setblock 87 -60 90 minecraft:sandstone
+cmd setblock 88 -60 90 minecraft:sandstone
+cmd setblock 89 -60 90 minecraft:sandstone
+cmd setblock 83 -60 91 minecraft:sandstone
+cmd setblock 84 -60 91 minecraft:sandstone
+cmd setblock 85 -60 91 minecraft:sandstone
+cmd setblock 86 -60 91 minecraft:sandstone
+cmd setblock 88 -60 91 minecraft:sandstone
+cmd setblock 89 -60 91 minecraft:sandstone
+cmd setblock 83 -60 92 minecraft:sandstone
+cmd setblock 84 -60 92 minecraft:sandstone
+cmd setblock 88 -60 92 minecraft:sandstone
+cmd setblock 83 -60 93 minecraft:sandstone
+cmd setblock 85 -60 93 minecraft:sandstone
+cmd setblock 86 -59 92 minecraft:sandstone
+cmd setblock 87 -59 93 minecraft:sandstone
+cmd setblock 87 -59 91 minecraft:redstone_lamp[lit=true]
+cmd setblock 87 -59 90 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 86 -59 91 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 89 -59 90 minecraft:redstone_torch[lit=true]
+cmd setblock 88 -59 90 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]
+cmd setblock 83 -59 92 minecraft:repeater[delay=4,facing=north,locked=false,powered=false]
+cmd setblock 88 -59 92 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]
+cmd setblock 84 -59 92 minecraft:comparator[facing=south,mode=compare,powered=false]
+cmd setblock 84 -59 90 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]
+cmd setblock 85 -59 90 minecraft:redstone_wire[east=none,north=none,power=0,south=side,west=side]
+cmd setblock 83 -59 91 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=none]
+cmd setblock 84 -59 91 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd setblock 85 -59 91 minecraft:redstone_wire[east=side,north=side,power=0,south=none,west=side]
+cmd setblock 88 -59 91 minecraft:redstone_wire[east=side,north=none,power=14,south=none,west=side]
+cmd setblock 89 -59 91 minecraft:redstone_wire[east=none,north=side,power=15,south=none,west=side]
+cmd setblock 83 -59 93 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 85 -59 93 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=side]
+cmd fill 111 -61 87 123 -61 96 minecraft:smooth_stone
+cmd fill 111 -60 87 123 -55 96 minecraft:air
+cmd setblock 114 -60 90 minecraft:sandstone
+cmd setblock 115 -60 90 minecraft:sandstone
+cmd setblock 116 -60 90 minecraft:sandstone
+cmd setblock 120 -60 90 minecraft:sandstone
+cmd setblock 114 -60 91 minecraft:sandstone
+cmd setblock 115 -60 91 minecraft:sandstone
+cmd setblock 117 -60 91 minecraft:sandstone
+cmd setblock 118 -60 91 minecraft:sandstone
+cmd setblock 119 -60 91 minecraft:sandstone
+cmd setblock 114 -60 92 minecraft:sandstone
+cmd setblock 117 -60 92 minecraft:sandstone
+cmd setblock 118 -60 92 minecraft:sandstone
+cmd setblock 119 -60 92 minecraft:sandstone
+cmd setblock 120 -60 92 minecraft:sandstone
+cmd setblock 115 -60 93 minecraft:sandstone
+cmd setblock 117 -60 93 minecraft:sandstone
+cmd setblock 118 -60 93 minecraft:sandstone
+cmd setblock 119 -60 93 minecraft:sandstone
+cmd setblock 120 -60 93 minecraft:sandstone
+cmd setblock 117 -59 90 minecraft:sandstone
+cmd setblock 119 -59 90 minecraft:sandstone
+cmd setblock 116 -59 91 minecraft:sandstone
+cmd setblock 120 -59 91 minecraft:sandstone
+cmd setblock 115 -59 92 minecraft:sandstone
+cmd setblock 116 -59 92 minecraft:sandstone
+cmd setblock 114 -59 93 minecraft:sandstone
+cmd setblock 118 -59 90 minecraft:redstone_lamp[lit=false]
+cmd setblock 116 -59 93 minecraft:redstone_lamp[lit=false]
+cmd setblock 116 -59 90 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 119 -59 91 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 114 -59 92 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 117 -59 92 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 115 -59 90 minecraft:repeater[delay=2,facing=north,locked=false,powered=false]
+cmd setblock 120 -59 90 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 117 -59 91 minecraft:repeater[delay=1,facing=east,locked=false,powered=false]
+cmd setblock 119 -59 92 minecraft:repeater[delay=2,facing=north,locked=false,powered=false]
+cmd setblock 115 -59 93 minecraft:repeater[delay=3,facing=west,locked=false,powered=false]
+cmd setblock 117 -59 93 minecraft:repeater[delay=4,facing=south,locked=false,powered=false]
+cmd setblock 118 -59 92 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 120 -59 92 minecraft:comparator[facing=north,mode=subtract,powered=false]
+cmd setblock 114 -59 90 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 114 -59 91 minecraft:redstone_wire[east=side,north=side,power=0,south=side,west=none]
+cmd setblock 115 -59 91 minecraft:redstone_wire[east=none,north=side,power=0,south=up,west=side]
+cmd setblock 118 -59 91 minecraft:redstone_wire[east=side,north=none,power=0,south=side,west=side]
+cmd setblock 118 -59 93 minecraft:redstone_wire[east=side,north=side,power=0,south=none,west=none]
+cmd setblock 119 -59 93 minecraft:redstone_wire[east=side,north=side,power=0,south=none,west=side]
+cmd setblock 120 -59 93 minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]
+cmd setblock 119 -58 90 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 116 -58 91 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 116 -58 92 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 114 -58 93 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 116 -58 93 minecraft:comparator[facing=south,mode=subtract,powered=false]
+cmd setblock 115 -58 92 minecraft:redstone_wire[east=side,north=side,power=0,south=none,west=none]
+cmd fill 142 -61 87 151 -61 96 minecraft:smooth_stone
+cmd fill 142 -60 87 151 -56 96 minecraft:air
+cmd setblock 145 -60 90 minecraft:sandstone
+cmd setblock 146 -60 90 minecraft:sandstone
+cmd setblock 145 -60 91 minecraft:sandstone
+cmd setblock 147 -60 91 minecraft:sandstone
+cmd setblock 148 -60 91 minecraft:sandstone
+cmd setblock 145 -60 92 minecraft:sandstone
+cmd setblock 147 -60 92 minecraft:sandstone
+cmd setblock 148 -60 92 minecraft:sandstone
+cmd setblock 147 -60 93 minecraft:sandstone
+cmd setblock 148 -60 93 minecraft:sandstone
+cmd setblock 146 -59 91 minecraft:sandstone
+cmd setblock 146 -59 93 minecraft:sandstone
+cmd setblock 148 -59 90 minecraft:redstone_lamp[lit=false]
+cmd setblock 145 -59 93 minecraft:redstone_lamp[lit=false]
+cmd setblock 146 -59 90 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 147 -59 91 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 148 -59 91 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 145 -59 92 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 145 -59 90 minecraft:repeater[delay=4,facing=east,locked=false,powered=false]
+cmd setblock 145 -59 91 minecraft:repeater[delay=4,facing=east,locked=false,powered=false]
+cmd setblock 148 -59 93 minecraft:repeater[delay=2,facing=west,locked=false,powered=false]
+cmd setblock 147 -59 92 minecraft:comparator[facing=south,mode=subtract,powered=false]
+cmd setblock 148 -59 92 minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]
+cmd setblock 147 -59 93 minecraft:redstone_wire[east=side,north=side,power=0,south=none,west=none]
+cmd fill 170 -61 87 181 -61 96 minecraft:smooth_stone
+cmd fill 170 -60 87 181 -56 96 minecraft:air
+cmd setblock 173 -60 90 minecraft:sandstone
+cmd setblock 174 -60 90 minecraft:sandstone
+cmd setblock 175 -60 90 minecraft:sandstone
+cmd setblock 178 -60 90 minecraft:sandstone
+cmd setblock 173 -60 91 minecraft:sandstone
+cmd setblock 175 -60 91 minecraft:sandstone
+cmd setblock 178 -60 91 minecraft:sandstone
+cmd setblock 173 -60 92 minecraft:sandstone
+cmd setblock 175 -60 92 minecraft:sandstone
+cmd setblock 176 -60 92 minecraft:sandstone
+cmd setblock 177 -60 92 minecraft:sandstone
+cmd setblock 178 -60 92 minecraft:sandstone
+cmd setblock 173 -60 93 minecraft:sandstone
+cmd setblock 177 -60 93 minecraft:sandstone
+cmd setblock 178 -60 93 minecraft:sandstone
+cmd setblock 177 -59 91 minecraft:sandstone
+cmd setblock 175 -59 93 minecraft:sandstone
+cmd setblock 177 -59 90 minecraft:redstone_lamp[lit=false]
+cmd setblock 174 -59 91 minecraft:redstone_lamp[lit=true]
+cmd setblock 178 -59 90 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 173 -59 91 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 173 -59 92 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 177 -59 92 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 178 -59 91 minecraft:redstone_torch[lit=true]
+cmd setblock 178 -59 93 minecraft:redstone_torch[lit=true]
+cmd setblock 176 -59 91 minecraft:redstone_wall_torch[facing=west,lit=true]
+cmd setblock 175 -59 91 minecraft:repeater[delay=1,facing=east,locked=false,powered=true]
+cmd setblock 173 -59 93 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]
+cmd setblock 173 -59 90 minecraft:comparator[facing=east,mode=compare,powered=true]
+cmd setblock 177 -59 93 minecraft:comparator[facing=east,mode=subtract,powered=true]
+cmd setblock 174 -59 90 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 175 -59 90 minecraft:redstone_wire[east=side,north=none,power=14,south=none,west=side]
+cmd setblock 175 -59 92 minecraft:redstone_wire[east=side,north=none,power=14,south=none,west=side]
+cmd setblock 176 -59 92 minecraft:redstone_wire[east=side,north=side,power=15,south=none,west=side]
+cmd setblock 178 -59 92 minecraft:redstone_wire[east=none,north=side,power=15,south=side,west=side]
+cmd fill 200 -61 87 209 -61 95 minecraft:smooth_stone
+cmd fill 200 -60 87 209 -55 95 minecraft:air
+cmd setblock 203 -60 90 minecraft:sandstone
+cmd setblock 204 -60 90 minecraft:sandstone
+cmd setblock 205 -60 90 minecraft:sandstone
+cmd setblock 206 -60 90 minecraft:sandstone
+cmd setblock 204 -60 91 minecraft:sandstone
+cmd setblock 204 -60 92 minecraft:sandstone
+cmd setblock 205 -60 92 minecraft:sandstone
+cmd setblock 203 -59 91 minecraft:sandstone
+cmd setblock 205 -59 91 minecraft:sandstone
+cmd setblock 203 -59 92 minecraft:sandstone
+cmd setblock 206 -59 91 minecraft:redstone_lamp[lit=false]
+cmd setblock 203 -59 90 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 205 -59 90 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 204 -59 91 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 204 -59 92 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 204 -59 90 minecraft:repeater[delay=3,facing=west,locked=false,powered=false]
+cmd setblock 206 -59 90 minecraft:repeater[delay=2,facing=north,locked=false,powered=false]
+cmd setblock 205 -59 92 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 203 -58 92 minecraft:sandstone
+cmd setblock 205 -58 91 minecraft:redstone_torch[lit=true]
+cmd setblock 203 -58 91 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd fill 228 -61 87 238 -61 95 minecraft:smooth_stone
+cmd fill 228 -60 87 238 -56 95 minecraft:air
+cmd setblock 231 -60 90 minecraft:sandstone
+cmd setblock 232 -60 90 minecraft:sandstone
+cmd setblock 233 -60 90 minecraft:sandstone
+cmd setblock 235 -60 90 minecraft:sandstone
+cmd setblock 231 -60 91 minecraft:sandstone
+cmd setblock 232 -60 91 minecraft:sandstone
+cmd setblock 235 -60 91 minecraft:sandstone
+cmd setblock 233 -60 92 minecraft:sandstone
+cmd setblock 235 -60 92 minecraft:sandstone
+cmd setblock 234 -59 91 minecraft:sandstone
+cmd setblock 231 -59 92 minecraft:sandstone
+cmd setblock 232 -59 92 minecraft:sandstone
+cmd setblock 234 -59 92 minecraft:redstone_lamp[lit=true]
+cmd setblock 231 -59 90 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 235 -59 90 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 235 -59 92 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 231 -59 91 minecraft:redstone_torch[lit=true]
+cmd setblock 235 -59 91 minecraft:redstone_torch[lit=true]
+cmd setblock 233 -59 92 minecraft:redstone_torch[lit=true]
+cmd setblock 234 -59 90 minecraft:redstone_wall_torch[facing=north,lit=true]
+cmd setblock 232 -59 90 minecraft:comparator[facing=east,mode=compare,powered=true]
+cmd setblock 233 -59 90 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 232 -59 91 minecraft:redstone_wire[east=none,north=side,power=15,south=none,west=side]
+cmd fill 257 -61 87 268 -61 95 minecraft:smooth_stone
+cmd fill 257 -60 87 268 -55 95 minecraft:air
+cmd setblock 264 -60 90 minecraft:sandstone
+cmd setblock 265 -60 90 minecraft:sandstone
+cmd setblock 261 -60 91 minecraft:sandstone
+cmd setblock 260 -60 92 minecraft:sandstone
+cmd setblock 262 -60 92 minecraft:sandstone
+cmd setblock 262 -59 90 minecraft:sandstone
+cmd setblock 263 -59 90 minecraft:sandstone
+cmd setblock 263 -59 91 minecraft:sandstone
+cmd setblock 264 -59 92 minecraft:sandstone
+cmd setblock 265 -59 92 minecraft:sandstone
+cmd setblock 261 -59 92 minecraft:redstone_lamp[lit=true]
+cmd setblock 262 -59 92 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 264 -59 90 minecraft:redstone_torch[lit=true]
+cmd setblock 262 -59 91 minecraft:redstone_wall_torch[facing=south,lit=true]
+cmd setblock 265 -59 91 minecraft:redstone_wall_torch[facing=north,lit=true]
+cmd setblock 263 -59 92 minecraft:redstone_wall_torch[facing=west,lit=true]
+cmd setblock 260 -59 92 minecraft:repeater[delay=4,facing=east,locked=false,powered=true]
+cmd setblock 265 -59 90 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 261 -59 91 minecraft:redstone_wire[east=side,north=none,power=15,south=up,west=none]
+cmd setblock 262 -58 91 minecraft:sandstone
+cmd setblock 264 -58 91 minecraft:sandstone
+cmd setblock 263 -58 91 minecraft:comparator[facing=west,mode=subtract,powered=true]
+cmd setblock 264 -58 92 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 261 -58 92 minecraft:redstone_wire[east=none,north=side,power=14,south=side,west=none]
+cmd setblock 265 -58 92 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 287 -61 87 297 -61 95 minecraft:smooth_stone
+cmd fill 287 -60 87 297 -56 95 minecraft:air
+cmd setblock 293 -60 90 minecraft:sandstone
+cmd setblock 294 -60 90 minecraft:sandstone
+cmd setblock 290 -60 91 minecraft:sandstone
+cmd setblock 291 -60 91 minecraft:sandstone
+cmd setblock 291 -60 92 minecraft:sandstone
+cmd setblock 292 -60 92 minecraft:sandstone
+cmd setblock 293 -60 92 minecraft:sandstone
+cmd setblock 294 -60 92 minecraft:sandstone
+cmd setblock 291 -59 90 minecraft:sandstone
+cmd setblock 293 -59 91 minecraft:redstone_lamp[lit=true]
+cmd setblock 294 -59 91 minecraft:redstone_lamp[lit=false]
+cmd setblock 290 -59 91 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 292 -59 92 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 294 -59 92 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 293 -59 90 minecraft:redstone_torch[lit=true]
+cmd setblock 294 -59 90 minecraft:comparator[facing=west,mode=compare,powered=true]
+cmd setblock 291 -59 91 minecraft:comparator[facing=south,mode=subtract,powered=false]
+cmd setblock 291 -59 92 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 293 -59 92 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill -3 -61 116 9 -61 124 minecraft:smooth_stone
+cmd fill -3 -60 116 9 -56 124 minecraft:air
+cmd setblock 0 -60 119 minecraft:sandstone
+cmd setblock 1 -60 119 minecraft:sandstone
+cmd setblock 2 -60 119 minecraft:sandstone
+cmd setblock 3 -60 119 minecraft:sandstone
+cmd setblock 4 -60 119 minecraft:sandstone
+cmd setblock 5 -60 119 minecraft:sandstone
+cmd setblock 6 -60 119 minecraft:sandstone
+cmd setblock 1 -60 120 minecraft:sandstone
+cmd setblock 2 -60 120 minecraft:sandstone
+cmd setblock 3 -60 120 minecraft:sandstone
+cmd setblock 4 -60 120 minecraft:sandstone
+cmd setblock 5 -60 120 minecraft:sandstone
+cmd setblock 6 -60 120 minecraft:sandstone
+cmd setblock 1 -60 121 minecraft:sandstone
+cmd setblock 3 -60 121 minecraft:sandstone
+cmd setblock 4 -60 121 minecraft:sandstone
+cmd setblock 5 -59 121 minecraft:sandstone
+cmd setblock 6 -59 121 minecraft:sandstone
+cmd setblock 2 -59 121 minecraft:redstone_lamp[lit=true]
+cmd setblock 3 -59 121 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 4 -59 121 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 5 -59 120 minecraft:redstone_torch[lit=true]
+cmd setblock 1 -59 121 minecraft:redstone_torch[lit=true]
+cmd setblock 2 -59 119 minecraft:repeater[delay=4,facing=north,locked=false,powered=false]
+cmd setblock 3 -59 119 minecraft:repeater[delay=4,facing=west,locked=false,powered=false]
+cmd setblock 4 -59 119 minecraft:repeater[delay=1,facing=west,locked=false,powered=false]
+cmd setblock 1 -59 119 minecraft:comparator[facing=north,mode=subtract,powered=false]
+cmd setblock 2 -59 120 minecraft:comparator[facing=west,mode=subtract,powered=true]
+cmd setblock 3 -59 120 minecraft:comparator[facing=east,mode=compare,powered=false]
+cmd setblock 4 -59 120 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 0 -59 119 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 5 -59 119 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 6 -59 119 minecraft:redstone_wire[east=none,north=none,power=14,south=side,west=side]
+cmd setblock 1 -59 120 minecraft:redstone_wire[east=side,north=side,power=15,south=side,west=none]
+cmd setblock 6 -59 120 minecraft:redstone_wire[east=none,north=side,power=15,south=none,west=side]
+cmd fill 28 -61 116 36 -61 124 minecraft:smooth_stone
+cmd fill 28 -60 116 36 -56 124 minecraft:air
+cmd setblock 31 -60 119 minecraft:sandstone
+cmd setblock 31 -60 120 minecraft:sandstone
+cmd setblock 33 -60 120 minecraft:sandstone
+cmd setblock 31 -60 121 minecraft:sandstone
+cmd setblock 32 -60 121 minecraft:sandstone
+cmd setblock 33 -60 121 minecraft:sandstone
+cmd setblock 33 -59 119 minecraft:redstone_lamp[lit=true]
+cmd setblock 32 -59 120 minecraft:redstone_lamp[lit=false]
+cmd setblock 31 -59 119 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 33 -59 120 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 31 -59 121 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 32 -59 119 minecraft:redstone_wall_torch[facing=north,lit=true]
+cmd setblock 31 -59 120 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd setblock 32 -59 121 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 33 -59 121 minecraft:redstone_wire[east=none,north=side,power=0,south=none,west=side]
+cmd fill 55 -61 116 63 -61 124 minecraft:smooth_stone
+cmd fill 55 -60 116 63 -56 124 minecraft:air
+cmd setblock 58 -60 119 minecraft:sandstone
+cmd setblock 59 -60 119 minecraft:sandstone
+cmd setblock 58 -60 120 minecraft:sandstone
+cmd setblock 60 -60 120 minecraft:sandstone
+cmd setblock 58 -60 121 minecraft:sandstone
+cmd setblock 60 -60 121 minecraft:sandstone
+cmd setblock 59 -59 120 minecraft:redstone_lamp[lit=true]
+cmd setblock 59 -59 121 minecraft:redstone_lamp[lit=false]
+cmd setblock 58 -59 119 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 58 -59 120 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 60 -59 120 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 60 -59 121 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 59 -59 119 minecraft:redstone_torch[lit=true]
+cmd setblock 58 -59 121 minecraft:repeater[delay=3,facing=south,locked=false,powered=false]
+cmd fill 82 -61 116 93 -61 123 minecraft:smooth_stone
+cmd fill 82 -60 116 93 -55 123 minecraft:air
+cmd setblock 86 -60 119 minecraft:sandstone
+cmd setblock 87 -60 119 minecraft:sandstone
+cmd setblock 90 -60 119 minecraft:sandstone
+cmd setblock 85 -60 120 minecraft:sandstone
+cmd setblock 87 -60 120 minecraft:sandstone
+cmd setblock 88 -60 120 minecraft:sandstone
+cmd setblock 89 -60 120 minecraft:sandstone
+cmd setblock 90 -59 120 minecraft:sandstone
+cmd setblock 86 -59 120 minecraft:redstone_lamp[lit=true]
+cmd setblock 87 -59 119 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 85 -59 120 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 87 -59 120 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 86 -59 119 minecraft:redstone_torch[lit=true]
+cmd setblock 89 -59 120 minecraft:repeater[delay=3,facing=south,locked=false,powered=false]
+cmd setblock 90 -59 119 minecraft:redstone_wire[east=none,north=side,power=0,south=up,west=none]
+cmd setblock 88 -59 120 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 89 -58 119 minecraft:sandstone
+cmd setblock 89 -58 120 minecraft:sandstone
+cmd setblock 90 -58 120 minecraft:redstone_wire[east=none,north=side,power=0,south=side,west=none]
+cmd fill 112 -61 116 124 -61 123 minecraft:smooth_stone
+cmd fill 112 -60 116 124 -56 123 minecraft:air
+cmd setblock 118 -60 119 minecraft:sandstone
+cmd setblock 119 -60 119 minecraft:sandstone
+cmd setblock 115 -60 120 minecraft:sandstone
+cmd setblock 116 -60 120 minecraft:sandstone
+cmd setblock 118 -60 120 minecraft:sandstone
+cmd setblock 119 -60 120 minecraft:sandstone
+cmd setblock 120 -60 120 minecraft:sandstone
+cmd setblock 116 -59 119 minecraft:sandstone
+cmd setblock 121 -59 119 minecraft:sandstone
+cmd setblock 117 -59 120 minecraft:redstone_lamp[lit=true]
+cmd setblock 118 -59 120 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 115 -59 119 minecraft:redstone_wall_torch[facing=west,lit=true]
+cmd setblock 117 -59 119 minecraft:redstone_wall_torch[facing=east,lit=true]
+cmd setblock 118 -59 119 minecraft:comparator[facing=north,mode=subtract,powered=false]
+cmd setblock 115 -59 120 minecraft:comparator[facing=south,mode=compare,powered=false]
+cmd setblock 119 -59 120 minecraft:comparator[facing=south,mode=compare,powered=false]
+cmd setblock 120 -59 120 minecraft:comparator[facing=south,mode=compare,powered=false]
+cmd setblock 119 -59 119 minecraft:redstone_wire[east=none,north=none,power=0,south=side,west=side]
+cmd setblock 116 -59 120 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 143 -61 116 153 -61 123 minecraft:smooth_stone
+cmd fill 143 -60 116 153 -56 123 minecraft:air
+cmd setblock 146 -60 119 minecraft:sandstone
+cmd setblock 147 -60 119 minecraft:sandstone
+cmd setblock 150 -60 119 minecraft:sandstone
+cmd setblock 147 -60 120 minecraft:sandstone
+cmd setblock 148 -60 120 minecraft:sandstone
+cmd setblock 148 -59 119 minecraft:sandstone
+cmd setblock 149 -59 119 minecraft:sandstone
+cmd setblock 149 -59 120 minecraft:redstone_lamp[lit=false]
+cmd setblock 150 -59 120 minecraft:redstone_lamp[lit=false]
+cmd setblock 146 -59 119 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 150 -59 119 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 147 -59 120 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 148 -59 120 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 147 -59 119 minecraft:redstone_wire[east=none,north=none,power=0,south=side,west=side]
+wait 20
+use 30 -59 2
+use 30 -59 2
+use 55 -59 1
+use 55 -59 1
+use 112 -59 2
+use 112 -59 2
+use 112 -59 3
+use 112 -59 3
+use 118 -59 3
+use 118 -59 3
+use 143 -59 1
+use 143 -59 1
+use 170 -59 0
+use 170 -59 0
+use 173 -59 0
+use 173 -59 0
+use 174 -59 0
+use 174 -59 0
+use 176 -59 5
+use 176 -59 5
+use 206 -59 3
+use 206 -59 3
+use 260 -59 0
+use 260 -59 0
+use 1 -58 33
+use 1 -58 33
+use 3 -58 33
+use 3 -58 33
+use 59 -59 30
+use 59 -59 30
+use 60 -59 31
+use 60 -59 31
+use 57 -59 32
+use 57 -59 32
+use 59 -59 32
+use 59 -59 32
+use 59 -59 34
+use 59 -59 34
+use 114 -59 32
+use 114 -59 32
+use 146 -59 30
+use 146 -59 30
+use 143 -59 32
+use 143 -59 32
+use 174 -59 31
+use 174 -59 31
+use 175 -59 31
+use 175 -59 31
+use 172 -59 33
+use 172 -59 33
+use 173 -59 33
+use 173 -59 33
+use 206 -59 32
+use 206 -59 32
+use 205 -59 34
+use 205 -59 34
+use 206 -59 34
+use 206 -59 34
+use 203 -58 30
+use 203 -58 30
+use 203 -58 34
+use 203 -58 34
+use 233 -59 32
+use 233 -59 32
+use 234 -59 32
+use 234 -59 32
+use 264 -59 31
+use 264 -59 31
+use 295 -59 32
+use 295 -59 32
+use 1 -59 61
+use 1 -59 61
+use 5 -59 61
+use 5 -59 61
+use 31 -59 60
+use 31 -59 60
+use 30 -59 61
+use 30 -59 61
+use 35 -59 61
+use 35 -59 61
+use 92 -59 64
+use 92 -59 64
+use 91 -58 64
+use 91 -58 64
+use 121 -59 61
+use 121 -59 61
+use 151 -58 60
+use 151 -58 60
+use 150 -58 61
+use 150 -58 61
+use 151 -58 61
+use 151 -58 61
+use 182 -59 61
+use 182 -59 61
+use 178 -59 62
+use 178 -59 62
+use 183 -59 62
+use 183 -59 62
+use 177 -59 63
+use 177 -59 63
+use 181 -59 64
+use 181 -59 64
+use 210 -59 60
+use 210 -59 60
+use 236 -59 61
+use 236 -59 61
+use 291 -58 61
+use 291 -58 61
+use 294 -58 63
+use 294 -58 63
+use 3 -58 90
+use 3 -58 90
+use 30 -59 91
+use 30 -59 91
+use 57 -59 92
+use 57 -59 92
+use 58 -58 92
+use 58 -58 92
+use 57 -58 93
+use 57 -58 93
+use 84 -59 92
+use 84 -59 92
+use 118 -59 92
+use 118 -59 92
+use 120 -59 92
+use 120 -59 92
+use 119 -58 90
+use 119 -58 90
+use 116 -58 91
+use 116 -58 91
+use 116 -58 92
+use 116 -58 92
+use 114 -58 93
+use 114 -58 93
+use 116 -58 93
+use 116 -58 93
+use 147 -59 92
+use 147 -59 92
+use 173 -59 90
+use 173 -59 90
+use 177 -59 93
+use 177 -59 93
+use 203 -58 91
+use 203 -58 91
+use 232 -59 90
+use 232 -59 90
+use 263 -58 91
+use 263 -58 91
+use 264 -58 92
+use 264 -58 92
+use 294 -59 90
+use 294 -59 90
+use 291 -59 91
+use 291 -59 91
+use 291 -59 92
+use 291 -59 92
+use 1 -59 119
+use 1 -59 119
+use 2 -59 120
+use 2 -59 120
+use 3 -59 120
+use 3 -59 120
+use 4 -59 120
+use 4 -59 120
+use 118 -59 119
+use 118 -59 119
+use 115 -59 120
+use 115 -59 120
+use 119 -59 120
+use 119 -59 120
+use 120 -59 120
+use 120 -59 120
+wait 60
+mark layout results/pbt_vanilla/mutants/pbtm_11000181_0_0_3.rsl
+use 2 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000181_0_0_3.rsl|1|o0 3 -59 1
+use 1 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000181_0_0_3.rsl|3|o0 3 -59 1
+use 2 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000181_0_0_3.rsl|2|o0 3 -59 1
+use 3 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000181_0_0_3.rsl|6|o0 3 -59 1
+use 2 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000181_0_0_3.rsl|7|o0 3 -59 1
+use 1 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000181_0_0_3.rsl|5|o0 3 -59 1
+use 2 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000181_0_0_3.rsl|4|o0 3 -59 1
+use 3 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000181_0_0_3.rsl|0|o0 3 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000181_0_0_3.rsl|0|o0 3 -59 1
+mark layout results/pbt_vanilla/mutants/pbtm_11000184_0_1_0.rsl
+use 30 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000184_0_1_0.rsl|1|o0 29 -59 1
+probe results/pbt_vanilla/mutants/pbtm_11000184_0_1_0.rsl|1|o1 29 -59 0
+use 30 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000184_0_1_0.rsl|3|o0 29 -59 1
+probe results/pbt_vanilla/mutants/pbtm_11000184_0_1_0.rsl|3|o1 29 -59 0
+use 30 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000184_0_1_0.rsl|2|o0 29 -59 1
+probe results/pbt_vanilla/mutants/pbtm_11000184_0_1_0.rsl|2|o1 29 -59 0
+use 30 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000184_0_1_0.rsl|0|o0 29 -59 1
+probe results/pbt_vanilla/mutants/pbtm_11000184_0_1_0.rsl|0|o1 29 -59 0
+use 30 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000184_0_1_0.rsl|1|o0 29 -59 1
+probe results/pbt_vanilla/mutants/pbtm_11000184_0_1_0.rsl|1|o1 29 -59 0
+mark layout results/pbt_vanilla/mutants/pbtm_11000186_1_2_1.rsl
+use 57 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000186_1_2_1.rsl|1|o0 57 -59 1
+probe results/pbt_vanilla/mutants/pbtm_11000186_1_2_1.rsl|1|o1 56 -59 0
+use 57 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000186_1_2_1.rsl|0|o0 57 -59 1
+probe results/pbt_vanilla/mutants/pbtm_11000186_1_2_1.rsl|0|o1 56 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000186_1_2_1.rsl|0|o0 57 -59 1
+probe results/pbt_vanilla/mutants/pbtm_11000186_1_2_1.rsl|0|o1 56 -59 0
+mark layout results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl
+use 84 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|1|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|1|o1 85 -59 2
+use 86 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|3|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|3|o1 85 -59 2
+use 84 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|2|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|2|o1 85 -59 2
+use 87 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|6|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|6|o1 85 -59 2
+use 84 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|7|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|7|o1 85 -59 2
+use 86 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|5|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|5|o1 85 -59 2
+use 84 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|4|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|4|o1 85 -59 2
+use 84 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|12|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|12|o1 85 -59 2
+use 84 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|13|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|13|o1 85 -59 2
+use 86 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|15|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|15|o1 85 -59 2
+use 84 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|14|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|14|o1 85 -59 2
+use 87 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|10|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|10|o1 85 -59 2
+use 84 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|11|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|11|o1 85 -59 2
+use 86 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|9|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|9|o1 85 -59 2
+use 84 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|8|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|8|o1 85 -59 2
+use 84 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|0|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|0|o1 85 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|0|o0 85 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000192_1_2_1.rsl|0|o1 85 -59 2
+mark layout results/pbt_vanilla/mutants/pbtm_11000193_0_2_5.rsl
+use 118 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000193_0_2_5.rsl|1|o0 116 -59 2
+use 115 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000193_0_2_5.rsl|3|o0 116 -59 2
+use 118 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000193_0_2_5.rsl|2|o0 116 -59 2
+use 116 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000193_0_2_5.rsl|6|o0 116 -59 2
+use 118 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000193_0_2_5.rsl|7|o0 116 -59 2
+use 115 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000193_0_2_5.rsl|5|o0 116 -59 2
+use 118 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000193_0_2_5.rsl|4|o0 116 -59 2
+use 116 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000193_0_2_5.rsl|0|o0 116 -59 2
+use 118 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000193_0_2_5.rsl|1|o0 116 -59 2
+mark layout results/pbt_vanilla/mutants/pbtm_11000195_0_1_2.rsl
+use 145 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000195_0_1_2.rsl|1|o0 144 -59 0
+use 145 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000195_0_1_2.rsl|0|o0 144 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000195_0_1_2.rsl|0|o0 144 -59 0
+mark layout results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl
+use 174 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|1|o0 172 -59 2
+use 176 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|3|o0 172 -59 2
+use 174 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|2|o0 172 -59 2
+use 175 -59 5
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|6|o0 172 -59 2
+use 174 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|7|o0 172 -59 2
+use 176 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|5|o0 172 -59 2
+use 174 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|4|o0 172 -59 2
+use 170 -59 4
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|12|o0 172 -59 2
+use 174 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|13|o0 172 -59 2
+use 176 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|15|o0 172 -59 2
+use 174 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|14|o0 172 -59 2
+use 175 -59 5
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|10|o0 172 -59 2
+use 174 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|11|o0 172 -59 2
+use 176 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|9|o0 172 -59 2
+use 174 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|8|o0 172 -59 2
+use 170 -59 4
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|0|o0 172 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000197_0_2_1.rsl|0|o0 172 -59 2
+mark layout results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl
+use 204 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|1|o0 206 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|1|o1 201 -59 2
+use 203 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|3|o0 206 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|3|o1 201 -59 2
+use 204 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|2|o0 206 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|2|o1 201 -59 2
+use 205 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|6|o0 206 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|6|o1 201 -59 2
+use 204 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|7|o0 206 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|7|o1 201 -59 2
+use 203 -59 3
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|5|o0 206 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|5|o1 201 -59 2
+use 204 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|4|o0 206 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|4|o1 201 -59 2
+use 205 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|0|o0 206 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|0|o1 201 -59 2
+use 205 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|4|o0 206 -59 0
+probe results/pbt_vanilla/mutants/pbtm_11000206_0_0_0.rsl|4|o1 201 -59 2
+mark layout results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl
+use 234 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|1|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|1|o1 231 -59 2
+use 234 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|3|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|3|o1 231 -59 2
+use 234 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|2|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|2|o1 231 -59 2
+use 232 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|6|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|6|o1 231 -59 2
+use 234 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|7|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|7|o1 231 -59 2
+use 234 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|5|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|5|o1 231 -59 2
+use 234 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|4|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|4|o1 231 -59 2
+use 232 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|12|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|12|o1 231 -59 2
+use 234 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|13|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|13|o1 231 -59 2
+use 234 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|15|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|15|o1 231 -59 2
+use 234 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|14|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|14|o1 231 -59 2
+use 232 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|10|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|10|o1 231 -59 2
+use 234 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|11|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|11|o1 231 -59 2
+use 234 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|9|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|9|o1 231 -59 2
+use 234 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|8|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|8|o1 231 -59 2
+use 232 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|0|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|0|o1 231 -59 2
+use 232 -59 2
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|4|o0 234 -59 2
+probe results/pbt_vanilla/mutants/pbtm_11000210_0_1_2.rsl|4|o1 231 -59 2
+mark layout results/pbt_vanilla/mutants/pbtm_11000214_0_1_4.rsl
+use 261 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000214_0_1_4.rsl|1|o0 262 -59 1
+use 261 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000214_0_1_4.rsl|3|o0 262 -59 1
+use 261 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000214_0_1_4.rsl|2|o0 262 -59 1
+use 263 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000214_0_1_4.rsl|6|o0 262 -59 1
+use 261 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000214_0_1_4.rsl|7|o0 262 -59 1
+use 261 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000214_0_1_4.rsl|5|o0 262 -59 1
+use 261 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000214_0_1_4.rsl|4|o0 262 -59 1
+use 263 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000214_0_1_4.rsl|0|o0 262 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000214_0_1_4.rsl|0|o0 262 -59 1
+mark layout results/pbt_vanilla/mutants/pbtm_11000221_0_2_0.rsl
+use 290 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000221_0_2_0.rsl|1|o0 289 -59 0
+use 290 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000221_0_2_0.rsl|3|o0 289 -59 0
+use 290 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000221_0_2_0.rsl|2|o0 289 -59 0
+use 290 -59 1
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000221_0_2_0.rsl|0|o0 289 -59 0
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000221_0_2_0.rsl|0|o0 289 -59 0
+mark layout results/pbt_vanilla/mutants/pbtm_11000222_0_0_0.rsl
+use 1 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000222_0_0_0.rsl|1|o0 1 -59 30
+use 2 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000222_0_0_0.rsl|3|o0 1 -59 30
+use 1 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000222_0_0_0.rsl|2|o0 1 -59 30
+use 0 -59 33
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000222_0_0_0.rsl|6|o0 1 -59 30
+use 1 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000222_0_0_0.rsl|7|o0 1 -59 30
+use 2 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000222_0_0_0.rsl|5|o0 1 -59 30
+use 1 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000222_0_0_0.rsl|4|o0 1 -59 30
+use 0 -59 33
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000222_0_0_0.rsl|0|o0 1 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000222_0_0_0.rsl|0|o0 1 -59 30
+mark layout results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl
+use 31 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|1|o0 30 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|1|o1 31 -59 30
+use 29 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|3|o0 30 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|3|o1 31 -59 30
+use 31 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|2|o0 30 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|2|o1 31 -59 30
+use 29 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|6|o0 30 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|6|o1 31 -59 30
+use 31 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|7|o0 30 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|7|o1 31 -59 30
+use 29 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|5|o0 30 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|5|o1 31 -59 30
+use 31 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|4|o0 30 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|4|o1 31 -59 30
+use 29 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|0|o0 30 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|0|o1 31 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|0|o0 30 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000225_0_1_2.rsl|0|o1 31 -59 30
+mark layout results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl
+use 60 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|1|o0 59 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|1|o1 57 -59 33
+use 60 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|3|o0 59 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|3|o1 57 -59 33
+use 60 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|2|o0 59 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|2|o1 57 -59 33
+use 57 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|6|o0 59 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|6|o1 57 -59 33
+use 60 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|7|o0 59 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|7|o1 57 -59 33
+use 60 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|5|o0 59 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|5|o1 57 -59 33
+use 60 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|4|o0 59 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|4|o1 57 -59 33
+use 57 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|0|o0 59 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|0|o1 57 -59 33
+use 57 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|4|o0 59 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000226_0_1_4.rsl|4|o1 57 -59 33
+mark layout results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl
+use 86 -59 35
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|1|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|1|o1 86 -59 33
+use 85 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|3|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|3|o1 86 -59 33
+use 86 -59 35
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|2|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|2|o1 86 -59 33
+use 85 -59 35
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|6|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|6|o1 86 -59 33
+use 86 -59 35
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|7|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|7|o1 86 -59 33
+use 85 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|5|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|5|o1 86 -59 33
+use 86 -59 35
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|4|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|4|o1 86 -59 33
+use 85 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|12|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|12|o1 86 -59 33
+use 86 -59 35
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|13|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|13|o1 86 -59 33
+use 85 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|15|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|15|o1 86 -59 33
+use 86 -59 35
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|14|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|14|o1 86 -59 33
+use 85 -59 35
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|10|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|10|o1 86 -59 33
+use 86 -59 35
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|11|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|11|o1 86 -59 33
+use 85 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|9|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|9|o1 86 -59 33
+use 86 -59 35
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|8|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|8|o1 86 -59 33
+use 85 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|0|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|0|o1 86 -59 33
+use 85 -59 35
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|4|o0 85 -59 34
+probe results/pbt_vanilla/mutants/pbtm_11000227_0_3_0.rsl|4|o1 86 -59 33
+mark layout results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl
+use 115 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|1|o0 113 -59 31
+use 113 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|3|o0 113 -59 31
+use 115 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|2|o0 113 -59 31
+use 116 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|6|o0 113 -59 31
+use 115 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|7|o0 113 -59 31
+use 113 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|5|o0 113 -59 31
+use 115 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|4|o0 113 -59 31
+use 114 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|12|o0 113 -59 31
+use 115 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|13|o0 113 -59 31
+use 113 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|15|o0 113 -59 31
+use 115 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|14|o0 113 -59 31
+use 116 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|10|o0 113 -59 31
+use 115 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|11|o0 113 -59 31
+use 113 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|9|o0 113 -59 31
+use 115 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|8|o0 113 -59 31
+use 114 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|0|o0 113 -59 31
+use 113 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000228_0_1_2.rsl|2|o0 113 -59 31
+mark layout results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl
+use 144 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|1|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|1|o1 145 -59 30
+use 146 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|3|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|3|o1 145 -59 30
+use 144 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|2|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|2|o1 145 -59 30
+use 143 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|6|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|6|o1 145 -59 30
+use 144 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|7|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|7|o1 145 -59 30
+use 146 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|5|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|5|o1 145 -59 30
+use 144 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|4|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|4|o1 145 -59 30
+use 142 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|12|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|12|o1 145 -59 30
+use 144 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|13|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|13|o1 145 -59 30
+use 146 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|15|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|15|o1 145 -59 30
+use 144 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|14|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|14|o1 145 -59 30
+use 143 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|10|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|10|o1 145 -59 30
+use 144 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|11|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|11|o1 145 -59 30
+use 146 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|9|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|9|o1 145 -59 30
+use 144 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|8|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|8|o1 145 -59 30
+use 142 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|0|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|0|o1 145 -59 30
+use 143 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|4|o0 143 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000232_0_0_4.rsl|4|o1 145 -59 30
+mark layout results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl
+use 175 -59 33
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|1|o0 175 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|1|o1 173 -59 31
+use 175 -59 33
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|0|o0 175 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|0|o1 173 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|0|o0 175 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000233_0_1_4.rsl|0|o1 173 -59 31
+mark layout results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl
+use 201 -59 33
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|1|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|1|o1 207 -59 31
+use 201 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|3|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|3|o1 207 -59 31
+use 201 -59 33
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|2|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|2|o1 207 -59 31
+use 204 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|6|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|6|o1 207 -59 31
+use 201 -59 33
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|7|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|7|o1 207 -59 31
+use 201 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|5|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|5|o1 207 -59 31
+use 201 -59 33
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|4|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|4|o1 207 -59 31
+use 207 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|12|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|12|o1 207 -59 31
+use 201 -59 33
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|13|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|13|o1 207 -59 31
+use 201 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|15|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|15|o1 207 -59 31
+use 201 -59 33
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|14|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|14|o1 207 -59 31
+use 204 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|10|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|10|o1 207 -59 31
+use 201 -59 33
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|11|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|11|o1 207 -59 31
+use 201 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|9|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|9|o1 207 -59 31
+use 201 -59 33
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|8|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|8|o1 207 -59 31
+use 207 -59 34
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|0|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|0|o1 207 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|0|o0 203 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000236_0_3_3.rsl|0|o1 207 -59 31
+mark layout results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl
+use 232 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|1|o0 234 -59 30
+use 235 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|3|o0 234 -59 30
+use 232 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|2|o0 234 -59 30
+use 235 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|6|o0 234 -59 30
+use 232 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|7|o0 234 -59 30
+use 235 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|5|o0 234 -59 30
+use 232 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|4|o0 234 -59 30
+use 233 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|12|o0 234 -59 30
+use 232 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|13|o0 234 -59 30
+use 235 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|15|o0 234 -59 30
+use 232 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|14|o0 234 -59 30
+use 235 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|10|o0 234 -59 30
+use 232 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|11|o0 234 -59 30
+use 235 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|9|o0 234 -59 30
+use 232 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|8|o0 234 -59 30
+use 233 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|0|o0 234 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000237_0_0_3.rsl|0|o0 234 -59 30
+mark layout results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl
+use 264 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|1|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|1|o1 260 -59 31
+use 263 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|3|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|3|o1 260 -59 31
+use 264 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|2|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|2|o1 260 -59 31
+use 260 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|6|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|6|o1 260 -59 31
+use 264 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|7|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|7|o1 260 -59 31
+use 263 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|5|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|5|o1 260 -59 31
+use 264 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|4|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|4|o1 260 -59 31
+use 263 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|12|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|12|o1 260 -59 31
+use 264 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|13|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|13|o1 260 -59 31
+use 263 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|15|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|15|o1 260 -59 31
+use 264 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|14|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|14|o1 260 -59 31
+use 260 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|10|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|10|o1 260 -59 31
+use 264 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|11|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|11|o1 260 -59 31
+use 263 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|9|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|9|o1 260 -59 31
+use 264 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|8|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|8|o1 260 -59 31
+use 263 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|0|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|0|o1 260 -59 31
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|0|o0 262 -59 31
+probe results/pbt_vanilla/mutants/pbtm_11000242_0_1_1.rsl|0|o1 260 -59 31
+mark layout results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl
+use 296 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|1|o0 292 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|1|o1 295 -59 31
+use 291 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|3|o0 292 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|3|o1 295 -59 31
+use 296 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|2|o0 292 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|2|o1 295 -59 31
+use 296 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|6|o0 292 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|6|o1 295 -59 31
+use 296 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|7|o0 292 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|7|o1 295 -59 31
+use 291 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|5|o0 292 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|5|o1 295 -59 31
+use 296 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|4|o0 292 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|4|o1 295 -59 31
+use 296 -59 30
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|0|o0 292 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|0|o1 295 -59 31
+use 291 -59 32
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|2|o0 292 -59 32
+probe results/pbt_vanilla/mutants/pbtm_11000243_0_1_4.rsl|2|o1 295 -59 31
+mark layout results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl
+use 4 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|1|o0 0 -59 61
+use 0 -59 64
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|3|o0 0 -59 61
+use 4 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|2|o0 0 -59 61
+use 3 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|6|o0 0 -59 61
+use 4 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|7|o0 0 -59 61
+use 0 -59 64
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|5|o0 0 -59 61
+use 4 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|4|o0 0 -59 61
+use 1 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|12|o0 0 -59 61
+use 4 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|13|o0 0 -59 61
+use 0 -59 64
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|15|o0 0 -59 61
+use 4 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|14|o0 0 -59 61
+use 3 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|10|o0 0 -59 61
+use 4 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|11|o0 0 -59 61
+use 0 -59 64
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|9|o0 0 -59 61
+use 4 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|8|o0 0 -59 61
+use 1 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|0|o0 0 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000244_0_2_0.rsl|0|o0 0 -59 61
+mark layout results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl
+use 35 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|1|o0 34 -59 60
+use 33 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|3|o0 34 -59 60
+use 35 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|2|o0 34 -59 60
+use 30 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|6|o0 34 -59 60
+use 35 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|7|o0 34 -59 60
+use 33 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|5|o0 34 -59 60
+use 35 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|4|o0 34 -59 60
+use 31 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|12|o0 34 -59 60
+use 35 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|13|o0 34 -59 60
+use 33 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|15|o0 34 -59 60
+use 35 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|14|o0 34 -59 60
+use 30 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|10|o0 34 -59 60
+use 35 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|11|o0 34 -59 60
+use 33 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|9|o0 34 -59 60
+use 35 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|8|o0 34 -59 60
+use 31 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|0|o0 34 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000246_0_1_4.rsl|0|o0 34 -59 60
+mark layout results/pbt_vanilla/mutants/pbtm_11000248_0_0_2.rsl
+use 65 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000248_0_0_2.rsl|1|o0 64 -59 60
+use 65 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000248_0_0_2.rsl|3|o0 64 -59 60
+use 65 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000248_0_0_2.rsl|2|o0 64 -59 60
+use 64 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000248_0_0_2.rsl|6|o0 64 -59 60
+use 65 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000248_0_0_2.rsl|7|o0 64 -59 60
+use 65 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000248_0_0_2.rsl|5|o0 64 -59 60
+use 65 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000248_0_0_2.rsl|4|o0 64 -59 60
+use 64 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000248_0_0_2.rsl|0|o0 64 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000248_0_0_2.rsl|0|o0 64 -59 60
+mark layout results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl
+use 90 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|1|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|1|o1 91 -59 61
+use 92 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|3|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|3|o1 91 -59 61
+use 90 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|2|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|2|o1 91 -59 61
+use 92 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|6|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|6|o1 91 -59 61
+use 90 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|7|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|7|o1 91 -59 61
+use 92 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|5|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|5|o1 91 -59 61
+use 90 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|4|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|4|o1 91 -59 61
+use 90 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|12|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|12|o1 91 -59 61
+use 90 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|13|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|13|o1 91 -59 61
+use 92 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|15|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|15|o1 91 -59 61
+use 90 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|14|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|14|o1 91 -59 61
+use 92 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|10|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|10|o1 91 -59 61
+use 90 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|11|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|11|o1 91 -59 61
+use 92 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|9|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|9|o1 91 -59 61
+use 90 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|8|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|8|o1 91 -59 61
+use 90 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|0|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|0|o1 91 -59 61
+use 92 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|4|o0 91 -59 63
+probe results/pbt_vanilla/mutants/pbtm_11000250_0_1_2.rsl|4|o1 91 -59 61
+mark layout results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl
+use 118 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|1|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|1|o1 118 -59 61
+use 121 -59 64
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|3|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|3|o1 118 -59 61
+use 118 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|2|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|2|o1 118 -59 61
+use 117 -59 64
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|6|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|6|o1 118 -59 61
+use 118 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|7|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|7|o1 118 -59 61
+use 121 -59 64
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|5|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|5|o1 118 -59 61
+use 118 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|4|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|4|o1 118 -59 61
+use 119 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|12|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|12|o1 118 -59 61
+use 118 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|13|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|13|o1 118 -59 61
+use 121 -59 64
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|15|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|15|o1 118 -59 61
+use 118 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|14|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|14|o1 118 -59 61
+use 117 -59 64
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|10|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|10|o1 118 -59 61
+use 118 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|11|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|11|o1 118 -59 61
+use 121 -59 64
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|9|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|9|o1 118 -59 61
+use 118 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|8|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|8|o1 118 -59 61
+use 119 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|0|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|0|o1 118 -59 61
+use 118 -59 62
+use 119 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|9|o0 121 -59 60
+probe results/pbt_vanilla/mutants/pbtm_11000253_0_1_4.rsl|9|o1 118 -59 61
+mark layout results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl
+use 152 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|1|o0 146 -59 61
+use 150 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|3|o0 146 -59 61
+use 152 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|2|o0 146 -59 61
+use 150 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|6|o0 146 -59 61
+use 152 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|7|o0 146 -59 61
+use 150 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|5|o0 146 -59 61
+use 152 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|4|o0 146 -59 61
+use 149 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|12|o0 146 -59 61
+use 152 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|13|o0 146 -59 61
+use 150 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|15|o0 146 -59 61
+use 152 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|14|o0 146 -59 61
+use 150 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|10|o0 146 -59 61
+use 152 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|11|o0 146 -59 61
+use 150 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|9|o0 146 -59 61
+use 152 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|8|o0 146 -59 61
+use 149 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|0|o0 146 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000254_0_0_2.rsl|0|o0 146 -59 61
+mark layout results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl
+use 182 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|1|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|1|o1 183 -59 61
+use 182 -59 65
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|3|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|3|o1 183 -59 61
+use 182 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|2|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|2|o1 183 -59 61
+use 180 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|6|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|6|o1 183 -59 61
+use 182 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|7|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|7|o1 183 -59 61
+use 182 -59 65
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|5|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|5|o1 183 -59 61
+use 182 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|4|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|4|o1 183 -59 61
+use 180 -59 65
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|12|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|12|o1 183 -59 61
+use 182 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|13|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|13|o1 183 -59 61
+use 182 -59 65
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|15|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|15|o1 183 -59 61
+use 182 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|14|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|14|o1 183 -59 61
+use 180 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|10|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|10|o1 183 -59 61
+use 182 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|11|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|11|o1 183 -59 61
+use 182 -59 65
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|9|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|9|o1 183 -59 61
+use 182 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|8|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|8|o1 183 -59 61
+use 180 -59 65
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|0|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|0|o1 183 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|0|o0 179 -59 62
+probe results/pbt_vanilla/mutants/pbtm_11000255_0_2_1.rsl|0|o1 183 -59 61
+mark layout results/pbt_vanilla/mutants/pbtm_11000256_0_2_2.rsl
+use 209 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000256_0_2_2.rsl|1|o0 210 -59 63
+use 208 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000256_0_2_2.rsl|3|o0 210 -59 63
+use 209 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000256_0_2_2.rsl|2|o0 210 -59 63
+use 208 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000256_0_2_2.rsl|0|o0 210 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000256_0_2_2.rsl|0|o0 210 -59 63
+mark layout results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl
+use 237 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|1|o0 236 -59 63
+use 235 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|3|o0 236 -59 63
+use 237 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|2|o0 236 -59 63
+use 237 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|6|o0 236 -59 63
+use 237 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|7|o0 236 -59 63
+use 235 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|5|o0 236 -59 63
+use 237 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|4|o0 236 -59 63
+use 237 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|12|o0 236 -59 63
+use 237 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|13|o0 236 -59 63
+use 235 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|15|o0 236 -59 63
+use 237 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|14|o0 236 -59 63
+use 237 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|10|o0 236 -59 63
+use 237 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|11|o0 236 -59 63
+use 235 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|9|o0 236 -59 63
+use 237 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|8|o0 236 -59 63
+use 237 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|0|o0 236 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000257_0_5_2.rsl|0|o0 236 -59 63
+mark layout results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl
+use 263 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|1|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|1|o1 263 -59 61
+use 263 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|3|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|3|o1 263 -59 61
+use 263 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|2|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|2|o1 263 -59 61
+use 266 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|6|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|6|o1 263 -59 61
+use 263 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|7|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|7|o1 263 -59 61
+use 263 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|5|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|5|o1 263 -59 61
+use 263 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|4|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|4|o1 263 -59 61
+use 262 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|12|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|12|o1 263 -59 61
+use 263 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|13|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|13|o1 263 -59 61
+use 263 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|15|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|15|o1 263 -59 61
+use 263 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|14|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|14|o1 263 -59 61
+use 266 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|10|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|10|o1 263 -59 61
+use 263 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|11|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|11|o1 263 -59 61
+use 263 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|9|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|9|o1 263 -59 61
+use 263 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|8|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|8|o1 263 -59 61
+use 262 -59 61
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|0|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|0|o1 263 -59 61
+use 263 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|1|o0 265 -59 61
+probe results/pbt_vanilla/mutants/pbtm_11000258_0_2_2.rsl|1|o1 263 -59 61
+mark layout results/pbt_vanilla/mutants/pbtm_11000266_0_3_0.rsl
+use 294 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000266_0_3_0.rsl|1|o0 292 -59 63
+use 293 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000266_0_3_0.rsl|3|o0 292 -59 63
+use 294 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000266_0_3_0.rsl|2|o0 292 -59 63
+use 292 -59 64
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000266_0_3_0.rsl|6|o0 292 -59 63
+use 294 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000266_0_3_0.rsl|7|o0 292 -59 63
+use 293 -59 60
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000266_0_3_0.rsl|5|o0 292 -59 63
+use 294 -59 62
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000266_0_3_0.rsl|4|o0 292 -59 63
+use 292 -59 64
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000266_0_3_0.rsl|0|o0 292 -59 63
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000266_0_3_0.rsl|0|o0 292 -59 63
+mark layout results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl
+use 2 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|1|o0 1 -59 94
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|1|o1 0 -59 92
+use 1 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|3|o0 1 -59 94
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|3|o1 0 -59 92
+use 2 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|2|o0 1 -59 94
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|2|o1 0 -59 92
+use 0 -59 93
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|6|o0 1 -59 94
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|6|o1 0 -59 92
+use 2 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|7|o0 1 -59 94
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|7|o1 0 -59 92
+use 1 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|5|o0 1 -59 94
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|5|o1 0 -59 92
+use 2 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|4|o0 1 -59 94
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|4|o1 0 -59 92
+use 0 -59 93
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|0|o0 1 -59 94
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|0|o1 0 -59 92
+use 0 -59 93
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|4|o0 1 -59 94
+probe results/pbt_vanilla/mutants/pbtm_11000268_0_2_1.rsl|4|o1 0 -59 92
+mark layout results/pbt_vanilla/mutants/pbtm_11000271_0_1_1.rsl
+use 31 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000271_0_1_1.rsl|1|o0 31 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000271_0_1_1.rsl|1|o1 31 -59 93
+use 31 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000271_0_1_1.rsl|3|o0 31 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000271_0_1_1.rsl|3|o1 31 -59 93
+use 31 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000271_0_1_1.rsl|2|o0 31 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000271_0_1_1.rsl|2|o1 31 -59 93
+use 31 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000271_0_1_1.rsl|0|o0 31 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000271_0_1_1.rsl|0|o1 31 -59 93
+use 31 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000271_0_1_1.rsl|1|o0 31 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000271_0_1_1.rsl|1|o1 31 -59 93
+mark layout results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl
+use 57 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|1|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|1|o1 58 -59 93
+use 56 -59 93
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|3|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|3|o1 58 -59 93
+use 57 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|2|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|2|o1 58 -59 93
+use 56 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|6|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|6|o1 58 -59 93
+use 57 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|7|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|7|o1 58 -59 93
+use 56 -59 93
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|5|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|5|o1 58 -59 93
+use 57 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|4|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|4|o1 58 -59 93
+use 56 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|12|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|12|o1 58 -59 93
+use 57 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|13|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|13|o1 58 -59 93
+use 56 -59 93
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|15|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|15|o1 58 -59 93
+use 57 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|14|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|14|o1 58 -59 93
+use 56 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|10|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|10|o1 58 -59 93
+use 57 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|11|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|11|o1 58 -59 93
+use 56 -59 93
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|9|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|9|o1 58 -59 93
+use 57 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|8|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|8|o1 58 -59 93
+use 56 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|0|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|0|o1 58 -59 93
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|0|o0 58 -59 92
+probe results/pbt_vanilla/mutants/pbtm_11000272_0_2_1.rsl|0|o1 58 -59 93
+mark layout results/pbt_vanilla/mutants/pbtm_11000275_0_0_5.rsl
+use 86 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000275_0_0_5.rsl|1|o0 87 -59 91
+use 87 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000275_0_0_5.rsl|3|o0 87 -59 91
+use 86 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000275_0_0_5.rsl|2|o0 87 -59 91
+use 87 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000275_0_0_5.rsl|0|o0 87 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000275_0_0_5.rsl|0|o0 87 -59 91
+mark layout results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl
+use 119 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|1|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|1|o1 118 -59 90
+use 116 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|3|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|3|o1 118 -59 90
+use 119 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|2|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|2|o1 118 -59 90
+use 114 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|6|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|6|o1 118 -59 90
+use 119 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|7|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|7|o1 118 -59 90
+use 116 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|5|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|5|o1 118 -59 90
+use 119 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|4|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|4|o1 118 -59 90
+use 117 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|12|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|12|o1 118 -59 90
+use 119 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|13|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|13|o1 118 -59 90
+use 116 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|15|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|15|o1 118 -59 90
+use 119 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|14|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|14|o1 118 -59 90
+use 114 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|10|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|10|o1 118 -59 90
+use 119 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|11|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|11|o1 118 -59 90
+use 116 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|9|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|9|o1 118 -59 90
+use 119 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|8|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|8|o1 118 -59 90
+use 117 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|0|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|0|o1 118 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|0|o0 116 -59 93
+probe results/pbt_vanilla/mutants/pbtm_11000276_0_1_3.rsl|0|o1 118 -59 90
+mark layout results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl
+use 148 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|1|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|1|o1 145 -59 93
+use 145 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|3|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|3|o1 145 -59 93
+use 148 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|2|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|2|o1 145 -59 93
+use 147 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|6|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|6|o1 145 -59 93
+use 148 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|7|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|7|o1 145 -59 93
+use 145 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|5|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|5|o1 145 -59 93
+use 148 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|4|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|4|o1 145 -59 93
+use 146 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|12|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|12|o1 145 -59 93
+use 148 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|13|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|13|o1 145 -59 93
+use 145 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|15|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|15|o1 145 -59 93
+use 148 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|14|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|14|o1 145 -59 93
+use 147 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|10|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|10|o1 145 -59 93
+use 148 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|11|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|11|o1 145 -59 93
+use 145 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|9|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|9|o1 145 -59 93
+use 148 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|8|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|8|o1 145 -59 93
+use 146 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|0|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|0|o1 145 -59 93
+use 148 -59 91
+use 145 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|3|o0 148 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000277_0_0_2.rsl|3|o1 145 -59 93
+mark layout results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl
+use 178 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|1|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|1|o1 174 -59 91
+use 173 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|3|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|3|o1 174 -59 91
+use 178 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|2|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|2|o1 174 -59 91
+use 177 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|6|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|6|o1 174 -59 91
+use 178 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|7|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|7|o1 174 -59 91
+use 173 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|5|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|5|o1 174 -59 91
+use 178 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|4|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|4|o1 174 -59 91
+use 173 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|12|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|12|o1 174 -59 91
+use 178 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|13|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|13|o1 174 -59 91
+use 173 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|15|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|15|o1 174 -59 91
+use 178 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|14|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|14|o1 174 -59 91
+use 177 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|10|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|10|o1 174 -59 91
+use 178 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|11|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|11|o1 174 -59 91
+use 173 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|9|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|9|o1 174 -59 91
+use 178 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|8|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|8|o1 174 -59 91
+use 173 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|0|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|0|o1 174 -59 91
+use 178 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|1|o0 177 -59 90
+probe results/pbt_vanilla/mutants/pbtm_11000278_0_1_2.rsl|1|o1 174 -59 91
+mark layout results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl
+use 203 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|1|o0 206 -59 91
+use 204 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|3|o0 206 -59 91
+use 203 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|2|o0 206 -59 91
+use 205 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|6|o0 206 -59 91
+use 203 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|7|o0 206 -59 91
+use 204 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|5|o0 206 -59 91
+use 203 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|4|o0 206 -59 91
+use 204 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|12|o0 206 -59 91
+use 203 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|13|o0 206 -59 91
+use 204 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|15|o0 206 -59 91
+use 203 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|14|o0 206 -59 91
+use 205 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|10|o0 206 -59 91
+use 203 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|11|o0 206 -59 91
+use 204 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|9|o0 206 -59 91
+use 203 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|8|o0 206 -59 91
+use 204 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|0|o0 206 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000279_1_1_2.rsl|0|o0 206 -59 91
+mark layout results/pbt_vanilla/mutants/pbtm_11000281_0_2_2.rsl
+use 235 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000281_0_2_2.rsl|1|o0 234 -59 92
+use 235 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000281_0_2_2.rsl|3|o0 234 -59 92
+use 235 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000281_0_2_2.rsl|2|o0 234 -59 92
+use 231 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000281_0_2_2.rsl|6|o0 234 -59 92
+use 235 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000281_0_2_2.rsl|7|o0 234 -59 92
+use 235 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000281_0_2_2.rsl|5|o0 234 -59 92
+use 235 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000281_0_2_2.rsl|4|o0 234 -59 92
+use 231 -59 90
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000281_0_2_2.rsl|0|o0 234 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000281_0_2_2.rsl|0|o0 234 -59 92
+mark layout results/pbt_vanilla/mutants/pbtm_11000283_0_1_1.rsl
+use 262 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000283_0_1_1.rsl|1|o0 261 -59 92
+use 262 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000283_0_1_1.rsl|0|o0 261 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000283_0_1_1.rsl|0|o0 261 -59 92
+mark layout results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl
+use 292 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|1|o0 293 -59 91
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|1|o1 294 -59 91
+use 290 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|3|o0 293 -59 91
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|3|o1 294 -59 91
+use 292 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|2|o0 293 -59 91
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|2|o1 294 -59 91
+use 294 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|6|o0 293 -59 91
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|6|o1 294 -59 91
+use 292 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|7|o0 293 -59 91
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|7|o1 294 -59 91
+use 290 -59 91
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|5|o0 293 -59 91
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|5|o1 294 -59 91
+use 292 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|4|o0 293 -59 91
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|4|o1 294 -59 91
+use 294 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|0|o0 293 -59 91
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|0|o1 294 -59 91
+use 294 -59 92
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|4|o0 293 -59 91
+probe results/pbt_vanilla/mutants/pbtm_11000285_0_0_3.rsl|4|o1 294 -59 91
+mark layout results/pbt_vanilla/mutants/pbtm_11000286_0_2_1.rsl
+use 3 -59 121
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000286_0_2_1.rsl|1|o0 2 -59 121
+use 4 -59 121
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000286_0_2_1.rsl|3|o0 2 -59 121
+use 3 -59 121
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000286_0_2_1.rsl|2|o0 2 -59 121
+use 4 -59 121
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000286_0_2_1.rsl|0|o0 2 -59 121
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000286_0_2_1.rsl|0|o0 2 -59 121
+mark layout results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl
+use 31 -59 121
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|1|o0 33 -59 119
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|1|o1 32 -59 120
+use 31 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|3|o0 33 -59 119
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|3|o1 32 -59 120
+use 31 -59 121
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|2|o0 33 -59 119
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|2|o1 32 -59 120
+use 33 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|6|o0 33 -59 119
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|6|o1 32 -59 120
+use 31 -59 121
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|7|o0 33 -59 119
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|7|o1 32 -59 120
+use 31 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|5|o0 33 -59 119
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|5|o1 32 -59 120
+use 31 -59 121
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|4|o0 33 -59 119
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|4|o1 32 -59 120
+use 33 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|0|o0 33 -59 119
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|0|o1 32 -59 120
+use 33 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|4|o0 33 -59 119
+probe results/pbt_vanilla/mutants/pbtm_11000287_0_0_1.rsl|4|o1 32 -59 120
+mark layout results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl
+use 58 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|1|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|1|o1 59 -59 120
+use 58 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|3|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|3|o1 59 -59 120
+use 58 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|2|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|2|o1 59 -59 120
+use 60 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|6|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|6|o1 59 -59 120
+use 58 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|7|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|7|o1 59 -59 120
+use 58 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|5|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|5|o1 59 -59 120
+use 58 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|4|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|4|o1 59 -59 120
+use 60 -59 121
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|12|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|12|o1 59 -59 120
+use 58 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|13|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|13|o1 59 -59 120
+use 58 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|15|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|15|o1 59 -59 120
+use 58 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|14|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|14|o1 59 -59 120
+use 60 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|10|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|10|o1 59 -59 120
+use 58 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|11|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|11|o1 59 -59 120
+use 58 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|9|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|9|o1 59 -59 120
+use 58 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|8|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|8|o1 59 -59 120
+use 60 -59 121
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|0|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|0|o1 59 -59 120
+use 60 -59 121
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|8|o0 59 -59 121
+probe results/pbt_vanilla/mutants/pbtm_11000290_0_0_1.rsl|8|o1 59 -59 120
+mark layout results/pbt_vanilla/mutants/pbtm_11000291_0_0_1.rsl
+use 85 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000291_0_0_1.rsl|1|o0 86 -59 120
+use 87 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000291_0_0_1.rsl|3|o0 86 -59 120
+use 85 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000291_0_0_1.rsl|2|o0 86 -59 120
+use 87 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000291_0_0_1.rsl|6|o0 86 -59 120
+use 85 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000291_0_0_1.rsl|7|o0 86 -59 120
+use 87 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000291_0_0_1.rsl|5|o0 86 -59 120
+use 85 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000291_0_0_1.rsl|4|o0 86 -59 120
+use 87 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000291_0_0_1.rsl|0|o0 86 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000291_0_0_1.rsl|0|o0 86 -59 120
+mark layout results/pbt_vanilla/mutants/pbtm_11000292_0_0_2.rsl
+use 118 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000292_0_0_2.rsl|1|o0 117 -59 120
+use 118 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000292_0_0_2.rsl|0|o0 117 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000292_0_0_2.rsl|0|o0 117 -59 120
+mark layout results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl
+use 146 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|1|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|1|o1 149 -59 120
+use 148 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|3|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|3|o1 149 -59 120
+use 146 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|2|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|2|o1 149 -59 120
+use 147 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|6|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|6|o1 149 -59 120
+use 146 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|7|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|7|o1 149 -59 120
+use 148 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|5|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|5|o1 149 -59 120
+use 146 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|4|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|4|o1 149 -59 120
+use 150 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|12|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|12|o1 149 -59 120
+use 146 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|13|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|13|o1 149 -59 120
+use 148 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|15|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|15|o1 149 -59 120
+use 146 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|14|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|14|o1 149 -59 120
+use 147 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|10|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|10|o1 149 -59 120
+use 146 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|11|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|11|o1 149 -59 120
+use 148 -59 120
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|9|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|9|o1 149 -59 120
+use 146 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|8|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|8|o1 149 -59 120
+use 150 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|0|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|0|o1 149 -59 120
+use 148 -59 120
+use 150 -59 119
+wait 30
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|10|o0 150 -59 120
+probe results/pbt_vanilla/mutants/pbtm_11000296_0_0_2.rsl|10|o1 149 -59 120
+quit

@@ -1,0 +1,16 @@
+{
+ "start": "circuits/imply2/cand_levers_on_blocks.rsl",
+ "steps": [],
+ "evaluated": 40,
+ "start_blocks": 5,
+ "iters": [
+  {
+   "mutants": 40,
+   "accepted": 1,
+   "smaller": 0
+  }
+ ],
+ "end_blocks": 5,
+ "out": "imply2_from_cand.rsl",
+ "seconds": 3.3
+}

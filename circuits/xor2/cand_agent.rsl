@@ -1,0 +1,15 @@
+name: xor2_cand
+% y = (a - b) | (b - a) with levers standing on blocks A, B: each strongly powered block drives a one-cell
+% side wire of the far comparator at 15 (no repeaters) and a longer wire to its own comparator's back
+layer
+.    .    w    w    w    #    .
+.    .    w    .    .    w    .
+.    .    w    sE   O:y  sW   w
+.    .    .    w    .    .    w
+.    .    #    w    w    w    w
+layer
+.    .    .    .    .    L:a  .
+.    .    .    .    .    .    .
+.    .    .    .    .    .    .
+.    .    .    .    .    .    .
+.    .    L:b  .    .    .    .

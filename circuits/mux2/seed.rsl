@@ -1,0 +1,10 @@
+name: mux2_torch4
+% y = s ? b : a  =  NOR(NOR(a,s), NOR(b,!s))
+layer
+L:a  w    #    tE   w    .    .    .    .
+.    .    w    .    w    .    .    .    .
+L:s  w    w    .    w    w    #    tE   O:y
+.    .    w    .    w    .    .    .    .
+.    .    #    .    w    .    .    .    .
+.    .    tS   .    tN   .    .    .    .
+.    .    w    w    #    w    L:b  .    .

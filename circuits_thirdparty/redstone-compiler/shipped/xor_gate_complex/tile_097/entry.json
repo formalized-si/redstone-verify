@@ -1,0 +1,8 @@
+{
+ "tool": "redstone-compiler",
+ "kind": "shipped-tile",
+ "spec": "circuits/xor2/spec.v",
+ "top": "xor2",
+ "source_file": "test/xor-gate-complex.nbt#97",
+ "io": "probe search"
+}

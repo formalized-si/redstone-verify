@@ -1,0 +1,222 @@
+{
+ "layout": "<host-home>/wt/t/circuits_thirdparty/redstone-compiler/shipped/half_adder/tile_096/layout.rsi",
+ "spec": "<host-home>/wt/t/circuits_thirdparty/redstone-compiler/shipped/xor3_spec.v",
+ "stages": {
+  "extract": {
+   "ok": true,
+   "msg": "29 graph nodes",
+   "time_s": 0.009
+  },
+  "subset": {
+   "ok": true,
+   "msg": "combinational, supported components",
+   "time_s": 0.0666
+  },
+  "ports": {
+   "ok": true,
+   "msg": "3 inputs, 1 outputs, all 1-bit",
+   "time_s": 0.0119
+  },
+  "prove": {
+   "ok": true,
+   "msg": "SAT: miter output unreachable for all inputs",
+   "time_s": 0.0558
+  },
+  "certify": {
+   "ok": true,
+   "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+   "cnf": [
+    "2362",
+    "6476"
+   ],
+   "aig_ands": 2158,
+   "proof_bytes": 124885,
+   "step_time_s": {
+    "yosys": 0.2283,
+    "aig2cnf": 0.0763,
+    "cadical": 0.0225,
+    "rup_check": 0.0686,
+    "lrat-check": 0.0257,
+    "cake_lpr": 0.0326
+   },
+   "checkers": {
+    "rup_check": "empty clause derived at proof line 4463",
+    "lrat-check": "c VERIFIED",
+    "cake_lpr": "s VERIFIED UNSAT"
+   },
+   "aig_cone_ands": 2158,
+   "lrat_lemmas": 3020,
+   "trivial": false,
+   "time_s": 0.5125
+  },
+  "cosim_redstone": {
+   "ok": true,
+   "msg": "8 exhaustive vectors, model==engine; engine vs spec: agree",
+   "vectors": 8,
+   "exhaustive": true,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 0.1005
+  },
+  "cosim_redpiler": {
+   "ok": true,
+   "msg": "8 exhaustive vectors, model==engine; engine vs spec: agree",
+   "vectors": 8,
+   "exhaustive": true,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 0.0713
+  }
+ },
+ "metrics": {
+  "blocks": 59,
+  "volume": 175,
+  "bbox": [
+   7,
+   5,
+   5
+  ],
+  "components": 10,
+  "by_type": {
+   "lever": 3,
+   "solid": 30,
+   "torch": 10,
+   "wire": 16
+  },
+  "critical_path_rt": {
+   "s": 6
+  },
+  "max_settle_ticks": 6,
+  "glitches": 5
+ },
+ "verdict": "ACCEPT",
+ "certificate": {
+  "file": "redstone-compiler__shipped__half_adder__tile_096/certificate.json",
+  "sha256": "f9db35e9fd0b4ab0127a13bec74b7ae023b8534e7356b533f9373e71240c85ec",
+  "verdict": "VERIFIED",
+  "aig": {
+   "inputs": 203,
+   "spec_inputs": 3,
+   "free_inputs": 200,
+   "ands": 2158,
+   "cone_ands": 2158,
+   "cone_inputs": 3,
+   "output_literal": 4722
+  },
+  "cnf": {
+   "vars": 2362,
+   "clauses": 6476
+  },
+  "lrat": {
+   "bytes": 124885,
+   "lemmas": 3020,
+   "deletions": 1443
+  },
+  "trivial": {
+   "aig_output_constant": false,
+   "cone_has_no_and_gate": false,
+   "unit_propagation_refutes_cnf": false
+  },
+  "files_sha256": {
+   "input.rsl": "bec3838f7f14647a21b5f8322831462145896ebfa8eec665ed8a24dc23343fd0",
+   "input_spec.v": "13e18b2ddea8b556b7748e1cbb38bad4d9632080458e1d4fa1b7b21d534c10ce",
+   "graph.json": "c63f16375c285700003069273f2c1e188acf068f3c0f9d241c8a4b984d0485e8",
+   "impl.v": "d580dfab7796d13f83b690b6b35cbab018e137f035b7e23de0b08630ff1c68c1",
+   "miter.v": "3ec93832d7a05ead907aa803b1b5e54cecc3685569488d2c405a330e8d13717a",
+   "divzero_map.v": "35ecf5cd995223bd3cab7f11957bd12faeabe4120bc42f6a85b8a6a2133d019d",
+   "aiger.ys": "cd4df76a346c3e65ff60610b85daa4f823235de90fd673178177c76626e20254",
+   "miter.aag": "d2ea4d788f7ec34392798cda1165ebd0e764ae3c7c262c65bf08d2c0e93a3d32",
+   "miter.cnf": "1af6fc9e7c320245c2e2360a3ab9ab42d1749ccedfcf0562963fedb4b26110ce",
+   "miter.lrat": "27406e388a875ad9e3d1d7d010afb28f13c82eedc38f59cb2937c614b50190e4"
+  }
+ },
+ "import_stats": {
+  "bbox": [
+   7,
+   5,
+   5
+  ],
+  "blocks": 59,
+  "by_type": {
+   "lever": 3,
+   "solid": 30,
+   "torch": 10,
+   "wire": 16
+  },
+  "floor_blocks": 0,
+  "import": {
+   "added_blocks": 0,
+   "format": "structure",
+   "mapped_to_sandstone": {
+    "minecraft:stone_bricks": 30
+   },
+   "name": "rc__shipped__half_adder__tile_096",
+   "observer_outputs": {
+    "s": [
+     3,
+     1,
+     2
+    ]
+   },
+   "shift": [
+    0,
+    0,
+    0
+   ],
+   "source": {
+    "bytes": 521,
+    "file": "tile.nbt",
+    "sha256": "66b2ed580aa86c1f1ef9e6a19d175fc541228aa21f339e0ea8497cb662126eeb"
+   },
+   "structure_blocks": 59,
+   "wire_shapes": {
+    "connectivity_differs": 0,
+    "differ_from_file": 3,
+    "examples": [
+     {
+      "file": "n=none,e=side,s=none,w=side",
+      "placed": "n=none,e=side,s=none,w=up",
+      "pos": [
+       4,
+       2,
+       1
+      ]
+     },
+     {
+      "file": "n=none,e=side,s=none,w=side",
+      "placed": "n=none,e=side,s=none,w=up",
+      "pos": [
+       4,
+       2,
+       3
+      ]
+     },
+     {
+      "file": "n=none,e=side,s=none,w=side",
+      "placed": "n=none,e=up,s=none,w=side",
+      "pos": [
+       7,
+       3,
+       3
+      ]
+     }
+    ],
+    "file_has_shapes": true,
+    "wires": 16
+   }
+  },
+  "name": "rc__shipped__half_adder__tile_096",
+  "volume": 175
+ },
+ "entry": {
+  "tool": "redstone-compiler",
+  "kind": "shipped-tile",
+  "spec": "circuits_thirdparty/redstone-compiler/shipped/xor3_spec.v",
+  "top": "xor3",
+  "source_file": "test/half-adder.nbt#96",
+  "io": "probe search"
+ },
+ "wall_s": 0.91
+}

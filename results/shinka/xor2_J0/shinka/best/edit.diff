@@ -1,0 +1,27 @@
+--- a/original.py
++++ b/original.py
+@@ -1,17 +1,16 @@
+ # EVOLVE-BLOCK-START
+ LAYOUT = '''
+-name: xor2_torch3
+-% m = NOR(a,b); p = NOR(a,m) = b&!a; q = NOR(b,m) = a&!b; y = p | q
++name: xor2_comparators_hillclimb
++% y = (a - b) | (b - a): two subtract comparators face one lamp; repeaters lift the side inputs to 15
+ layer
+-w    w    w    w    #    tE   w    .    .
+-w    .    .    .    w    .    w    .    .
+-L:a  w    #    tE   w    .    w    .    .
+-.    .    w    .    w    .    w    w    O:y
+-.    .    w    .    w    .    w    .    .
+-.    .    L:b  w    #    tE   w    .    .
++.    w    w    w    #    .
++.    w    .    .    r1S  .
++.    L:a  sE   O:y  sW   L:b
++.    .    r1N  .    .    w
++.    .    #    w    w    w
+ '''
+ # EVOLVE-BLOCK-END
+ 
+ 
+ def run_experiment():
+     return LAYOUT

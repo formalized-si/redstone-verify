@@ -1,0 +1,41 @@
+{
+ "layout": "build/hardmiters_layouts/mul8/seed.rsl",
+ "spec": "circuits/mul8/spec.v",
+ "top": "mul8",
+ "cap_s": 600,
+ "load_start": [
+  8.1,
+  7.4,
+  13.2
+ ],
+ "date": "2026-09-28 21:03",
+ "extract_s": 0.657,
+ "blocks": 19358,
+ "volume": 193292,
+ "bbox": [
+  253,
+  4,
+  191
+ ],
+ "inputs": 16,
+ "outputs": 16,
+ "graph_nodes": 9674,
+ "components": 1518,
+ "nodes_non_wire": 1550,
+ "critical_path_rt": 103,
+ "layout_sha256": "1ac3cdf2896c6148d91ce90297a456250500d81fe94d28fde5672130fa3e20b1",
+ "spec_sha256": "21826e74e83c60a592521a02fba55736125910c7b36ab61d6841f676dbdde3a7",
+ "lean_long": {
+  "s": 451.709,
+  "cpu": 660.184,
+  "kernel_route": false,
+  "verdict": "error",
+  "message": "import took 290ms\nparsing took 295ms"
+ },
+ "load_end": [
+  16.6,
+  14.7,
+  14.8
+ ],
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

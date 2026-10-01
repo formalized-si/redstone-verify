@@ -1,0 +1,200 @@
+[
+  {
+    "name": "miter name clash (g_y)",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "prove",
+    "ok": true,
+    "before": "ACCEPT with a DRAT certificate: the gold instance drove the input net g_y",
+    "msg": "counterexample: g_y=1"
+  },
+  {
+    "name": "multi-bit output",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "ports",
+    "ok": true,
+    "before": "ACCEPT with a certificate: y[1:0] was truncated to y[0]",
+    "msg": "y is output [2]"
+  },
+  {
+    "name": "comma-continued port list",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "ports",
+    "ok": true,
+    "before": "ACCEPT with a certificate: output z was never compared",
+    "msg": "spec ['a']->['y', 'z'] vs layout levers ['a'] lamps ['y']"
+  },
+  {
+    "name": "x in spec is not a don't-care",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "prove",
+    "ok": true,
+    "before": "proof passed (Yosys read 1'bx as a don't-care), CNF export failed, then a Python crash on 'x'",
+    "msg": "counterexample: all inputs 0"
+  },
+  {
+    "name": "undriven spec output",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "prove",
+    "ok": true,
+    "before": "Python crash on 'z' after the proof failed",
+    "msg": "yosys error: ERROR: Wire _rsv_miter.\\_rsv_bad is used but has no driver."
+  },
+  {
+    "name": "sequential spec (flip-flop)",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "ports",
+    "ok": true,
+    "before": "REJECT, but reported as 'counterexample: all inputs 0' (the real cause was a Yosys error)",
+    "msg": "sequential spec (flip-flops or latches): $procdff$3"
+  },
+  {
+    "name": "sequential spec (latch)",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "ports",
+    "ok": true,
+    "before": "Python crash on 'x'",
+    "msg": "sequential spec (flip-flops or latches): $auto$proc_dlatch.cc:432:proc_dlatch$16"
+  },
+  {
+    "name": "port names clash with model wires",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "ports",
+    "ok": true,
+    "before": "crash: iverilog rejected the generated model (n0 declared twice)",
+    "msg": "reserved name n0; reserved name n4"
+  },
+  {
+    "name": "floating wire",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "extract",
+    "ok": true,
+    "before": "ACCEPT with a certificate: MCHPRS simulates the unsupported wire as attached",
+    "msg": "Error: unbuildable layout:\n  layer 2 row 0 col 2: Wire needs a full block below at [2, 1, 0], found Air\n  layer 2 row 0 col 3: Wire needs a full block below at "
+  },
+  {
+    "name": "wire on a lever",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "extract",
+    "ok": true,
+    "before": "ACCEPT with a certificate",
+    "msg": "Error: unbuildable layout:\n  layer 2 row 0 col 0: Wire needs a full block below at [0, 1, 0], found Lever { face: Floor, facing: North, powered: false }"
+  },
+  {
+    "name": "duplicate lever name",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "extract",
+    "ok": true,
+    "before": "REJECT at the port check, with a confusing port list",
+    "msg": "Error: unbuildable layout:\n  port name `a` used by 2 levers/lamps"
+  },
+  {
+    "name": "arithmetic in spec is certified",
+    "want": "ACCEPT",
+    "got": "ACCEPT",
+    "first_fail": null,
+    "ok": true,
+    "before": "REJECT: AIGER export failed on $div (no techmap)",
+    "msg": ""
+  },
+  {
+    "name": "stale certificate in a reused --keep dir",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "certify",
+    "ok": true,
+    "before": "ACCEPT: certify read miter.cnf/miter.drat left by the previous run (and until the LRAT rework this test ran its two jobs in different --keep dirs, so it never saw a stale file)",
+    "msg": "no LRAT proof (cadical rc=20, proof file missing)"
+  },
+  {
+    "name": "spec defines a module named like the model",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "prove",
+    "ok": true,
+    "before": "REJECT (held: Yosys refuses the re-definition)",
+    "msg": "yosys error: /tmp/adv_9cahzmb7/k/impl.v:2: ERROR: Re-definition of module `\\rs_impl'!"
+  },
+  {
+    "name": "spec defines a module named like the miter",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "prove",
+    "ok": true,
+    "before": "REJECT (held)",
+    "msg": "yosys error: /tmp/adv_8z0xwli5/k/miter.v:1: ERROR: Re-definition of module `\\_rsv_miter'!"
+  },
+  {
+    "name": "implicit net in spec",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "prove",
+    "ok": true,
+    "before": "REJECT (held; the undeclared net read as 0)",
+    "msg": "yosys error: ERROR: Identifier `\\aa' is implicitly declared."
+  },
+  {
+    "name": "forged LRAT proof (lying solver)",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "certify",
+    "ok": true,
+    "before": "epoch 0/0.1: ACCEPT (the proof step trusted the file the solver wrote); with LRAT and lrat-check alone, the forged one-line proof is 'verified': drat-trim 2e3b2dc0 lrat-check accepts an empty clause with no hints on a satisfiable CNF",
+    "msg": "LRAT proof rejected by rup_check: proof line 1: hints end without a conflict; cake_lpr: rejected (rc=0): c Checking failed at line: 0. Reason: pivot must be non"
+  },
+  {
+    "name": "solver rewrites the CNF it was given",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "certify",
+    "ok": true,
+    "before": "epoch 0/0.1: ACCEPT: the checker re-read miter.cnf after the untrusted solver ran, so a solver could swap in a trivially UNSAT CNF and get a valid certificate for it",
+    "msg": "files changed behind the funnel's back (e.g. by the solver): ['miter.cnf']"
+  },
+  {
+    "name": "combinational loop in spec",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "certify",
+    "ok": true,
+    "before": "epoch 0/0.1: Yosys SAT proof passes vacuously; REJECT only because AIGER export happened to refuse the loop",
+    "msg": "AIGER export failed: ERROR: Found 1 problems in 'check -assert'. (Warning: found logic loop in module _rsv_miter:)"
+  },
+  {
+    "name": "x from an out-of-range index",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "certify",
+    "ok": true,
+    "before": "epoch 0/0.1: Yosys SAT proof passes; REJECT only because AIGER export happened to refuse the x",
+    "msg": "CNF is SAT (not equivalent)"
+  },
+  {
+    "name": "division by zero in spec",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "certify",
+    "ok": true,
+    "before": "epoch 0.1: ACCEPT with a checked certificate (the techmap added in epoch 0.1 lowers x % 0 to a fixed value); epoch 0 rejected it only because AIGER export could not handle $div",
+    "msg": "CNF is SAT (not equivalent)"
+  },
+  {
+    "name": "verified checker missing (cake_lpr)",
+    "want": "REJECT",
+    "got": "REJECT",
+    "first_fail": "certify",
+    "ok": true,
+    "before": "policy change: cake_lpr was optional, so an ACCEPT could rest on rup_check and the unsound lrat-check alone (the layout was correct)",
+    "msg": "LRAT proof rejected by cake_lpr: missing /nonexistent/cake_lpr: required, build it with `make cake_lpr`"
+  }
+]

@@ -1,0 +1,20 @@
+wrote output/mul2.blocks.txt
+wrote output/mul2.pinout.json
+circuit: mul2
+bounding box: 78 x 7 x 104
+non-air blocks: 1880
+gate count: 16
+wrote output/mul2.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a0           (12, 1, 100)
+    a1           (26, 1, 100)
+    b0           (40, 1, 100)
+    b1           (54, 1, 100)
+  outputs (lamp, unless pinned):
+    p0           (14, 0, 29)
+    p1           (42, 0, 3)
+    p2           (26, 0, 14)
+    p3           (42, 0, 29)
+exit=0 seconds=11 top=mul2

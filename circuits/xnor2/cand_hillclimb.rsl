@@ -1,0 +1,14 @@
+name: xnor2_cand_hillclimb
+% certified greedy local search from circuits/xnor2/cand_comparators.rsl: 34 -> 32 blocks in 2 steps (1014 funnel runs)
+layer
+. w w w # . .
+. w . . r1S . .
+. L:a sE O:y sW tW #
+. . r1N . . w .
+. . # w w w .
+layer
+. . . . . . .
+. . . . . . .
+. . . . . . L:b
+. . . . . . .
+. . . . . . .

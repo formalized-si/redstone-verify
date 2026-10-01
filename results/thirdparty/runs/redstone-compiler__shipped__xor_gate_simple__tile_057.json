@@ -1,0 +1,292 @@
+{
+ "layout": "circuits_thirdparty/redstone-compiler/shipped/xor_gate_simple/tile_057/layout.rsi",
+ "spec": "circuits/xor2/spec.v",
+ "stages": {
+  "extract": {
+   "ok": true,
+   "msg": "17 graph nodes",
+   "time_s": 0.0042
+  },
+  "subset": {
+   "ok": true,
+   "msg": "combinational, supported components",
+   "time_s": 0.0221
+  },
+  "ports": {
+   "ok": true,
+   "msg": "2 inputs, 1 outputs, all 1-bit",
+   "time_s": 0.0082
+  },
+  "prove": {
+   "ok": true,
+   "msg": "SAT: miter output unreachable for all inputs",
+   "time_s": 0.0219
+  },
+  "certify": {
+   "ok": true,
+   "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+   "step_time_s": {
+    "yosys": 0.0564,
+    "aig2cnf": 0.0268,
+    "cadical": 0.0044,
+    "rup_check": 0.0243,
+    "lrat-check": 0.0195,
+    "cake_lpr": 0.0105
+   },
+   "cnf": [
+    "1157",
+    "3188"
+   ],
+   "aig_ands": 1062,
+   "proof_bytes": 54177,
+   "checkers": {
+    "rup_check": "empty clause derived at proof line 2204",
+    "lrat-check": "c VERIFIED",
+    "cake_lpr": "s VERIFIED UNSAT"
+   },
+   "aig_cone_ands": 1062,
+   "lrat_lemmas": 1472,
+   "trivial": false,
+   "time_s": 0.1697
+  },
+  "lean": {
+   "ok": true,
+   "msg": "PROVED (kernel route; axioms: propext, Quot.sound)",
+   "spec": {
+    "port_inputs": 2,
+    "free_inputs": 0,
+    "and_gates": 3
+   },
+   "route": "kernel",
+   "lean_s": 0.591,
+   "sha256": {
+    "spec.lean": "6626e2d60ab93e263a4da7b956f1aa6b58b609869fe78054c9a00697049cf833",
+    "cert.lean": "f3439e09395f5b193f253a9374e5078cdaca84912ff9349084f0598a3dd7e8ce"
+   },
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "time_s": 0.8342
+  },
+  "cosim_redstone": {
+   "ok": true,
+   "msg": "4 exhaustive vectors, model==engine; engine vs spec: agree",
+   "vectors": 4,
+   "exhaustive": true,
+   "structured_vectors": 0,
+   "random_vectors": 0,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 0.0305
+  },
+  "cosim_redpiler": {
+   "ok": true,
+   "msg": "4 exhaustive vectors, model==engine; engine vs spec: agree",
+   "vectors": 4,
+   "exhaustive": true,
+   "structured_vectors": 0,
+   "random_vectors": 0,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 0.0163
+  }
+ },
+ "metrics": {
+  "blocks": 33,
+  "volume": 120,
+  "bbox": [
+   6,
+   5,
+   4
+  ],
+  "components": 4,
+  "by_type": {
+   "lever": 2,
+   "solid": 16,
+   "torch": 4,
+   "wire": 11
+  },
+  "critical_path_rt": {
+   "y": 2
+  },
+  "max_settle_ticks": 2,
+  "glitches": 0
+ },
+ "verdict": "ACCEPT",
+ "certificate": {
+  "file": "redstone-compiler__shipped__xor_gate_simple__tile_057/certificate.json",
+  "sha256": "888377643d32a8ca7d91119c1ab3fb7b0a911fccca64310d7f3c042924fa12cb",
+  "verdict": "VERIFIED",
+  "aig": {
+   "inputs": 94,
+   "spec_inputs": 2,
+   "free_inputs": 92,
+   "ands": 1062,
+   "cone_ands": 1062,
+   "cone_inputs": 2,
+   "output_literal": 2312
+  },
+  "cnf": {
+   "vars": 1157,
+   "clauses": 3188
+  },
+  "lrat": {
+   "bytes": 54177,
+   "lemmas": 1472,
+   "deletions": 732
+  },
+  "lean": {
+   "proved": true,
+   "route": "kernel",
+   "axioms": [
+    "propext",
+    "Quot.sound"
+   ],
+   "theorem": "Generated.cert.certified : Implements layout V2L.<top>.spec",
+   "files_sha256": {
+    "spec.lean": "6626e2d60ab93e263a4da7b956f1aa6b58b609869fe78054c9a00697049cf833",
+    "cert.lean": "f3439e09395f5b193f253a9374e5078cdaca84912ff9349084f0598a3dd7e8ce"
+   },
+   "spec": {
+    "port_inputs": 2,
+    "free_inputs": 0,
+    "and_gates": 3
+   },
+   "check": "cd lean && lake env lean <work>/cert.lean"
+  },
+  "trivial": {
+   "aig_output_constant": false,
+   "cone_has_no_and_gate": false,
+   "unit_propagation_refutes_cnf": false
+  },
+  "files_sha256": {
+   "input.rsl": "3a0f452d329ebb92ac0c5e275b702eb8c3d12c3510412380ca4997dd0b79baba",
+   "input_spec.v": "cce590a0ac5dd93bb956b30c08e711837dd6e0e8dfe901cf7a287773b86440c0",
+   "graph.json": "e24ca9e89309ac3a2f502012120454f3015e2198f8c686bdb4b9765643b3632b",
+   "impl.v": "ed7c2f69ce5fd28f48d423d4324b30ccb0e81085c16df66ef79e6440e5c02d83",
+   "miter.v": "af1c5c59c8221680127910a2e5d149e6c90e41dfa5c33bdd361243cd164dacee",
+   "divzero_map.v": "35ecf5cd995223bd3cab7f11957bd12faeabe4120bc42f6a85b8a6a2133d019d",
+   "aiger.ys": "cd4df76a346c3e65ff60610b85daa4f823235de90fd673178177c76626e20254",
+   "miter.aag": "d8f1adc097ea1bba5cea4cfee98d41f1c3c0ee8698c1ef1045e97d56b09c14e5",
+   "miter.cnf": "47909d5b3b68d2dd4b14837a9b159e8e490875dd8b7ef36fe19ba1f3ed7e9762",
+   "miter.lrat": "41046181bf268c315fb13dbf2228282b76fcefc314faaf3e4d5abd15c3f98c3f"
+  }
+ },
+ "import_stats": {
+  "bbox": [
+   6,
+   5,
+   4
+  ],
+  "blocks": 33,
+  "by_type": {
+   "lever": 2,
+   "solid": 16,
+   "torch": 4,
+   "wire": 11
+  },
+  "floor_blocks": 0,
+  "import": {
+   "added_blocks": 0,
+   "format": "structure",
+   "mapped_to_sandstone": {
+    "minecraft:stone_bricks": 16
+   },
+   "name": "rc__shipped__xor_gate_simple__tile_057",
+   "observer_outputs": {
+    "y": [
+     2,
+     1,
+     1
+    ]
+   },
+   "shift": [
+    0,
+    0,
+    0
+   ],
+   "source": {
+    "bytes": 425,
+    "file": "tile.nbt",
+    "sha256": "62bb06c2d2880283f62c2cc4d738632aac19cbe9853dc08307eba06bc6a38420"
+   },
+   "structure_blocks": 33,
+   "wire_shapes": {
+    "connectivity_differs": 0,
+    "differ_from_file": 6,
+    "examples": [
+     {
+      "file": "n=side,e=side,s=none,w=none",
+      "placed": "n=side,e=up,s=none,w=none",
+      "pos": [
+       2,
+       1,
+       2
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=side,w=side",
+      "placed": "n=none,e=none,s=up,w=side",
+      "pos": [
+       3,
+       2,
+       2
+      ]
+     },
+     {
+      "file": "n=side,e=side,s=none,w=none",
+      "placed": "n=side,e=up,s=none,w=none",
+      "pos": [
+       3,
+       3,
+       3
+      ]
+     },
+     {
+      "file": "n=none,e=side,s=none,w=side",
+      "placed": "n=none,e=side,s=none,w=up",
+      "pos": [
+       5,
+       1,
+       1
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=side,w=side",
+      "placed": "n=none,e=none,s=up,w=side",
+      "pos": [
+       7,
+       2,
+       0
+      ]
+     },
+     {
+      "file": "n=side,e=none,s=none,w=side",
+      "placed": "n=side,e=none,s=none,w=up",
+      "pos": [
+       7,
+       3,
+       1
+      ]
+     }
+    ],
+    "file_has_shapes": true,
+    "wires": 11
+   }
+  },
+  "name": "rc__shipped__xor_gate_simple__tile_057",
+  "volume": 120
+ },
+ "entry": {
+  "tool": "redstone-compiler",
+  "kind": "shipped-tile",
+  "spec": "circuits/xor2/spec.v",
+  "top": "xor2",
+  "source_file": "test/xor-gate-simple.nbt#57",
+  "io": "probe search"
+ },
+ "wall_s": 1.15
+}

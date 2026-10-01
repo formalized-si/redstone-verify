@@ -1,0 +1,15 @@
+{
+  "cases": {
+    "runs": 900,
+    "exact/redpiler": "900/900",
+    "exact/redstone": "900/900",
+    "exact with a fixed id-order table/redpiler": "900/900",
+    "redpiler/redstone (engines vs each other)": "900/900",
+    "pct": {
+      "exact/redpiler": 100.0,
+      "exact/redstone": 100.0,
+      "redpiler/redstone": 100.0
+    },
+    "fwd_link_order_mismatches": 0
+  }
+}

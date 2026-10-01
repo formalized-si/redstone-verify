@@ -1,0 +1,394 @@
+[
+ {
+  "layout": "circuits/add12/seed.rsl",
+  "vectors": 69,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/add15/seed.rsl",
+  "vectors": 81,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/add4/seed.rsl",
+  "vectors": 35,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/add8/seed.rsl",
+  "vectors": 53,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/and2/cand_comparator.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/and2/cand_hillclimb.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/and2/seed.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/and24/seed.rsl",
+  "vectors": 67,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/and32/seed.rsl",
+  "vectors": 83,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/c17/cand_comparators.rsl",
+  "vectors": 32,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/c17/seed.rsl",
+  "vectors": 32,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/dec2to4/cand_comparators.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/dec2to4/seed.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/eq12/seed.rsl",
+  "vectors": 67,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/eq16/seed.rsl",
+  "vectors": 83,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/eq8/seed.rsl",
+  "vectors": 50,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/full_adder/cand_comparators.rsl",
+  "vectors": 8,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/full_adder/seed.rsl",
+  "vectors": 8,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/half_adder/cand_comparators.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/half_adder/seed.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/imply2/cand_levers_on_blocks.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/imply2/seed.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/maj3/cand_comparators.rsl",
+  "vectors": 8,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/maj3/cand_hillclimb.rsl",
+  "vectors": 8,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/maj3/seed.rsl",
+  "vectors": 8,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/mul2/seed.rsl",
+  "vectors": 16,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/mux2/cand_comparators.rsl",
+  "vectors": 8,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/mux2/seed.rsl",
+  "vectors": 8,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/nand2/cand_levers_on_blocks.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/nand2/seed.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/not/cand_lever_on_block.rsl",
+  "vectors": 2,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/not/seed.rsl",
+  "vectors": 2,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/or17/cand_folded.rsl",
+  "vectors": 53,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/or17/cand_hillclimb.rsl",
+  "vectors": 53,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/or17/seed.rsl",
+  "vectors": 52,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/or24/seed.rsl",
+  "vectors": 67,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/or32/seed.rsl",
+  "vectors": 83,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/xnor2/cand_comparators.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/xnor2/cand_hillclimb.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/xnor2/seed.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/xor2/cand_agent.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/xor2/cand_comparators.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/xor2/cand_hillclimb.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/xor2/seed.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/and2/mutants/long_side_wire.rsl",
+  "vectors": 4,
+  "exhaustive": true,
+  "vanilla_vs_spec_mismatch": [
+   1
+  ],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/or17/mutants/no_repeater.rsl",
+  "vectors": 52,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [
+   1,
+   2,
+   512,
+   1024
+  ],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ },
+ {
+  "layout": "circuits/eq16/mutants/no_bus_repeater_0.rsl",
+  "vectors": 83,
+  "exhaustive": false,
+  "vanilla_vs_spec_mismatch": [
+   1,
+   2,
+   65536,
+   131072,
+   4294836223,
+   4294901759,
+   4294967293,
+   4294967294
+  ],
+  "vanilla_vs_mchprs_mismatch": [],
+  "missing": []
+ }
+]

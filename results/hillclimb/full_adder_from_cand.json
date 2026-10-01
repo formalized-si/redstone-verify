@@ -1,0 +1,16 @@
+{
+ "start": "circuits/full_adder/cand_comparators.rsl",
+ "steps": [],
+ "evaluated": 1167,
+ "start_blocks": 71,
+ "iters": [
+  {
+   "mutants": 1167,
+   "accepted": 89,
+   "smaller": 0
+  }
+ ],
+ "end_blocks": 71,
+ "out": "full_adder_from_cand.rsl",
+ "seconds": 95.7
+}

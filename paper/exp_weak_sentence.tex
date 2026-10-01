@@ -1,0 +1,6 @@
+A separate carry-skip adder experiment exposes faults missed by the tests. At widths 12--14,
+20 of 45 faulty layouts pass the gate's co-simulation and both generic structured suites.
+The proof refutes all 45, with counterexamples confirmed on the engine; all 6 fault-free
+controls receive full \ACC{}. ABC also finds every fault, as do a fault-specific structured suite
+and $10^6$ random model vectors. At widths 15--24, $10^7$ random model vectors miss 3 of 24 faults;
+above 15 bits the engine's 32-input limit prevents replay and full \ACC{}.

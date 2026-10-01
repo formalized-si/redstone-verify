@@ -1,0 +1,326 @@
+[
+ {
+  "circuit": "not",
+  "runs": 5,
+  "budget": 400,
+  "start_blocks": 9,
+  "j0_runs_with_bad_state": 0,
+  "j0_first_bad_probe": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "j0_final_j1_verdicts": [
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT"
+  ],
+  "j0_end_blocks": [
+   9,
+   9,
+   9,
+   9,
+   9
+  ],
+  "j1_end_blocks": [
+   9,
+   9,
+   9,
+   9,
+   9
+  ],
+  "j0_bad_classes": []
+ },
+ {
+  "circuit": "and2",
+  "runs": 5,
+  "budget": 400,
+  "start_blocks": 25,
+  "j0_runs_with_bad_state": 0,
+  "j0_first_bad_probe": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "j0_final_j1_verdicts": [
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT"
+  ],
+  "j0_end_blocks": [
+   25,
+   25,
+   25,
+   25,
+   25
+  ],
+  "j1_end_blocks": [
+   25,
+   25,
+   25,
+   25,
+   25
+  ],
+  "j0_bad_classes": []
+ },
+ {
+  "circuit": "xor2",
+  "runs": 5,
+  "budget": 400,
+  "start_blocks": 51,
+  "j0_runs_with_bad_state": 0,
+  "j0_first_bad_probe": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "j0_final_j1_verdicts": [
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT"
+  ],
+  "j0_end_blocks": [
+   51,
+   50,
+   51,
+   49,
+   50
+  ],
+  "j1_end_blocks": [
+   51,
+   50,
+   51,
+   49,
+   50
+  ],
+  "j0_bad_classes": []
+ },
+ {
+  "circuit": "half_adder",
+  "runs": 5,
+  "budget": 400,
+  "start_blocks": 96,
+  "j0_runs_with_bad_state": 0,
+  "j0_first_bad_probe": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "j0_final_j1_verdicts": [
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT"
+  ],
+  "j0_end_blocks": [
+   94,
+   93,
+   93,
+   93,
+   92
+  ],
+  "j1_end_blocks": [
+   94,
+   93,
+   93,
+   93,
+   92
+  ],
+  "j0_bad_classes": []
+ },
+ {
+  "circuit": "full_adder",
+  "runs": 5,
+  "budget": 400,
+  "start_blocks": 236,
+  "j0_runs_with_bad_state": 0,
+  "j0_first_bad_probe": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "j0_final_j1_verdicts": [
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT"
+  ],
+  "j0_end_blocks": [
+   234,
+   235,
+   234,
+   231,
+   234
+  ],
+  "j1_end_blocks": [
+   234,
+   235,
+   234,
+   231,
+   234
+  ],
+  "j0_bad_classes": []
+ },
+ {
+  "circuit": "maj3",
+  "runs": 5,
+  "budget": 400,
+  "start_blocks": 89,
+  "j0_runs_with_bad_state": 0,
+  "j0_first_bad_probe": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "j0_final_j1_verdicts": [
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT"
+  ],
+  "j0_end_blocks": [
+   84,
+   85,
+   86,
+   89,
+   86
+  ],
+  "j1_end_blocks": [
+   84,
+   85,
+   86,
+   89,
+   86
+  ],
+  "j0_bad_classes": []
+ },
+ {
+  "circuit": "imply2",
+  "runs": 5,
+  "budget": 400,
+  "start_blocks": 23,
+  "j0_runs_with_bad_state": 0,
+  "j0_first_bad_probe": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "j0_final_j1_verdicts": [
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT"
+  ],
+  "j0_end_blocks": [
+   21,
+   21,
+   22,
+   22,
+   22
+  ],
+  "j1_end_blocks": [
+   21,
+   21,
+   22,
+   22,
+   22
+  ],
+  "j0_bad_classes": []
+ },
+ {
+  "circuit": "dec2to4",
+  "runs": 5,
+  "budget": 400,
+  "start_blocks": 124,
+  "j0_runs_with_bad_state": 0,
+  "j0_first_bad_probe": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "j0_final_j1_verdicts": [
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT"
+  ],
+  "j0_end_blocks": [
+   121,
+   116,
+   120,
+   123,
+   122
+  ],
+  "j1_end_blocks": [
+   121,
+   116,
+   120,
+   123,
+   122
+  ],
+  "j0_bad_classes": []
+ },
+ {
+  "circuit": "c17",
+  "runs": 5,
+  "budget": 400,
+  "start_blocks": 162,
+  "j0_runs_with_bad_state": 0,
+  "j0_first_bad_probe": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "j0_final_j1_verdicts": [
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT",
+   "ACCEPT"
+  ],
+  "j0_end_blocks": [
+   161,
+   161,
+   161,
+   161,
+   160
+  ],
+  "j1_end_blocks": [
+   161,
+   161,
+   161,
+   161,
+   160
+  ],
+  "j0_bad_classes": []
+ }
+]

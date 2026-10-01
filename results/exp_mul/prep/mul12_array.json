@@ -1,0 +1,31 @@
+{
+ "top": "mul12_array",
+ "fam": "array",
+ "n": 12,
+ "date": "2026-09-29 12:04:11",
+ "extract_s": 1.406,
+ "blocks": 44858,
+ "volume": 425196,
+ "bbox": [
+  381,
+  4,
+  279
+ ],
+ "inputs": 24,
+ "outputs": 24,
+ "graph_nodes": 22398,
+ "components": 3526,
+ "nodes_non_wire": 3574,
+ "critical_path_rt": 159,
+ "layout_sha256": "3203718d04716d1f66b4674fd42018e2b9efa047d0398b1722796578ee1cda2d",
+ "spec_sha256": "536b4d39ff962b277480b1f643f411b3e781ce59a35cc7db821489bbdf538380",
+ "yosys_aiger_cpu": 43.829,
+ "aig2cnf_cpu": 3.512,
+ "aig_inputs": 46644,
+ "aig_ands": 745667,
+ "cnf_vars": 792312,
+ "cnf_clauses": 2237003,
+ "miter_aag_bytes": 14989663,
+ "miter_aag_sha256": "5293d584679f2a42ab42f0e0d16ba4962e0452d4c3d5fe93f00b76ccd6be82fb",
+ "miter_cnf_sha256": "7064b770995a4d5d695c39df34e49aa536a992b7ea8610e5be82299208517d41"
+}

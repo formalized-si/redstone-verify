@@ -1,0 +1,5 @@
+circuits/dec2to4/seed.rsl: settle within 4 rt: PROVED  (92.26 s for the file)
+  lamp y0: glitch-free within 4 rt: PROVED
+  lamp y1: GLITCH x'=3 -> x=0: lean [0, 0, 1, 1, 1, 0] (theorem proved), engine [0, 0, 0, 0, 0, 0]
+  lamp y2: GLITCH x'=3 -> x=0: lean [0, 0, 1, 1, 1, 0] (theorem proved), engine [0, 0, 1, 1, 1, 0]
+  lamp y3: glitch-free within 4 rt: PROVED

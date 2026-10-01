@@ -1,0 +1,16 @@
+{
+ "start": "circuits/dec2to4/cand_comparators.rsl",
+ "steps": [],
+ "evaluated": 204,
+ "start_blocks": 27,
+ "iters": [
+  {
+   "mutants": 204,
+   "accepted": 16,
+   "smaller": 0
+  }
+ ],
+ "end_blocks": 27,
+ "out": "dec2to4_from_cand.rsl",
+ "seconds": 21.7
+}

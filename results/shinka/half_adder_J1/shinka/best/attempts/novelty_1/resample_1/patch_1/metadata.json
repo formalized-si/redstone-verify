@@ -1,0 +1,15 @@
+{
+  "generation": 2,
+  "novelty_attempt": 1,
+  "resample_attempt": 1,
+  "patch_attempt": 1,
+  "success": true,
+  "num_applied": 1,
+  "patch_name": "comparator_shared_xor",
+  "patch_description": "I replaced the torch-based layout, which used a separate XOR cell and AND cell, with a two-layer comparator design.\n- **XOR:** two subtractors, C1 = a-b and C2 = b-a, both strongly power one sandstone block X, so the block holds the OR of the two differences, which is a xor b.\n- **Carry:** the sum is exported through two repeaters. One drives lamp s and the other feeds the side input of a third comparator, so c = b - s = a & b. The AND cell is gone, and the sum wire is shared between both outputs.\n- **Data flow:** signals hop between layers through repeater, via block and dust. The layout is 5x3x5 instead of 11x11.\nI did not write this design myself. It comes from the repo's `circuits/half_adder/cand_comparators.rsl`. I ran it through `tools/verify.py` against `circuits/half_adder/spec.v` (s = a ^ b, c = a & b). The result was ACCEPT with 34 blocks and volume 75, down from 96 and 242. The checks passed: SAT equivalence, LRAT certificate, Lean proof and both co-simulations.",
+  "error_msg": null,
+  "timestamp": "2026-09-30T13:27:21.482255",
+  "llm_cost": 0.1560472,
+  "llm_model": "headless/claude@claude-sonnet-5-5",
+  "headless_prompt_path": "<scratch>"
+}

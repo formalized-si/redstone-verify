@@ -1,0 +1,396 @@
+{
+ "notes": [
+  "Class `redundant`: one stage is weakened and other stages still reject every refuted layout. Kept in the denominator.",
+  "Class `unexercised`: no pool layout reaches the changed behaviour. Kept in the denominator (conservative).",
+  "Metrics (meta.json critical_path_rt and components) are not checked by any gate stage.",
+  "Guards duplicated in graph2v and graph2lean (unsupported, locking, far_input, cycle) are redundant: removing one alone is caught only by the differential; the paired campaign tests removing the same guard in both.",
+  "Pool layouts are attenuation-symmetric: comparator back and side links both pass through one wire, so an ss == 1 bug cancels in a - b; only the differential finds it.",
+  "Cosim is exhaustive up to 16 inputs, so a common-mode translator bug can hide only in wider layouts (or17, 17 inputs).",
+  "The RSL front end (rsv) emits only lever, wire, torch, repeater, comparator, lamp and solid. Unsupported blocks, containers and constants arise only from schematic import; the pool has none, so those guards are unexercised.",
+  "graph2lean accepts an observed wire with a side link (probe obs_wire_side, rc 0) that graph2v rejects (rc 1).",
+  "Lean layout fields delay and fdiode are read only by the tick models; the steady-state theorem in the gate does not depend on them (graph2lean mutants 12 and 69 survive for this reason). The certified property says nothing about repeater delay.",
+  "No hole: no mutant of any of the four targets, no paired mutant and no control makes the gate accept a refuted layout (cosim / proof / certificate). Real holes: 0.",
+  "Paired (common-mode) mutants: ss_plus1 and ss_minus1 make prove, certify and lean pass on the refuted layout S_and2_long_side_wire; only the two cosim engines reject it (cosim). Common-mode attenuation bugs are therefore stopped by the engine, not by the formal stages.",
+  "Five of ten paired mutants (ss_minus1, locking_check_removed, far_input_check_removed, observer_threshold, comparator_first_base) reject no accepted layout: the pool is not sensitive to them. That is a pool coverage gap, not a gate verdict change: the pool has no layout that separates them from the original (the container, locking and strength-1 cases are not in the pool; we did not build extra layouts for them).",
+  "Removing a guard in graph2v alone (locking, far_input or cycle check; graph2v mutants 3, 33, 52, 84, 92) is seen only by the differential (DETECTED_CI); no pool layout reaches those guards. With the same guard removed in both translators (paired locking_check_removed) the three refuted locking layouts are still rejected by prove, certify, lean and both cosim engines (proof, certificate, cosim).",
+  "The differential is the only detector for 8 graph2v and 10 graph2lean mutants; the v2lean regression check is the only detector for 2 v2lean mutants. Without those CI layers the gate-only rates are 57 / 57 / 75 of 100.",
+  "Miter mutant 4 (`|` to `&` over the outputs) weakens prove and certify on multi-output layouts. The gate still rejects every refuted layout because the Lean stage and cosim reject it; the weakened prove/certify stages are masked, not a hole.",
+  "Three graph2lean mutants (24, 99, 100) let the hand-spec Lean check accept a refuted layout. That check is a CI layer, and the gate's Lean stage still rejects those layouts."
+ ],
+ "graph2v": {
+  "1": {
+   "class": "equivalent",
+   "why": "`x > d ? x - d : 0` and `x >= d ? x - d : 0` differ only at x == d, where both give 0 (Yosys proves every layout equal)"
+  },
+  "6": {
+   "class": "equivalent",
+   "why": "changes the text of the SEQUENTIAL message only (which nodes are listed)"
+  },
+  "17": {
+   "class": "equivalent",
+   "why": "verify.py and the differential always pass the module name `rs_impl` and `meta.json`; the argv defaults are used only when graph2v.py is run by hand"
+  },
+  "47": {
+   "class": "equivalent",
+   "why": "verify.py and the differential always pass the module name `rs_impl` and `meta.json`; the argv defaults are used only when graph2v.py is run by hand"
+  },
+  "94": {
+   "class": "equivalent",
+   "why": "verify.py and the differential always pass the module name `rs_impl` and `meta.json`; the argv defaults are used only when graph2v.py is run by hand"
+  },
+  "100": {
+   "class": "equivalent",
+   "why": "verify.py and the differential always pass the module name `rs_impl` and `meta.json`; the argv defaults are used only when graph2v.py is run by hand"
+  },
+  "77": {
+   "class": "equivalent",
+   "why": "verify.py and the differential always pass the module name `rs_impl` and `meta.json`; the argv defaults are used only when graph2v.py is run by hand"
+  },
+  "55": {
+   "class": "equivalent",
+   "why": "comment text in the generated Verilog (`@pos`), never read"
+  },
+  "59": {
+   "class": "equivalent",
+   "why": "reorders independent `wire` lines of observer outputs; no line reads another observer wire"
+  },
+  "41": {
+   "class": "dead",
+   "why": "DELAY['wire'] is never read: wire nodes are not in `order`, observer wires take their depth from the max of their links"
+  },
+  "44": {
+   "class": "dead",
+   "why": "`lever_of` is assigned and never used"
+  },
+  "12": {
+   "class": "metric",
+   "why": "changes `critical_path_rt` in meta.json (repeater delay dropped or wrong); no gate stage reads or checks it"
+  },
+  "38": {
+   "class": "metric",
+   "why": "changes `critical_path_rt` in meta.json (repeater delay dropped or wrong); no gate stage reads or checks it"
+  },
+  "22": {
+   "class": "metric",
+   "why": "changes `critical_path_rt` (DELAY table entry); no gate stage checks it"
+  },
+  "58": {
+   "class": "metric",
+   "why": "changes `critical_path_rt` (DELAY table entry); no gate stage checks it"
+  },
+  "65": {
+   "class": "metric",
+   "why": "changes `critical_path_rt` (DELAY table entry); no gate stage checks it"
+  },
+  "67": {
+   "class": "metric",
+   "why": "changes `critical_path_rt` (DELAY table entry); no gate stage checks it"
+  },
+  "91": {
+   "class": "metric",
+   "why": "changes `critical_path_rt` (DELAY table entry); no gate stage checks it"
+  },
+  "18": {
+   "class": "metric",
+   "why": "changes `critical_path_rt` (min instead of max, or wrong default depth); no gate stage checks it"
+  },
+  "80": {
+   "class": "metric",
+   "why": "changes `critical_path_rt` (min instead of max, or wrong default depth); no gate stage checks it"
+  },
+  "85": {
+   "class": "metric",
+   "why": "changes `critical_path_rt` (min instead of max, or wrong default depth); no gate stage checks it"
+  },
+  "31": {
+   "class": "metric",
+   "why": "changes `components` in meta.json; no gate stage checks it"
+  },
+  "39": {
+   "class": "metric",
+   "why": "changes `components` in meta.json; no gate stage checks it"
+  },
+  "73": {
+   "class": "metric",
+   "why": "changes `components` in meta.json; no gate stage checks it"
+  },
+  "15": {
+   "class": "failclosed",
+   "why": "error path of the cycle check crashes (TypeError/NameError) instead of exit 3; exit code is still nonzero, so the subset stage still fails"
+  },
+  "43": {
+   "class": "failclosed",
+   "why": "error path of the cycle check crashes (TypeError/NameError) instead of exit 3; exit code is still nonzero, so the subset stage still fails"
+  },
+  "20": {
+   "class": "failclosed",
+   "why": "error path of the unsupported check crashes (TypeError) instead of exit 2; still nonzero"
+  },
+  "72": {
+   "class": "failclosed",
+   "why": "cycle check disabled or never marks a node as visiting: a feedback loop recurses until RecursionError (exit 1); still nonzero"
+  },
+  "81": {
+   "class": "failclosed",
+   "why": "cycle check disabled or never marks a node as visiting: a feedback loop recurses until RecursionError (exit 1); still nonzero"
+  },
+  "35": {
+   "class": "failclosed",
+   "why": "unsupported-type check deleted: graph2v still exits 1 (`internal: type unsupported`, probe `unsupported`); nonzero exit"
+  },
+  "70": {
+   "class": "failclosed",
+   "why": "unsupported-type check deleted: graph2v still exits 1 (`internal: type unsupported`, probe `unsupported`); nonzero exit"
+  },
+  "9": {
+   "class": "unexercised",
+   "why": "observer guard (observed wire fed by a wire or by a side link, observer name equal to a lamp name, observer on a missing node): the probes `obs_wire_chain`, `obs_wire_side`, `obs_lamp`, `obs_clash` now exit 0 instead of 1. The pool has no such graph and we did not find an RSL construction that emits one (manual), so no run reaches the guard. These are real guards that no pool layout tests; graph2lean rejects only some of the same graphs (it accepts `obs_wire_side`)"
+  },
+  "21": {
+   "class": "unexercised",
+   "why": "observer guard (observed wire fed by a wire or by a side link, observer name equal to a lamp name, observer on a missing node): the probes `obs_wire_chain`, `obs_wire_side`, `obs_lamp`, `obs_clash` now exit 0 instead of 1. The pool has no such graph and we did not find an RSL construction that emits one (manual), so no run reaches the guard. These are real guards that no pool layout tests; graph2lean rejects only some of the same graphs (it accepts `obs_wire_side`)"
+  },
+  "75": {
+   "class": "unexercised",
+   "why": "observer guard (observed wire fed by a wire or by a side link, observer name equal to a lamp name, observer on a missing node): the probes `obs_wire_chain`, `obs_wire_side`, `obs_lamp`, `obs_clash` now exit 0 instead of 1. The pool has no such graph and we did not find an RSL construction that emits one (manual), so no run reaches the guard. These are real guards that no pool layout tests; graph2lean rejects only some of the same graphs (it accepts `obs_wire_side`)"
+  },
+  "93": {
+   "class": "unexercised",
+   "why": "two observer names on one wire: the mutant declares the wire twice. The pool has no such layout. A hand-written Verilog with a duplicated `wire [3:0] n = e;` passes `yosys read_verilog` silently and the function is unchanged, so we expect no verdict change (not tested end-to-end)"
+  }
+ },
+ "graph2lean": {
+  "1": {
+   "class": "equivalent",
+   "why": "only used with the default `--route both`; verify.py always passes `--route kernel` or `--route bv_decide`"
+  },
+  "28": {
+   "class": "equivalent",
+   "why": "only used with the default `--route both`; verify.py always passes `--route kernel` or `--route bv_decide`"
+  },
+  "31": {
+   "class": "equivalent",
+   "why": "only used with the default `--route both`; verify.py always passes `--route kernel` or `--route bv_decide`"
+  },
+  "76": {
+   "class": "equivalent",
+   "why": "only used with the default `--route both`; verify.py always passes `--route kernel` or `--route bv_decide`"
+  },
+  "5": {
+   "class": "equivalent",
+   "why": "changes only which stuck nodes are listed in the SEQUENTIAL error text; the cycle check and exit code 3 are unchanged"
+  },
+  "13": {
+   "class": "equivalent",
+   "why": "changes only which stuck nodes are listed in the SEQUENTIAL error text; the cycle check and exit code 3 are unchanged"
+  },
+  "32": {
+   "class": "equivalent",
+   "why": "changes only which stuck nodes are listed in the SEQUENTIAL error text; the cycle check and exit code 3 are unchanged"
+  },
+  "57": {
+   "class": "equivalent",
+   "why": "changes only which stuck nodes are listed in the SEQUENTIAL error text; the cycle check and exit code 3 are unchanged"
+  },
+  "8": {
+   "class": "unexercised",
+   "why": "CLI argument validation (`--spec-ref` shape, `--route` with `--tick`/`--eval`); the gate builds these arguments itself and never violates them, so no run reaches the check"
+  },
+  "66": {
+   "class": "unexercised",
+   "why": "CLI argument validation (`--spec-ref` shape, `--route` with `--tick`/`--eval`); the gate builds these arguments itself and never violates them, so no run reaches the check"
+  },
+  "61": {
+   "class": "equivalent",
+   "why": "changes only error or comment text (`link distance` message, `isinstance(ss - 1, int)` is true exactly when `ss` is a number, header node counts)"
+  },
+  "65": {
+   "class": "equivalent",
+   "why": "changes only error or comment text (`link distance` message, `isinstance(ss - 1, int)` is true exactly when `ss` is a number, header node counts)"
+  },
+  "79": {
+   "class": "equivalent",
+   "why": "changes only error or comment text (`link distance` message, `isinstance(ss - 1, int)` is true exactly when `ss` is a number, header node counts)"
+  },
+  "10": {
+   "class": "equivalent",
+   "why": "emits an extra `open Redstone.Tick` or a trailing comma after the last node; the Lean file elaborates to the same layout and the same theorem"
+  },
+  "85": {
+   "class": "equivalent",
+   "why": "emits an extra `open Redstone.Tick` or a trailing comma after the last node; the Lean file elaborates to the same layout and the same theorem"
+  },
+  "63": {
+   "class": "equivalent",
+   "why": "emits an extra `open Redstone.Tick` or a trailing comma after the last node; the Lean file elaborates to the same layout and the same theorem"
+  },
+  "7": {
+   "class": "unexercised",
+   "why": "`--tick` (settle theorems) branch: the gate, lean_verify and the differential never use it"
+  },
+  "55": {
+   "class": "unexercised",
+   "why": "`--tick` (settle theorems) branch: the gate, lean_verify and the differential never use it"
+  },
+  "87": {
+   "class": "unexercised",
+   "why": "`--tick` (settle theorems) branch: the gate, lean_verify and the differential never use it"
+  },
+  "42": {
+   "class": "unexercised",
+   "why": "`--tick` (settle theorems) branch: the gate, lean_verify and the differential never use it"
+  },
+  "68": {
+   "class": "unexercised",
+   "why": "`--tick` (settle theorems) branch: the gate, lean_verify and the differential never use it"
+  },
+  "88": {
+   "class": "unexercised",
+   "why": "`--tick` (settle theorems) branch: the gate, lean_verify and the differential never use it"
+  },
+  "12": {
+   "class": "unexercised",
+   "why": "repeater `delay` and `fdiode` fields are read only by the tick models (Tick, TickExact); the steady-state theorem the gate checks does not depend on them, so no stage sees the change (finding: these two fields are outside the certified property)"
+  },
+  "69": {
+   "class": "unexercised",
+   "why": "repeater `delay` and `fdiode` fields are read only by the tick models (Tick, TickExact); the steady-state theorem the gate checks does not depend on them, so no stage sees the change (finding: these two fields are outside the certified property)"
+  },
+  "19": {
+   "class": "unexercised",
+   "why": "input guard of `check_subset` (link distance range, missing link, wire-source link, lever with inputs, comparator mode, wire skip); no pool layout reaches it because rsv cannot emit these graphs; graph2v has its own subset guards and still fails such graphs"
+  },
+  "30": {
+   "class": "unexercised",
+   "why": "input guard of `check_subset` (link distance range, missing link, wire-source link, lever with inputs, comparator mode, wire skip); no pool layout reaches it because rsv cannot emit these graphs; graph2v has its own subset guards and still fails such graphs"
+  },
+  "47": {
+   "class": "unexercised",
+   "why": "input guard of `check_subset` (link distance range, missing link, wire-source link, lever with inputs, comparator mode, wire skip); no pool layout reaches it because rsv cannot emit these graphs; graph2v has its own subset guards and still fails such graphs"
+  },
+  "48": {
+   "class": "unexercised",
+   "why": "input guard of `check_subset` (link distance range, missing link, wire-source link, lever with inputs, comparator mode, wire skip); no pool layout reaches it because rsv cannot emit these graphs; graph2v has its own subset guards and still fails such graphs"
+  },
+  "49": {
+   "class": "unexercised",
+   "why": "input guard of `check_subset` (link distance range, missing link, wire-source link, lever with inputs, comparator mode, wire skip); no pool layout reaches it because rsv cannot emit these graphs; graph2v has its own subset guards and still fails such graphs"
+  },
+  "71": {
+   "class": "unexercised",
+   "why": "input guard of `check_subset` (link distance range, missing link, wire-source link, lever with inputs, comparator mode, wire skip); no pool layout reaches it because rsv cannot emit these graphs; graph2v has its own subset guards and still fails such graphs"
+  },
+  "75": {
+   "class": "unexercised",
+   "why": "input guard of `check_subset` (link distance range, missing link, wire-source link, lever with inputs, comparator mode, wire skip); no pool layout reaches it because rsv cannot emit these graphs; graph2v has its own subset guards and still fails such graphs"
+  },
+  "25": {
+   "class": "unexercised",
+   "why": "`die` no longer exits: every graph2lean error path (unsupported, cycle) would return rc 0 with a certificate; the pool has no such graph, and graph2v fails the subset stage on them (see probes)"
+  },
+  "37": {
+   "class": "unexercised",
+   "why": "header comment newline hardening for `--source`; the gate passes a path without newlines"
+  }
+ },
+ "v2lean": {
+  "37": {
+   "class": "equivalent",
+   "why": "changes only the text of a `die` message (AIGER error text)"
+  },
+  "73": {
+   "class": "equivalent",
+   "why": "changes only the text of a `die` message (AIGER error text)"
+  },
+  "82": {
+   "class": "equivalent",
+   "why": "changes only the text of a `die` message (AIGER error text)"
+  },
+  "14": {
+   "class": "failclosed",
+   "why": "truncated-AIGER guard removed: the next index access raises IndexError, still a nonzero exit"
+  },
+  "76": {
+   "class": "failclosed",
+   "why": "truncated-AIGER guard removed: the next index access raises IndexError, still a nonzero exit"
+  },
+  "33": {
+   "class": "failclosed",
+   "why": "symbol-line guard removed: `m.group` on None raises AttributeError, still a nonzero exit"
+  },
+  "75": {
+   "class": "failclosed",
+   "why": "error path of the yosys failure crashes (str - str) or loses the captured stderr; exit code is still nonzero"
+  },
+  "15": {
+   "class": "failclosed",
+   "why": "error path of the yosys failure crashes (str - str) or loses the captured stderr; exit code is still nonzero"
+  },
+  "3": {
+   "class": "unexercised",
+   "why": "guard against malformed AIGER (header, L = 0, M = I + A, CR, literal ranges, AND-gate shape, symbol lines, distinct names, plain port names); yosys always writes well-formed AIGER and no pool spec has a bus, so the check never fires"
+  },
+  "38": {
+   "class": "unexercised",
+   "why": "guard against malformed AIGER (header, L = 0, M = I + A, CR, literal ranges, AND-gate shape, symbol lines, distinct names, plain port names); yosys always writes well-formed AIGER and no pool spec has a bus, so the check never fires"
+  },
+  "39": {
+   "class": "unexercised",
+   "why": "guard against malformed AIGER (header, L = 0, M = I + A, CR, literal ranges, AND-gate shape, symbol lines, distinct names, plain port names); yosys always writes well-formed AIGER and no pool spec has a bus, so the check never fires"
+  },
+  "40": {
+   "class": "unexercised",
+   "why": "guard against malformed AIGER (header, L = 0, M = I + A, CR, literal ranges, AND-gate shape, symbol lines, distinct names, plain port names); yosys always writes well-formed AIGER and no pool spec has a bus, so the check never fires"
+  },
+  "50": {
+   "class": "unexercised",
+   "why": "guard against malformed AIGER (header, L = 0, M = I + A, CR, literal ranges, AND-gate shape, symbol lines, distinct names, plain port names); yosys always writes well-formed AIGER and no pool spec has a bus, so the check never fires"
+  },
+  "64": {
+   "class": "unexercised",
+   "why": "guard against malformed AIGER (header, L = 0, M = I + A, CR, literal ranges, AND-gate shape, symbol lines, distinct names, plain port names); yosys always writes well-formed AIGER and no pool spec has a bus, so the check never fires"
+  },
+  "69": {
+   "class": "unexercised",
+   "why": "guard against malformed AIGER (header, L = 0, M = I + A, CR, literal ranges, AND-gate shape, symbol lines, distinct names, plain port names); yosys always writes well-formed AIGER and no pool spec has a bus, so the check never fires"
+  },
+  "85": {
+   "class": "unexercised",
+   "why": "guard against malformed AIGER (header, L = 0, M = I + A, CR, literal ranges, AND-gate shape, symbol lines, distinct names, plain port names); yosys always writes well-formed AIGER and no pool spec has a bus, so the check never fires"
+  },
+  "86": {
+   "class": "unexercised",
+   "why": "guard against malformed AIGER (header, L = 0, M = I + A, CR, literal ranges, AND-gate shape, symbol lines, distinct names, plain port names); yosys always writes well-formed AIGER and no pool spec has a bus, so the check never fires"
+  },
+  "98": {
+   "class": "unexercised",
+   "why": "guard against malformed AIGER (header, L = 0, M = I + A, CR, literal ranges, AND-gate shape, symbol lines, distinct names, plain port names); yosys always writes well-formed AIGER and no pool spec has a bus, so the check never fires"
+  },
+  "100": {
+   "class": "unexercised",
+   "why": "guard against malformed AIGER (header, L = 0, M = I + A, CR, literal ranges, AND-gate shape, symbol lines, distinct names, plain port names); yosys always writes well-formed AIGER and no pool spec has a bus, so the check never fires"
+  },
+  "6": {
+   "class": "unexercised",
+   "why": "`free` (unnamed AIGER inputs) is empty for every pool spec, so its positions are never used"
+  },
+  "91": {
+   "class": "unexercised",
+   "why": "yosys failure handling (`returncode or not exists` becomes `and`); no run has a failing yosys"
+  },
+  "20": {
+   "class": "unexercised",
+   "why": "CLI validation of `--top` and `--ns`; the gate passes names taken from the spec module"
+  },
+  "25": {
+   "class": "unexercised",
+   "why": "CLI validation of `--top` and `--ns`; the gate passes names taken from the spec module"
+  }
+ },
+ "miter": {
+  "4": {
+   "class": "redundant",
+   "why": "miter output is `|` over outputs; with `&` a layout that gets only some outputs wrong is proved equal. Prove and certify pass on 14 refuted multi-output layouts. The gate still rejects them: cosim and the Lean stage fail. The weakening is real but compensated (masked, not a hole)"
+  }
+ }
+}

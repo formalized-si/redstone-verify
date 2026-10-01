@@ -1,0 +1,34 @@
+{
+ "start": "circuits/or17/cand_folded.rsl",
+ "steps": [
+  {
+   "iter": 0,
+   "cell": [
+    0,
+    1,
+    10
+   ],
+   "from": "w",
+   "to": "#",
+   "blocks": 56,
+   "accepted_mutants": 19
+  }
+ ],
+ "evaluated": 446,
+ "start_blocks": 57,
+ "iters": [
+  {
+   "mutants": 223,
+   "accepted": 19,
+   "smaller": 1
+  },
+  {
+   "mutants": 223,
+   "accepted": 19,
+   "smaller": 0
+  }
+ ],
+ "end_blocks": 56,
+ "out": "or17_cand_folded.rsl",
+ "seconds": 210.0
+}

@@ -1,0 +1,44 @@
+{
+  "layout": "circuits/maj3/cand_comparators.rsl",
+  "name": "maj3__cand_comparators",
+  "nodes": 13,
+  "T_bound": 5,
+  "settle": {
+    "T": 5,
+    "proved": true,
+    "seconds": 87.74
+  },
+  "glitch": {
+    "y": {
+      "glitch_free": false,
+      "error": "The prover found a potentially spurious counterexample:",
+      "old": 1,
+      "new": 4,
+      "witness_theorem": true,
+      "witness_seconds": 35.95,
+      "lean_trace": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "engine_trace": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  "tight": {
+    "T-1": 4,
+    "fails": true,
+    "seconds": 16.44
+  }
+}

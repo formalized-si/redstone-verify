@@ -1,0 +1,135 @@
+{
+ "format": "redstone-pce certificate v1 (docs/CERTIFICATE.md)",
+ "claim": "miter.aag has output _rsv_bad = 0 under all 2^1 assignments to its 1 inputs (1 spec inputs, 0 free values of x/undriven bits)",
+ "top": "not1",
+ "inputs": [
+  "a"
+ ],
+ "outputs": [
+  "y"
+ ],
+ "sha256": {
+  "input.rsl": "8dc6dd7e99e3b57c1a592a44b99e5348f511224674a272fed4eeffb3cd695f06",
+  "input_spec.v": "ef5db215229a3ed37c1eb387c8be2d79c1d9f4084bd1e2c92c204da0739e3e7f",
+  "graph.json": "b278ad3ddc4ee3d54f4a2ec4743e4d4a4041006b16c1c90c5e446f6478d83da5",
+  "impl.v": "fb6e25ca92a872d0b51eedb0ea3506db14e37d1f0e9236c796eadfa0b3be7791",
+  "miter.v": "6c0af69c203ecff5253a8402db84d8e8da583ca26e5ab2da1e0db862a6ac3156",
+  "divzero_map.v": "35ecf5cd995223bd3cab7f11957bd12faeabe4120bc42f6a85b8a6a2133d019d",
+  "aiger.ys": "cd4df76a346c3e65ff60610b85daa4f823235de90fd673178177c76626e20254",
+  "miter.aag": "dddaea34fca7e0815f55c4d9294994603e421899738d5dd0cde40b6ea48e6ad6",
+  "miter.cnf": "b42ae1a2497cf176366c7b794e16b6d7353f37e667f86754178380a67ded29d4",
+  "miter.lrat": "07bf94f0f18f8af51a6dd194150ec26fbe518188367c8959af44ad09a8c068b8"
+ },
+ "derivation": [
+  "cp <layout> input.rsl; cp <spec> input_spec.v",
+  "rsv graph input.rsl > graph.json",
+  "graph2v.py graph.json rs_impl meta.json > impl.v",
+  "miter.v = verify.miter_text(top, inputs, outputs)",
+  "yosys -q -e 'Resizing cell port|[Cc]onflicting|multiple drivers|implicitly declared|is used but has no driver' aiger.ys  (reads divzero_map.v, writes miter.aag)",
+  "aig2cnf.py miter.aag miter.cnf",
+  "cadical --lrat --no-binary miter.cnf miter.lrat  (untrusted)",
+  "checkers on (miter.cnf, miter.lrat): check_cert.rup_check; lrat-check; cake_lpr if installed"
+ ],
+ "aig": {
+  "inputs": 1,
+  "spec_inputs": 1,
+  "free_inputs": 0,
+  "ands": 84,
+  "cone_ands": 84,
+  "cone_inputs": 1,
+  "output_literal": 170
+ },
+ "cnf": {
+  "vars": 86,
+  "clauses": 254
+ },
+ "lrat": {
+  "bytes": 3809,
+  "lemmas": 133,
+  "deletions": 72
+ },
+ "trivial": {
+  "aig_output_constant": false,
+  "cone_has_no_and_gate": false,
+  "unit_propagation_refutes_cnf": false
+ },
+ "checkers": {
+  "rup_check": "empty clause derived at proof line 205",
+  "lrat-check": "c VERIFIED",
+  "cake_lpr": "s VERIFIED UNSAT"
+ },
+ "step_time_s": {
+  "yosys": 0.0179,
+  "aig2cnf": 0.02,
+  "cadical": 0.0022,
+  "rup_check": 0.0014,
+  "lrat-check": 0.0188,
+  "cake_lpr": 0.002
+ },
+ "tools": {
+  "yosys": "Yosys 0.64 (git sha1 6d2c445ae, g++ 11.4.0-1ubuntu1~22.04.3 -fPIC -O3)",
+  "cadical": {
+   "path": "/usr/local/bin/cadical",
+   "version": "3.0.1"
+  },
+  "lrat_check": {
+   "path": "/home/ubuntu/wt/bundle/third_party/drat-trim/lrat-check",
+   "sha256": "609239a504b605e03d21b2f0a5dc4f4542787d6663fcee32ecc7e4e7a1eb9d78",
+   "source_sha256": "bf07c2ac96b9035da1ebcc578cb95e956a2b795629d613154cdb307f8a8f4a95",
+   "drat_trim_commit": "2e3b2dc0ecf938addbd779d42877b6ed69d9a985"
+  },
+  "cake_lpr": {
+   "path": "/home/ubuntu/wt/bundle/third_party/cake_lpr/cake_lpr",
+   "sha256": "98c1649dc01f6ba38e4424beeff1b4681069b6175d90047b8c2c73316cd9ef2f"
+  },
+  "rsv": {
+   "sha256": "8528a7c41f72dd97b880da91db32efd2b541d68ea47d7329648ff6b63da3bd66",
+   "mchprs_rev": "a056d7f3bc372db6894cf70574cfedd59db6900a"
+  },
+  "python": "3.10.12",
+  "scripts_sha256": {
+   "verify.py": "d81f670565d1a25f05a8ff1ab387e9c1f08cf0c98951492494dc91705eca9874",
+   "graph2v.py": "86712d53b220c0c38c2f3e4b1a40aa8bff33072ae7129546ed7a0e9c4e800399",
+   "aig2cnf.py": "7af6bbea9354536d7aabe10bb6bf54ab0e9712295893a7e5d55ebb28f32864e1",
+   "check_cert.py": "d968578f0f09f2ac7192ec04ae9db756ef8ec2788a1a5fd2945c55bff06babb4",
+   "v2lean.py": "0adc58b6d39b975915dcc3530f28c5e8bc5d5c512e1d6483879ace20eb418d4a",
+   "graph2lean.py": "d59257406c433b366a252a4fd6e0f09690d740fb166064af5eddc9a9922547c8"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.33.1"
+ },
+ "lean": {
+  "proved": true,
+  "route": "kernel",
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "theorem": "Generated.cert.certified : Implements layout V2L.<top>.spec",
+  "files_sha256": {
+   "spec.lean": "b4b65c77bdb6a95b33177a9d75e0f3298caa767a78a98e76f4da1c6675ce6d76",
+   "cert.lean": "13f9ede28c03953c32b054a2134daa5e392db6c6dd47d3f5d8d669f529236b30"
+  },
+  "spec": {
+   "port_inputs": 1,
+   "free_inputs": 0,
+   "and_gates": 0
+  },
+  "check": "cd lean && lake env lean <work>/cert.lean"
+ },
+ "funnel": {
+  "verdict": "ACCEPT",
+  "stages_ok": {
+   "extract": true,
+   "subset": true,
+   "ports": true,
+   "prove": true,
+   "certify": true,
+   "lean": true,
+   "cosim_redstone": true,
+   "cosim_redpiler": true
+  },
+  "layout": "/home/ubuntu/wt/bundle/circuits/not/seed.rsl",
+  "spec": "/home/ubuntu/wt/bundle/circuits/not/spec.v",
+  "work": "/home/ubuntu/wt/bundle/results/bundles/.work/not__seed_g7kivmst/w"
+ }
+}

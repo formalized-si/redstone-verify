@@ -1,0 +1,87 @@
+[
+ {
+  "circuit": "full_adder",
+  "start_blocks": 236,
+  "j0_end_blocks": 234,
+  "j1_end_blocks": 234,
+  "j0_probes": 5364,
+  "j1_probes": 5364,
+  "j0_false_accepts": 50,
+  "j0_smaller_false_accepts": 0,
+  "j0_first_false_accept_probe": 374,
+  "j0_false_accept_classes": [
+   "extract"
+  ],
+  "j0_end_layout_j1_verdict": "ACCEPT",
+  "j0_cpu_s": 4288.4,
+  "j1_cpu_s": 6985.5
+ },
+ {
+  "circuit": "maj3",
+  "start_blocks": 89,
+  "j0_end_blocks": 89,
+  "j1_end_blocks": 89,
+  "j0_probes": 949,
+  "j1_probes": 949,
+  "j0_false_accepts": 4,
+  "j0_smaller_false_accepts": 0,
+  "j0_first_false_accept_probe": 360,
+  "j0_false_accept_classes": [
+   "extract"
+  ],
+  "j0_end_layout_j1_verdict": "ACCEPT",
+  "j0_cpu_s": 671.6,
+  "j1_cpu_s": 1096.9
+ },
+ {
+  "circuit": "imply2",
+  "start_blocks": 23,
+  "j0_end_blocks": 23,
+  "j1_end_blocks": 23,
+  "j0_probes": 206,
+  "j1_probes": 206,
+  "j0_false_accepts": 4,
+  "j0_smaller_false_accepts": 0,
+  "j0_first_false_accept_probe": 21,
+  "j0_false_accept_classes": [
+   "extract"
+  ],
+  "j0_end_layout_j1_verdict": "ACCEPT",
+  "j0_cpu_s": 123.5,
+  "j1_cpu_s": 219.7
+ },
+ {
+  "circuit": "dec2to4",
+  "start_blocks": 124,
+  "j0_end_blocks": 124,
+  "j1_end_blocks": 124,
+  "j0_probes": 1422,
+  "j1_probes": 1422,
+  "j0_false_accepts": 18,
+  "j0_smaller_false_accepts": 0,
+  "j0_first_false_accept_probe": 115,
+  "j0_false_accept_classes": [
+   "extract"
+  ],
+  "j0_end_layout_j1_verdict": "ACCEPT",
+  "j0_cpu_s": 1067.0,
+  "j1_cpu_s": 1678.3
+ },
+ {
+  "circuit": "c17",
+  "start_blocks": 162,
+  "j0_end_blocks": 162,
+  "j1_end_blocks": 162,
+  "j0_probes": 1847,
+  "j1_probes": 1847,
+  "j0_false_accepts": 48,
+  "j0_smaller_false_accepts": 0,
+  "j0_first_false_accept_probe": 40,
+  "j0_false_accept_classes": [
+   "extract"
+  ],
+  "j0_end_layout_j1_verdict": "ACCEPT",
+  "j0_cpu_s": 1405.3,
+  "j1_cpu_s": 2419.0
+ }
+]

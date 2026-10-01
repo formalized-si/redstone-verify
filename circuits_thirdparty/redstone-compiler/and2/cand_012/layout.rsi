@@ -1,0 +1,56 @@
+{
+ "format": "rsv-import/1",
+ "name": "rc__and2__cand_012",
+ "source": {
+  "file": "candidate-012.nbt",
+  "sha256": "74bf285bbdbf864bb290d3081c06e0731470e0f0925b1876c1d98f309d4be917",
+  "bytes": 375
+ },
+ "inputs": {
+  "a": [
+   12,
+   2,
+   -1
+  ],
+  "b": [
+   6,
+   4,
+   -1
+  ]
+ },
+ "outputs": {
+  "y": [
+   8,
+   3,
+   2
+  ]
+ },
+ "add_blocks": [
+  [
+   12,
+   1,
+   -1,
+   "minecraft:sandstone"
+  ],
+  [
+   12,
+   2,
+   -1,
+   "minecraft:lever[face=floor,facing=north,powered=false]"
+  ],
+  [
+   6,
+   3,
+   -1,
+   "minecraft:sandstone"
+  ],
+  [
+   6,
+   4,
+   -1,
+   "minecraft:lever[face=floor,facing=north,powered=false]"
+  ]
+ ],
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d: local-placement candidate 12 of `redstone-compiler tool_input.rcir` (tool_input.v lowered, combinational-samples 64). Ports from candidate-012.json; inputs are wires (or a block) driven by a test-bench lever (add_blocks). input a: wire at [12, 2, 0], test-bench sandstone at [12, 1, -1], lever[face=floor,facing=north,powered=false] at [12, 2, -1]; input b: wire at [6, 4, 0], test-bench sandstone at [6, 3, -1], lever[face=floor,facing=north,powered=false] at [6, 4, -1]; output y at [8, 3, 2]: redstone_wall_torch[facing=south,lit=false]",
+ "data_base64": "H4sIAAAAAAAC/62U0W6DIBRAryiKbkv2tD0t2SfseR+x7A8aam9XMisGWJrs64dtXacgmtkHosjhcO8FKQBySLT4xhgA2nZvW9o+c0jXlSw/dWF7zzFQbbhB+25nxI3U3YRb26L2M0wzJMDczfB0TBRg6HGdMFP4mKjP3MzwdEwvL+LmToZ5jTA9T+zm7ngSPxNN1JBM7AU9P0NrdUw0wxNaK/WtNcKEPMwXD/UzIU/u8xD3/MQzzobDpO5eOPFkbg2TYX2Ynwmdw9TnGWFI4L/Izkwo92xGPMznIe5enJgcsoZXaAy2tc8ZJG98j/CwFzWWim/NqzayxtVaCXtlQTf+dBlXuDkhB15VKyNVuSugeFeyQWUEagbplpei/gBaS2V2DOJKGKBbXmmEX+OjzygUDly0kQdUEL3Yeci1aS/ZDdrOAbvOIudFY79r+WV2y6V/PexchaH1fwU9iq9X0F7y3jAX7tK1KtqX9iKFH8eGtcN7BwAA"
+}

@@ -1,0 +1,23 @@
+{
+ "layout": "<host-home>/wt/t/circuits_thirdparty/rtl2mc/and2/layout.rsi",
+ "spec": "<host-home>/wt/t/circuits/and2/spec.v",
+ "stages": {
+  "extract": {
+   "ok": false,
+   "msg": "Error: outside the subset: minecraft:redstone_block x3 (first at [48, 5, 0])",
+   "time_s": 0.0156
+  }
+ },
+ "verdict": "REJECT",
+ "import_stats": null,
+ "entry": {
+  "tool": "rtl2mc",
+  "kind": "compiled",
+  "spec": "circuits/and2/spec.v",
+  "top": "and2",
+  "circuit": "and2",
+  "tool_input": "circuits_thirdparty/rtl2mc/and2/tool_input.v",
+  "io": "tool source/output positions"
+ },
+ "wall_s": 0.16
+}

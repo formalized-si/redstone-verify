@@ -1,0 +1,702 @@
+{
+ "mutants": 116,
+ "kept": 116,
+ "results": [
+  {
+   "name": "add12__c4_rotated_6",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add12__no_carry_repeater_6",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add12__no_generate_repeater_6",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add12__no_side_repeater_6",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add12__xor_compare_mode_6",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add12_cla__no_carry_repeater_6",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add12_cla__no_side_repeater_6",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add12_cla__xor_compare_mode_6",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add12_ks__no_carry_repeater_6",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add12_ks__no_side_repeater_6",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add12_ks__xor_compare_mode_6",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add15__c4_rotated_7",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add15__no_carry_repeater_7",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add15__no_generate_repeater_7",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add15__no_side_repeater_7",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add15__xor_compare_mode_7",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add15_cla__no_carry_repeater_7",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add15_cla__no_side_repeater_7",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add15_cla__xor_compare_mode_7",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add15_ks__no_carry_repeater_7",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add15_ks__no_side_repeater_7",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add15_ks__xor_compare_mode_7",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add4__c4_rotated_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add4__no_carry_repeater_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add4__no_generate_repeater_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add4__no_side_repeater_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add4__xor_compare_mode_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add4_cla__no_carry_repeater_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add4_cla__no_side_repeater_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add4_cla__xor_compare_mode_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add4_ks__no_carry_repeater_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add4_ks__no_side_repeater_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add4_ks__xor_compare_mode_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add8__c4_rotated_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add8__no_carry_repeater_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add8__no_generate_repeater_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add8__no_side_repeater_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add8__xor_compare_mode_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add8_cla__no_carry_repeater_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add8_cla__no_side_repeater_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add8_cla__xor_compare_mode_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add8_ks__no_carry_repeater_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add8_ks__no_side_repeater_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "add8_ks__xor_compare_mode_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu4__binv_compare_mode_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu4__no_carry_repeater_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu4__no_final_kill",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu4__no_kill_block_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu4__no_q_side_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu4__no_sa_injection_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu4__xor_compare_mode_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu8__binv_compare_mode_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu8__no_carry_repeater_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu8__no_final_kill",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu8__no_kill_block_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu8__no_q_side_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu8__no_sa_injection_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "alu8__xor_compare_mode_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "and2__long_side_wire",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "and24__no_repeater_0",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "and24__no_repeater_1",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "and24__no_repeater_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "and32__no_repeater_0",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "and32__no_repeater_1",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "and32__no_repeater_2",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "and32__no_repeater_3",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "eq12__no_bus_repeater_0",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "eq12__no_output_torch",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "eq12__no_side_repeater_7",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "eq12__xor_compare_mode_6",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "eq16__no_bus_repeater_0",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "eq16__no_output_torch",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "eq16__no_side_repeater_9",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "eq16__xor_compare_mode_8",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "eq8__no_bus_repeater_0",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "eq8__no_output_torch",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "eq8__no_side_repeater_5",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "eq8__xor_compare_mode_4",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul2__and_compare_mode",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul2__no_and_side_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul2__no_carry_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul2__no_crossing_landing",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul3__c4_rotated",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul3__no_and_spur",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul3__no_generate_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul3_array__c4_rotated",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul3_array__no_and_spur",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul3_array__no_generate_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul3_wallace__c4_rotated",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul3_wallace__no_and_spur",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul3_wallace__no_generate_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul4__c4_rotated",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul4__no_and_spur",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul4__no_generate_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul4_array__c4_rotated",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul4_array__no_and_spur",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul4_array__no_generate_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul4_wallace__c4_rotated",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul4_wallace__no_and_spur",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "mul4_wallace__no_generate_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "or17__no_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "or24__no_repeater_0",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "or32__no_repeater_0",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "or32__no_repeater_1",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "sevenseg__neck_wire",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "sevenseg__no_lift_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "sevenseg__no_or_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "sevenseg__no_prefix_torch",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "sevenseg__spine_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "sevenseg__weight_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "sevenseg2__neck_wire",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "sevenseg2__no_lift_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "sevenseg2__no_or_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "sevenseg2__no_prefix_torch",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "sevenseg2__spine_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  },
+  {
+   "name": "sevenseg2__weight_repeater",
+   "verdict": "REJECT",
+   "kept": true,
+   "rc": 1
+  }
+ ]
+}

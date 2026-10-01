@@ -1,0 +1,50 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__c17",
+ "source": {
+  "file": "c17.litematic",
+  "sha256": "59b3cdaafbca8d524d1e2cc15e2e43be61ffe03002dab4f6779a37aefa739f20",
+  "bytes": 1246
+ },
+ "inputs": {
+  "N1": [
+   12,
+   1,
+   70
+  ],
+  "N2": [
+   26,
+   1,
+   70
+  ],
+  "N3": [
+   40,
+   1,
+   70
+  ],
+  "N6": [
+   54,
+   1,
+   70
+  ],
+  "N7": [
+   68,
+   1,
+   70
+  ]
+ },
+ "outputs": {
+  "N22": [
+   40,
+   0,
+   4
+  ],
+  "N23": [
+   42,
+   0,
+   18
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v c17` (tool_input.v = circuits/c17/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps).",
+ "data_base64": "H4sIAAAAAAAA/+1ZW2/bNhQ+h77EcVps2gbsaUAjFMjr+jRgDwPqphgwIEXQDH0tVJtuhCmWIcvL0v+yf7Xn/ZZSF+pKUvQlqdue7yGmeD5+Oof8xMj0GKAHP1z4Cz6NvHl87sXeGx6t/HAB8P1ZD46KKzjqwfhq/a7swDGMLnjszcSgEfRfeTccetNnv4xg+HwdX4cR9F+/PH8+gpNzvppG/jJOxjm/8wWPvJjPnry7e5IQenDymr8XsRfhehEnwqLnzzD2gjdhsBai8O9/smcShNO/VgD93/qix7/hLyKeaEGOPjxKei/CmT/3y+4xPH65mAbhyl+8v/I/8B7gP6L7lfi8y0rDD+Lzj4R5lCWzGqfFiBovxbAk9XwQ5IMgH5SM6RtFj8FJ876KRaqXXsDjmI9F5FjO2uMbuQC/en40hvFlFC55FPtclCpJ35SkVRwuuIb2Y0mL+Cxlvr31ozp9BINleMsjwJ+VNwj43zxqjOjPvSmHwTwIw0gssbgSkwmDRRjF1yM4SvXEjA/mXrDipep31XyWyWI1hQczHnh3gM9K1f4tX8UV0X4crSuaP6lq9ILgbRxG0+uGfDPTXuDHTcGtkhyswnWt9H2I9rlnqly1uoF3s2wIpzXKlXgEJ6X9hFOO/4fPEyNdwHGcyhU6oAdq2i2SNnj/RCtYEx8Ge84bNyaOrLjmgJOY59vMTEmjxcPmXTWq90REMM8MQkkyzp81sT7ivonqGdidiN2GSoPJyhdEdBy1WjcczHzkOBofFQ2sZQgPRMQGUUWqWWRPROwwHGY+x+4q8weic1kBao/YlsRGALsV2hTcimia1N2JykLacS2xHVfeShXH9pWhYU20QUYsnm7RcPJG3pf9LZ7/rjrRtk5j3KrONhEsRmxNVPq98jDY+QM7Fgmd/I0Ny1e3+jtc1/wROsAsaa771LUigqXm0JZoVGSadgtoS4RtiDt5zXqwXTpoS2SW81pesA7ioNWQcN2MeOq6iZlO88EKSzGpODTfGIbSGF11sAoRjMShJRG1iqz8LGJDlUx7r9zNl+ptT7tgrPtuVSKaSFaKOdF1UwNUexXEgTSQwkfZ52liqMRHmBmqrVPMuvCJMUNWpFchatKv+MSKyHREzImse3/L4kO1j6ozybAywkhktsShjig9kT4NMjWFS/QzoCUa3kvqxLYksyXWphJZ2TCnWZkbJRFlN9M91Kw1vt7QdB8Usb3LDySj6HGTPzhxJ3kD84YbuZOKonEerLJ6CGJlLVmFqFridl1VyG5U3VxFZLpFYtAaX2sUO2LZ6yobPRm3aRAIasOqYPVe26HmOPK7NxatrcU2yctejrAB9muemiQzq5eHNh0+Mu/MUg0sQR66Z9g7qnP72EJ0LzC8kUg4+UaYVIBOiSyq+V2TWfTsFZ35lwenjf2cWYgSPnswXXd55K5GHkYyA+Hrw+5vTZPk4C0/wmeuPEXbVGXrvAifDnt95Xaj1D+5ssFH5KEvCrWFZh37xwFCJpxug+IQMtsC2VmyF7pnh1+PWx7aCUySCopY535O+GogreBmNnGL//ssawGBQGhjo2OkAz1HIhwIbJbd5vcMazECgUAgEAiEg0X1Cyh7St9HCduh6hwWkY8IBAKBQCAQCAQCgUAgEAhafARRxNiv6VIAAA=="
+}

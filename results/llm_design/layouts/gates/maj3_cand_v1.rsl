@@ -1,0 +1,16 @@
+name: maj3_cand
+% y = (a - !b) | (b - !c) | (c - !a): three subtract comparators face the lamp (W, N, E).
+% each lever stands on its comparator's back block; corner repeaters carry the neighbour's torch;
+% the third torch (!a) reaches the east comparator via a wire along the south and a repeater.
+layer
+.    tW   #    .    .
+.    r1S  sS   r1W  tN
+#    sE   O:y  sW   #
+tS   .    .    r1N  .
+w    w    w    w    .
+layer
+.    .    L:b  .    .
+.    .    .    .    .
+L:a  .    .    .    L:c
+.    .    .    .    .
+.    .    .    .    .

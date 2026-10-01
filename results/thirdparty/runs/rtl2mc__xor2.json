@@ -1,0 +1,23 @@
+{
+ "layout": "circuits_thirdparty/rtl2mc/xor2/layout.rsi",
+ "spec": "circuits/xor2/spec.v",
+ "stages": {
+  "extract": {
+   "ok": false,
+   "msg": "Error: outside the subset: minecraft:redstone_block x5 (first at [48, 5, 0])",
+   "time_s": 0.0077
+  }
+ },
+ "verdict": "REJECT",
+ "import_stats": null,
+ "entry": {
+  "tool": "rtl2mc",
+  "kind": "compiled",
+  "spec": "circuits/xor2/spec.v",
+  "top": "xor2",
+  "circuit": "xor2",
+  "tool_input": "circuits_thirdparty/rtl2mc/xor2/tool_input.v",
+  "io": "tool source/output positions"
+ },
+ "wall_s": 0.05
+}

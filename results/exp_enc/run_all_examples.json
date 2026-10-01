@@ -1,0 +1,212 @@
+{
+ "tool_versions": {
+  "cadical": "3.0.1",
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+  "python": "Python 3.14.6"
+ },
+ "seconds_parallel_phase": 0.7,
+ "loadavg_after_parallel_phase": [
+  1.55,
+  2.2,
+  2.52
+ ],
+ "timing_reps": 3,
+ "cases": [
+  {
+   "name": "and2__seed",
+   "group": "examples",
+   "dir": "results/bundles_example/and2__seed",
+   "M": 526,
+   "I": 30,
+   "A": 496,
+   "aag_bytes": 5679,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "bundle_encoder_sha256_equals_tools": true,
+   "ind": {
+    "bytes": 14372,
+    "vars": 526,
+    "clauses": 1254,
+    "declared": 1254
+   },
+   "ship": {
+    "bytes": 18381,
+    "vars": 527,
+    "clauses": 1490,
+    "declared": 1490
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 203,
+    "only_in_b": 439,
+    "var_substituted_pairs": 1,
+    "missing_a": 202,
+    "extra_b": 414
+   },
+   "normalized_diff": {
+    "clauses_a": 1254,
+    "clauses_b": 1254,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 20,
+   "cadical_seconds": 0.008,
+   "shipped_cnf_cadical_rc": 20,
+   "result": "UNSAT",
+   "lrat_bytes": 14107,
+   "lrat_lines": 585,
+   "shipped_lrat_bytes": 22329,
+   "shipped_lrat_lines": 990,
+   "cake_verified_unsat": true,
+   "cake_seconds": 0.008,
+   "cake_last_line": "s VERIFIED UNSAT",
+   "cake_rejects_cnf_without_goal_unit": true,
+   "time_rust_s": 0.004,
+   "time_python_s": 0.0374
+  },
+  {
+   "name": "not__seed",
+   "group": "examples",
+   "dir": "results/bundles_example/not__seed",
+   "M": 85,
+   "I": 1,
+   "A": 84,
+   "aag_bytes": 900,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "bundle_encoder_sha256_equals_tools": true,
+   "ind": {
+    "bytes": 1895,
+    "vars": 85,
+    "clauses": 205,
+    "declared": 205
+   },
+   "ship": {
+    "bytes": 2566,
+    "vars": 86,
+    "clauses": 254,
+    "declared": 254
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 48,
+    "only_in_b": 97,
+    "var_substituted_pairs": 1,
+    "missing_a": 47,
+    "extra_b": 96
+   },
+   "normalized_diff": {
+    "clauses_a": 205,
+    "clauses_b": 205,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 20,
+   "cadical_seconds": 0.01,
+   "shipped_cnf_cadical_rc": 20,
+   "result": "UNSAT",
+   "lrat_bytes": 2152,
+   "lrat_lines": 110,
+   "shipped_lrat_bytes": 3809,
+   "shipped_lrat_lines": 205,
+   "cake_verified_unsat": true,
+   "cake_seconds": 0.007,
+   "cake_last_line": "s VERIFIED UNSAT",
+   "cake_rejects_cnf_without_goal_unit": true,
+   "time_rust_s": 0.004,
+   "time_python_s": 0.0353
+  },
+  {
+   "name": "xor2__seed",
+   "group": "examples",
+   "dir": "results/bundles_example/xor2__seed",
+   "M": 1359,
+   "I": 98,
+   "A": 1261,
+   "aag_bytes": 16602,
+   "python_rc": 0,
+   "python_reproduces_shipped_bytes": true,
+   "bundle_encoder_sha256_equals_tools": true,
+   "ind": {
+    "bytes": 40311,
+    "vars": 1359,
+    "clauses": 3234,
+    "declared": 3234
+   },
+   "ship": {
+    "bytes": 51108,
+    "vars": 1360,
+    "clauses": 3785,
+    "declared": 3785
+   },
+   "constvar_byte_identical_to_shipped": true,
+   "verdict": "normalized",
+   "levels": {
+    "exact": false,
+    "multiset": false,
+    "dedup_set": false,
+    "normalized": true
+   },
+   "kinds": {
+    "header_vars": 1,
+    "header_clauses": 1,
+    "only_in_a": 454,
+    "only_in_b": 1005,
+    "var_substituted_pairs": 1,
+    "missing_a": 453,
+    "extra_b": 936
+   },
+   "normalized_diff": {
+    "clauses_a": 3234,
+    "clauses_b": 3234,
+    "only_in_a": 0,
+    "only_in_b": 0,
+    "examples_only_in_a": [],
+    "examples_only_in_b": []
+   },
+   "verdict_without_constant_elimination": "different",
+   "constvar_verdict": "exact",
+   "cadical_rc": 20,
+   "cadical_seconds": 0.011,
+   "shipped_cnf_cadical_rc": 20,
+   "result": "UNSAT",
+   "lrat_bytes": 46629,
+   "lrat_lines": 1756,
+   "shipped_lrat_bytes": 65800,
+   "shipped_lrat_lines": 2663,
+   "cake_verified_unsat": true,
+   "cake_seconds": 0.01,
+   "cake_last_line": "s VERIFIED UNSAT",
+   "cake_rejects_cnf_without_goal_unit": true,
+   "time_rust_s": 0.0049,
+   "time_python_s": 0.0396
+  }
+ ],
+ "shipped_encoder_sha256": "7af6bbea9354536d7aabe10bb6bf54ab0e9712295893a7e5d55ebb28f32864e1"
+}

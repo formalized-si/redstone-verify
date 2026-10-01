@@ -1,0 +1,35 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__mux2",
+ "source": {
+  "file": "mux2.litematic",
+  "sha256": "5fcaf44b0f6f3a0d1131755d4252c61017517275493afcead494701cbf31a341",
+  "bytes": 698
+ },
+ "inputs": {
+  "a": [
+   22,
+   1,
+   42
+  ],
+  "b": [
+   37,
+   1,
+   41
+  ],
+  "s": [
+   43,
+   1,
+   36
+  ]
+ },
+ "outputs": {
+  "y": [
+   42,
+   0,
+   25
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v mux2` (tool_input.v = circuits/mux2/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps).",
+ "data_base64": "H4sIAAAAAAAA/+1VTWsTQRh+N7tJtpuWfijqRdhDwZNQexSE1LZID5XSShE8NNPkTbs4uxNmJ7bpafXgWfoL/AVSEHrwJPgnKj36R5zN18wsMYIIgp0HwvJ+PM8870xmNwBw4fZ2lGCTk7bYIILsI08jlgDceuBCdRxB1YVgr3uoEk4A/jYK0pIkH7znJEbw4u7pqg+Vta44Zhy83c2NNR9qG5g2edQROXHxGSbIicBWeNgL8wYXart4JGvrrJuIXFlmXjBB6D6jXakKT96PMk8pa75OZc8nT2aiGNc55lowhAezeXabtaJ2pNIBzG0mTcrSKDnai87QBedUplflszeYzTmTz4d5Z3VgJg0G08gpdyQv9z5kwZAFQ1ZO8qaqzsBi3/iekF53CEUhMJAVf7Rvc/HoCB6TiAcQ7HDWQS4ilLOOmuZVUypYgr9vo/gGTTXZ1CZNhHKbMsblSclI7gmUE8bFsQ/VDjtBLjeu3CY0RaV6V6nKcn/9g5OIY0G93OeDs6KY9ycxCaUHgvHmcYFf9OPSSIAneFezsqQLdvLjL85YbiElPXAeKUHvBFOhzVfQnDQeJXGnINy3U9yaP/ODZJKfWaipf4o81NIPsPj/sLS1rAKv4WilEOp6p2PwfFhQQUm+7RQys7OArK5oa6GxQHi+tfxBNYJSdcKSRqt7me6nH43LpS1Q1rx3YGAm1CNf/pbPjYZMrZJvwIQ8DPO+ntHcWdw4zH+5NuKveuDO6tEVrKigAkbNNUScTI8aumjYWtFrCwbt88trqtG+x5fjtZ0LY5VMs+pcuA1l7e3lt4aSJP2bNrZauwLjut+BV3E2jir5or+aQeKenqmAPsRHMDD1LWJh8Xdh3r66HpSm8cxPQwMsLCxyrE4rTvg0WFhYTId5bSwsLCwsLCz+IX4C8QgKHb4aAAA="
+}

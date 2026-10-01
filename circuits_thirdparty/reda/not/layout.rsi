@@ -1,0 +1,25 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__not",
+ "source": {
+  "file": "not1.litematic",
+  "sha256": "7f279957c7687347c95586e977751c350922c0b49381301a6ef7405e977a7111",
+  "bytes": 431
+ },
+ "inputs": {
+  "a": [
+   13,
+   1,
+   15
+  ]
+ },
+ "outputs": {
+  "y": [
+   11,
+   0,
+   11
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v not1` (tool_input.v = circuits/not/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps).",
+ "data_base64": "H4sIAAAAAAAA/+1TPU/jQBCdxOvE5wTdcXfSVSfRXXtIVHRAEFVQRBAtWpwJWbHZjcZjAlT8FH4qs8bGED4aKJlmxm/fm50PbwoQwe+hcZiRnvJAsz5Byo13AL/+RdB9/IJuBOm4OGuAVgrJEFlPRJSAOtRzBOU8bybQ2Sl45gnU0f5gJ4HeAPOMzIKDcP0AHZJmnGycXW8EQgS9IzyXsz1fOA6ZBTn2rO2Jt4VkhfiuRnatzy5y4fSVIGaOe4QhF1SmoB/QoZ+YqWngFNb2XWZ9btz52NxgBK0rgX+IvxYfi78R/zMwuw/F5OlDN9LlSHSh9koFlQoqVRCpd7N+g/Wy8DFLrSNtkRlTOenUc1ub1yvY1oZSSEfkF0hsUHqtSX8aEuEkZ+/w1Or54hk9gcgahniqbY7va5eGcEUbL/wSCVr/G+Xf15Ta2lP2lM1W9J2pzmTEoJaYc1WKYiqeVPK9yVcme6PZJzSLl0grFym5CKVL6z0118bOE88S6JZtyPrrMfSh1ywg/D4D+Ki1XwRl1F7BPtPaW/I2yqgFdVTit/Bln2/3quxNYx0FAAA="
+}

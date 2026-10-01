@@ -1,0 +1,20 @@
+{
+ "verdict": "proved",
+ "s": 4.017,
+ "cpu": 4.014,
+ "abc_reported_s": 3.97,
+ "message": "Networks are equivalent.  Time =     3.97 sec",
+ "top": "mul7_wallace",
+ "fam": "wallace",
+ "n": 7,
+ "date": "2026-09-29 12:03:16",
+ "cpu_affinity": [
+  2
+ ],
+ "load1_start": 9.62,
+ "load1_end": 9.49,
+ "load1_max": 9.62,
+ "load1_mean": 9.55,
+ "other_runnable_max": 10,
+ "other_runnable_mean": 9.5
+}

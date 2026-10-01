@@ -1,0 +1,30 @@
+{
+ "format": "rsv-import/1",
+ "name": "rc__shipped__xor_gate_shortest__tile_096",
+ "source": {
+  "file": "tile.nbt",
+  "sha256": "758c37372a15c5bdae6ef5efda7ccc57c367e6932af1e2b29ebda29c7561a332",
+  "bytes": 366
+ },
+ "inputs": {
+  "a": [
+   4,
+   2,
+   0
+  ],
+  "b": [
+   7,
+   1,
+   0
+  ]
+ },
+ "outputs": {
+  "y": [
+   6,
+   1,
+   3
+  ]
+ },
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d test/xor-gate-shortest.nbt, sample 96 (NBT x 80..89, z 80..89), cut out unchanged. Outputs found by probe search (the tool records none): y: 1 matching positions (chosen [6, 1, 3] redstone_wire; all: [6, 1, 3])",
+ "data_base64": "H4sIAAAAAAAC/7WTwU7DMAyGvSVt03LYAQm48A6cOXNGnLiirPO2iKypksAknp54XVkVsq3SoFKkWP7y+4+dVgAMrp6kl69onTINwMyVwJ36QgaUBBBhcVolFK3U6D1WISwF8Ge5QZhtVIO1lUv/qPETbQXVizUtWq/QBWgpawS+lVoLyEOgmhVkjbF+LYKg2aLFBWRLqR1SsU707iAa0s6bBt+8sfU6Umda+V+H7xOHqX5SobfEUTr/l4KZMx90x6TibUpRWYybR6ZoHAsU+6b9RLvWweRB7Cv1Cb7F/sy/1LtQ9GD7EqNHe5EUvTmIdopzq+p3ByXkc23Cjh70dQmsNa5/9vTkp7ALMuelR9pDmpkMGBExGeWJG8GwAcMSTFxreoQZ1soSDDvjOYfuY2eY2HOeYKYjasWeWYKJPfOIKfZ+Ts2rZ075KUbMqxgxryJx98kRZlirSDCpeQlsvKKfoRvVN/1eIinKBQAA"
+}

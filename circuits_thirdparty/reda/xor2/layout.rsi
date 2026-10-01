@@ -1,0 +1,30 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__xor2",
+ "source": {
+  "file": "xor2.litematic",
+  "sha256": "b8590d63ff55a129489d9fbcfd0f16a38a571d198ea76a7e25d12c3813f5e67e",
+  "bytes": 649
+ },
+ "inputs": {
+  "a": [
+   23,
+   1,
+   38
+  ],
+  "b": [
+   26,
+   1,
+   39
+  ]
+ },
+ "outputs": {
+  "y": [
+   26,
+   0,
+   23
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v xor2` (tool_input.v = circuits/xor2/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps).",
+ "data_base64": "H4sIAAAAAAAA/+1Wz0/bMBj9nKQ0BNASNmmnSSYHkHZiO+40Bmgnpgomrsi0XyGaG3eOu1L+u/1nc/qD2C7tYWPSJvxUKf0+v/fybCduE4AQXp0VJXYl66sTptglyqoQJcDLgxDaDxW0Q0guRtdNgyQQn6FiPS2KIfrCBgjRnZDvY9g4GqlbISE6Pz05imHrBKuuLIaqFmafsUTJFPbo9YTWhBC2zvFGjx2LUalqZ935KhTjl4KPtCscbC86n7jofqs052ekO8UAjyXWXjBHBNt190z0in7RtBPYOS27XFRFeXNR3GMI5E63c32dzOZG7vX1bc1sz8JUyWw2epYdrauzz1UwV8FcVYuita6bkE2DXyidtcM4KoWJHtlcrNvOYLEFH1ghE0g6UgxRqgL1XBekFw2pUqLEFbTXDU1ib8q8GhfSpsfQGooxSiCHjfLNY0rG+ZUSsnvr6Df6rKtXE1qlkOo2hpAXCiIlR9gY7pqGw3qjpJuih5xNgLwzDCsxqg3b04B6Dx1TYxk4/lhyjLQNQqvPhZDLKR9MW33Gqz+NGo2xUquT/p4nsnWej+0uZ4OhYzzdjcUct2Grefz0kxJ8B49/DbFVkSzLzHL6AbuzoqjLNLMbBoGk2RKdWDc2y6zuNGWaggvzTnrY9E5JSiymFYtkdkpimzshPf4LBHYpr3N7NFhb2lZE/8A2CEmw15jp76aaOGZBLh27wAySW85A94g5Sg8tLd2lqaWlH6070dwUB7RjWrfA43kjWFs6sA59COyTOnW5zkEeuOe6I6Dg4fEk2LUqYv/bsCtI833rdLXfgf08X/+GBBQ8PP4+ggNqlrk9SsHDw8PDw+MJ8QvLFLISgxcAAA=="
+}

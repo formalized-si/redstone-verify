@@ -1,0 +1,14 @@
+\begin{table}[t]
+\caption{The Lean theorems by what \texttt{\#print axioms} shows. The kernel's own axioms are \texttt{propext}, \texttt{Quot.sound} and \texttt{Classical.choice}.}
+\label{tab:axioms}
+\centering\footnotesize
+\begin{tabular}{@{}lrl@{}}
+\toprule
+route & theorems & trusts beyond the kernel \\
+\midrule
+kernel only & 1{,}455 & nothing \\
+\texttt{bv\_decide} & 264 & compiled LRAT checker \\
+\texttt{native\_decide} & 257 & compiled Lean code \\
+\bottomrule
+\end{tabular}
+\end{table}

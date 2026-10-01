@@ -1,0 +1,27 @@
+<NAME>
+stacked_lever_torch_sub
+</NAME>
+<DESCRIPTION>
+The 13-block design spends 6 blocks on carrying b to the torch and back: lever, wire, sandstone, wall torch, wire. Wire and floor-supported parts each cost an extra floor block.
+The new layout puts lever b on layer 2, on top of a sandstone block. A lever strongly powers the block it sits on, so that sandstone is powered directly. The wire that used to lead from the lever to the sandstone and its floor block are both gone. The wall torch hangs on the side of the sandstone and outputs NOT b onto one wire. That wire is the side input of a subtract comparator. Lever a sits directly behind the comparator as its rear input, and the comparator drives the lamp: y = a - NOT b, which is a AND b.
+I ran this layout through the local `rsv cosim --exhaustive` check. y is 1 only for a=b=1. `rsv stats` reports 10 blocks, down from 13, and the volume is still 24.
+</DESCRIPTION>
+<CODE>
+```python
+# EVOLVE-BLOCK-START
+LAYOUT = '''
+name: and2_stacked
+% lever b sits on top of sandstone (strongly powers it); wall torch on its side gives NOT b;
+% subtract comparator: y = a - NOT b
+layer
+# tE w .
+. L:a sE O:y
+layer
+L:b . . .
+. . . .
+'''
+# EVOLVE-BLOCK-END
+def run_experiment():
+    return LAYOUT
+```
+</CODE>

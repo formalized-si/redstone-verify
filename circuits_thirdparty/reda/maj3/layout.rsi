@@ -1,0 +1,35 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__maj3",
+ "source": {
+  "file": "maj3.litematic",
+  "sha256": "a97df3f7fe6a0062ddc464f0e0e20f38e01480fc87e02bc541b3565a9f7697a5",
+  "bytes": 974
+ },
+ "inputs": {
+  "a": [
+   12,
+   1,
+   61
+  ],
+  "b": [
+   26,
+   1,
+   61
+  ],
+  "c": [
+   40,
+   1,
+   61
+  ]
+ },
+ "outputs": {
+  "y": [
+   26,
+   0,
+   4
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v maj3` (tool_input.v = circuits/maj3/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps).",
+ "data_base64": "H4sIAAAAAAAA/+2ZT2/TMBjGXzsp7bpNUECCA0gjB9gRxI0TY5s4DU0b2nVKW3cLpElxXMZ23Cfjo+GkdZrmj50m3co2P1rV1D+/r1/7iaPWawMY8PzA8UiP2gO2ZzP7hNDA8T2AZ+8MaMafoGlA+3jcnTWgNrQOCLP7PKgF5jd7SMAc2j8+tuDRzpid+xTMo/29nRas75GgR50RCwM7X4lHqM1If6t7uRV2MGD9iJxxtuuPPRZm5i3ffWa7J7475lnh11/R8sX1ez8DXvVLk7c4Q7JLSZgLpjJhI2w98PvOwJk1t2Fz3+u5fuB4Z8fOFTEA/eHNn/n75WRu6Iq/74Q9m5NigvZkNnyWhzwurH0aBdMomEaFQaY06xp0osKPGa/10HYJY6TNyZpYt82hsOCT7dA2tA+pPyKUOYTPVXR6POsUMN8jBd1ezLpR0o96nl44dL57Cxoj/4JQQO9nkU+TkaNwXWk6qE9c+xLQB+7xwO7x1YRG4HOzW9CM8vElNxkdk9yqXfI7k9HkaQg0Bq7v00RSz6dzSRsD2w0SWV/nTdJ23VPm0955aox0VsN1WLrMSnM3L0jAiqee54RrD0epxFE56QlWq4fYefVswPrs9uN3SvMV/DdqSinqcMn49LVKDjfNJZ1QB2oN0nnClxdJe6IVc6jN4SY5WgpHai7dCkWFo8jgCc+LRolX0ei3waEilzTX4qiYo2oc5XMkTFXNMpUuNjN1Ed8l2XzxwOhWOWQ4lOGQz2FJfGk7GS2Lo46Cw4MUltNty7IU0bgmN2rGIwUHFUcKLkmCLTmHhpxbb/jy4vnhMiXU40bNeJQwKH8mODEW5GaQx4OMIwXHpThScKzm2MrdCg3BG5AjHBkccZQXbUDiHi8YvQw3JNwoEY8UHAo4SjYX7KP8m6qQZ0rBOemyHCk4zudYmDrPYzOzF5NHhjAzfYGt6250EW+F+YusmdnCVNxYKD67MAVmF4TNc9Wzsji85E5Nf0AKjpfFsZXkZvGF1t0SVnDUqZngYUu5vFArA5IfUJU0R1WEtliuqiYXPfOFpdHP6VizJrxwKdrhisKKloKDBCzNJszspCQML2+H9lVrtZr/Yqi1ZNX8/oDlB1TlkuinyA1rUZOFpaG7b62prkXTtqXOsGgFWhVV6fuD2LQTY7vRX2g14InbsnDV8FpaWg9G0gdA/N/a5C/MRZNorVzqMzx9iHdHJf3+IPZs+oRIFq6lpaVVRuK3Br4Or7b1Sc89Fba0tfdR3en+FadEUaM2W0tLS0tLS0vrJvQPLNAdeNs8AAA="
+}

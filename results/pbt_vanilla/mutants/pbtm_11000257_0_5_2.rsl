@@ -1,0 +1,8 @@
+name: pbtm_11000257_0_5_2
+layer
+. w L:i2
+w cS L:i0
+w . w
+L:i1 O:o0 L:i3
+. w #
+w w t

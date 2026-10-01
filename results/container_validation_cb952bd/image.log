@@ -1,0 +1,65 @@
+[
+    {
+        "Id": "sha256:c2311375310068782fa3c16e625097abf5622103d5c6099616e518c7e0d5eced",
+        "RepoTags": [
+            "redstone-artifact-check:7594bdbed54d"
+        ],
+        "RepoDigests": [
+            "redstone-artifact-check@sha256:c2311375310068782fa3c16e625097abf5622103d5c6099616e518c7e0d5eced"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-09-30T16:47:42.430708153Z",
+        "Config": {
+            "Env": [
+                "PATH=/root/.cargo/bin:/root/.elan/bin:/usr/local/bin:/usr/local/sbin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "DEBIAN_FRONTEND=noninteractive"
+            ],
+            "Cmd": [
+                "sh",
+                "artifact/smoke.sh"
+            ],
+            "WorkingDir": "/artifact",
+            "Labels": {
+                "org.opencontainers.image.version": "22.04"
+            },
+            "ArgsEscaped": true
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 2690772050,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:ea16cace89338c84eb6bcb91a7efdfcae6838fff359efe951858227436486c34",
+                "sha256:c713d028edd63b20dc0b5a8eb37afe3e08378fe35d5b4784a6f40feaac3c70e7",
+                "sha256:96d63a5be6b0edc675c087e85e8c5b80e0ca0e92a7b2313b3da2a64ef1b35590",
+                "sha256:53381f1ef9ac0e0b30571c174884e6688b92b99118e82ea0e6d1e4011148e2fe",
+                "sha256:b5c5532a023e804069a17f3be9402f4848b5f44b85b9ee873e072bb2a8b08693",
+                "sha256:c721a39c6b4b37f984fb6e9eb7450e0b02aecf87e1187f2211e1fd6ee58efd27",
+                "sha256:d4bf00a1f90388712945cb7e640f86cb8004cc620166ee7814bcf44ba6e1435b",
+                "sha256:2ab6b44b1a7e80651630bb99f56c5476e2414e874980c057a4e9f4ee83b3a91f",
+                "sha256:f9035d3143e33257d47b1e3d449e6e2ad98307fad1082c6862340311d3c323aa",
+                "sha256:ac773032b3ab2d5259eb021d70986c4439ae7921e6db2e3fb00a4de47809d69a",
+                "sha256:890387b00909bed26105c0355646ff65781a4078e7ba2643a2a6cd69f5768ef8",
+                "sha256:dbc4f6981f4c538a517b188eacc7549f69913890baa19a1b35278db17c08636e",
+                "sha256:7ea8543eeb447adf69db22d1955f04605bd09a51780972ba4153a06d71330f70"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-09-30T16:49:42.298088293Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:c2311375310068782fa3c16e625097abf5622103d5c6099616e518c7e0d5eced",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "n1uw330a2i73o1ffwbmtg75iv",
+                    "CreatedAt": "2026-09-30T16:49:53.892012137Z"
+                }
+            ]
+        }
+    }
+]

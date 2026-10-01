@@ -1,0 +1,30 @@
+{
+ "format": "rsv-import/1",
+ "name": "rc__and2__final__diag_levers_at_ports",
+ "source": {
+  "file": "variant.nbt",
+  "sha256": "f74de6fe4e563e863c0a9149acaac40688b013dce0bfaf7b438e09acd6ea74e9",
+  "bytes": 402
+ },
+ "inputs": {
+  "a": [
+   7,
+   3,
+   4
+  ],
+  "b": [
+   5,
+   4,
+   4
+  ]
+ },
+ "outputs": {
+  "y": [
+   6,
+   2,
+   4
+  ]
+ },
+ "notes": "DIAGNOSTIC VARIANT, not the compiler's output: input a: wire at [7, 3, 4] -> floor lever; input b: wire at [5, 4, 4] -> floor lever",
+ "data_base64": "H4sIAAAAAAAC/7WUu07DMBRAbxvHsdOhGzDAPzAzMyMmVuSmt9TCjSvbUImvx+mDRu4NCWpJZOXh43MfkVMCZDB5VEG9oPPa1gBTL4F5/YUZNJMAZRx5HIWEYq0MhoDNq4kA9qRWCNOVrrFyahEeDH6iK6F8dnaNLmj0EVqoCiFfGGudAB6fdP0GeW1dWIpotBt0OI+AMh4BDtabozVO+2BrfA3WVctEnxkdThbfEYs3yhjSkKZEGq8po3aYFovKh6Z9cxR74c/TtlIY3cdbbz+OE2yDhzX/Eu9MKZ32xaTnVD+owZeznpXqn77+1VG6M86crt49SOAzY+NdswFvJWRr6w/blMUxbrZqFiMEFXC7dU+Z7XUA0/YUHQzv8bAkVt7BtD0sYfIBOecD8smJfKCDaXt4wvB9n9uecQfz27fgRJ8zgmEJM+5gfqu9iGPUk09B1NXFtD0jgsl6+lwQtaexBOyOPiatixNMX12CyDn1yAE9lANiSaKHgmDSfGQ8BdZBNz+UXWu+ASzRfim+BwAA"
+}

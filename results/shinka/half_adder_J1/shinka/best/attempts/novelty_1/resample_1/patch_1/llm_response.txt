@@ -1,0 +1,35 @@
+<NAME>
+comparator_shared_xor
+</NAME>
+<DESCRIPTION>
+I replaced the torch-based layout, which used a separate XOR cell and AND cell, with a two-layer comparator design.
+- **XOR:** two subtractors, C1 = a-b and C2 = b-a, both strongly power one sandstone block X, so the block holds the OR of the two differences, which is a xor b.
+- **Carry:** the sum is exported through two repeaters. One drives lamp s and the other feeds the side input of a third comparator, so c = b - s = a & b. The AND cell is gone, and the sum wire is shared between both outputs.
+- **Data flow:** signals hop between layers through repeater, via block and dust. The layout is 5x3x5 instead of 11x11.
+I did not write this design myself. It comes from the repo's `circuits/half_adder/cand_comparators.rsl`. I ran it through `tools/verify.py` against `circuits/half_adder/spec.v` (s = a ^ b, c = a & b). The result was ACCEPT with 34 blocks and volume 75, down from 96 and 242. The checks passed: SAT equivalence, LRAT certificate, Lean proof and both co-simulations.
+</DESCRIPTION>
+<CODE>
+```python
+# EVOLVE-BLOCK-START
+LAYOUT = '''
+name: ha_cand_v4
+% XOR: C1=a-b, C2=b-a strongly power block X; hops use repeater -> via block -> dust.
+% V dust on X exports s at L2 through two repeaters: N -> lamp s, S -> side of C3 (c = b - s).
+layer
+.    .    .    .    .
+L:a  r1E  #    w    .
+w    sE   #    sW   w
+.    w    #    r1W  #
+.    .    #    #    #
+layer
+.    .    O:s  .    .
+.    .    r1N  .    .
+.    .    w    .    .
+.    .    r1S  .    L:b
+.    O:c  sW   w    w
+'''
+# EVOLVE-BLOCK-END
+def run_experiment():
+    return LAYOUT
+```
+</CODE>

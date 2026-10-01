@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/half_adder/spec.v",
+ "top": "half_adder",
+ "circuit": "half_adder",
+ "tool_input": "circuits_thirdparty/reda/half_adder/tool_input.v",
+ "io": "tool pinout"
+}

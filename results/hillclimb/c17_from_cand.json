@@ -1,0 +1,16 @@
+{
+ "start": "circuits/c17/cand_comparators.rsl",
+ "steps": [],
+ "evaluated": 330,
+ "start_blocks": 41,
+ "iters": [
+  {
+   "mutants": 330,
+   "accepted": 31,
+   "smaller": 0
+  }
+ ],
+ "end_blocks": 41,
+ "out": "c17_from_cand.rsl",
+ "seconds": 34.1
+}

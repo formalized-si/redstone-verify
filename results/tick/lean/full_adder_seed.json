@@ -1,0 +1,73 @@
+{
+  "layout": "circuits/full_adder/seed.rsl",
+  "name": "full_adder__seed",
+  "nodes": 19,
+  "T_bound": 7,
+  "settle": {
+    "T": 7,
+    "proved": true,
+    "seconds": 140.97
+  },
+  "glitch": {
+    "cout": {
+      "glitch_free": false,
+      "error": "The prover found a potentially spurious counterexample:",
+      "old": 2,
+      "new": 4,
+      "witness_theorem": true,
+      "witness_seconds": 66.91,
+      "lean_trace": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "engine_trace": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "s": {
+      "glitch_free": false,
+      "error": "The prover found a potentially spurious counterexample:",
+      "old": 5,
+      "new": 3,
+      "witness_theorem": true,
+      "witness_seconds": 60.49,
+      "lean_trace": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "engine_trace": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    }
+  }
+}

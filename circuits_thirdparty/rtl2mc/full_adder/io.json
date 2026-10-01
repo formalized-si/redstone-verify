@@ -1,0 +1,71 @@
+{
+ "name": "rtl2mc__full_adder",
+ "inputs": {
+  "a": [
+   0,
+   5,
+   2
+  ],
+  "b": [
+   24,
+   5,
+   2
+  ],
+  "cin": [
+   48,
+   5,
+   2
+  ]
+ },
+ "outputs": {
+  "cout": [
+   408,
+   5,
+   3
+  ],
+  "s": [
+   432,
+   5,
+   3
+  ]
+ },
+ "add_blocks": [
+  [
+   0,
+   4,
+   2,
+   "minecraft:sandstone"
+  ],
+  [
+   0,
+   5,
+   2,
+   "minecraft:lever[face=floor,facing=north,powered=false]"
+  ],
+  [
+   24,
+   4,
+   2,
+   "minecraft:sandstone"
+  ],
+  [
+   24,
+   5,
+   2,
+   "minecraft:lever[face=floor,facing=north,powered=false]"
+  ],
+  [
+   48,
+   4,
+   2,
+   "minecraft:sandstone"
+  ],
+  [
+   48,
+   5,
+   2,
+   "minecraft:lever[face=floor,facing=north,powered=false]"
+  ]
+ ],
+ "notes": "rtl2mc cbe416ddf9f0dcb54b3f58e0dba7d4b569c45797 (redstone_pdk.rtl.synthesize + redstone_pdk.router.route); routed blocks shifted by -[280, 79, 15]; inputs: a floor lever at rtl2mc's source position; outputs: rtl2mc's output positions (observer outputs)."
+}

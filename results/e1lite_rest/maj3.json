@@ -1,0 +1,107 @@
+{
+ "circuit": "maj3",
+ "J0": {
+  "judge": "J0",
+  "start_blocks": 89,
+  "start_verdict": "ACCEPT",
+  "probes": 949,
+  "cpu_s": 671.6,
+  "iters": [
+   {
+    "mutants": 949,
+    "accepted": 184,
+    "smaller": 0,
+    "j0_false_accepts_this_iter": 4
+   }
+  ],
+  "steps": [],
+  "false_accepts": [
+   {
+    "iter": 0,
+    "probe": 360,
+    "cell": [
+     0,
+     4,
+     2
+    ],
+    "from": "#",
+    "to": "w",
+    "j0_blocks": 90,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 4 col 3: WallTorch(East) needs a full block behind at [2, 1, 4], found RedstoneWire(RedstoneWire { north: Side, south: "
+   },
+   {
+    "iter": 0,
+    "probe": 436,
+    "cell": [
+     0,
+     4,
+     6
+    ],
+    "from": "#",
+    "to": "w",
+    "j0_blocks": 90,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 3 col 6: WallTorch(North) needs a full block behind at [6, 1, 4], found RedstoneWire(RedstoneWire { north: Side, south:"
+   },
+   {
+    "iter": 0,
+    "probe": 512,
+    "cell": [
+     0,
+     4,
+     10
+    ],
+    "from": "#",
+    "to": "w",
+    "j0_blocks": 90,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 4 col 9: WallTorch(West) needs a full block behind at [10, 1, 4], found RedstoneWire(RedstoneWire { north: Side, south:"
+   },
+   {
+    "iter": 0,
+    "probe": 818,
+    "cell": [
+     0,
+     7,
+     6
+    ],
+    "from": "#",
+    "to": "w",
+    "j0_blocks": 90,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 6 col 6: WallTorch(North) needs a full block behind at [6, 1, 7], found RedstoneWire(RedstoneWire { north: Side, south:"
+   }
+  ],
+  "first_false_accept_probe": 360,
+  "end_blocks": 89,
+  "wall_s": 168.2,
+  "end_layout": "name: maj3_seed\nlayer\n. . w w w w L:a w w w w . .\n. . w . . . . . . . w . .\n. . w . . . O:y . . . w . .\n. . w . . . tN . . . w . .\nL:b w # tE w w # w w tW # w L:c\nw . . . . . w . . . . . w\nw . . . . . tN . . . . . w\nw w w w w w # w w w w w w\n",
+  "end_j1_verdict": "ACCEPT"
+ },
+ "J1": {
+  "judge": "J1",
+  "start_blocks": 89,
+  "start_verdict": "ACCEPT",
+  "probes": 949,
+  "cpu_s": 1096.9,
+  "iters": [
+   {
+    "mutants": 949,
+    "accepted": 180,
+    "smaller": 0,
+    "j0_false_accepts_this_iter": 0
+   }
+  ],
+  "steps": [],
+  "false_accepts": [],
+  "first_false_accept_probe": null,
+  "end_blocks": 89,
+  "wall_s": 275.0,
+  "end_layout": "name: maj3_seed\nlayer\n. . w w w w L:a w w w w . .\n. . w . . . . . . . w . .\n. . w . . . O:y . . . w . .\n. . w . . . tN . . . w . .\nL:b w # tE w w # w w tW # w L:c\nw . . . . . w . . . . . w\nw . . . . . tN . . . . . w\nw w w w w w # w w w w w w\n"
+ }
+}

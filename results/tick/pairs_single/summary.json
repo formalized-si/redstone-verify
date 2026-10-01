@@ -1,0 +1,26 @@
+{
+  "single_lever_changes": true,
+  "layouts_generated": 636,
+  "status": {
+    "ok": 636
+  },
+  "compared": 636,
+  "cyclic": 0,
+  "ticks_per_layout": 48,
+  "agreement": {
+    "sync/redstone": "589/636",
+    "staged/redstone": "607/636",
+    "event/redstone": "626/636",
+    "sync/redpiler": "580/636",
+    "staged/redpiler": "598/636",
+    "event/redpiler": "636/636"
+  },
+  "agreement_pct": {
+    "sync/redstone": 92.6,
+    "staged/redstone": 95.4,
+    "event/redstone": 98.4,
+    "sync/redpiler": 91.2,
+    "staged/redpiler": 94.0,
+    "event/redpiler": 100.0
+  }
+}

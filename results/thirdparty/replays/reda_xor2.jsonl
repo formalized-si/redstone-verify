@@ -1,0 +1,4 @@
+{"in": {"a": 0, "b": 0}, "spec": {"y": 0}, "reda_sim_as_delivered": {"y": 0}, "reda_sim_dust_removed": {"y": 1}, "mchprs_dust_removed": {"y": 1}}
+{"in": {"a": 1, "b": 0}, "spec": {"y": 1}, "reda_sim_as_delivered": {"y": 1}, "reda_sim_dust_removed": {"y": 1}, "mchprs_dust_removed": {"y": 1}}
+{"in": {"a": 0, "b": 1}, "spec": {"y": 1}, "reda_sim_as_delivered": {"y": 1}, "reda_sim_dust_removed": {"y": 1}, "mchprs_dust_removed": {"y": 1}}
+{"in": {"a": 1, "b": 1}, "spec": {"y": 0}, "reda_sim_as_delivered": {"y": 0}, "reda_sim_dust_removed": {"y": 0}, "mchprs_dust_removed": {"y": 0}}

@@ -1,0 +1,7 @@
+name: xor2_comparators
+layer
+. w w w w .
+. w . . r1S .
+. L:a sE O:y sW L:b
+. . r1N . . w
+. . cN w w w

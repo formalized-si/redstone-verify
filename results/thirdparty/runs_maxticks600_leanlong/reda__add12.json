@@ -1,0 +1,324 @@
+{
+ "layout": "circuits_thirdparty/reda/add12/layout.rsi",
+ "spec": "circuits/add12/spec.v",
+ "stages": {
+  "extract": {
+   "ok": true,
+   "msg": "46556 graph nodes",
+   "time_s": 2.4183
+  },
+  "subset": {
+   "ok": true,
+   "msg": "combinational, supported components",
+   "time_s": 0.2716
+  },
+  "ports": {
+   "ok": true,
+   "msg": "25 inputs, 13 outputs, all 1-bit",
+   "time_s": 0.0072
+  },
+  "prove": {
+   "ok": true,
+   "msg": "SAT: miter output unreachable for all inputs",
+   "time_s": 12.3216
+  },
+  "certify": {
+   "ok": true,
+   "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+   "step_time_s": {
+    "yosys": 27.9151,
+    "aig2cnf": 2.8,
+    "cadical": 5.5238,
+    "rup_check": 14.1879,
+    "lrat-check": 1.817,
+    "cake_lpr": 7.6743
+   },
+   "cnf": [
+    "653286",
+    "1862858"
+   ],
+   "aig_ands": 620952,
+   "proof_bytes": 107573406,
+   "checkers": {
+    "rup_check": "empty clause derived at proof line 2477259",
+    "lrat-check": "c VERIFIED",
+    "cake_lpr": "s VERIFIED UNSAT"
+   },
+   "aig_cone_ands": 620952,
+   "lrat_lemmas": 1539082,
+   "trivial": false,
+   "time_s": 66.861
+  },
+  "lean": {
+   "ok": false,
+   "msg": "NOT PROVED (bv_decide route): timeout after 1800 s",
+   "spec": {
+    "port_inputs": 25,
+    "free_inputs": 0,
+    "and_gates": 474
+   },
+   "route": "bv_decide",
+   "limits_lifted": true,
+   "lean_s": 1800.104,
+   "sha256": {
+    "spec.lean": "7e4f72b917b1044a9b39fc81eedc94632f03b94da06075344f7e670f93ceea48",
+    "cert.lean": "07195bbfb08adb5efb0fa7fd39bf626738d5995affb861f18e9173eb3b37e657"
+   },
+   "axioms": null,
+   "time_s": 1800.5875
+  },
+  "cosim_redstone": {
+   "ok": true,
+   "msg": "4148 (52 structured + 4096 random) vectors, model==engine; engine vs spec: agree",
+   "vectors": 4148,
+   "exhaustive": false,
+   "structured_vectors": 52,
+   "random_vectors": 4096,
+   "spec_mismatches_by_part": {
+    "structured": 0,
+    "random": 0
+   },
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 448.8625
+  },
+  "cosim_redpiler": {
+   "ok": true,
+   "msg": "4148 (52 structured + 4096 random) vectors, model==engine; engine vs spec: agree",
+   "vectors": 4148,
+   "exhaustive": false,
+   "structured_vectors": 52,
+   "random_vectors": 4096,
+   "spec_mismatches_by_part": {
+    "structured": 0,
+    "random": 0
+   },
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 891.923
+  }
+ },
+ "metrics": {
+  "blocks": 93086,
+  "volume": 2788614,
+  "bbox": [
+   457,
+   6,
+   1017
+  ],
+  "components": 3600,
+  "by_type": {
+   "lamp": 13,
+   "lever": 25,
+   "repeater": 3440,
+   "solid": 46530,
+   "torch": 160,
+   "wire": 42918
+  },
+  "critical_path_rt": {
+   "cout": 154,
+   "s0": 46,
+   "s1": 56,
+   "s10": 148,
+   "s11": 157,
+   "s2": 76,
+   "s3": 86,
+   "s4": 96,
+   "s5": 103,
+   "s6": 116,
+   "s7": 123,
+   "s8": 134,
+   "s9": 144
+  },
+  "max_settle_ticks": 155,
+  "glitches": 24361
+ },
+ "verdict": "REJECT",
+ "certificate": {
+  "file": "reda__add12/certificate.json",
+  "sha256": "c2b1e61beff326410ba9189c79400ae4642eff2516a514ea173580624bb47d61",
+  "verdict": "VERIFIED",
+  "aig": {
+   "inputs": 32333,
+   "spec_inputs": 25,
+   "free_inputs": 32308,
+   "ands": 620952,
+   "cone_ands": 620952,
+   "cone_inputs": 25,
+   "output_literal": 1306571
+  },
+  "cnf": {
+   "vars": 653286,
+   "clauses": 1862858
+  },
+  "lrat": {
+   "bytes": 107573406,
+   "lemmas": 1539082,
+   "deletions": 938177
+  },
+  "lean": {
+   "proved": false,
+   "route": "bv_decide",
+   "axioms": null,
+   "theorem": "Generated.cert.certified : Implements layout V2L.<top>.spec",
+   "files_sha256": {
+    "spec.lean": "7e4f72b917b1044a9b39fc81eedc94632f03b94da06075344f7e670f93ceea48",
+    "cert.lean": "07195bbfb08adb5efb0fa7fd39bf626738d5995affb861f18e9173eb3b37e657"
+   },
+   "spec": {
+    "port_inputs": 25,
+    "free_inputs": 0,
+    "and_gates": 474
+   },
+   "check": "cd lean && lake env lean <work>/cert.lean"
+  },
+  "trivial": {
+   "aig_output_constant": false,
+   "cone_has_no_and_gate": false,
+   "unit_propagation_refutes_cnf": false
+  },
+  "files_sha256": {
+   "input.rsl": "21527d0e03382c27e898e1aeca0c331518a204a5cffc4c1993e246befd5c95af",
+   "input_spec.v": "4d623359480aa829d710a40f5f6ecd7f3176cabe3a74d9733373cef480a1d334",
+   "graph.json": "3bb7f63c8191139143429d02474cf0534d5cc825a7893dc149c8e09eb626f524",
+   "impl.v": "45a2d5022c52a448ad651d1f27166768e1b5ce3b26b7707310f5393357a486dc",
+   "miter.v": "f3b52a06c611d06d1c5c1aefb1dc2bb5fe3446bcab2ab50289decf6186e568d6",
+   "divzero_map.v": "35ecf5cd995223bd3cab7f11957bd12faeabe4120bc42f6a85b8a6a2133d019d",
+   "aiger.ys": "cd4df76a346c3e65ff60610b85daa4f823235de90fd673178177c76626e20254",
+   "miter.aag": "2f3a65bca4d79567d1295ce8b7d1c652e5a83644b89465f9f0d4fd304a582bef",
+   "miter.cnf": "b53e6f693210bcf877916fd5f8850909abb42df08b07a349df34728a23be7c7d",
+   "miter.lrat": "28a4a49bd50a499dec78c4290b729d43becd00f9a33adeba844eb5a38e304636"
+  }
+ },
+ "import_stats": {
+  "bbox": [
+   457,
+   6,
+   1017
+  ],
+  "blocks": 93086,
+  "by_type": {
+   "lamp": 13,
+   "lever": 25,
+   "repeater": 3440,
+   "solid": 46530,
+   "torch": 160,
+   "wire": 42918
+  },
+  "floor_blocks": 0,
+  "import": {
+   "added_blocks": 0,
+   "format": "litematic",
+   "mapped_to_sandstone": {
+    "minecraft:stone": 46530
+   },
+   "name": "reda__add12",
+   "observer_outputs": {},
+   "shift": [
+    0,
+    0,
+    0
+   ],
+   "source": {
+    "bytes": 37957,
+    "file": "add12.litematic",
+    "sha256": "5cceb784d2ff27f418a90c74a542336fb01377c9bd874130a226aa96280704f2"
+   },
+   "structure_blocks": 93086,
+   "wire_shapes": {
+    "connectivity_differs": 42918,
+    "differ_from_file": 42918,
+    "examples": [
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=side,e=none,s=side,w=none",
+      "pos": [
+       238,
+       1,
+       4
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=side,w=none",
+      "pos": [
+       234,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       235,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       237,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=side,e=side,s=none,w=side",
+      "pos": [
+       238,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       239,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       240,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       241,
+       1,
+       5
+      ]
+     }
+    ],
+    "file_has_shapes": false,
+    "wires": 42918
+   }
+  },
+  "name": "reda__add12",
+  "volume": 2788614
+ },
+ "entry": {
+  "tool": "reda",
+  "kind": "compiled",
+  "spec": "circuits/add12/spec.v",
+  "top": "add12",
+  "circuit": "add12",
+  "tool_input": "circuits_thirdparty/reda/add12/tool_input.v",
+  "io": "tool pinout"
+ },
+ "wall_s": 3223.32
+}

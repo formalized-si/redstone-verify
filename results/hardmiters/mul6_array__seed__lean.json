@@ -1,0 +1,44 @@
+{
+ "layout": "build/hardmiters_layouts/mul6/seed.rsl",
+ "spec": "circuits/mul6_array/spec.v",
+ "top": "mul6_array",
+ "cap_s": 600,
+ "load_start": [
+  24.0,
+  19.7,
+  11.1
+ ],
+ "date": "2026-09-28 20:21",
+ "extract_s": 0.269,
+ "blocks": 10556,
+ "volume": 111132,
+ "bbox": [
+  189,
+  4,
+  147
+ ],
+ "inputs": 12,
+ "outputs": 12,
+ "graph_nodes": 5280,
+ "components": 826,
+ "nodes_non_wire": 850,
+ "critical_path_rt": 75,
+ "layout_sha256": "54c4397db52c02c3514e1da19f1ea8400ca5bdd50ede5ee9b8e55ca0f5bbd7e4",
+ "spec_sha256": "0bb3482d81de9fc046b5e9d82427aefe2f9b5a18efebc679dc2ab38a80b4a54e",
+ "lean": {
+  "s": 240.417,
+  "cpu": 292.692,
+  "kernel_route": false,
+  "simp_s": 195.0,
+  "tactic_s": 50.7,
+  "kernel_s": 33.6,
+  "verdict": "proved"
+ },
+ "load_end": [
+  16.4,
+  18.4,
+  12.6
+ ],
+ "skipped": {},
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

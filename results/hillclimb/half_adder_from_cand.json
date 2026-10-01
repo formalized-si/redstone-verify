@@ -1,0 +1,16 @@
+{
+ "start": "circuits/half_adder/cand_comparators.rsl",
+ "steps": [],
+ "evaluated": 433,
+ "start_blocks": 34,
+ "iters": [
+  {
+   "mutants": 433,
+   "accepted": 35,
+   "smaller": 0
+  }
+ ],
+ "end_blocks": 34,
+ "out": "half_adder_from_cand.rsl",
+ "seconds": 35.8
+}

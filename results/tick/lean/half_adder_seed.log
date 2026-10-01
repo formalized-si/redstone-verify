@@ -1,0 +1,4 @@
+circuits/half_adder/seed.rsl: settle within 4 rt: PROVED  (76.73 s for the file)
+  lamp c: glitch-free within 4 rt: PROVED
+  lamp s: GLITCH x'=3 -> x=0: lean [0, 0, 1, 1, 1, 0] (theorem proved), engine [0, 0, 1, 1, 1, 0]
+  settle within 3 rt: fails (bound is tight)

@@ -1,0 +1,866 @@
+[
+ {
+  "tool": "reda",
+  "circuit": "add12",
+  "entry": "reda__add12",
+  "blocks": 93086,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "REJECT",
+  "cell": "REJECT (Lean: resource limit; SAT and LRAT pass; REJECT with Lean limits lifted, --max-ticks 600)",
+  "cert": {
+   "lrat_bytes": 107573406,
+   "lemmas": 1539082,
+   "cnf": {
+    "vars": 653286,
+    "clauses": 1862858
+   },
+   "aig_ands": 620952
+  },
+  "ours_best": [
+   2099,
+   "circuits/add12/seed.rsl"
+  ],
+  "candidates": "-",
+  "reason": "NOT PROVED (bv_decide route): cert.lean:4187:2: error: `simp` failed: maximum number of steps exceeded"
+ },
+ {
+  "tool": "reda",
+  "circuit": "add15",
+  "entry": "reda__add15",
+  "blocks": 147868,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "REJECT",
+  "cell": "REJECT (Lean: resource limit; SAT and LRAT pass; REJECT with Lean limits lifted, --max-ticks 600)",
+  "cert": {
+   "lrat_bytes": 167267301,
+   "lemmas": 2431273,
+   "cnf": {
+    "vars": 1020678,
+    "clauses": 2911856
+   },
+   "aig_ands": 970618
+  },
+  "ours_best": [
+   2624,
+   "circuits/add15/seed.rsl"
+  ],
+  "candidates": "-",
+  "reason": "NOT PROVED (bv_decide route): cert.lean:6412:2: error: `simp` failed: maximum number of steps exceeded"
+ },
+ {
+  "tool": "reda",
+  "circuit": "add4",
+  "entry": "reda__add4",
+  "blocks": 16872,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 8975367,
+   "lemmas": 105771,
+   "cnf": {
+    "vars": 122555,
+    "clauses": 348929
+   },
+   "aig_ands": 116309
+  },
+  "ours_best": [
+   699,
+   "circuits/add4/seed.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "add8",
+  "entry": "reda__add8",
+  "blocks": 52016,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "REJECT",
+  "cell": "REJECT (Lean: resource limit; SAT and LRAT pass; ACCEPT with Lean limits lifted, --max-ticks 600)",
+  "cert": {
+   "lrat_bytes": 59089842,
+   "lemmas": 863736,
+   "cnf": {
+    "vars": 369296,
+    "clauses": 1052456
+   },
+   "aig_ands": 350818
+  },
+  "ours_best": [
+   1399,
+   "circuits/add8/seed.rsl"
+  ],
+  "candidates": "-",
+  "reason": "NOT PROVED (bv_decide route): cert.lean:2423:2: error: `simp` failed: maximum number of steps exceeded"
+ },
+ {
+  "tool": "reda",
+  "circuit": "and2",
+  "entry": "reda__and2",
+  "blocks": 54,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 34743,
+   "lemmas": 907,
+   "cnf": {
+    "vars": 815,
+    "clauses": 2306
+   },
+   "aig_ands": 768
+  },
+  "ours_best": [
+   16,
+   "circuits/and2/cand_hillclimb.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "and24",
+  "entry": "reda__and24",
+  "blocks": 11842,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 5841359,
+   "lemmas": 110452,
+   "cnf": {
+    "vars": 88119,
+    "clauses": 251324
+   },
+   "aig_ands": 83774
+  },
+  "ours_best": [
+   245,
+   "circuits/and24/seed.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "and32",
+  "entry": "reda__and32",
+  "blocks": 23516,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 17959889,
+   "lemmas": 293815,
+   "cnf": {
+    "vars": 173084,
+    "clauses": 494087
+   },
+   "aig_ands": 164695
+  },
+  "ours_best": [
+   325,
+   "circuits/and32/seed.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "c17",
+  "entry": "reda__c17",
+  "blocks": 1086,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 410639,
+   "lemmas": 7682,
+   "cnf": {
+    "vars": 8916,
+    "clauses": 25292
+   },
+   "aig_ands": 8430
+  },
+  "ours_best": [
+   41,
+   "circuits/c17/cand_comparators.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "dec2to4",
+  "entry": "reda__dec2to4",
+  "blocks": 648,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 323699,
+   "lemmas": 7497,
+   "cnf": {
+    "vars": 5656,
+    "clauses": 16049
+   },
+   "aig_ands": 5349
+  },
+  "ours_best": [
+   27,
+   "circuits/dec2to4/cand_comparators.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "eq12",
+  "entry": "reda__eq12",
+  "blocks": 28954,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 13352119,
+   "lemmas": 191584,
+   "cnf": {
+    "vars": 202465,
+    "clauses": 577586
+   },
+   "aig_ands": 192528
+  },
+  "ours_best": [
+   721,
+   "circuits/eq12/seed.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "eq16",
+  "entry": "reda__eq16",
+  "blocks": 51436,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "REJECT",
+  "cell": "REJECT (Lean: resource limit; SAT and LRAT pass; ACCEPT with Lean limits lifted)",
+  "cert": {
+   "lrat_bytes": 56353911,
+   "lemmas": 825115,
+   "cnf": {
+    "vars": 362799,
+    "clauses": 1035440
+   },
+   "aig_ands": 345146
+  },
+  "ours_best": [
+   961,
+   "circuits/eq16/seed.rsl"
+  ],
+  "candidates": "-",
+  "reason": "NOT PROVED (bv_decide route): cert.lean:2271:2: error: `simp` failed: maximum number of steps exceeded"
+ },
+ {
+  "tool": "reda",
+  "circuit": "eq8",
+  "entry": "reda__eq8",
+  "blocks": 13806,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 6533602,
+   "lemmas": 88905,
+   "cnf": {
+    "vars": 97295,
+    "clauses": 277112
+   },
+   "aig_ands": 92370
+  },
+  "ours_best": [
+   481,
+   "circuits/eq8/seed.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "full_adder",
+  "entry": "reda__full_adder",
+  "blocks": 1636,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 704574,
+   "lemmas": 11687,
+   "cnf": {
+    "vars": 13888,
+    "clauses": 39398
+   },
+   "aig_ands": 13132
+  },
+  "ours_best": [
+   71,
+   "circuits/full_adder/cand_comparators.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "half_adder",
+  "entry": "reda__half_adder",
+  "blocks": 208,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 154110,
+   "lemmas": 3894,
+   "cnf": {
+    "vars": 3003,
+    "clauses": 8414
+   },
+   "aig_ands": 2804
+  },
+  "ours_best": [
+   34,
+   "circuits/half_adder/cand_comparators.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "imply2",
+  "entry": "reda__imply2",
+  "blocks": 44,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 51257,
+   "lemmas": 1458,
+   "cnf": {
+    "vars": 1129,
+    "clauses": 3152
+   },
+   "aig_ands": 1050
+  },
+  "ours_best": [
+   5,
+   "circuits/imply2/cand_levers_on_blocks.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "maj3",
+  "entry": "reda__maj3",
+  "blocks": 792,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 355041,
+   "lemmas": 7458,
+   "cnf": {
+    "vars": 6909,
+    "clauses": 19589
+   },
+   "aig_ands": 6529
+  },
+  "ours_best": [
+   29,
+   "circuits/maj3/cand_hillclimb.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "mul2",
+  "entry": "reda__mul2",
+  "blocks": 1880,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 1065653,
+   "lemmas": 21497,
+   "cnf": {
+    "vars": 16179,
+    "clauses": 45980
+   },
+   "aig_ands": 15326
+  },
+  "ours_best": [
+   504,
+   "circuits/mul2/seed.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "mul3",
+  "entry": "reda__mul3",
+  "blocks": 12426,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 10017183,
+   "lemmas": 130046,
+   "cnf": {
+    "vars": 97216,
+    "clauses": 276281
+   },
+   "aig_ands": 92093
+  },
+  "ours_best": null,
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "mux2",
+  "entry": "reda__mux2",
+  "blocks": 174,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 99708,
+   "lemmas": 2298,
+   "cnf": {
+    "vars": 2398,
+    "clauses": 6704
+   },
+   "aig_ands": 2234
+  },
+  "ours_best": [
+   18,
+   "circuits/mux2/cand_comparators.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "nand2",
+  "entry": "reda__nand2",
+  "blocks": 54,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 60109,
+   "lemmas": 1688,
+   "cnf": {
+    "vars": 1300,
+    "clauses": 3641
+   },
+   "aig_ands": 1213
+  },
+  "ours_best": [
+   7,
+   "circuits/nand2/cand_levers_on_blocks.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "not",
+  "entry": "reda__not",
+  "blocks": 12,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 9840,
+   "lemmas": 321,
+   "cnf": {
+    "vars": 230,
+    "clauses": 662
+   },
+   "aig_ands": 220
+  },
+  "ours_best": [
+   4,
+   "circuits/not/cand_lever_on_block.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "or17",
+  "entry": "reda__or17",
+  "blocks": 1761,
+  "blocks_from": "file",
+  "subset": "unbuildable/bad import",
+  "verdict": "REJECT",
+  "cell": "REJECT (unbuildable)",
+  "cert": null,
+  "ours_best": [
+   56,
+   "circuits/or17/cand_hillclimb.rsl"
+  ],
+  "candidates": "-",
+  "reason": "Error: bad import:\n  RedstoneWire(RedstoneWire { north: Side, south: Side, east: Side, west: Side, power: 0 }) at BlockPos { x: 137, y: 2, z: 57 } needs a full block at [137, 1, 57]"
+ },
+ {
+  "tool": "reda",
+  "circuit": "or24",
+  "entry": "reda__or24",
+  "blocks": 8250,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 4175452,
+   "lemmas": 81252,
+   "cnf": {
+    "vars": 60505,
+    "clauses": 172250
+   },
+   "aig_ands": 57416
+  },
+  "ours_best": [
+   99,
+   "circuits/or24/seed.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "or32",
+  "entry": "reda__or32",
+  "blocks": 16196,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 8266878,
+   "lemmas": 150912,
+   "cnf": {
+    "vars": 115485,
+    "clauses": 329198
+   },
+   "aig_ands": 109732
+  },
+  "ours_best": [
+   131,
+   "circuits/or32/seed.rsl"
+  ],
+  "candidates": "-",
+  "reason": ""
+ },
+ {
+  "tool": "reda",
+  "circuit": "xnor2",
+  "entry": "reda__xnor2",
+  "blocks": 193,
+  "blocks_from": "file",
+  "subset": "unbuildable/bad import",
+  "verdict": "REJECT",
+  "cell": "REJECT (unbuildable)",
+  "cert": null,
+  "ours_best": [
+   32,
+   "circuits/xnor2/cand_hillclimb.rsl"
+  ],
+  "candidates": "-",
+  "reason": "Error: bad import:\n  RedstoneWire(RedstoneWire { north: Side, south: Side, east: Side, west: Side, power: 0 }) at BlockPos { x: 26, y: 3, z: 28 } needs a full block at [26, 2, 28]"
+ },
+ {
+  "tool": "reda",
+  "circuit": "xor2",
+  "entry": "reda__xor2",
+  "blocks": 193,
+  "blocks_from": "file",
+  "subset": "unbuildable/bad import",
+  "verdict": "REJECT",
+  "cell": "REJECT (unbuildable)",
+  "cert": null,
+  "ours_best": [
+   31,
+   "circuits/xor2/cand_hillclimb.rsl"
+  ],
+  "candidates": "-",
+  "reason": "Error: bad import:\n  RedstoneWire(RedstoneWire { north: Side, south: Side, east: Side, west: Side, power: 0 }) at BlockPos { x: 26, y: 3, z: 28 } needs a full block at [26, 2, 28]"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "and2",
+  "entry": "redstone-compiler__and2__final",
+  "blocks": 32,
+  "blocks_from": "file",
+  "subset": "oscillates (all inputs off)",
+  "verdict": "REJECT",
+  "cell": "REJECT (oscillates)",
+  "cert": null,
+  "ours_best": [
+   16,
+   "circuits/and2/cand_hillclimb.rsl"
+  ],
+  "candidates": "6/16",
+  "reason": "Error: layout does not settle with all inputs off (oscillator?)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "imply2",
+  "entry": "redstone-compiler__imply2__final",
+  "blocks": 21,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 19508,
+   "lemmas": 571,
+   "cnf": {
+    "vars": 446,
+    "clauses": 1247
+   },
+   "aig_ands": 415
+  },
+  "ours_best": [
+   5,
+   "circuits/imply2/cand_levers_on_blocks.rsl"
+  ],
+  "candidates": "11/16",
+  "reason": ""
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "nand2",
+  "entry": "redstone-compiler__nand2__final",
+  "blocks": 31,
+  "blocks_from": "file",
+  "subset": "oscillates (all inputs off)",
+  "verdict": "REJECT",
+  "cell": "REJECT (oscillates)",
+  "cert": null,
+  "ours_best": [
+   7,
+   "circuits/nand2/cand_levers_on_blocks.rsl"
+  ],
+  "candidates": "11/16",
+  "reason": "Error: layout does not settle with all inputs off (oscillator?)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "not",
+  "entry": "redstone-compiler__not__final",
+  "blocks": 3,
+  "blocks_from": "rsv",
+  "subset": "in subset",
+  "verdict": "ACCEPT",
+  "cell": "ACCEPT",
+  "cert": {
+   "lrat_bytes": 2538,
+   "lemmas": 90,
+   "cnf": {
+    "vars": 59,
+    "clauses": 173
+   },
+   "aig_ands": 57
+  },
+  "ours_best": [
+   4,
+   "circuits/not/cand_lever_on_block.rsl"
+  ],
+  "candidates": "16/16",
+  "reason": ""
+ },
+ {
+  "tool": "rtl2mc",
+  "circuit": "and2",
+  "entry": "rtl2mc__and2",
+  "blocks": 2224,
+  "blocks_from": "file",
+  "subset": "outside subset",
+  "verdict": "REJECT",
+  "cell": "REJECT (outside subset)",
+  "cert": null,
+  "ours_best": [
+   16,
+   "circuits/and2/cand_hillclimb.rsl"
+  ],
+  "candidates": "-",
+  "reason": "Error: outside the subset: minecraft:redstone_block x3 (first at [48, 5, 0])"
+ },
+ {
+  "tool": "rtl2mc",
+  "circuit": "full_adder",
+  "entry": "rtl2mc__full_adder",
+  "blocks": 17044,
+  "blocks_from": "file",
+  "subset": "outside subset",
+  "verdict": "REJECT",
+  "cell": "REJECT (outside subset)",
+  "cert": null,
+  "ours_best": [
+   71,
+   "circuits/full_adder/cand_comparators.rsl"
+  ],
+  "candidates": "-",
+  "reason": "Error: outside the subset: minecraft:redstone_block x14 (first at [72, 5, 0])"
+ },
+ {
+  "tool": "rtl2mc",
+  "circuit": "half_adder",
+  "entry": "rtl2mc__half_adder",
+  "blocks": 4236,
+  "blocks_from": "file",
+  "subset": "outside subset",
+  "verdict": "REJECT",
+  "cell": "REJECT (outside subset)",
+  "cert": null,
+  "ours_best": [
+   34,
+   "circuits/half_adder/cand_comparators.rsl"
+  ],
+  "candidates": "-",
+  "reason": "Error: outside the subset: minecraft:redstone_block x5 (first at [48, 5, 0])"
+ },
+ {
+  "tool": "rtl2mc",
+  "circuit": "mux2",
+  "entry": "rtl2mc__mux2",
+  "blocks": 3766,
+  "blocks_from": "file",
+  "subset": "outside subset",
+  "verdict": "REJECT",
+  "cell": "REJECT (outside subset)",
+  "cert": null,
+  "ours_best": [
+   18,
+   "circuits/mux2/cand_comparators.rsl"
+  ],
+  "candidates": "-",
+  "reason": "Error: outside the subset: minecraft:redstone_block x4 (first at [72, 5, 0])"
+ },
+ {
+  "tool": "rtl2mc",
+  "circuit": "xor2",
+  "entry": "rtl2mc__xor2",
+  "blocks": 3936,
+  "blocks_from": "file",
+  "subset": "outside subset",
+  "verdict": "REJECT",
+  "cell": "REJECT (outside subset)",
+  "cert": null,
+  "ours_best": [
+   31,
+   "circuits/xor2/cand_hillclimb.rsl"
+  ],
+  "candidates": "-",
+  "reason": "Error: outside the subset: minecraft:redstone_block x5 (first at [48, 5, 0])"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "add4",
+  "verdict": "NO LAYOUT",
+  "cell": "rc_lower add4.v, combinational-samples 64: too large graph"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "c17",
+  "verdict": "NO LAYOUT",
+  "cell": "rc_lower c17.v, combinational-samples 64: Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "dec2to4",
+  "verdict": "NO LAYOUT",
+  "cell": "rc_lower dec2to4.v, combinational-samples 128: Routable leaf module produced no layout candidates; rc_lower dec2to4.v, combinational-samples 64: Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "eq8",
+  "verdict": "NO LAYOUT",
+  "cell": "rc_lower eq8.v, combinational-samples 64: too large graph"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "full_adder",
+  "verdict": "NO LAYOUT",
+  "cell": "rc_lower full_adder.v, combinational-samples 64: Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "half_adder",
+  "verdict": "NO LAYOUT",
+  "cell": "rc_lower half_adder.v, combinational-samples 128: Routable leaf module produced no layout candidates; rc_lower half_adder.v, combinational-samples 64: Routable leaf module produced no layout candidates; default config: killed by us above the memory cap (peak 45 GB); rc_lower half_adder.v, combinational-samples 256: killed by us above the memory cap (peak 19 GB)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "maj3",
+  "verdict": "NO LAYOUT",
+  "cell": "rc_lower maj3.v, combinational-samples 128: Routable leaf module produced no layout candidates; rc_lower maj3.v, combinational-samples 64: Routable leaf module produced no layout candidates; rc_lower maj3.v, combinational-samples 512: killed by us above the memory cap (peak 30 GB)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "mul2",
+  "verdict": "NO LAYOUT",
+  "cell": "rc_lower mul2.v, combinational-samples 64: Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "mux2",
+  "verdict": "NO LAYOUT",
+  "cell": "rc_lower mux2.v, combinational-samples 128: Routable leaf module produced no layout candidates; rc_lower mux2.v, combinational-samples 64: Routable leaf module produced no layout candidates; default config: killed by us above the memory cap (peak 44 GB); rc_lower mux2.v, combinational-samples 256: killed by us above the memory cap (peak 19 GB)"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "or17",
+  "verdict": "NO LAYOUT",
+  "cell": "rc_lower or17.v, combinational-samples 64: too large graph"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "xnor2",
+  "verdict": "NO LAYOUT",
+  "cell": "rc_lower xnor2.v, combinational-samples 128: Routable leaf module produced no layout candidates; rc_lower xnor2.v, combinational-samples 64: Routable leaf module produced no layout candidates"
+ },
+ {
+  "tool": "redstone-compiler",
+  "circuit": "xor2",
+  "verdict": "NO LAYOUT",
+  "cell": "rc_lower xor2.v, combinational-samples 128: Routable leaf module produced no layout candidates; rc_lower xor2.v, combinational-samples 256: killed: timeout; rc_lower xor2.v, combinational-samples 64: Routable leaf module produced no layout candidates; default config: killed by us above the memory cap (peak 46 GB); rc_lower xor2.v, combinational-samples 256: killed by us above the memory cap (peak 19 GB); rc_lower xor2.v, combinational-samples 512: killed by us above the memory cap (peak 38 GB)"
+ }
+]

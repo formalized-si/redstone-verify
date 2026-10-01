@@ -1,0 +1,16 @@
+{
+ "start": "circuits/mux2/cand_comparators.rsl",
+ "steps": [],
+ "evaluated": 149,
+ "start_blocks": 18,
+ "iters": [
+  {
+   "mutants": 149,
+   "accepted": 17,
+   "smaller": 0
+  }
+ ],
+ "end_blocks": 18,
+ "out": "mux2_from_cand.rsl",
+ "seconds": 15.0
+}

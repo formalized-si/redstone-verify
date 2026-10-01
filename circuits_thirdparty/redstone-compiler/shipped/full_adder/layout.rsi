@@ -1,0 +1,40 @@
+{
+ "format": "rsv-import/1",
+ "name": "rc__shipped__full_adder",
+ "source": {
+  "file": "full-adder.nbt",
+  "sha256": "b22231d06ee23b707ef54995ba9f3c8b5ea3b40742d4e5da0ece2d67654585bb",
+  "bytes": 508
+ },
+ "inputs": {
+  "a": [
+   0,
+   3,
+   0
+  ],
+  "b": [
+   2,
+   3,
+   0
+  ],
+  "cin": [
+   3,
+   3,
+   0
+  ]
+ },
+ "outputs": {
+  "s": [
+   4,
+   2,
+   6
+  ],
+  "cout": [
+   1,
+   2,
+   5
+  ]
+ },
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d test/full-adder.nbt (test_generate_component_full_adder: best of the candidates that match the full-adder truth table in RC's simulator). Outputs found by probe search (the tool records none): s: 1 matching positions (chosen [4, 2, 6] redstone_wire; all: [4, 2, 6]); cout: 4 matching positions (chosen [1, 2, 5] redstone_wire; all: [1, 2, 5], [1, 3, 4], [2, 3, 5], [3, 3, 5])",
+ "data_base64": "H4sIAAAAAAAC/7WWW07DMBBFJx47pAXEH3yxB75hD4gdoNBOISI0lW2oxOpxSB95TGy3lEppm+TmzJ3rsZQpwASkKb4JAaA+pu5Q9e8E0peymr2b+soDgjI2t+T+uydwVZntAwKaTwJhDXo0GMHBAzjSo0k2h4jQqLYmGfaV9D0LXtOphbym05cc9pVE5DOoNcLp1FK8RkbU6uST8prUw5Gc5qyrgU1GvvXaanwZJhwn4zUYmA3Rzwd5jQrsi1AtwXGY9Qrlg1ytlNfICI6K0ITWfVAr5TW+3iVXazKcDdx8++YH+/sr5TW+vQy7DPzzM+CkvMa3T5NdBuO9i4jeRUTvgvM85TUdz+e8Rnk8Y4RnjPCMnOcRjvR4Rs4zM8+hWjJiTSXnh5lV2a91MZwNGfAjIjTIaRjPsRp0/LNVXpK1VL9aXGYgH/MPguuPYkkznS/svbHVkp5fdOFeP2B7/2Z/X9O8kawL7SDTJ12tSNuCTAZqVa1JQ3LnnqPc2Pr1Zk7uuqk+7VtzBjvoLQfNy/LZVnr21kOni3xWLF8bbgZYFhbUIi9NC/hXl8tKD10eAV1TqPXDoW3OmNWjAm3AI4keR/w1d0rib6IjwKs9sKQv0gFT0p2TA7qSmdsLdb40P8UkdRb9VJPUHs9Whf9g+kcMfgDKPzpDrgwAAA=="
+}

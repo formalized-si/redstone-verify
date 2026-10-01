@@ -1,0 +1,338 @@
+{
+ "layout": "skip24_cut_1",
+ "n": 24,
+ "family": "cut",
+ "j": 1,
+ "kind": "faulty",
+ "pred_log2p": 24,
+ "load_start": [
+  12.99,
+  12.32,
+  11.53
+ ],
+ "host": "ip-private",
+ "layout_sha256": "d2ee66284a0fb05f2338595ea077451c1dcb3a5c7eb53f6d6135480294c3dd8c",
+ "spec": "results/exp_weak/wide/specs/add24/spec.v",
+ "started": "2026-09-29 13:22:55",
+ "gate": {
+  "verdict": "REJECT",
+  "wall_s": 63.98,
+  "stage_ok": {
+   "extract": true,
+   "subset": true,
+   "ports": true,
+   "prove": false,
+   "certify": false,
+   "lean": false,
+   "cosim_redstone": false,
+   "cosim_redpiler": false
+  },
+  "stage_time_s": {
+   "extract": 0.0604,
+   "subset": 0.0333,
+   "ports": 0.0088,
+   "prove": 0.8607,
+   "certify": 4.8378,
+   "lean": 58.1115,
+   "cosim_redstone": 0.0127,
+   "cosim_redpiler": 0.012
+  },
+  "first_fail": "prove",
+  "prove": {
+   "ok": false,
+   "msg": "counterexample: a0=1, a10=1, a13=1, a15=1, a16=1, a17=1, a18=1, a19=1, a21=1, a4=1, a5=1, a7=1, a8=1, b1=1, b11=1, b12=1, b14=1, b2=1, b20=1, b22=1, b23=1, b3=1, b6=1, b9=1",
+   "counterexample": {
+    "a0": 1,
+    "a1": 0,
+    "a10": 1,
+    "a11": 0,
+    "a12": 0,
+    "a13": 1,
+    "a14": 0,
+    "a15": 1,
+    "a16": 1,
+    "a17": 1,
+    "a18": 1,
+    "a19": 1,
+    "a2": 0,
+    "a20": 0,
+    "a21": 1,
+    "a22": 0,
+    "a23": 0,
+    "a3": 0,
+    "a4": 1,
+    "a5": 1,
+    "a6": 0,
+    "a7": 1,
+    "a8": 1,
+    "a9": 0,
+    "b0": 0,
+    "b1": 1,
+    "b10": 0,
+    "b11": 1,
+    "b12": 1,
+    "b13": 0,
+    "b14": 1,
+    "b15": 0,
+    "b16": 0,
+    "b17": 0,
+    "b18": 0,
+    "b19": 0,
+    "b2": 1,
+    "b20": 1,
+    "b21": 0,
+    "b22": 1,
+    "b23": 1,
+    "b3": 1,
+    "b4": 0,
+    "b5": 0,
+    "b6": 1,
+    "b7": 0,
+    "b8": 0,
+    "b9": 1,
+    "cin": 0
+   },
+   "replay": null
+  },
+  "certify": {
+   "ok": false,
+   "msg": "CNF is SAT (not equivalent)",
+   "step_time_s": {
+    "yosys": 4.2655,
+    "aig2cnf": 0.4162,
+    "cadical": 0.1352
+   },
+   "cnf": [
+    "101128",
+    "284168"
+   ],
+   "aig_ands": 94722,
+   "proof_bytes": null,
+   "checkers": []
+  },
+  "lean": {
+   "ok": false,
+   "msg": "NOT PROVED (bv_decide route): cert.lean:1534:2: error: The prover found a potentially spurious counterexample:; counterexample: a1=1, a10=1, a12=1, a13=1, a14=1, a15=1, a16=1, a18=1, a19=1, a2=1, a20="
+  },
+  "cosim": {
+   "redstone": {
+    "ok": false,
+    "tests_vs_spec_pass": null,
+    "vectors": null,
+    "msg": "Error: 49 inputs: at most 32 supported"
+   },
+   "redpiler": {
+    "ok": false,
+    "tests_vs_spec_pass": null,
+    "vectors": null,
+    "msg": "Error: 49 inputs: at most 32 supported"
+   }
+  },
+  "metrics": {
+   "blocks": 4905,
+   "volume": 19080,
+   "components": 412,
+   "max_settle_ticks": null,
+   "glitches": 0
+  }
+ },
+ "n_inputs": 49,
+ "frontend_s": 0.1025,
+ "engine": false,
+ "aig": {
+  "inputs": 49,
+  "ands_cone": 7448,
+  "ands_raw": 94722,
+  "free_inputs": 0,
+  "build_s": 0.1591,
+  "yosys_aiger_s": 4.2655,
+  "compile_s": 0.0076
+ },
+ "random": {
+  "100000": {
+   "seeds": [
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0123
+    },
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0123
+    },
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0124
+    },
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0123
+    },
+    {
+     "vectors": 100000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0123
+    }
+   ],
+   "time_s": 0.0123,
+   "hits_seed0": 0,
+   "detect_seed0": false
+  },
+  "1000000": {
+   "seeds": [
+    {
+     "vectors": 1000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0658
+    },
+    {
+     "vectors": 1000000,
+     "hits": 1,
+     "first_hit_index": 328797,
+     "time_s": 0.0658
+    },
+    {
+     "vectors": 1000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0657
+    },
+    {
+     "vectors": 1000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0657
+    },
+    {
+     "vectors": 1000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.0651
+    }
+   ],
+   "time_s": 0.0657,
+   "hits_seed0": 0,
+   "detect_seed0": false
+  },
+  "10000000": {
+   "seeds": [
+    {
+     "vectors": 10000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.6601
+    },
+    {
+     "vectors": 10000000,
+     "hits": 1,
+     "first_hit_index": 4884380,
+     "time_s": 0.6601
+    },
+    {
+     "vectors": 10000000,
+     "hits": 0,
+     "first_hit_index": null,
+     "time_s": 0.6716
+    },
+    {
+     "vectors": 10000000,
+     "hits": 1,
+     "first_hit_index": 7203379,
+     "time_s": 0.6633
+    },
+    {
+     "vectors": 10000000,
+     "hits": 2,
+     "first_hit_index": 1695271,
+     "time_s": 0.6626
+    }
+   ],
+   "time_s": 0.6626,
+   "hits_seed0": 0,
+   "detect_seed0": false
+  }
+ },
+ "enum_first": {
+  "verdict": "skipped",
+  "inputs": 49,
+  "time_s": 0.0
+ },
+ "enum_full": {
+  "verdict": "skipped",
+  "inputs": 49,
+  "time_s": 0.0
+ },
+ "abc_cec": {
+  "verdict": "detect",
+  "time_s": 0.4888,
+  "times": [
+   0.4888,
+   0.4834,
+   0.4927
+  ],
+  "verdicts": [
+   "detect"
+  ]
+ },
+ "abc_dcec": {
+  "verdict": "detect",
+  "time_s": 0.0991,
+  "times": [
+   0.0993,
+   0.0991,
+   0.099
+  ],
+  "verdicts": [
+   "detect"
+  ]
+ },
+ "yosys_sat": {
+  "verdict": "detect",
+  "time_s": 0.8927,
+  "times": [
+   0.8846,
+   0.8927,
+   0.9056
+  ],
+  "verdicts": [
+   "detect"
+  ]
+ },
+ "cert": {
+  "verdict": "detect",
+  "msg": "CNF is SAT (not equivalent)",
+  "cnf_vars_clauses": [
+   "101128",
+   "284168"
+  ],
+  "aig_ands": 94722,
+  "step_time_s": {
+   "yosys": 4.5467,
+   "aig2cnf": 0.4186,
+   "cadical": 0.1397
+  },
+  "time_s": 5.1197,
+  "times": [
+   5.1142,
+   5.1251
+  ],
+  "verdicts": [
+   "detect"
+  ]
+ },
+ "load_end": [
+  12.44,
+  12.28,
+  11.59
+ ],
+ "finished": "2026-09-29 13:24:17"
+}

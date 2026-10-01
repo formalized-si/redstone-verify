@@ -1,0 +1,45 @@
+wrote output/or32.blocks.txt
+wrote output/or32.pinout.json
+circuit: or32
+bounding box: 454 x 7 x 192
+non-air blocks: 16196
+gate count: 47
+wrote output/or32.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    i0           (12, 1, 188)
+    i1           (26, 1, 188)
+    i10          (40, 1, 188)
+    i11          (54, 1, 188)
+    i12          (68, 1, 188)
+    i13          (82, 1, 188)
+    i14          (96, 1, 188)
+    i15          (110, 1, 188)
+    i16          (124, 1, 188)
+    i17          (138, 1, 188)
+    i18          (152, 1, 188)
+    i19          (166, 1, 188)
+    i2           (180, 1, 188)
+    i20          (194, 1, 188)
+    i21          (208, 1, 188)
+    i22          (222, 1, 188)
+    i23          (236, 1, 188)
+    i24          (250, 1, 188)
+    i25          (264, 1, 188)
+    i26          (278, 1, 188)
+    i27          (292, 1, 188)
+    i28          (306, 1, 188)
+    i29          (320, 1, 188)
+    i3           (334, 1, 188)
+    i30          (348, 1, 188)
+    i31          (362, 1, 188)
+    i4           (376, 1, 188)
+    i5           (390, 1, 188)
+    i6           (404, 1, 188)
+    i7           (418, 1, 188)
+    i8           (432, 1, 188)
+    i9           (446, 1, 188)
+  outputs (lamp, unless pinned):
+    y            (222, 0, 4)
+exit=0 seconds=42 top=or32

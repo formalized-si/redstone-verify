@@ -1,0 +1,277 @@
+{
+  "layout": "<host-home>/wt/formalise-final-20260929/build/final-scaling-layouts/or20/mutants/no_repeater_0.rsl",
+  "spec": "<host-home>/wt/formalise-final-20260929/build/final-scaling-layouts/or20/spec.v",
+  "stages": {
+    "extract": {
+      "ok": true,
+      "msg": "42 graph nodes",
+      "time_s": 0.0051
+    },
+    "subset": {
+      "ok": true,
+      "msg": "combinational, supported components",
+      "time_s": 0.0211
+    },
+    "ports": {
+      "ok": true,
+      "msg": "20 inputs, 1 outputs, all 1-bit",
+      "time_s": 0.008
+    },
+    "prove": {
+      "ok": false,
+      "msg": "counterexample: i5=1",
+      "counterexample": {
+        "i0": 0,
+        "i1": 0,
+        "i10": 0,
+        "i11": 0,
+        "i12": 0,
+        "i13": 0,
+        "i14": 0,
+        "i15": 0,
+        "i16": 0,
+        "i17": 0,
+        "i18": 0,
+        "i19": 0,
+        "i2": 0,
+        "i3": 0,
+        "i4": 0,
+        "i5": 1,
+        "i6": 0,
+        "i7": 0,
+        "i8": 0,
+        "i9": 0
+      },
+      "time_s": 0.0333,
+      "replay": {
+        "engine": {
+          "y": 0
+        },
+        "spec": {
+          "y": 1
+        }
+      }
+    },
+    "certify": {
+      "ok": false,
+      "msg": "CNF is SAT (not equivalent)",
+      "step_time_s": {
+        "yosys": 0.1005,
+        "aig2cnf": 0.0314,
+        "cadical": 0.0069
+      },
+      "cnf": [
+        "3374",
+        "9257"
+      ],
+      "aig_ands": 3085,
+      "time_s": 0.1531
+    },
+    "lean": {
+      "ok": false,
+      "msg": "NOT PROVED (bv_decide route): cert.lean:111:2: error: The prover found a potentially spurious counterexample:; counterexample: i0=1",
+      "spec": {
+        "port_inputs": 20,
+        "free_inputs": 0,
+        "and_gates": 19
+      },
+      "route": "bv_decide",
+      "lean_s": 0.915,
+      "sha256": {
+        "spec.lean": "e4628514e7119533b4c2c2ab88b2beec66a6cdf0879fcd56efb793cbf5b2c0a3",
+        "cert.lean": "0646bf5de86e1f0af97cee02b3d915f92b49597bda5f41d15b3f73a300877c7b"
+      },
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Quot.sound"
+      ],
+      "counterexample": {
+        "i0": 1,
+        "i1": 0,
+        "i10": 0,
+        "i11": 0,
+        "i12": 0,
+        "i13": 0,
+        "i14": 0,
+        "i15": 0,
+        "i16": 0,
+        "i17": 0,
+        "i18": 0,
+        "i19": 0,
+        "i2": 0,
+        "i3": 0,
+        "i4": 0,
+        "i5": 0,
+        "i6": 0,
+        "i7": 0,
+        "i8": 0,
+        "i9": 0
+      },
+      "time_s": 1.1374
+    },
+    "cosim_redstone": {
+      "ok": false,
+      "msg": "4130 (42 structured + 4088 random) vectors, model==engine; engine vs spec: DIFFER on 6",
+      "vectors": 4130,
+      "exhaustive": false,
+      "structured_vectors": 42,
+      "random_vectors": 4088,
+      "spec_mismatches_by_part": {
+        "structured": 6,
+        "random": 0
+      },
+      "tests_vs_spec_pass": false,
+      "mismatches": [],
+      "spec_mismatches": [
+        {
+          "in": 1,
+          "engine": {
+            "y": 0
+          },
+          "spec": {
+            "y": 1
+          }
+        },
+        {
+          "in": 2,
+          "engine": {
+            "y": 0
+          },
+          "spec": {
+            "y": 1
+          }
+        },
+        {
+          "in": 4096,
+          "engine": {
+            "y": 0
+          },
+          "spec": {
+            "y": 1
+          }
+        },
+        {
+          "in": 8192,
+          "engine": {
+            "y": 0
+          },
+          "spec": {
+            "y": 1
+          }
+        },
+        {
+          "in": 16384,
+          "engine": {
+            "y": 0
+          },
+          "spec": {
+            "y": 1
+          }
+        },
+        {
+          "in": 32768,
+          "engine": {
+            "y": 0
+          },
+          "spec": {
+            "y": 1
+          }
+        }
+      ],
+      "time_s": 0.7143
+    },
+    "cosim_redpiler": {
+      "ok": false,
+      "msg": "4130 (42 structured + 4088 random) vectors, model==engine; engine vs spec: DIFFER on 6",
+      "vectors": 4130,
+      "exhaustive": false,
+      "structured_vectors": 42,
+      "random_vectors": 4088,
+      "spec_mismatches_by_part": {
+        "structured": 6,
+        "random": 0
+      },
+      "tests_vs_spec_pass": false,
+      "mismatches": [],
+      "spec_mismatches": [
+        {
+          "in": 1,
+          "engine": {
+            "y": 0
+          },
+          "spec": {
+            "y": 1
+          }
+        },
+        {
+          "in": 2,
+          "engine": {
+            "y": 0
+          },
+          "spec": {
+            "y": 1
+          }
+        },
+        {
+          "in": 4096,
+          "engine": {
+            "y": 0
+          },
+          "spec": {
+            "y": 1
+          }
+        },
+        {
+          "in": 8192,
+          "engine": {
+            "y": 0
+          },
+          "spec": {
+            "y": 1
+          }
+        },
+        {
+          "in": 16384,
+          "engine": {
+            "y": 0
+          },
+          "spec": {
+            "y": 1
+          }
+        },
+        {
+          "in": 32768,
+          "engine": {
+            "y": 0
+          },
+          "spec": {
+            "y": 1
+          }
+        }
+      ],
+      "time_s": 1.2497
+    }
+  },
+  "metrics": {
+    "blocks": 83,
+    "volume": 132,
+    "bbox": [
+      22,
+      2,
+      3
+    ],
+    "components": 0,
+    "by_type": {
+      "lamp": 1,
+      "lever": 20,
+      "wire": 21
+    },
+    "critical_path_rt": {
+      "y": 0
+    },
+    "max_settle_ticks": 0,
+    "glitches": 0
+  },
+  "verdict": "REJECT"
+}

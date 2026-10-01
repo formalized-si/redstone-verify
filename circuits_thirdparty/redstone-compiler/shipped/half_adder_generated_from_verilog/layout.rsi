@@ -1,0 +1,35 @@
+{
+ "format": "rsv-import/1",
+ "name": "rc__shipped__half_adder_generated_from_verilog",
+ "source": {
+  "file": "half-adder-generated-from-verilog.nbt",
+  "sha256": "43849b72013b1e7ed8a9bbe7e18c06da027d07528551423de5d70e167057de5f",
+  "bytes": 403
+ },
+ "inputs": {
+  "a": [
+   3,
+   1,
+   0
+  ],
+  "b": [
+   3,
+   2,
+   0
+  ]
+ },
+ "outputs": {
+  "c": [
+   6,
+   1,
+   2
+  ],
+  "s": [
+   4,
+   3,
+   4
+  ]
+ },
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d test/half-adder-generated-from-verilog.nbt; outputs from its .outputs.json (RC internal (a,b,c) -> NBT (b,c,a)); levers sorted by RC Position as in its unit test",
+ "data_base64": "H4sIAAAAAAAC/7WVTW7CMBCFJ/4JSTbdtd101wN03UNUvQEyYShRQ4xst0g9fR3AJYmdxBUCyQLjb948v5GSAiAHpqsfpADQrsIu3n7nkK5qWX7q9p9nClwbYdD+thV0L7UrYOA+40x6JsgEQ+xKZnQc09NJ+gyN0HFM0mVImOn1ov7d53qxkM6A4SEdFmam/KQhhvsZkoicyTCfNMyQCB06My8SMS/PzwhDJjKkIT/Mn9fc3VnE3Vmo1wjDuszCn/tcPjxyXjQiQxrheU6H/fWcztDrNcKwCYZH+OEhP9zvxYZM5uucmBwWe1GjMdg+HvMM2JvYIdzvqgZLJTbmVRvZ4HKlKvsIBXd+dzmv8RtVAcW7kntUpkKdQboRZdV8AG+kMltbZPcI7CDqOrMN5QEVroFvRK2tOyf6dBG1x6e+bcnSSFVux1po+dW2oHVlPMWHkGKlcKDFj44gebF1KLRp3yRrtJsDus2VLo+ytzF5CmDo8v+iXZ3sPLnrVTsRjll9DIiGsuyFB7+Ql5af8gcAAA=="
+}

@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/imply2/spec.v",
+ "top": "imply2",
+ "circuit": "imply2",
+ "tool_input": "circuits_thirdparty/reda/imply2/tool_input.v",
+ "io": "tool pinout"
+}

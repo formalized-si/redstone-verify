@@ -1,0 +1,192 @@
+{
+  "layout": "<host-home>/wt/formalise-final-20260929/build/final-scaling-layouts/and28/seed.rsl",
+  "spec": "<host-home>/wt/formalise-final-20260929/build/final-scaling-layouts/and28/spec.v",
+  "stages": {
+    "extract": {
+      "ok": true,
+      "msg": "143 graph nodes",
+      "time_s": 0.0071
+    },
+    "subset": {
+      "ok": true,
+      "msg": "combinational, supported components",
+      "time_s": 0.0212
+    },
+    "ports": {
+      "ok": true,
+      "msg": "28 inputs, 1 outputs, all 1-bit",
+      "time_s": 0.0084
+    },
+    "prove": {
+      "ok": true,
+      "msg": "SAT: miter output unreachable for all inputs",
+      "time_s": 0.0653
+    },
+    "certify": {
+      "ok": true,
+      "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+      "step_time_s": {
+        "yosys": 0.2038,
+        "aig2cnf": 0.0461,
+        "cadical": 0.0151,
+        "rup_check": 0.0792,
+        "lrat-check": 0.0268,
+        "cake_lpr": 0.0584
+      },
+      "cnf": [
+        "7511",
+        "20828"
+      ],
+      "aig_ands": 6942,
+      "proof_bytes": 330664,
+      "checkers": {
+        "rup_check": "empty clause derived at proof line 10215",
+        "lrat-check": "c VERIFIED",
+        "cake_lpr": "s VERIFIED UNSAT"
+      },
+      "aig_cone_ands": 6942,
+      "lrat_lemmas": 5214,
+      "trivial": false,
+      "time_s": 0.4962
+    },
+    "lean": {
+      "ok": true,
+      "msg": "PROVED (bv_decide route; axioms: propext, Classical.choice, Quot.sound, Generated.cert.steady_correct._native.bv_decide.ax_1_9)",
+      "spec": {
+        "port_inputs": 28,
+        "free_inputs": 0,
+        "and_gates": 27
+      },
+      "route": "bv_decide",
+      "lean_s": 2.536,
+      "sha256": {
+        "spec.lean": "85842d5c17d5e2dacadf93f19fac1c5e6db3f79f5ac724774f3bdf023c26b950",
+        "cert.lean": "ebb4e5e1da4b236b2b788939b8ac2492c51b72dba14d912d42f02e51b8c52dcf"
+      },
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound",
+        "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+      ],
+      "time_s": 2.7593
+    },
+    "cosim_redstone": {
+      "ok": true,
+      "msg": "4154 (58 structured + 4096 random) vectors, model==engine; engine vs spec: agree",
+      "vectors": 4154,
+      "exhaustive": false,
+      "structured_vectors": 58,
+      "random_vectors": 4096,
+      "spec_mismatches_by_part": {
+        "structured": 0,
+        "random": 0
+      },
+      "tests_vs_spec_pass": true,
+      "mismatches": [],
+      "spec_mismatches": [],
+      "time_s": 1.1354
+    },
+    "cosim_redpiler": {
+      "ok": true,
+      "msg": "4154 (58 structured + 4096 random) vectors, model==engine; engine vs spec: agree",
+      "vectors": 4154,
+      "exhaustive": false,
+      "structured_vectors": 58,
+      "random_vectors": 4096,
+      "spec_mismatches_by_part": {
+        "structured": 0,
+        "random": 0
+      },
+      "tests_vs_spec_pass": true,
+      "mismatches": [],
+      "spec_mismatches": [],
+      "time_s": 2.2356
+    }
+  },
+  "metrics": {
+    "blocks": 285,
+    "volume": 600,
+    "bbox": [
+      60,
+      2,
+      5
+    ],
+    "components": 33,
+    "by_type": {
+      "lamp": 1,
+      "lever": 28,
+      "repeater": 4,
+      "solid": 29,
+      "torch": 29,
+      "wire": 81
+    },
+    "critical_path_rt": {
+      "y": 6
+    },
+    "max_settle_ticks": 6,
+    "glitches": 0
+  },
+  "verdict": "ACCEPT",
+  "certificate": {
+    "file": "/tmp/rsv_17glhdjm/certificate.json",
+    "sha256": "b0d6ce0cdcf93cb51f722bff8376bfd04d8de32045a9947668b51c251bacd1de",
+    "verdict": "VERIFIED",
+    "aig": {
+      "inputs": 568,
+      "spec_inputs": 28,
+      "free_inputs": 540,
+      "ands": 6942,
+      "cone_ands": 6942,
+      "cone_inputs": 28,
+      "output_literal": 15020
+    },
+    "cnf": {
+      "vars": 7511,
+      "clauses": 20828
+    },
+    "lrat": {
+      "bytes": 330664,
+      "lemmas": 5214,
+      "deletions": 5001
+    },
+    "lean": {
+      "proved": true,
+      "route": "bv_decide",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound",
+        "Generated.cert.steady_correct._native.bv_decide.ax_1_9"
+      ],
+      "theorem": "Generated.cert.certified : Implements layout V2L.<top>.spec",
+      "files_sha256": {
+        "spec.lean": "85842d5c17d5e2dacadf93f19fac1c5e6db3f79f5ac724774f3bdf023c26b950",
+        "cert.lean": "ebb4e5e1da4b236b2b788939b8ac2492c51b72dba14d912d42f02e51b8c52dcf"
+      },
+      "spec": {
+        "port_inputs": 28,
+        "free_inputs": 0,
+        "and_gates": 27
+      },
+      "check": "cd lean && lake env lean <work>/cert.lean"
+    },
+    "trivial": {
+      "aig_output_constant": false,
+      "cone_has_no_and_gate": false,
+      "unit_propagation_refutes_cnf": false
+    },
+    "files_sha256": {
+      "input.rsl": "dda87e9562fecb9f000339c9f74c8aa73ff574106ee3dfe63a5b6cc06acfa7aa",
+      "input_spec.v": "3843ef888fbda733da382b53194bc8655a8dfa07a650fc4096f1bdec9c57003b",
+      "graph.json": "67fbbe6d9e6e8e91e3b426fcf61bcfdcf4186186c03564beac0374a835d2b320",
+      "impl.v": "a21c5ad9c226aff48ee90c71328e2eb88eac82fca8e543fb93ad01b39279513c",
+      "miter.v": "b776785dbeb0b0237734131faf40c76e9335f0b5d3c5ff38c362e28dd0eed017",
+      "divzero_map.v": "35ecf5cd995223bd3cab7f11957bd12faeabe4120bc42f6a85b8a6a2133d019d",
+      "aiger.ys": "cd4df76a346c3e65ff60610b85daa4f823235de90fd673178177c76626e20254",
+      "miter.aag": "efdd2bc79c0de45024f77eb82d228f6efff9dff5892e461c464e726d9d822a94",
+      "miter.cnf": "df7e8a1087663fb2b5246ea0fdd9a11d0551dc9f4935ced74553f68640e4e006",
+      "miter.lrat": "a25656acd123e66bfaa4f0d17c9ce04d52356ac5a052ebb8ee9695d66be1983f"
+    }
+  }
+}

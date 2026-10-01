@@ -1,0 +1,935 @@
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - Pricing catalog: source=cache fetched_at=2026-09-30T11:10:53.573364+00:00 stale=False sha256=c169e16e5e4c1b97dbc906129297775c5b8eba1b9d107feee02aee81ade26c3c
+  @@@@@@@@@@@@@@@@@@@@@      ░██████╗██╗░░██╗██╗███╗░░██╗██╗░░██╗░█████╗░
+  @                   @      ██╔════╝██║░░██║██║████╗░██║██║░██╔╝██╔══██╗
+  @          @        @      ╚█████╗░███████║██║██╔██╗██║█████═╝░███████║
+  @    @@   @@  @@    @      ░╚═══██╗██╔══██║██║██║╚████║██╔═██╗░██╔══██║
+  @   @     @    @@   @      ██████╔╝██║░░██║██║██║░╚███║██║░╚██╗██║░░██║
+  @    @@  @    @     @      ╚═════╝░╚═╝░░╚═╝╚═╝╚═╝░░╚══╝╚═╝░░╚═╝╚═╝░░╚═╝
+  @        @          @      @@@@@@@@@@@@@@@
+  @                   @   @@                 @@@@@
+  @@@@@@@@@@@@@@@@@@@@ @@                       @  @@                 █▀▀
+                      @                          @@  @                ██▄
+                    @      @@                      @  @@
+                   @       @         @              @   @             █░█
+                   @                 @               @  @             ▀▄▀
+                     @@@@@          @     @           @  @
+                      @            @          @       @ @@            █▀█
+                   @@    @@     @@       @@   @        @              █▄█
+                  @@        @@         @     @         @
+                 @@       @@   @@       @@@@@          @        @@    █░░
+              @ @@                @                    @              █▄▄
+             @ @@@@@             @@ @@                 @      @@
+            @                  @       @@              @    @@        █░█
+       @@@@@@@@@@@@@@@@@@@@@@             @@@          @@@@@@@  @@    ▀▄▀
+       @     @         @                      @@         @@@  @@
+        @@               @                      @      @   @  @@      █▀▀
+          @@@@@@@@@@@@@@@@@@                   @    @   @   @@        ██▄
+                                               @  @  @   @
+                                               @  @  @@@@
+                                               @  @@
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - 🖥️  System resources detected:
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO -    • CPU cores: 10
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO -    • Memory: 16.0 GB
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - 🔧 Concurrency settings:
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO -    • Evaluation jobs: 2
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO -    • Proposal jobs: 1
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO -    • DB workers: 2
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO -    • Total threads: 5
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - Configured local numeric thread cap per eval process: 5
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - ================================================================================
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - ASYNC EVOLUTION RUN STARTED
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - ================================================================================
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - Max evaluation jobs: 2
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - Max proposal jobs: 1
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - Target generations: 100
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - Language: python
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - Results directory: <scratch>
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - Log file: <scratch>
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - ================================================================================
+2026-09-30 12:16:09 - shinka.database.async_dbase - INFO - 🔧 AsyncDB initialized with 2 workers, 2 concurrent DB ops (WAL mode)
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - Copying initial program from <scratch>
+2026-09-30 12:16:09 - shinka.core.async_runner - INFO - Starting initial program evaluation: <scratch>
+2026-09-30 12:16:09 - shinka.launch.local - INFO - Submitted local process with PID: 96255
+2026-09-30 12:16:09 - shinka.launch.local - INFO - Launched local command: <scratch> <repo>/tools/shinka_redstone/evaluate.py --program_path <scratch> --results_dir <scratch>
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - Initial program evaluation completed in 4.55s
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - Initial program evaluated - correct: True, combined_score: 1.0
+2026-09-30 12:16:13 - shinka.database.dbase - WARNING - Program 3fb20843-0e53-4aa3-a849-444b7e00c739 embedding is not a list, defaulting to empty list.
+2026-09-30 12:16:13 - shinka.database.dbase - INFO - Program 3fb20843-0e53-4aa3-a849-444b7e00c739 added to DB - score: 1.0.
+2026-09-30 12:16:13 - shinka.database.dbase - INFO - New best program: 3fb20843-0e53-4aa3-a849-444b7e00c739 (gen: 0, score: 1.0000, initialized island: 0).
+                                 Program Evaluation Summary - Gen 0 | Total Cost: $0.00                                 
+╭─────────────┬─────────┬───────────────┬─────────┬─────────────────────────────────┬────────┬────────┬─────────┬──────╮
+│  GenID: 0   │ Island  │    Status     │   Score │ Patch Name                      │ Type   │ Compl… │    Cost │ Time │
+├─────────────┼─────────┼───────────────┼─────────┼─────────────────────────────────┼────────┼────────┼─────────┼──────┤
+│ Best: 1.000 │   I-0   │   ✓ Correct   │   1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+╰─────────────┴─────────┴───────────────┴─────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────╯
+2026-09-30 12:16:13 - shinka.database.dbase - INFO - Creating copies of initial program 3fb20843-0e53-4aa3-a849-444b7e00c739 for all islands
+2026-09-30 12:16:13 - shinka.database.islands - INFO - Created copy 6786dbd4... of program 3fb20843... for island 1
+2026-09-30 12:16:13 - shinka.database.islands - INFO - Created 1 copies of program 3fb20843... for islands 1-1
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - Setup initial program: 3fb20843-0e53-4aa3-a849-444b7e00c739
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - Generation 0 completed during setup
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - Verifying database is ready for sampling...
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - Database ready - 2 program(s) available for sampling
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - Database verification completed - ready for proposal generation
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - 🔄 Job monitor task started
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - Proposal target=2 (sampling_ewma=0.00s, evaluation_ewma=0.00s, timing_samples=0, active_proposals=0, running_jobs=0)
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - Starting 1 new proposals. Pipeline: 0/2 (running_jobs=0, active_proposals=0/1), Remaining completed work: 99 (completed=1/100, next_generation=1)
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - Started proposal task for generation 1 (cost: $0.0000)
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - Generating proposal for generation 1
+2026-09-30 12:16:13 - shinka.database.parents - INFO - Island 0 => Probabilities: [1.0]
+2026-09-30 12:16:13 - shinka.database.parents - INFO - Island 0 => Scores: [1.0]
+2026-09-30 12:16:13 - shinka.database.parents - INFO - Sampled parent 3fb20843-0e53-4aa3-a849-444b7e00c739 (Gen: 0, Score: 1.0000, Children: 0, Island: 0)
+              Parent & Context Sampling Summary - Gen 1 | Total Cost: $0.00 (Novelty: 1/1, Resample: 1/1)               
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  0   │   I-0   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 12:16:13 - shinka.core.async_runner - INFO - Generated patch type: full
+2026-09-30 12:16:13 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 12:16:13 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 12:29:01 - shinka.llm.llm - INFO - 1/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 12:32:35 - shinka.llm.llm - INFO - ==> QUERY: API cost: $0.2538
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - Applying patch with language: python
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - Patch type for application: full
+                         Patch Metadata - Gen 1/100 - Novelty: 1/1 - Resample: 1/1 - Patch: 1/1                         
+╭──────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                    │ Value                                                                                     │
+├──────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┤
+│ patch_type               │ full                                                                                      │
+│ patch_name               │ dual_subtractor_xor                                                                       │
+│ patch_description        │ I replaced the three-torch NOR network with a comparator-based XOR: y = (a AND NOT b) OR  │
+│                          │ (b AND NOT a). I have not run this layout through the verifier, so I don't know that it   │
+│                          │ is accepted or how many blocks it counts.                                                 │
+│                          │ - **Subtractors:** Two subtract-mode comparators each compute one term. The first, `sE`,  │
+│                          │ has lever `a` directly behind it and `b` on its side, so it outputs a−b. The second,      │
+│                          │ `sW`, mirrors it with `b` behind and `a` on its side, so it outputs b−a.                  │
+│                          │ - **Output:** Both comparators face the lamp `O:y` from opposite sides, so the lamp       │
+│                          │ receives their OR with no merge wire or logic blocks.                                     │
+│                          │ - **Wiring:** Each input is a lever plus one short wire that runs around the far side to  │
+│                          │ the other comparator's side port. The wires stay on opposite sides of the circuit and     │
+│                          │ never touch each other or a wrong port.                                                   │
+│                          │ - **Size:** The layout has 17 non-air blocks in a 5×5 layer, against 29 non-air blocks in │
+│                          │ the 9×6 seed (the seed scored 51 blocks). It uses a single layer and no sandstone or      │
+│                          │ torches.                                                                                  │
+│                          │ Risk: this design assumes a lever directly behind a comparator counts as its rear input,  │
+│                          │ and that a comparator's output powers the lamp directly. If the verifier rejects either,  │
+│                          │ the layout scores 0.                                                                      │
+│ num_applied              │ 1                                                                                         │
+│ api_costs                │ $0.2538                                                                                   │
+│ error_attempt            │ None                                                                                      │
+│ system_prompt_id         │ None                                                                                      │
+│ model_name               │ headless/claude@claude-sonnet-5-5                                                         │
+│ headless_work_dir        │ <scratch> │
+│                          │ be8162/scra...                                                                            │
+│ diff_summary             │ added: 0; deleted: 1; modified: 7;                                                        │
+╰──────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────╯
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - Getting code embedding for generation 1...
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - Code embedding completed for generation 1 (cost: $0.0000)
+2026-09-30 12:32:35 - shinka.launch.local - INFO - Submitted local process with PID: 75787
+2026-09-30 12:32:35 - shinka.launch.local - INFO - Launched local command: <scratch> <repo>/tools/shinka_redstone/evaluate.py --program_path <scratch> --results_dir <scratch>
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - Proposal → Eval: gen 1 submitted for eval (cost: $0.2538, total: $0.2538). Running jobs: 1/2, Proposals: 1/1
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - Starting 1 new proposals. Pipeline: 1/2 (running_jobs=1, active_proposals=0/1), Remaining completed work: 98 (completed=1/100, next_generation=2)
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - Started proposal task for generation 2 (cost: $0.2538)
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - Generating proposal for generation 2
+2026-09-30 12:32:35 - shinka.database.parents - INFO - Island 0 => Probabilities: [1.0]
+2026-09-30 12:32:35 - shinka.database.parents - INFO - Island 0 => Scores: [1.0]
+2026-09-30 12:32:35 - shinka.database.parents - INFO - Sampled parent 3fb20843-0e53-4aa3-a849-444b7e00c739 (Gen: 0, Score: 1.0000, Children: 0, Island: 0)
+              Parent & Context Sampling Summary - Gen 2 | Total Cost: $0.00 (Novelty: 1/1, Resample: 1/1)               
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  0   │   I-0   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - Generated patch type: diff
+2026-09-30 12:32:35 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 12:32:35 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 12:32:35 - shinka.launch.scheduler - WARNING - Process 75787 exceeded timeout of 00:10:00. Killing. => Gen. 1
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - ✅ Job ProcessWithLogging(PID: 75787) completed (gen 1) after 981.9s
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - 🔄 Processing 1 completed jobs: gens [1] (cost: $0.2538)
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - 🔄 SAFE PROCESSING: Starting job ProcessWithLogging(PID: 75787) (gen 1)
+2026-09-30 12:32:35 - shinka.launch.local - INFO - Monitoring local process with PID: 75787...
+2026-09-30 12:32:35 - shinka.launch.local - INFO - Process 75787 completed with return code: -9
+2026-09-30 12:32:35 - shinka.utils.general - WARNING - Metrics file not found at <scratch>
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - 📂 RESULTS: Got results for ProcessWithLogging(PID: 75787): True
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - ✅ VALID RESULTS: ProcessWithLogging(PID: 75787) has valid results - correct=False, score=0.0
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - 💾 DB ADD: Adding program to database for ProcessWithLogging(PID: 75787) (gen 1)...
+2026-09-30 12:32:35 - shinka.database.dbase - INFO - Program 39974b8f-2db3-47c2-9e95-a115b8b1017f added to DB - score: 0.0.
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - ✅ DB SUCCESS: Program 39974b8f-2db3-47c2-9e95-a115b8b1017f successfully added to database for ProcessWithLogging(PID: 75787) (gen 1)
+                                 Program Evaluation Summary - Gen 1 | Total Cost: $0.25                                 
+╭─────────────┬─────────┬───────────────┬─────────┬─────────────────────────────────┬────────┬────────┬─────────┬──────╮
+│  GenID: 1   │ Island  │    Status     │   Score │ Patch Name                      │ Type   │ Compl… │    Cost │ Time │
+├─────────────┼─────────┼───────────────┼─────────┼─────────────────────────────────┼────────┼────────┼─────────┼──────┤
+│ Best: 1.000 │   I-0   │  ✗ Incorrect  │   0.000 │ dual_subtractor_xor             │ full   │    0.1 │  $0.254 │ 0.1s │
+╰─────────────┴─────────┴───────────────┴─────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────╯
+                                            FixedSampler (fixed prior probs)                                            
+╭──────────────────────────────────────────────────────────┬──────┬────────────────────┬───────────────┬───────────────╮
+│ arm                                                      │    n │           tot_cost │          base │          prob │
+├──────────────────────────────────────────────────────────┼──────┼────────────────────┼───────────────┼───────────────┤
+│ claude@claude-sonnet-5-5                                 │    1 │             0.2538 │        1.0000 │        1.0000 │
+╰──────────────────────────────────────────────────────────┴──────┴────────────────────┴───────────────┴───────────────╯
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - New best program found: gen 0, id 3fb208... Copied to <scratch>
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - ✅ JOB COMPLETE: Finished processing ProcessWithLogging(PID: 75787) - program 39974b8f-2db3-47c2-9e95-a115b8b1017f added (gen 1)
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - ✅ Successfully processed 1/1 jobs
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - ✅ Completed generations updated: 1 -> 2 (cost: $0.2538)
+2026-09-30 12:32:35 - shinka.core.async_runner - INFO - Proposal target=2 (sampling_ewma=981.83s, evaluation_ewma=0.11s, timing_samples=1, active_proposals=1, running_jobs=0)
+2026-09-30 13:15:20 - shinka.llm.llm - INFO - 1/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 13:18:02 - shinka.llm.llm - INFO - ==> QUERY: API cost: $0.1906
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - Applying patch with language: python
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - Patch type for application: diff
+                         Patch Metadata - Gen 2/100 - Novelty: 1/1 - Resample: 1/1 - Patch: 1/1                         
+╭──────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                    │ Value                                                                                     │
+├──────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┤
+│ patch_type               │ diff                                                                                      │
+│ patch_name               │ subtract_comparator_xor                                                                   │
+│ patch_description        │ I could not run the gate, so this layout is untested. It replaces the three-NOR torch     │
+│                          │ design (29 non-air tokens) with two subtract comparators. That gives 21 non-air tokens.   │
+│                          │ The idea is y = (a-b) | (b-a).                                                            │
+│                          │ - The comparator sE at (3,2) has rear input a and side input b, so it outputs a & !b.     │
+│                          │ - The comparator sW at (5,2) has rear input b and side input a, so it outputs b & !a.     │
+│                          │ - Both face the lamp at (4,2) from opposite sides, and either one lights it. No merge     │
+│                          │ wire or extra logic is needed.                                                            │
+│                          │ Signal strength decides correctness. A subtract comparator outputs rear minus side, so    │
+│                          │ when a=b=1 the side must be at least as strong as the rear, or the output stays nonzero.  │
+│                          │ - Each lever sits directly next to its comparator's side wire, so the side signal is a    │
+│                          │ fresh 15.                                                                                 │
+│                          │ - The rear signal takes a 7-wire detour and arrives at about 9.                           │
+│                          │ - With a=b=1 that gives 9-15, which clamps to 0, so the lamp is off.                      │
+│                          │ - With a=1 and b=0, comparator 1 gets rear 9 and side 0, so it outputs 9 and lights the   │
+│                          │ lamp.                                                                                     │
+│                          │ The wire ends that feed a comparator are straight, so they should count as pointing at    │
+│                          │ it.                                                                                       │
+│                          │ - Side feeds (3,1) and (5,3) run vertically into the comparator.                          │
+│                          │ - Rear feeds (2,2) and (6,2) run horizontally into the comparator.                        │
+│                          │ - The top route for b and the bottom route for a run in separate rows, so they never      │
+│                          │ touch.                                                                                    │
+│                          │ - The paths stay away from the other comparator's side cells (3,3) and (5,1).             │
+│ num_applied              │ 1                                                                                         │
+│ api_costs                │ $0.1906                                                                                   │
+│ error_attempt            │ None                                                                                      │
+│ system_prompt_id         │ None                                                                                      │
+│ model_name               │ headless/claude@claude-sonnet-5-5                                                         │
+│ headless_work_dir        │ <scratch> │
+│                          │ be8162/scra...                                                                            │
+│ diff_summary             │ added: 0; deleted: 1; modified: 7;                                                        │
+╰──────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────╯
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - Getting code embedding for generation 2...
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - Code embedding completed for generation 2 (cost: $0.0000)
+2026-09-30 13:18:02 - shinka.launch.local - INFO - Submitted local process with PID: 73901
+2026-09-30 13:18:02 - shinka.launch.local - INFO - Launched local command: <scratch> <repo>/tools/shinka_redstone/evaluate.py --program_path <scratch> --results_dir <scratch>
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - Proposal → Eval: gen 2 submitted for eval (cost: $0.1906, total: $0.4443). Running jobs: 1/2, Proposals: 1/1
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - Starting 1 new proposals. Pipeline: 1/2 (running_jobs=1, active_proposals=0/1), Remaining completed work: 97 (completed=2/100, next_generation=3)
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - Started proposal task for generation 3 (cost: $0.4443)
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - Generating proposal for generation 3
+2026-09-30 13:18:02 - shinka.database.parents - INFO - Island 1 => Probabilities: [1.0]
+2026-09-30 13:18:02 - shinka.database.parents - INFO - Island 1 => Scores: [1.0]
+2026-09-30 13:18:02 - shinka.database.parents - INFO - Sampled parent 6786dbd4-7a59-4d60-b198-818fa92fe281 (Gen: 0, Score: 1.0000, Children: 0, Island: 1)
+              Parent & Context Sampling Summary - Gen 3 | Total Cost: $0.25 (Novelty: 1/1, Resample: 1/1)               
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  0   │   I-1   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - Generated patch type: diff
+2026-09-30 13:18:02 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 13:18:02 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 13:18:02 - shinka.launch.scheduler - WARNING - Process 73901 exceeded timeout of 00:10:00. Killing. => Gen. 2
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - ✅ Job ProcessWithLogging(PID: 73901) completed (gen 2) after 2726.5s
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - 🔄 Processing 1 completed jobs: gens [2] (cost: $0.4443)
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - 🔄 SAFE PROCESSING: Starting job ProcessWithLogging(PID: 73901) (gen 2)
+2026-09-30 13:18:02 - shinka.launch.local - INFO - Monitoring local process with PID: 73901...
+2026-09-30 13:18:02 - shinka.launch.local - INFO - Process 73901 completed with return code: -9
+2026-09-30 13:18:02 - shinka.utils.general - WARNING - Metrics file not found at <scratch>
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - 📂 RESULTS: Got results for ProcessWithLogging(PID: 73901): True
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - ✅ VALID RESULTS: ProcessWithLogging(PID: 73901) has valid results - correct=False, score=0.0
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - 💾 DB ADD: Adding program to database for ProcessWithLogging(PID: 73901) (gen 2)...
+2026-09-30 13:18:02 - shinka.database.dbase - INFO - Program 3a1c5622-5b2f-4364-b5b1-c3cda4c2f5e9 added to DB - score: 0.0.
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - ✅ DB SUCCESS: Program 3a1c5622-5b2f-4364-b5b1-c3cda4c2f5e9 successfully added to database for ProcessWithLogging(PID: 73901) (gen 2)
+                                 Program Evaluation Summary - Gen 2 | Total Cost: $0.44                                 
+╭─────────────┬─────────┬───────────────┬─────────┬─────────────────────────────────┬────────┬────────┬─────────┬──────╮
+│  GenID: 2   │ Island  │    Status     │   Score │ Patch Name                      │ Type   │ Compl… │    Cost │ Time │
+├─────────────┼─────────┼───────────────┼─────────┼─────────────────────────────────┼────────┼────────┼─────────┼──────┤
+│ Best: 1.000 │   I-0   │  ✗ Incorrect  │   0.000 │ subtract_comparator_xor         │ diff   │    0.1 │  $0.191 │ 0.1s │
+╰─────────────┴─────────┴───────────────┴─────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────╯
+                                            FixedSampler (fixed prior probs)                                            
+╭──────────────────────────────────────────────────────────┬──────┬────────────────────┬───────────────┬───────────────╮
+│ arm                                                      │    n │           tot_cost │          base │          prob │
+├──────────────────────────────────────────────────────────┼──────┼────────────────────┼───────────────┼───────────────┤
+│ claude@claude-sonnet-5-5                                 │    2 │             0.4443 │        1.0000 │        1.0000 │
+╰──────────────────────────────────────────────────────────┴──────┴────────────────────┴───────────────┴───────────────╯
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - ✅ JOB COMPLETE: Finished processing ProcessWithLogging(PID: 73901) - program 3a1c5622-5b2f-4364-b5b1-c3cda4c2f5e9 added (gen 2)
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - ✅ Successfully processed 1/1 jobs
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - ✅ Completed generations updated: 2 -> 3 (cost: $0.4443)
+2026-09-30 13:18:02 - shinka.core.async_runner - INFO - Proposal target=2 (sampling_ewma=1505.22s, evaluation_ewma=0.10s, timing_samples=2, active_proposals=1, running_jobs=0)
+2026-09-30 13:22:39 - shinka.llm.llm - INFO - ==> QUERY: API cost: $0.5107
+2026-09-30 13:22:39 - shinka.core.async_runner - INFO - Applying patch with language: python
+2026-09-30 13:22:39 - shinka.core.async_runner - INFO - Patch type for application: diff
+                         Patch Metadata - Gen 3/100 - Novelty: 1/1 - Resample: 1/1 - Patch: 1/1                         
+╭──────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                    │ Value                                                                                     │
+├──────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┤
+│ patch_type               │ diff                                                                                      │
+│ patch_name               │ two_subtract_comparators                                                                  │
+│ patch_description        │ Replace the 3-torch NOR network with y = (a - b) | (b - a). Two subtract comparators (sE, │
+│                          │ sW) face the same lamp, so the lamp itself does the OR, with no merge wire. Each          │
+│                          │ comparator's rear input is its own lever's signal. Its side input is the other lever's    │
+│                          │ signal, lifted back to 15 by a repeater (r1S, r1N) so that a=b=1 gives exactly 0.         │
+│                          │ The seed has 20 wires and 3 torches. This layout has 8 wires, 2 sandstone blocks, 2       │
+│                          │ comparators and 2 repeaters. Floor blocks are counted under wires, levers, comparators    │
+│                          │ and repeaters, so fewer wires save twice.                                                 │
+│                          │ I ran this layout through the repo's local gate (`make verify`). It returned ACCEPT: SAT  │
+│                          │ proof, LRAT certificate, Lean proof, and cosimulation on both engines. It reports blocks  │
+│                          │ = 31, down from the seed's 51.                                                            │
+│ num_applied              │ 1                                                                                         │
+│ api_costs                │ $0.5107                                                                                   │
+│ error_attempt            │ None                                                                                      │
+│ system_prompt_id         │ None                                                                                      │
+│ model_name               │ headless/claude@claude-sonnet-5-5                                                         │
+│ headless_work_dir        │ <scratch> │
+│                          │ be8162/scra...                                                                            │
+│ diff_summary             │ added: 0; deleted: 1; modified: 7;                                                        │
+╰──────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────╯
+2026-09-30 13:22:39 - shinka.core.async_runner - INFO - Getting code embedding for generation 3...
+2026-09-30 13:22:39 - shinka.core.async_runner - INFO - Code embedding completed for generation 3 (cost: $0.0000)
+2026-09-30 13:22:39 - shinka.launch.local - INFO - Submitted local process with PID: 87587
+2026-09-30 13:22:39 - shinka.launch.local - INFO - Launched local command: <scratch> <repo>/tools/shinka_redstone/evaluate.py --program_path <scratch> --results_dir <scratch>
+2026-09-30 13:22:39 - shinka.core.async_runner - INFO - Proposal → Eval: gen 3 submitted for eval (cost: $0.5107, total: $0.9550). Running jobs: 1/2, Proposals: 1/1
+2026-09-30 13:22:39 - shinka.core.async_runner - INFO - Starting 1 new proposals. Pipeline: 1/2 (running_jobs=1, active_proposals=0/1), Remaining completed work: 96 (completed=3/100, next_generation=4)
+2026-09-30 13:22:39 - shinka.core.async_runner - INFO - Started proposal task for generation 4 (cost: $0.9550)
+2026-09-30 13:22:39 - shinka.core.async_runner - INFO - Generating proposal for generation 4
+2026-09-30 13:22:39 - shinka.database.parents - INFO - Island 0 => Probabilities: [1.0]
+2026-09-30 13:22:39 - shinka.database.parents - INFO - Island 0 => Scores: [1.0]
+2026-09-30 13:22:39 - shinka.database.parents - INFO - Sampled parent 3fb20843-0e53-4aa3-a849-444b7e00c739 (Gen: 0, Score: 1.0000, Children: 2, Island: 0)
+              Parent & Context Sampling Summary - Gen 4 | Total Cost: $0.44 (Novelty: 1/1, Resample: 1/1)               
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  0   │   I-0   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 13:22:39 - shinka.core.async_runner - INFO - Generated patch type: diff
+2026-09-30 13:22:39 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 13:22:39 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 13:22:43 - shinka.core.async_runner - INFO - ✅ Job ProcessWithLogging(PID: 87587) completed (gen 3) after 281.8s
+2026-09-30 13:22:44 - shinka.core.async_runner - INFO - 🔄 Processing 1 completed jobs: gens [3] (cost: $0.9550)
+2026-09-30 13:22:44 - shinka.core.async_runner - INFO - 🔄 SAFE PROCESSING: Starting job ProcessWithLogging(PID: 87587) (gen 3)
+2026-09-30 13:22:44 - shinka.launch.local - INFO - Monitoring local process with PID: 87587...
+2026-09-30 13:22:44 - shinka.launch.local - INFO - Process 87587 completed with return code: 0
+2026-09-30 13:22:44 - shinka.core.async_runner - INFO - 📂 RESULTS: Got results for ProcessWithLogging(PID: 87587): True
+2026-09-30 13:22:44 - shinka.core.async_runner - INFO - ✅ VALID RESULTS: ProcessWithLogging(PID: 87587) has valid results - correct=True, score=1.6451612903225807
+2026-09-30 13:22:44 - shinka.core.async_runner - INFO - 💾 DB ADD: Adding program to database for ProcessWithLogging(PID: 87587) (gen 3)...
+2026-09-30 13:22:44 - shinka.database.dbase - INFO - Program 4edc21f5-66ed-4088-b4fb-d61233e5c39d added to DB - score: 1.6451612903225807.
+2026-09-30 13:22:44 - shinka.core.async_runner - INFO - ✅ DB SUCCESS: Program 4edc21f5-66ed-4088-b4fb-d61233e5c39d successfully added to database for ProcessWithLogging(PID: 87587) (gen 3)
+2026-09-30 13:22:44 - shinka.database.dbase - INFO - New best program: 4edc21f5-66ed-4088-b4fb-d61233e5c39d (gen: 0 → 3, score: 1.0000 → 1.6452, island: 0 → 1)
+                                 Program Evaluation Summary - Gen 3 | Total Cost: $0.96                                 
+╭─────────────┬─────────┬───────────────┬─────────┬─────────────────────────────────┬────────┬────────┬─────────┬──────╮
+│  GenID: 3   │ Island  │    Status     │   Score │ Patch Name                      │ Type   │ Compl… │    Cost │ Time │
+├─────────────┼─────────┼───────────────┼─────────┼─────────────────────────────────┼────────┼────────┼─────────┼──────┤
+│ Best: 1.645 │   I-1   │   ✓ Correct   │   1.645 │ two_subtract_comparators        │ diff   │    0.1 │  $0.511 │ 4.7s │
+╰─────────────┴─────────┴───────────────┴─────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────╯
+                                            FixedSampler (fixed prior probs)                                            
+╭──────────────────────────────────────────────────────────┬──────┬────────────────────┬───────────────┬───────────────╮
+│ arm                                                      │    n │           tot_cost │          base │          prob │
+├──────────────────────────────────────────────────────────┼──────┼────────────────────┼───────────────┼───────────────┤
+│ claude@claude-sonnet-5-5                                 │    3 │             0.9550 │        1.0000 │        1.0000 │
+╰──────────────────────────────────────────────────────────┴──────┴────────────────────┴───────────────┴───────────────╯
+2026-09-30 13:22:44 - shinka.core.async_runner - INFO - New best program found: gen 3, id 4edc21... Copied to <scratch>
+2026-09-30 13:22:44 - shinka.core.async_runner - INFO - ✅ JOB COMPLETE: Finished processing ProcessWithLogging(PID: 87587) - program 4edc21f5-66ed-4088-b4fb-d61233e5c39d added (gen 3)
+2026-09-30 13:22:44 - shinka.core.async_runner - INFO - ✅ Successfully processed 1/1 jobs
+2026-09-30 13:22:44 - shinka.core.async_runner - INFO - ✅ Completed generations updated: 3 -> 4 (cost: $0.9550)
+2026-09-30 13:22:44 - shinka.core.async_runner - INFO - Proposal target=2 (sampling_ewma=1136.78s, evaluation_ewma=1.49s, timing_samples=3, active_proposals=1, running_jobs=0)
+2026-09-30 13:25:16 - shinka.llm.llm - INFO - ==> QUERY: API cost: $0.1885
+2026-09-30 13:25:16 - shinka.core.async_runner - INFO - Applying patch with language: python
+2026-09-30 13:25:16 - shinka.core.async_runner - INFO - Patch type for application: diff
+                         Patch Metadata - Gen 4/100 - Novelty: 1/1 - Resample: 1/1 - Patch: 1/1                         
+╭──────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                    │ Value                                                                                     │
+├──────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┤
+│ patch_type               │ diff                                                                                      │
+│ patch_name               │ two_subtract_comparators                                                                  │
+│ patch_description        │ I replaced the three-torch NOR network with two subtract comparators: y = (a-b) | (b-a).  │
+│                          │ I have not run this layout through the verifier, so it is untested.                       │
+│                          │ Each subtract comparator outputs rear minus side, so with levers at 15 it yields a&!b or  │
+│                          │ b&!a. Levers can feed comparator inputs directly, which removes the sandstone, the        │
+│                          │ torches and the long input wires.                                                         │
+│                          │ I placed lever a at (2,1) and lever b at (3,0), diagonal to each other. The only two      │
+│                          │ cells adjacent to both levers are (3,1) and (2,0):                                        │
+│                          │ - sE at (3,1) faces E. Its rear (west) is lever a and its side (north) is lever b, so it  │
+│                          │ outputs a-b.                                                                              │
+│                          │ - sW at (2,0) faces W. Its rear (east) is lever b and its side (south) is lever a, so it  │
+│                          │ outputs b-a.                                                                              │
+│                          │ The two outputs sit on opposite sides of this cluster, so I merge them at the lamp with   │
+│                          │ two wire branches that each end in a straight wire pointing into the lamp:                │
+│                          │ - East branch: (4,1), (4,2), (4,3), (3,3).                                                │
+│                          │ - West branch: (1,0), (0,0), (0,1), (0,2), (0,3), (1,3).                                  │
+│                          │ The wires are routed so that none touches a lever. Otherwise the lever would leak its own │
+│                          │ signal into the output. The longest chain is 6 wires, which is well under 15.             │
+│                          │ The layout has 15 non-air tokens (2 levers, 2 comparators, 10 wires, 1 lamp) in a 5x4     │
+│                          │ footprint, against 29 tokens in the seed.                                                 │
+│ num_applied              │ 1                                                                                         │
+│ api_costs                │ $0.1885                                                                                   │
+│ error_attempt            │ None                                                                                      │
+│ system_prompt_id         │ None                                                                                      │
+│ model_name               │ headless/claude@claude-sonnet-5-5                                                         │
+│ headless_work_dir        │ <scratch> │
+│                          │ be8162/scra...                                                                            │
+│ diff_summary             │ added: 0; deleted: 2; modified: 5;                                                        │
+╰──────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────╯
+2026-09-30 13:25:16 - shinka.core.async_runner - INFO - Getting code embedding for generation 4...
+2026-09-30 13:25:16 - shinka.core.async_runner - INFO - Code embedding completed for generation 4 (cost: $0.0000)
+2026-09-30 13:25:16 - shinka.launch.local - INFO - Submitted local process with PID: 52320
+2026-09-30 13:25:16 - shinka.launch.local - INFO - Launched local command: <scratch> <repo>/tools/shinka_redstone/evaluate.py --program_path <scratch> --results_dir <scratch>
+2026-09-30 13:25:16 - shinka.core.async_runner - INFO - Proposal → Eval: gen 4 submitted for eval (cost: $0.1885, total: $1.1435). Running jobs: 1/2, Proposals: 1/1
+2026-09-30 13:25:16 - shinka.core.async_runner - INFO - Starting 1 new proposals. Pipeline: 1/2 (running_jobs=1, active_proposals=0/1), Remaining completed work: 95 (completed=4/100, next_generation=5)
+2026-09-30 13:25:16 - shinka.core.async_runner - INFO - Started proposal task for generation 5 (cost: $1.1435)
+2026-09-30 13:25:16 - shinka.core.async_runner - INFO - Generating proposal for generation 5
+2026-09-30 13:25:16 - shinka.database.parents - INFO - Island 0 => Probabilities: [1.0]
+2026-09-30 13:25:16 - shinka.database.parents - INFO - Island 0 => Scores: [1.0]
+2026-09-30 13:25:16 - shinka.database.parents - INFO - Sampled parent 3fb20843-0e53-4aa3-a849-444b7e00c739 (Gen: 0, Score: 1.0000, Children: 2, Island: 0)
+              Parent & Context Sampling Summary - Gen 5 | Total Cost: $0.96 (Novelty: 1/1, Resample: 1/1)               
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  0   │   I-0   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 13:25:16 - shinka.core.async_runner - INFO - Generated patch type: full
+2026-09-30 13:25:16 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 13:25:16 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 13:25:17 - shinka.core.async_runner - INFO - ✅ Job ProcessWithLogging(PID: 52320) completed (gen 4) after 158.4s
+2026-09-30 13:25:17 - shinka.core.async_runner - INFO - 🔄 Processing 1 completed jobs: gens [4] (cost: $1.1435)
+2026-09-30 13:25:17 - shinka.core.async_runner - INFO - 🔄 SAFE PROCESSING: Starting job ProcessWithLogging(PID: 52320) (gen 4)
+2026-09-30 13:25:17 - shinka.launch.local - INFO - Monitoring local process with PID: 52320...
+2026-09-30 13:25:17 - shinka.launch.local - INFO - Process 52320 completed with return code: 0
+2026-09-30 13:25:17 - shinka.core.async_runner - INFO - 📂 RESULTS: Got results for ProcessWithLogging(PID: 52320): True
+2026-09-30 13:25:17 - shinka.core.async_runner - INFO - ✅ VALID RESULTS: ProcessWithLogging(PID: 52320) has valid results - correct=False, score=0.0
+2026-09-30 13:25:17 - shinka.core.async_runner - INFO - 💾 DB ADD: Adding program to database for ProcessWithLogging(PID: 52320) (gen 4)...
+2026-09-30 13:25:17 - shinka.database.dbase - INFO - Program 20ee4add-3635-488b-a05b-129de3a4021a added to DB - score: 0.0.
+2026-09-30 13:25:17 - shinka.core.async_runner - INFO - ✅ DB SUCCESS: Program 20ee4add-3635-488b-a05b-129de3a4021a successfully added to database for ProcessWithLogging(PID: 52320) (gen 4)
+                                 Program Evaluation Summary - Gen 4 | Total Cost: $1.14                                 
+╭─────────────┬─────────┬───────────────┬─────────┬─────────────────────────────────┬────────┬────────┬─────────┬──────╮
+│  GenID: 4   │ Island  │    Status     │   Score │ Patch Name                      │ Type   │ Compl… │    Cost │ Time │
+├─────────────┼─────────┼───────────────┼─────────┼─────────────────────────────────┼────────┼────────┼─────────┼──────┤
+│ Best: 1.645 │   I-0   │  ✗ Incorrect  │   0.000 │ two_subtract_comparators        │ diff   │    0.1 │  $0.188 │ 1.6s │
+╰─────────────┴─────────┴───────────────┴─────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────╯
+                                            FixedSampler (fixed prior probs)                                            
+╭──────────────────────────────────────────────────────────┬──────┬────────────────────┬───────────────┬───────────────╮
+│ arm                                                      │    n │           tot_cost │          base │          prob │
+├──────────────────────────────────────────────────────────┼──────┼────────────────────┼───────────────┼───────────────┤
+│ claude@claude-sonnet-5-5                                 │    4 │             1.1435 │        1.0000 │        1.0000 │
+╰──────────────────────────────────────────────────────────┴──────┴────────────────────┴───────────────┴───────────────╯
+2026-09-30 13:25:17 - shinka.core.async_runner - INFO - ✅ JOB COMPLETE: Finished processing ProcessWithLogging(PID: 52320) - program 20ee4add-3635-488b-a05b-129de3a4021a added (gen 4)
+2026-09-30 13:25:17 - shinka.core.async_runner - INFO - ✅ Successfully processed 1/1 jobs
+2026-09-30 13:25:17 - shinka.core.async_runner - INFO - ✅ Completed generations updated: 4 -> 5 (cost: $1.1435)
+2026-09-30 13:25:17 - shinka.core.async_runner - INFO - Proposal target=2 (sampling_ewma=842.80s, evaluation_ewma=1.52s, timing_samples=4, active_proposals=1, running_jobs=0)
+2026-09-30 13:33:22 - shinka.llm.llm - INFO - 1/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 13:43:23 - shinka.llm.llm - INFO - 2/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 13:53:24 - shinka.llm.llm - INFO - 3/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 13:53:24 - shinka.core.async_runner - WARNING - Failed to generate proposal for generation 5 after all attempts
+2026-09-30 13:53:28 - shinka.core.async_runner - WARNING - 🚨 STUCK SYSTEM DETECTED (#1/3): No progress for 1691.0s. running_eval_jobs=0, running_proposal_jobs=0, should_stop=False, pending_work=95 (target=100, completed=5)
+2026-09-30 13:53:28 - shinka.core.async_runner - INFO - 🔧 ATTEMPTING RECOVERY: Force-starting proposal generation...
+2026-09-30 13:53:28 - shinka.core.async_runner - INFO - Started proposal task for generation 6 (cost: $1.1435)
+2026-09-30 13:53:28 - shinka.core.async_runner - INFO - ✅ Recovery attempt: Started 1 proposal(s)
+2026-09-30 13:53:28 - shinka.core.async_runner - INFO - Generating proposal for generation 6
+2026-09-30 13:53:28 - shinka.database.parents - INFO - Island 1 => Probabilities: [2.2699449604533495e-05, 0.9999773005503955]
+2026-09-30 13:53:28 - shinka.database.parents - INFO - Island 1 => Scores: [1.0, 1.6451612903225807]
+2026-09-30 13:53:28 - shinka.database.parents - INFO - Sampled parent 4edc21f5-66ed-4088-b4fb-d61233e5c39d (Gen: 3, Score: 1.6452, Children: 0, Island: 1)
+2026-09-30 13:53:28 - shinka.database.inspirations - INFO - Sampled 1 archive inspirations: ['6786dbd4-7a59-4d60-b198-818fa92fe281 (Gen: 0, Score: 1.0000, Island: 1)']
+              Parent & Context Sampling Summary - Gen 6 | Total Cost: $1.14 (Novelty: 1/1, Resample: 1/1)               
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  3   │   I-1   │   ✓   │    1.645 │ two_subtract_comparators        │ diff   │    0.1 │  $0.511 │ 4.7s │
+│ Archive-1   │  0   │   I-1   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 13:53:28 - shinka.database.inspirations - INFO - Built context: 1 programs (ascending, scores: ['1.0000'])
+2026-09-30 13:53:28 - shinka.core.async_runner - INFO - Generated patch type: full
+2026-09-30 13:53:28 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 13:53:28 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 14:03:25 - shinka.llm.llm - INFO - 1/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 14:13:27 - shinka.llm.llm - INFO - 2/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 14:23:28 - shinka.llm.llm - INFO - 3/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 14:23:28 - shinka.core.async_runner - WARNING - Failed to generate proposal for generation 6 after all attempts
+2026-09-30 14:23:30 - shinka.core.async_runner - WARNING - 🚨 STUCK SYSTEM DETECTED (#2/3): No progress for 1802.1s. running_eval_jobs=0, running_proposal_jobs=0, should_stop=False, pending_work=95 (target=100, completed=5)
+2026-09-30 14:23:30 - shinka.core.async_runner - INFO - 🔧 ATTEMPTING RECOVERY: Force-starting proposal generation...
+2026-09-30 14:23:30 - shinka.core.async_runner - INFO - Started proposal task for generation 7 (cost: $1.1435)
+2026-09-30 14:23:30 - shinka.core.async_runner - INFO - ✅ Recovery attempt: Started 1 proposal(s)
+2026-09-30 14:23:30 - shinka.core.async_runner - INFO - Generating proposal for generation 7
+2026-09-30 14:23:30 - shinka.database.parents - INFO - Island 1 => Probabilities: [2.2699449604533495e-05, 0.9999773005503955]
+2026-09-30 14:23:30 - shinka.database.parents - INFO - Island 1 => Scores: [1.0, 1.6451612903225807]
+2026-09-30 14:23:30 - shinka.database.parents - INFO - Sampled parent 4edc21f5-66ed-4088-b4fb-d61233e5c39d (Gen: 3, Score: 1.6452, Children: 0, Island: 1)
+2026-09-30 14:23:30 - shinka.database.inspirations - INFO - Sampled 1 archive inspirations: ['6786dbd4-7a59-4d60-b198-818fa92fe281 (Gen: 0, Score: 1.0000, Island: 1)']
+              Parent & Context Sampling Summary - Gen 7 | Total Cost: $1.14 (Novelty: 1/1, Resample: 1/1)               
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  3   │   I-1   │   ✓   │    1.645 │ two_subtract_comparators        │ diff   │    0.1 │  $0.511 │ 4.7s │
+│ Archive-1   │  0   │   I-1   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 14:23:30 - shinka.database.inspirations - INFO - Built context: 1 programs (ascending, scores: ['1.0000'])
+2026-09-30 14:23:30 - shinka.core.async_runner - INFO - Generated patch type: diff
+2026-09-30 14:23:30 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 14:23:30 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 14:33:30 - shinka.llm.llm - INFO - 1/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 14:43:32 - shinka.llm.llm - INFO - 2/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 14:47:10 - shinka.llm.llm - INFO - ==> QUERY: API cost: $0.2543
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - Applying patch with language: python
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - Patch type for application: diff
+                         Patch Metadata - Gen 7/100 - Novelty: 1/1 - Resample: 1/1 - Patch: 1/1                         
+╭──────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                    │ Value                                                                                     │
+├──────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┤
+│ patch_type               │ diff                                                                                      │
+│ patch_name               │ crossfeed_pinwheel_xor                                                                    │
+│ patch_description        │ The current circuit is y = (a-b) | (b-a), built from two subtract comparators that face   │
+│                          │ one lamp. Most of its 17 non-air tokens are wire and sandstone spent routing each lever   │
+│                          │ around the board to the far comparator's side input. Each route goes wire, sandstone,     │
+│                          │ repeater, so it costs 5 tokens for 2 useful ones.                                         │
+│                          │ Proposed compact layout, which puts the two comparators in a straight line with the lamp  │
+│                          │ between them:                                                                             │
+│                          │ - X = sE at (1,0) has lever a directly behind it (the rear input, as in the current       │
+│                          │ circuit). Y = sW at (3,0) has lever b directly behind it.                                 │
+│                          │ - Y's north side input must carry a at full strength 15. It is fed by a short row above:  │
+│                          │ lever a → wire → wire → r1E → wire. The repeater restores the signal to 15, and the last  │
+│                          │ wire touches Y's north side. Wires are only used where a straight wire points into the    │
+│                          │ next element, so no bent-corner rule applies.                                             │
+│                          │ - The same structure rotated 180° carries b to X's south side, using the row below.       │
+│                          │ - The wire at (1,-1) also touches X's north side, but it carries at most 14. X computes   │
+│                          │ 15 - max(14, b). With a alone this is 1, so the lamp lights. With a and b both on, b      │
+│                          │ arrives at 15 through the repeater, so X is 0. The mirrored wire at (3,1) behaves the     │
+│                          │ same way for Y.                                                                           │
+│                          │ Truth table:                                                                              │
+│                          │ - a=1, b=0: X = 1, Y = 0, so y = 1.                                                       │
+│                          │ - a=0, b=1: X = 0, Y = 1, so y = 1.                                                       │
+│                          │ - a=1, b=1: X = 0, Y = 0, so y = 0.                                                       │
+│                          │ - a=0, b=0: y = 0.                                                                        │
+│                          │ This drops the two sandstone blocks, two wires and a large stretch of empty floor. It     │
+│                          │ uses 13 tokens in a 5x3 grid, against 17 tokens in a 6x5 grid now. The main risk is that  │
+│                          │ a comparator may not read a side input from wire. I could not check that here, so the     │
+│                          │ formal gate will decide it.                                                               │
+│ num_applied              │ 1                                                                                         │
+│ api_costs                │ $0.2543                                                                                   │
+│ error_attempt            │ None                                                                                      │
+│ system_prompt_id         │ None                                                                                      │
+│ model_name               │ headless/claude@claude-sonnet-5-5                                                         │
+│ headless_work_dir        │ <scratch> │
+│                          │ be8162/scra...                                                                            │
+│ diff_summary             │ added: 0; deleted: 2; modified: 5;                                                        │
+╰──────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────╯
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - Getting code embedding for generation 7...
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - Code embedding completed for generation 7 (cost: $0.0000)
+2026-09-30 14:47:10 - shinka.launch.local - INFO - Submitted local process with PID: 21952
+2026-09-30 14:47:10 - shinka.launch.local - INFO - Launched local command: <scratch> <repo>/tools/shinka_redstone/evaluate.py --program_path <scratch> --results_dir <scratch>
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - Proposal → Eval: gen 7 submitted for eval (cost: $0.2543, total: $1.3978). Running jobs: 1/2, Proposals: 1/1
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - Starting 1 new proposals. Pipeline: 1/2 (running_jobs=1, active_proposals=0/1), Remaining completed work: 94 (completed=5/100, next_generation=8)
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - Started proposal task for generation 8 (cost: $1.3978)
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - ✅ Progress detected, resetting stuck detection count (was 2)
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - Generating proposal for generation 8
+2026-09-30 14:47:10 - shinka.launch.scheduler - WARNING - Process 21952 exceeded timeout of 00:10:00. Killing. => Gen. 7
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - ✅ Job ProcessWithLogging(PID: 21952) completed (gen 7) after 1420.1s
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - 🔄 Processing 1 completed jobs: gens [7] (cost: $1.3978)
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - 🔄 SAFE PROCESSING: Starting job ProcessWithLogging(PID: 21952) (gen 7)
+2026-09-30 14:47:10 - shinka.launch.local - INFO - Monitoring local process with PID: 21952...
+2026-09-30 14:47:10 - shinka.launch.local - INFO - Process 21952 completed with return code: -9
+2026-09-30 14:47:10 - shinka.utils.general - WARNING - Metrics file not found at <scratch>
+2026-09-30 14:47:10 - shinka.database.parents - INFO - Island 0 => Probabilities: [1.0]
+2026-09-30 14:47:10 - shinka.database.parents - INFO - Island 0 => Scores: [1.0]
+2026-09-30 14:47:10 - shinka.database.parents - INFO - Sampled parent 3fb20843-0e53-4aa3-a849-444b7e00c739 (Gen: 0, Score: 1.0000, Children: 3, Island: 0)
+              Parent & Context Sampling Summary - Gen 8 | Total Cost: $1.14 (Novelty: 1/1, Resample: 1/1)               
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  0   │   I-0   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - Generated patch type: diff
+2026-09-30 14:47:10 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 14:47:10 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - 📂 RESULTS: Got results for ProcessWithLogging(PID: 21952): True
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - ✅ VALID RESULTS: ProcessWithLogging(PID: 21952) has valid results - correct=False, score=0.0
+2026-09-30 14:47:10 - shinka.core.async_runner - INFO - 💾 DB ADD: Adding program to database for ProcessWithLogging(PID: 21952) (gen 7)...
+2026-09-30 14:47:11 - shinka.database.dbase - INFO - Program 446dcd51-2b76-4436-aa7d-b0fe9097d2c2 added to DB - score: 0.0.
+2026-09-30 14:47:11 - shinka.core.async_runner - INFO - ✅ DB SUCCESS: Program 446dcd51-2b76-4436-aa7d-b0fe9097d2c2 successfully added to database for ProcessWithLogging(PID: 21952) (gen 7)
+                                 Program Evaluation Summary - Gen 7 | Total Cost: $1.40                                 
+╭─────────────┬─────────┬───────────────┬─────────┬─────────────────────────────────┬────────┬────────┬─────────┬──────╮
+│  GenID: 7   │ Island  │    Status     │   Score │ Patch Name                      │ Type   │ Compl… │    Cost │ Time │
+├─────────────┼─────────┼───────────────┼─────────┼─────────────────────────────────┼────────┼────────┼─────────┼──────┤
+│ Best: 1.645 │   I-1   │  ✗ Incorrect  │   0.000 │ crossfeed_pinwheel_xor          │ diff   │    0.1 │  $0.254 │ 0.1s │
+╰─────────────┴─────────┴───────────────┴─────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────╯
+                                            FixedSampler (fixed prior probs)                                            
+╭──────────────────────────────────────────────────────────┬──────┬────────────────────┬───────────────┬───────────────╮
+│ arm                                                      │    n │           tot_cost │          base │          prob │
+├──────────────────────────────────────────────────────────┼──────┼────────────────────┼───────────────┼───────────────┤
+│ claude@claude-sonnet-5-5                                 │    5 │             1.3978 │        1.0000 │        1.0000 │
+╰──────────────────────────────────────────────────────────┴──────┴────────────────────┴───────────────┴───────────────╯
+2026-09-30 14:47:11 - shinka.core.async_runner - INFO - ✅ JOB COMPLETE: Finished processing ProcessWithLogging(PID: 21952) - program 446dcd51-2b76-4436-aa7d-b0fe9097d2c2 added (gen 7)
+2026-09-30 14:47:11 - shinka.core.async_runner - INFO - ✅ Successfully processed 1/1 jobs
+2026-09-30 14:47:11 - shinka.core.async_runner - INFO - ✅ Completed generations updated: 5 -> 6 (cost: $1.3978)
+2026-09-30 14:47:11 - shinka.core.async_runner - INFO - Proposal target=2 (sampling_ewma=1015.95s, evaluation_ewma=1.11s, timing_samples=5, active_proposals=1, running_jobs=0)
+2026-09-30 14:53:25 - shinka.llm.llm - INFO - 1/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 15:01:34 - shinka.llm.llm - INFO - 2/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 15:10:14 - shinka.llm.llm - INFO - 3/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 15:10:14 - shinka.core.async_runner - WARNING - Failed to generate proposal for generation 8 after all attempts
+2026-09-30 15:10:17 - shinka.core.async_runner - WARNING - 🚨 STUCK SYSTEM DETECTED (#1/3): No progress for 1386.4s. running_eval_jobs=0, running_proposal_jobs=0, should_stop=False, pending_work=94 (target=100, completed=6)
+2026-09-30 15:10:17 - shinka.core.async_runner - INFO - 🔧 ATTEMPTING RECOVERY: Force-starting proposal generation...
+2026-09-30 15:10:17 - shinka.core.async_runner - INFO - Started proposal task for generation 9 (cost: $1.3978)
+2026-09-30 15:10:17 - shinka.core.async_runner - INFO - ✅ Recovery attempt: Started 1 proposal(s)
+2026-09-30 15:10:17 - shinka.core.async_runner - INFO - Generating proposal for generation 9
+2026-09-30 15:10:17 - shinka.database.parents - INFO - Island 1 => Probabilities: [4.539786870243423e-05, 0.9999546021312976]
+2026-09-30 15:10:17 - shinka.database.parents - INFO - Island 1 => Scores: [1.0, 1.6451612903225807]
+2026-09-30 15:10:17 - shinka.database.parents - INFO - Sampled parent 4edc21f5-66ed-4088-b4fb-d61233e5c39d (Gen: 3, Score: 1.6452, Children: 1, Island: 1)
+2026-09-30 15:10:17 - shinka.database.inspirations - INFO - Sampled 1 archive inspirations: ['6786dbd4-7a59-4d60-b198-818fa92fe281 (Gen: 0, Score: 1.0000, Island: 1)']
+              Parent & Context Sampling Summary - Gen 9 | Total Cost: $1.40 (Novelty: 1/1, Resample: 1/1)               
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  3   │   I-1   │   ✓   │    1.645 │ two_subtract_comparators        │ diff   │    0.1 │  $0.511 │ 4.7s │
+│ Archive-1   │  0   │   I-1   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 15:10:17 - shinka.database.inspirations - INFO - Built context: 1 programs (ascending, scores: ['1.0000'])
+2026-09-30 15:10:17 - shinka.core.async_runner - INFO - Generated patch type: full
+2026-09-30 15:10:17 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 15:10:17 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 15:19:37 - shinka.llm.llm - INFO - 1/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 15:25:08 - shinka.llm.llm - INFO - 2/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 15:33:38 - shinka.llm.llm - INFO - 3/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 15:33:38 - shinka.core.async_runner - WARNING - Failed to generate proposal for generation 9 after all attempts
+2026-09-30 15:33:38 - shinka.core.async_runner - WARNING - 🚨 STUCK SYSTEM DETECTED (#2/3): No progress for 1401.3s. running_eval_jobs=0, running_proposal_jobs=0, should_stop=False, pending_work=94 (target=100, completed=6)
+2026-09-30 15:33:38 - shinka.core.async_runner - INFO - 🔧 ATTEMPTING RECOVERY: Force-starting proposal generation...
+2026-09-30 15:33:38 - shinka.core.async_runner - INFO - Started proposal task for generation 10 (cost: $1.3978)
+2026-09-30 15:33:38 - shinka.core.async_runner - INFO - ✅ Recovery attempt: Started 1 proposal(s)
+2026-09-30 15:33:38 - shinka.core.async_runner - INFO - Generating proposal for generation 10
+2026-09-30 15:33:38 - shinka.database.parents - INFO - Island 1 => Probabilities: [4.539786870243423e-05, 0.9999546021312976]
+2026-09-30 15:33:38 - shinka.database.parents - INFO - Island 1 => Scores: [1.0, 1.6451612903225807]
+2026-09-30 15:33:38 - shinka.database.parents - INFO - Sampled parent 4edc21f5-66ed-4088-b4fb-d61233e5c39d (Gen: 3, Score: 1.6452, Children: 1, Island: 1)
+2026-09-30 15:33:38 - shinka.database.inspirations - INFO - Sampled 1 archive inspirations: ['6786dbd4-7a59-4d60-b198-818fa92fe281 (Gen: 0, Score: 1.0000, Island: 1)']
+              Parent & Context Sampling Summary - Gen 10 | Total Cost: $1.40 (Novelty: 1/1, Resample: 1/1)              
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  3   │   I-1   │   ✓   │    1.645 │ two_subtract_comparators        │ diff   │    0.1 │  $0.511 │ 4.7s │
+│ Archive-1   │  0   │   I-1   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 15:33:38 - shinka.database.inspirations - INFO - Built context: 1 programs (ascending, scores: ['1.0000'])
+2026-09-30 15:33:38 - shinka.core.async_runner - INFO - Generated patch type: full
+2026-09-30 15:33:38 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 15:33:38 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 15:43:39 - shinka.llm.llm - INFO - 1/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 15:53:40 - shinka.llm.llm - INFO - 2/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 16:03:41 - shinka.llm.llm - INFO - 3/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 16:03:41 - shinka.core.async_runner - WARNING - Failed to generate proposal for generation 10 after all attempts
+2026-09-30 16:03:45 - shinka.core.async_runner - WARNING - 🚨 STUCK SYSTEM DETECTED (#3/3): No progress for 1806.5s. running_eval_jobs=0, running_proposal_jobs=0, should_stop=False, pending_work=94 (target=100, completed=6)
+2026-09-30 16:03:45 - shinka.core.async_runner - ERROR - ❌ SYSTEM PERMANENTLY STUCK: Exceeded max stuck detections (3). Stopping evolution to prevent infinite loop.
+2026-09-30 16:03:45 - shinka.core.async_runner - ERROR -    Final state: completed_gens=6, target_gens=100, next_to_submit=11
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - 🔄 Performing final embedding recomputation and meta summary...
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Job monitor task exited
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - 🏁 All final operations completed, proceeding to cleanup...
+2026-09-30 16:03:45 - shinka.database.async_dbase - INFO - 🔧 Closing async database with monitoring...
+2026-09-30 16:03:45 - shinka.database.async_dbase - INFO - Async database closed
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - ================================================================================
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - ASYNC EVOLUTION COMPLETED
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - ================================================================================
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Target generations: 100
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Stored programs: 6
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Generations without program (proposal generation exhausted retries): 5
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Generation IDs without program after proposal retries: [5, 6, 8, 9, 10]
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Total proposals generated: 10
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Total API cost: $1.3978
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Total runtime: 13656.63 seconds
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Average time per proposal: 1365.66 seconds
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - ----------------------------------------
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - FINAL OPERATIONS STATUS:
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - PCA/Embedding recomputation: SKIPPED (no embedding client)
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Meta summary generation: SKIPPED (no meta summarizer)
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - ----------------------------------------
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - ----------------------------------------
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - TIMING BOTTLENECK SUMMARY:
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Programs analyzed: 5 (generation > 0 with persisted metadata)
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Sampling: mean=1112.44s median=981.83s p90=2726.45s max=2726.45s (n=5)
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Evaluation: mean=1.33s median=0.15s p90=4.73s max=4.73s (n=5)
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Eval->Postprocess Wait: mean=0.00s median=0.00s p90=0.00s max=0.00s (n=5)
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Postprocess Hot Path: mean=0.03s median=0.02s p90=0.06s max=0.06s (n=5)
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Postprocess->Apply Wait: mean=0.00s median=0.00s p90=0.00s max=0.00s (n=5)
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Side-Effect Apply: mean=0.02s median=0.02s p90=0.03s max=0.03s (n=5)
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Pipeline Unaccounted: mean=0.00s median=0.00s p90=0.00s max=0.00s (n=5)
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - End-to-End w/ Side Effects: mean=1113.82s median=981.99s p90=2726.59s max=2726.59s (n=5)
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Top Eval->Postprocess Waits: gen 1=0.0s, gen 7=0.0s, gen 4=0.0s, gen 3=0.0s, gen 2=0.0s
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Top Postprocess->Apply Waits: gen 1=0.0s, gen 2=0.0s, gen 4=0.0s, gen 7=0.0s, gen 3=0.0s
+2026-09-30 16:03:45 - shinka.core.async_runner - INFO - Top Side-Effect Apply Durations: gen 7=0.0s, gen 1=0.0s, gen 3=0.0s, gen 2=0.0s, gen 4=0.0s
+        Program Database Summary                       Best Program              
+╭──────────────────────┬───────────────╮ ╭────────────────┬─────────────────────╮
+│ Metric               │ Value         │ │ Attribute      │ Value               │
+├──────────────────────┼───────────────┤ ├────────────────┼─────────────────────┤
+│ Overall Best Score   │ 1.65          │ │ ID             │ 4edc21f5...         │
+│ Total Programs       │ 7 / 100       │ │ Generation     │ 3                   │
+│ Correct Programs     │ 3 / 7 (43%)   │ │ Complexity     │ 0.10                │
+│ Archived Programs    │ 3 / 10 (30%)  │ │ Embedding[0]   │ N/A                 │
+│ Island Populations   │ I0: 4 | I1: 3 │ │ Metric: Score  │ 1.65                │
+│ Migration Policy     │ 10G, 0%(E)    │ │ Timestamp      │ 2026-09-30 13:22:44 │
+╰──────────────────────┴───────────────╯ ╰────────────────┴─────────────────────╯
+          Cost & Stats Summary                                                   
+╭─────────────────────────┬────────────╮                                         
+│ Metric                  │ Value      │                                         
+├─────────────────────────┼────────────┤                                         
+│ Total API Cost          │ $1.40      │                                         
+│ Total Embedding Cost    │ $0.00      │                                         
+│ Total Novelty Cost      │ $0.00      │                                         
+│ Total Meta Cost         │ $0.00      │                                         
+│ Total Combined Cost     │ $1.40      │                                         
+│ Total Compute           │ 0h 0m 15s  │                                         
+╰─────────────────────────┴────────────╯                                         
+                                            Top 10 Best Performing Programs                                             
+╭──────┬──────┬────┬────────┬──────────┬────────────────────────────────┬────────┬────────┬────────┬───────────────────╮
+│ Rank │ Gen  │ ✓… │  Score │ Complex… │ Patch Name                     │ Type   │ Island │ Child… │ Timestamp         │
+├──────┼──────┼────┼────────┼──────────┼────────────────────────────────┼────────┼────────┼────────┼───────────────────┤
+│  #1  │  3   │ ✓  │  1.645 │      0.1 │ two_subtract_comparators       │ diff   │   I1   │      1 │ 2026-09-30        │
+│      │      │    │        │          │                                │        │        │        │ 13:22:44          │
+├──────┼──────┼────┼────────┼──────────┼────────────────────────────────┼────────┼────────┼────────┼───────────────────┤
+│  #2  │  0   │ ✓  │  1.000 │      0.1 │ initial_program                │ init   │   I0   │      3 │ 2026-09-30        │
+│      │      │    │        │          │                                │        │        │        │ 12:16:13          │
+├──────┼──────┼────┼────────┼──────────┼────────────────────────────────┼────────┼────────┼────────┼───────────────────┤
+│  #3  │  0   │ ✓  │  1.000 │      0.1 │ initial_program                │ init   │   I1   │      1 │ 2026-09-30        │
+│      │      │    │        │          │                                │        │        │        │ 12:16:13          │
+╰──────┴──────┴────┴────────┴──────────┴────────────────────────────────┴────────┴────────┴────────┴───────────────────╯
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Pricing catalog: source=live fetched_at=2026-09-30T15:45:59.684826+00:00 stale=False sha256=240c0edbe5c559b3bf97d172d17686ac8f8f61d044218d6562baadd563f3d94b
+  @@@@@@@@@@@@@@@@@@@@@      ░██████╗██╗░░██╗██╗███╗░░██╗██╗░░██╗░█████╗░
+  @                   @      ██╔════╝██║░░██║██║████╗░██║██║░██╔╝██╔══██╗
+  @          @        @      ╚█████╗░███████║██║██╔██╗██║█████═╝░███████║
+  @    @@   @@  @@    @      ░╚═══██╗██╔══██║██║██║╚████║██╔═██╗░██╔══██║
+  @   @     @    @@   @      ██████╔╝██║░░██║██║██║░╚███║██║░╚██╗██║░░██║
+  @    @@  @    @     @      ╚═════╝░╚═╝░░╚═╝╚═╝╚═╝░░╚══╝╚═╝░░╚═╝╚═╝░░╚═╝
+  @        @          @      @@@@@@@@@@@@@@@
+  @                   @   @@                 @@@@@
+  @@@@@@@@@@@@@@@@@@@@ @@                       @  @@                 █▀▀
+                      @                          @@  @                ██▄
+                    @      @@                      @  @@
+                   @       @         @              @   @             █░█
+                   @                 @               @  @             ▀▄▀
+                     @@@@@          @     @           @  @
+                      @            @          @       @ @@            █▀█
+                   @@    @@     @@       @@   @        @              █▄█
+                  @@        @@         @     @         @
+                 @@       @@   @@       @@@@@          @        @@    █░░
+              @ @@                @                    @              █▄▄
+             @ @@@@@             @@ @@                 @      @@
+            @                  @       @@              @    @@        █░█
+       @@@@@@@@@@@@@@@@@@@@@@             @@@          @@@@@@@  @@    ▀▄▀
+       @     @         @                      @@         @@@  @@
+        @@               @                      @      @   @  @@      █▀▀
+          @@@@@@@@@@@@@@@@@@                   @    @   @   @@        ██▄
+                                               @  @  @   @
+                                               @  @  @@@@
+                                               @  @@
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - 🖥️  System resources detected:
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO -    • CPU cores: 10
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO -    • Memory: 16.0 GB
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - 🔧 Concurrency settings:
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO -    • Evaluation jobs: 2
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO -    • Proposal jobs: 1
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO -    • DB workers: 2
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO -    • Total threads: 5
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Configured local numeric thread cap per eval process: 5
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - ================================================================================
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - ASYNC EVOLUTION RUN STARTED
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - ================================================================================
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Max evaluation jobs: 2
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Max proposal jobs: 1
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Target generations: 100
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Language: python
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Results directory: <scratch>
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Log file: <scratch>
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - ================================================================================
+2026-09-30 16:46:09 - shinka.database.async_dbase - INFO - 🔧 AsyncDB initialized with 2 workers, 2 concurrent DB ops (WAL mode)
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - ================================================================================
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - RESUMING PREVIOUS ASYNC EVOLUTION RUN
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - ================================================================================
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Resuming from generation 7
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Found 7 programs in database
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Loaded existing API costs: $1.3978
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - ================================================================================
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Loaded bandit state from <scratch>
+                                            FixedSampler (fixed prior probs)                                            
+╭──────────────────────────────────────────────────────────┬──────┬────────────────────┬───────────────┬───────────────╮
+│ arm                                                      │    n │           tot_cost │          base │          prob │
+├──────────────────────────────────────────────────────────┼──────┼────────────────────┼───────────────┼───────────────┤
+│ claude@claude-sonnet-5-5                                 │    5 │             1.3978 │        1.0000 │        1.0000 │
+╰──────────────────────────────────────────────────────────┴──────┴────────────────────┴───────────────┴───────────────╯
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Verifying database is ready for sampling...
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Database ready - 7 program(s) available for sampling
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Database verification completed - ready for proposal generation
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - 🔄 Job monitor task started
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Proposal target=2 (sampling_ewma=0.00s, evaluation_ewma=0.00s, timing_samples=0, active_proposals=0, running_jobs=0)
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Starting 1 new proposals. Pipeline: 0/2 (running_jobs=0, active_proposals=0/1), Remaining completed work: 94 (completed=6/100, next_generation=8)
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Started proposal task for generation 8 (cost: $1.3978)
+2026-09-30 16:46:09 - shinka.core.async_runner - INFO - Generating proposal for generation 8
+2026-09-30 16:46:09 - shinka.core.async_runner - WARNING - Generation 8 directory already exists, aborting duplicate task
+2026-09-30 16:46:14 - shinka.core.async_runner - INFO - Starting 1 new proposals. Pipeline: 0/2 (running_jobs=0, active_proposals=0/1), Remaining completed work: 94 (completed=6/100, next_generation=9)
+2026-09-30 16:46:14 - shinka.core.async_runner - INFO - Started proposal task for generation 9 (cost: $1.3978)
+2026-09-30 16:46:14 - shinka.core.async_runner - INFO - Generating proposal for generation 9
+2026-09-30 16:46:14 - shinka.core.async_runner - WARNING - Generation 9 directory already exists, aborting duplicate task
+2026-09-30 16:46:19 - shinka.core.async_runner - INFO - Starting 1 new proposals. Pipeline: 0/2 (running_jobs=0, active_proposals=0/1), Remaining completed work: 94 (completed=6/100, next_generation=10)
+2026-09-30 16:46:19 - shinka.core.async_runner - INFO - Started proposal task for generation 10 (cost: $1.3978)
+2026-09-30 16:46:19 - shinka.core.async_runner - INFO - Generating proposal for generation 10
+2026-09-30 16:46:19 - shinka.core.async_runner - WARNING - Generation 10 directory already exists, aborting duplicate task
+2026-09-30 16:46:24 - shinka.core.async_runner - INFO - Starting 1 new proposals. Pipeline: 0/2 (running_jobs=0, active_proposals=0/1), Remaining completed work: 94 (completed=6/100, next_generation=11)
+2026-09-30 16:46:24 - shinka.core.async_runner - INFO - Started proposal task for generation 11 (cost: $1.3978)
+2026-09-30 16:46:24 - shinka.core.async_runner - INFO - Generating proposal for generation 11
+2026-09-30 16:46:24 - shinka.database.parents - INFO - Island 1 => Probabilities: [4.539786870243423e-05, 0.9999546021312976]
+2026-09-30 16:46:24 - shinka.database.parents - INFO - Island 1 => Scores: [1.0, 1.6451612903225807]
+2026-09-30 16:46:24 - shinka.database.parents - INFO - Sampled parent 4edc21f5-66ed-4088-b4fb-d61233e5c39d (Gen: 3, Score: 1.6452, Children: 1, Island: 1)
+2026-09-30 16:46:24 - shinka.database.inspirations - INFO - Sampled 1 archive inspirations: ['6786dbd4-7a59-4d60-b198-818fa92fe281 (Gen: 0, Score: 1.0000, Island: 1)']
+              Parent & Context Sampling Summary - Gen 11 | Total Cost: $1.40 (Novelty: 1/1, Resample: 1/1)              
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  3   │   I-1   │   ✓   │    1.645 │ two_subtract_comparators        │ diff   │    0.1 │  $0.511 │ 4.7s │
+│ Archive-1   │  0   │   I-1   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 16:46:24 - shinka.database.inspirations - INFO - Built context: 1 programs (ascending, scores: ['1.0000'])
+2026-09-30 16:46:24 - shinka.core.async_runner - INFO - Generated patch type: diff
+2026-09-30 16:46:24 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 16:46:24 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 16:55:48 - shinka.llm.llm - INFO - 1/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 17:05:49 - shinka.llm.llm - INFO - 2/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 17:15:49 - shinka.llm.llm - INFO - 3/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 17:15:49 - shinka.core.async_runner - WARNING - Failed to generate proposal for generation 11 after all attempts
+2026-09-30 17:15:50 - shinka.core.async_runner - WARNING - 🚨 STUCK SYSTEM DETECTED (#1/3): No progress for 1766.1s. running_eval_jobs=0, running_proposal_jobs=0, should_stop=False, pending_work=94 (target=100, completed=6)
+2026-09-30 17:15:50 - shinka.core.async_runner - INFO - 🔧 ATTEMPTING RECOVERY: Force-starting proposal generation...
+2026-09-30 17:15:50 - shinka.core.async_runner - INFO - Started proposal task for generation 12 (cost: $1.3978)
+2026-09-30 17:15:50 - shinka.core.async_runner - INFO - ✅ Recovery attempt: Started 1 proposal(s)
+2026-09-30 17:15:50 - shinka.core.async_runner - INFO - Generating proposal for generation 12
+2026-09-30 17:15:50 - shinka.database.parents - INFO - Island 0 => Probabilities: [1.0]
+2026-09-30 17:15:50 - shinka.database.parents - INFO - Island 0 => Scores: [1.0]
+2026-09-30 17:15:50 - shinka.database.parents - INFO - Sampled parent 3fb20843-0e53-4aa3-a849-444b7e00c739 (Gen: 0, Score: 1.0000, Children: 3, Island: 0)
+              Parent & Context Sampling Summary - Gen 12 | Total Cost: $1.40 (Novelty: 1/1, Resample: 1/1)              
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  0   │   I-0   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 17:15:50 - shinka.core.async_runner - INFO - Generated patch type: diff
+2026-09-30 17:15:50 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 17:15:50 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 17:20:20 - shinka.llm.llm - INFO - ==> QUERY: API cost: $0.3775
+2026-09-30 17:20:20 - shinka.core.async_runner - INFO - Applying patch with language: python
+2026-09-30 17:20:20 - shinka.core.async_runner - INFO - Patch type for application: diff
+                        Patch Metadata - Gen 12/100 - Novelty: 1/1 - Resample: 1/1 - Patch: 1/1                         
+╭──────────────────────────┬───────────────────────────────────────────────────────────────────────────────────────────╮
+│ Field                    │ Value                                                                                     │
+├──────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────┤
+│ patch_type               │ diff                                                                                      │
+│ patch_name               │ dual_subtract_comparators                                                                 │
+│ patch_description        │ I replaced the three-torch NOR network with two subtract-mode comparators. Nothing was    │
+│                          │ run, so the circuit below is unverified.                                                  │
+│                          │ Each comparator computes an AND-NOT: p = a & !b = s(rear=a, side=b) and q = b & !a =      │
+│                          │ s(rear=b, side=a). Both feed one lamp from opposite sides, so y = p | q = a xor b. That   │
+│                          │ is two comparators, two levers and a lamp, plus the wire to route the rear inputs.        │
+│                          │ Subtract gives rear − side, not a boolean. When a = b = 1 the rear must therefore be no   │
+│                          │ stronger than the side, or the output would be nonzero. I fixed this by wiring each lever │
+│                          │ directly beside the side input of the opposite comparator, at strength 15. The rear input │
+│                          │ of each comparator comes from the other lever through a 6-wire chain, which arrives at    │
+│                          │ strength 10. The outputs are:                                                             │
+│                          │ - a only: 10 − 0 = 10, so the lamp lights.                                                │
+│                          │ - b only: 10 − 0 = 10, so the lamp lights.                                                │
+│                          │ - a = b = 1: 10 − 15 → 0 on both comparators, so the lamp stays off.                      │
+│                          │ - a = b = 0: 0, so the lamp stays off.                                                    │
+│                          │ Placement checks:                                                                         │
+│                          │ - The other side cell of each comparator is left empty, so no stray signal reaches it.    │
+│                          │ - Wire cells are not adjacent to the wrong lever, comparator side or lamp.                │
+│                          │ - The layout is a 5x5 footprint with 12 wires, 2 levers, 2 comparators and 1 lamp.        │
+│ num_applied              │ 1                                                                                         │
+│ api_costs                │ $0.3775                                                                                   │
+│ error_attempt            │ None                                                                                      │
+│ system_prompt_id         │ None                                                                                      │
+│ model_name               │ headless/claude@claude-sonnet-5-5                                                         │
+│ headless_work_dir        │ <scratch> │
+│                          │ be8162/scra...                                                                            │
+│ diff_summary             │ added: 0; deleted: 1; modified: 7;                                                        │
+╰──────────────────────────┴───────────────────────────────────────────────────────────────────────────────────────────╯
+2026-09-30 17:20:20 - shinka.core.async_runner - INFO - Getting code embedding for generation 12...
+2026-09-30 17:20:20 - shinka.core.async_runner - INFO - Code embedding completed for generation 12 (cost: $0.0000)
+2026-09-30 17:20:20 - shinka.launch.local - INFO - Submitted local process with PID: 50835
+2026-09-30 17:20:20 - shinka.launch.local - INFO - Launched local command: <scratch> <repo>/tools/shinka_redstone/evaluate.py --program_path <scratch> --results_dir <scratch>
+2026-09-30 17:20:20 - shinka.core.async_runner - INFO - Proposal → Eval: gen 12 submitted for eval (cost: $0.3775, total: $1.7753). Running jobs: 1/2, Proposals: 1/1
+2026-09-30 17:20:20 - shinka.core.async_runner - INFO - Starting 1 new proposals. Pipeline: 1/2 (running_jobs=1, active_proposals=0/1), Remaining completed work: 93 (completed=6/100, next_generation=13)
+2026-09-30 17:20:20 - shinka.core.async_runner - INFO - Started proposal task for generation 13 (cost: $1.7753)
+2026-09-30 17:20:20 - shinka.core.async_runner - INFO - ✅ Progress detected, resetting stuck detection count (was 1)
+2026-09-30 17:20:20 - shinka.core.async_runner - INFO - Generating proposal for generation 13
+2026-09-30 17:20:20 - shinka.database.parents - INFO - Island 1 => Probabilities: [4.539786870243423e-05, 0.9999546021312976]
+2026-09-30 17:20:20 - shinka.database.parents - INFO - Island 1 => Scores: [1.0, 1.6451612903225807]
+2026-09-30 17:20:20 - shinka.database.parents - INFO - Sampled parent 4edc21f5-66ed-4088-b4fb-d61233e5c39d (Gen: 3, Score: 1.6452, Children: 1, Island: 1)
+2026-09-30 17:20:20 - shinka.database.inspirations - INFO - Sampled 1 archive inspirations: ['6786dbd4-7a59-4d60-b198-818fa92fe281 (Gen: 0, Score: 1.0000, Island: 1)']
+              Parent & Context Sampling Summary - Gen 13 | Total Cost: $1.40 (Novelty: 1/1, Resample: 1/1)              
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  3   │   I-1   │   ✓   │    1.645 │ two_subtract_comparators        │ diff   │    0.1 │  $0.511 │ 4.7s │
+│ Archive-1   │  0   │   I-1   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 17:20:20 - shinka.database.inspirations - INFO - Built context: 1 programs (ascending, scores: ['1.0000'])
+2026-09-30 17:20:20 - shinka.core.async_runner - INFO - Generated patch type: diff
+2026-09-30 17:20:20 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 17:20:20 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 17:20:22 - shinka.core.async_runner - INFO - ✅ Job ProcessWithLogging(PID: 50835) completed (gen 12) after 272.0s
+2026-09-30 17:20:22 - shinka.core.async_runner - INFO - 🔄 Processing 1 completed jobs: gens [12] (cost: $1.7753)
+2026-09-30 17:20:22 - shinka.core.async_runner - INFO - 🔄 SAFE PROCESSING: Starting job ProcessWithLogging(PID: 50835) (gen 12)
+2026-09-30 17:20:22 - shinka.launch.local - INFO - Monitoring local process with PID: 50835...
+2026-09-30 17:20:22 - shinka.launch.local - INFO - Process 50835 completed with return code: 0
+2026-09-30 17:20:22 - shinka.core.async_runner - INFO - 📂 RESULTS: Got results for ProcessWithLogging(PID: 50835): True
+2026-09-30 17:20:22 - shinka.core.async_runner - INFO - ✅ VALID RESULTS: ProcessWithLogging(PID: 50835) has valid results - correct=False, score=0.0
+2026-09-30 17:20:22 - shinka.core.async_runner - INFO - 💾 DB ADD: Adding program to database for ProcessWithLogging(PID: 50835) (gen 12)...
+2026-09-30 17:20:22 - shinka.database.dbase - INFO - Program 60457a7f-0fea-41e7-a08d-15b23cc111f8 added to DB - score: 0.0.
+2026-09-30 17:20:22 - shinka.core.async_runner - INFO - ✅ DB SUCCESS: Program 60457a7f-0fea-41e7-a08d-15b23cc111f8 successfully added to database for ProcessWithLogging(PID: 50835) (gen 12)
+                                Program Evaluation Summary - Gen 12 | Total Cost: $1.78                                 
+╭─────────────┬─────────┬───────────────┬─────────┬─────────────────────────────────┬────────┬────────┬─────────┬──────╮
+│  GenID: 12  │ Island  │    Status     │   Score │ Patch Name                      │ Type   │ Compl… │    Cost │ Time │
+├─────────────┼─────────┼───────────────┼─────────┼─────────────────────────────────┼────────┼────────┼─────────┼──────┤
+│ Best: 1.645 │   I-0   │  ✗ Incorrect  │   0.000 │ dual_subtract_comparators       │ diff   │    0.1 │  $0.377 │ 1.8s │
+╰─────────────┴─────────┴───────────────┴─────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────╯
+                                            FixedSampler (fixed prior probs)                                            
+╭──────────────────────────────────────────────────────────┬──────┬────────────────────┬───────────────┬───────────────╮
+│ arm                                                      │    n │           tot_cost │          base │          prob │
+├──────────────────────────────────────────────────────────┼──────┼────────────────────┼───────────────┼───────────────┤
+│ claude@claude-sonnet-5-5                                 │    6 │             1.7753 │        1.0000 │        1.0000 │
+╰──────────────────────────────────────────────────────────┴──────┴────────────────────┴───────────────┴───────────────╯
+2026-09-30 17:20:22 - shinka.core.async_runner - INFO - New best program found: gen 3, id 4edc21... Copied to <scratch>
+2026-09-30 17:20:22 - shinka.core.async_runner - INFO - ✅ JOB COMPLETE: Finished processing ProcessWithLogging(PID: 50835) - program 60457a7f-0fea-41e7-a08d-15b23cc111f8 added (gen 12)
+2026-09-30 17:20:22 - shinka.core.async_runner - INFO - ✅ Successfully processed 1/1 jobs
+2026-09-30 17:20:22 - shinka.core.async_runner - INFO - ✅ Completed generations updated: 6 -> 7 (cost: $1.7753)
+2026-09-30 17:20:22 - shinka.core.async_runner - INFO - Proposal target=2 (sampling_ewma=270.29s, evaluation_ewma=1.75s, timing_samples=1, active_proposals=1, running_jobs=0)
+2026-09-30 17:29:51 - shinka.llm.llm - INFO - 1/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 17:39:51 - shinka.llm.llm - INFO - 2/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 17:49:52 - shinka.llm.llm - INFO - 3/3 Error in query: Headless query timed out after 300.0s.
+2026-09-30 17:49:52 - shinka.core.async_runner - WARNING - Failed to generate proposal for generation 13 after all attempts
+2026-09-30 17:49:53 - shinka.core.async_runner - WARNING - 🚨 STUCK SYSTEM DETECTED (#1/3): No progress for 1770.8s. running_eval_jobs=0, running_proposal_jobs=0, should_stop=False, pending_work=93 (target=100, completed=7)
+2026-09-30 17:49:53 - shinka.core.async_runner - INFO - 🔧 ATTEMPTING RECOVERY: Force-starting proposal generation...
+2026-09-30 17:49:53 - shinka.core.async_runner - INFO - Started proposal task for generation 14 (cost: $1.7753)
+2026-09-30 17:49:53 - shinka.core.async_runner - INFO - ✅ Recovery attempt: Started 1 proposal(s)
+2026-09-30 17:49:53 - shinka.core.async_runner - INFO - Generating proposal for generation 14
+2026-09-30 17:49:53 - shinka.database.parents - INFO - Island 1 => Probabilities: [4.539786870243423e-05, 0.9999546021312976]
+2026-09-30 17:49:53 - shinka.database.parents - INFO - Island 1 => Scores: [1.0, 1.6451612903225807]
+2026-09-30 17:49:53 - shinka.database.parents - INFO - Sampled parent 4edc21f5-66ed-4088-b4fb-d61233e5c39d (Gen: 3, Score: 1.6452, Children: 1, Island: 1)
+2026-09-30 17:49:53 - shinka.database.inspirations - INFO - Sampled 1 archive inspirations: ['6786dbd4-7a59-4d60-b198-818fa92fe281 (Gen: 0, Score: 1.0000, Island: 1)']
+              Parent & Context Sampling Summary - Gen 14 | Total Cost: $1.78 (Novelty: 1/1, Resample: 1/1)              
+┏━━━━━━━━━━━━━┳━━━━━━┳━━━━━━━━━┳━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━┳━━━━━━━━━┳━━━━━━┓
+┃ Role        ┃ Gen  ┃ Island  ┃  ✓/✗  ┃    Score ┃ Patch Name                      ┃ Type   ┃ Compl… ┃    Cost ┃ Time ┃
+┡━━━━━━━━━━━━━╇━━━━━━╇━━━━━━━━━╇━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━╇━━━━━━━━━╇━━━━━━┩
+│ PARENT      │  3   │   I-1   │   ✓   │    1.645 │ two_subtract_comparators        │ diff   │    0.1 │  $0.511 │ 4.7s │
+│ Archive-1   │  0   │   I-1   │   ✓   │    1.000 │ initial_program                 │ init   │    0.1 │  $0.000 │ 4.5s │
+└─────────────┴──────┴─────────┴───────┴──────────┴─────────────────────────────────┴────────┴────────┴─────────┴──────┘
+2026-09-30 17:49:53 - shinka.database.inspirations - INFO - Built context: 1 programs (ascending, scores: ['1.0000'])
+2026-09-30 17:49:53 - shinka.core.async_runner - INFO - Generated patch type: diff
+2026-09-30 17:49:53 - shinka.llm.llm - INFO - ==> SAMPLING:
+  headless/claude@claude-sonnet-5-5   1.0000
+2026-09-30 17:49:53 - shinka.llm.llm - INFO - ==> QUERYING: ['headless/claude@claude-sonnet-5-5', '<scratch>']
+2026-09-30 17:59:40 - shinka.llm.llm - INFO - 1/3 Error in query: Headless query timed out after 300.0s.

@@ -1,0 +1,21 @@
+{
+  "layout": "circuits/xnor2/seed.rsl",
+  "name": "xnor2__seed",
+  "nodes": 7,
+  "T_bound": 5,
+  "settle": {
+    "T": 5,
+    "proved": true,
+    "seconds": 68.7
+  },
+  "glitch": {
+    "y": {
+      "glitch_free": true
+    }
+  },
+  "tight": {
+    "T-1": 4,
+    "fails": true,
+    "seconds": 17.0
+  }
+}

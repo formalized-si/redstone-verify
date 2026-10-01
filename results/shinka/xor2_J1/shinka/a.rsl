@@ -1,0 +1,7 @@
+name: xor2_cmp
+layer
+.    .    .    .    .
+.    .    .    .    .
+L:a  sE   O:y  sW   L:b
+.    .    .    .    .
+.    .    .    .    .

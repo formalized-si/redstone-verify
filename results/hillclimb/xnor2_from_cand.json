@@ -1,0 +1,51 @@
+{
+ "start": "circuits/xnor2/cand_comparators.rsl",
+ "steps": [
+  {
+   "iter": 0,
+   "cell": [
+    0,
+    0,
+    4
+   ],
+   "from": "w",
+   "to": "#",
+   "blocks": 33,
+   "accepted_mutants": 48
+  },
+  {
+   "iter": 1,
+   "cell": [
+    0,
+    4,
+    2
+   ],
+   "from": "w",
+   "to": "#",
+   "blocks": 32,
+   "accepted_mutants": 48
+  }
+ ],
+ "evaluated": 1014,
+ "start_blocks": 34,
+ "iters": [
+  {
+   "mutants": 338,
+   "accepted": 48,
+   "smaller": 2
+  },
+  {
+   "mutants": 338,
+   "accepted": 48,
+   "smaller": 1
+  },
+  {
+   "mutants": 338,
+   "accepted": 48,
+   "smaller": 0
+  }
+ ],
+ "end_blocks": 32,
+ "out": "xnor2_from_cand.rsl",
+ "seconds": 98.1
+}

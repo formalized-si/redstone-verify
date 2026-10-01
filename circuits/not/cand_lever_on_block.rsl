@@ -1,0 +1,6 @@
+name: not_lever_on_block
+% the lever sits on the block the torch hangs on; the torch lights the lamp directly
+layer
+#   tE O:y
+layer
+L:a .  .

@@ -1,0 +1,27 @@
+name: counter2
+% 2-bit ripple counter from two copies of tff.rsl: count (q1 q0) goes up by one on every rising
+% edge of t. Stage 0 (top): the T flip-flop with lever t; its pulse reaches the set gate over the
+% top row (one repeater) so that torch qn0's south side is free. Stage 1 (bottom): the same
+% flip-flop whose input is torch qn0 (rises exactly when q0 falls), carried by a wire with two
+% repeaters (the second one lifts the edge detector's base to full strength, otherwise the pulse
+% is too weak to pass stage 1's gates); the qn lamps are left out.
+layer
+.    .    .    w    w    w    w    r1E  w    w    w    w    w    w
+.    .    .    w    .    .    .    O:q0 .    .    .    .    .    w
+.    .    .    w    w    sE   #    tE   w    w    w    w    .    w
+.    .    .    w    .    r1N  w    .    .    .    w    r1S  .    w
+.    .    .    w    .    w    w    w    w    tW   #    sW   w    w
+.    .    .    w    .    .    .    .    .    w    .    .    .    .
+L:t  w    sE   w    .    .    .    .    .    w    .    .    .    .
+.    w    r2N  .    .    .    .    .    .    w    .    .    .    .
+.    w    w    .    .    .    .    .    .    w    .    .    .    .
+.    .    .    .    .    .    .    .    .    w    .    .    .    .
+w    w    w    w    r1W  w    w    w    w    w    .    .    .    .
+w    .    .    .    .    .    .    O:q1 .    .    .    .    .    .
+w    .    .    w    w    sE   #    tE   w    w    w    w    .    .
+w    .    .    w    .    r1N  w    .    .    .    w    r1S  .    .
+w    .    .    w    .    w    w    w    w    tW   #    sW   w    .
+r1S  .    .    w    .    .    .    .    .    .    .    .    w    .
+w    w    sE   w    w    w    w    w    w    w    w    w    w    .
+.    w    r2N  .    .    .    .    .    .    .    .    .    .    .
+.    w    w    .    .    .    .    .    .    .    .    .    .    .

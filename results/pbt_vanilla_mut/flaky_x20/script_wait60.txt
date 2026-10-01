@@ -1,0 +1,1134 @@
+hud off
+fov 50
+cmd gamemode spectator
+cmd time set 6000
+cmd gamerule doDaylightCycle false
+cmd weather clear
+cmd gamerule doWeatherCycle false
+cmd gamerule doMobSpawning false
+cmd kill @e[type=!player]
+cmd tick rate 20
+cmd forceload add -8 -8 14 12
+cmd forceload add 22 -8 44 12
+cmd forceload add 52 -8 74 12
+cmd forceload add 82 -8 104 12
+cmd forceload add 112 -8 134 12
+cmd forceload add 142 -8 164 12
+cmd forceload add 172 -8 194 12
+cmd forceload add 202 -8 224 12
+cmd forceload add 232 -8 254 12
+cmd forceload add 262 -8 284 12
+cmd forceload add -8 20 14 40
+cmd forceload add 22 20 44 40
+cmd forceload add 52 20 74 40
+cmd forceload add 82 20 104 40
+cmd forceload add 112 20 134 40
+cmd forceload add 142 20 164 40
+cmd forceload add 172 20 194 40
+cmd forceload add 202 20 224 40
+cmd forceload add 232 20 254 40
+cmd forceload add 262 20 284 40
+wait 40
+cmd fill -3 -61 -3 8 -61 6 minecraft:smooth_stone
+cmd fill -3 -60 -3 8 -56 6 minecraft:air
+cmd setblock 0 -60 0 minecraft:sandstone
+cmd setblock 1 -60 0 minecraft:sandstone
+cmd setblock 2 -60 0 minecraft:sandstone
+cmd setblock 3 -60 0 minecraft:sandstone
+cmd setblock 4 -60 0 minecraft:sandstone
+cmd setblock 5 -60 0 minecraft:sandstone
+cmd setblock 3 -60 1 minecraft:sandstone
+cmd setblock 4 -60 1 minecraft:sandstone
+cmd setblock 5 -60 1 minecraft:sandstone
+cmd setblock 0 -60 3 minecraft:sandstone
+cmd setblock 1 -60 3 minecraft:sandstone
+cmd setblock 2 -60 3 minecraft:sandstone
+cmd setblock 3 -60 3 minecraft:sandstone
+cmd setblock 4 -60 3 minecraft:sandstone
+cmd setblock 5 -60 3 minecraft:sandstone
+cmd setblock 2 -59 2 minecraft:sandstone
+cmd setblock 2 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 4 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 4 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 1 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 4 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 5 -59 1 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 3 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 4 -59 1 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 1 -59 3 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 2 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 0 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 2 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 3 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 5 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 0 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 3 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 5 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 27 -61 -3 38 -61 6 minecraft:smooth_stone
+cmd fill 27 -60 -3 38 -56 6 minecraft:air
+cmd setblock 30 -60 0 minecraft:sandstone
+cmd setblock 31 -60 0 minecraft:sandstone
+cmd setblock 32 -60 0 minecraft:sandstone
+cmd setblock 33 -60 0 minecraft:sandstone
+cmd setblock 34 -60 0 minecraft:sandstone
+cmd setblock 35 -60 0 minecraft:sandstone
+cmd setblock 33 -60 1 minecraft:sandstone
+cmd setblock 34 -60 1 minecraft:sandstone
+cmd setblock 35 -60 1 minecraft:sandstone
+cmd setblock 30 -60 3 minecraft:sandstone
+cmd setblock 31 -60 3 minecraft:sandstone
+cmd setblock 32 -60 3 minecraft:sandstone
+cmd setblock 33 -60 3 minecraft:sandstone
+cmd setblock 34 -60 3 minecraft:sandstone
+cmd setblock 35 -60 3 minecraft:sandstone
+cmd setblock 32 -59 2 minecraft:sandstone
+cmd setblock 32 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 34 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 34 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 31 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 34 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 35 -59 1 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 33 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 34 -59 1 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 31 -59 3 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 32 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 30 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 32 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 33 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 35 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 30 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 33 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 35 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 57 -61 -3 68 -61 6 minecraft:smooth_stone
+cmd fill 57 -60 -3 68 -56 6 minecraft:air
+cmd setblock 60 -60 0 minecraft:sandstone
+cmd setblock 61 -60 0 minecraft:sandstone
+cmd setblock 62 -60 0 minecraft:sandstone
+cmd setblock 63 -60 0 minecraft:sandstone
+cmd setblock 64 -60 0 minecraft:sandstone
+cmd setblock 65 -60 0 minecraft:sandstone
+cmd setblock 63 -60 1 minecraft:sandstone
+cmd setblock 64 -60 1 minecraft:sandstone
+cmd setblock 65 -60 1 minecraft:sandstone
+cmd setblock 60 -60 3 minecraft:sandstone
+cmd setblock 61 -60 3 minecraft:sandstone
+cmd setblock 62 -60 3 minecraft:sandstone
+cmd setblock 63 -60 3 minecraft:sandstone
+cmd setblock 64 -60 3 minecraft:sandstone
+cmd setblock 65 -60 3 minecraft:sandstone
+cmd setblock 62 -59 2 minecraft:sandstone
+cmd setblock 62 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 64 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 64 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 61 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 64 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 65 -59 1 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 63 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 64 -59 1 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 61 -59 3 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 62 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 60 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 62 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 63 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 65 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 60 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 63 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 65 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 87 -61 -3 98 -61 6 minecraft:smooth_stone
+cmd fill 87 -60 -3 98 -56 6 minecraft:air
+cmd setblock 90 -60 0 minecraft:sandstone
+cmd setblock 91 -60 0 minecraft:sandstone
+cmd setblock 92 -60 0 minecraft:sandstone
+cmd setblock 93 -60 0 minecraft:sandstone
+cmd setblock 94 -60 0 minecraft:sandstone
+cmd setblock 95 -60 0 minecraft:sandstone
+cmd setblock 93 -60 1 minecraft:sandstone
+cmd setblock 94 -60 1 minecraft:sandstone
+cmd setblock 95 -60 1 minecraft:sandstone
+cmd setblock 90 -60 3 minecraft:sandstone
+cmd setblock 91 -60 3 minecraft:sandstone
+cmd setblock 92 -60 3 minecraft:sandstone
+cmd setblock 93 -60 3 minecraft:sandstone
+cmd setblock 94 -60 3 minecraft:sandstone
+cmd setblock 95 -60 3 minecraft:sandstone
+cmd setblock 92 -59 2 minecraft:sandstone
+cmd setblock 92 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 94 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 94 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 91 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 94 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 95 -59 1 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 93 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 94 -59 1 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 91 -59 3 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 92 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 90 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 92 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 93 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 95 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 90 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 93 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 95 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 117 -61 -3 128 -61 6 minecraft:smooth_stone
+cmd fill 117 -60 -3 128 -56 6 minecraft:air
+cmd setblock 120 -60 0 minecraft:sandstone
+cmd setblock 121 -60 0 minecraft:sandstone
+cmd setblock 122 -60 0 minecraft:sandstone
+cmd setblock 123 -60 0 minecraft:sandstone
+cmd setblock 124 -60 0 minecraft:sandstone
+cmd setblock 125 -60 0 minecraft:sandstone
+cmd setblock 123 -60 1 minecraft:sandstone
+cmd setblock 124 -60 1 minecraft:sandstone
+cmd setblock 125 -60 1 minecraft:sandstone
+cmd setblock 120 -60 3 minecraft:sandstone
+cmd setblock 121 -60 3 minecraft:sandstone
+cmd setblock 122 -60 3 minecraft:sandstone
+cmd setblock 123 -60 3 minecraft:sandstone
+cmd setblock 124 -60 3 minecraft:sandstone
+cmd setblock 125 -60 3 minecraft:sandstone
+cmd setblock 122 -59 2 minecraft:sandstone
+cmd setblock 122 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 124 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 124 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 121 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 124 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 125 -59 1 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 123 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 124 -59 1 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 121 -59 3 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 122 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 120 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 122 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 123 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 125 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 120 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 123 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 125 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 147 -61 -3 158 -61 6 minecraft:smooth_stone
+cmd fill 147 -60 -3 158 -56 6 minecraft:air
+cmd setblock 150 -60 0 minecraft:sandstone
+cmd setblock 151 -60 0 minecraft:sandstone
+cmd setblock 152 -60 0 minecraft:sandstone
+cmd setblock 153 -60 0 minecraft:sandstone
+cmd setblock 154 -60 0 minecraft:sandstone
+cmd setblock 155 -60 0 minecraft:sandstone
+cmd setblock 153 -60 1 minecraft:sandstone
+cmd setblock 154 -60 1 minecraft:sandstone
+cmd setblock 155 -60 1 minecraft:sandstone
+cmd setblock 150 -60 3 minecraft:sandstone
+cmd setblock 151 -60 3 minecraft:sandstone
+cmd setblock 152 -60 3 minecraft:sandstone
+cmd setblock 153 -60 3 minecraft:sandstone
+cmd setblock 154 -60 3 minecraft:sandstone
+cmd setblock 155 -60 3 minecraft:sandstone
+cmd setblock 152 -59 2 minecraft:sandstone
+cmd setblock 152 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 154 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 154 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 151 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 154 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 155 -59 1 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 153 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 154 -59 1 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 151 -59 3 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 152 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 150 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 152 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 153 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 155 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 150 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 153 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 155 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 177 -61 -3 188 -61 6 minecraft:smooth_stone
+cmd fill 177 -60 -3 188 -56 6 minecraft:air
+cmd setblock 180 -60 0 minecraft:sandstone
+cmd setblock 181 -60 0 minecraft:sandstone
+cmd setblock 182 -60 0 minecraft:sandstone
+cmd setblock 183 -60 0 minecraft:sandstone
+cmd setblock 184 -60 0 minecraft:sandstone
+cmd setblock 185 -60 0 minecraft:sandstone
+cmd setblock 183 -60 1 minecraft:sandstone
+cmd setblock 184 -60 1 minecraft:sandstone
+cmd setblock 185 -60 1 minecraft:sandstone
+cmd setblock 180 -60 3 minecraft:sandstone
+cmd setblock 181 -60 3 minecraft:sandstone
+cmd setblock 182 -60 3 minecraft:sandstone
+cmd setblock 183 -60 3 minecraft:sandstone
+cmd setblock 184 -60 3 minecraft:sandstone
+cmd setblock 185 -60 3 minecraft:sandstone
+cmd setblock 182 -59 2 minecraft:sandstone
+cmd setblock 182 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 184 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 184 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 181 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 184 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 185 -59 1 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 183 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 184 -59 1 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 181 -59 3 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 182 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 180 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 182 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 183 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 185 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 180 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 183 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 185 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 207 -61 -3 218 -61 6 minecraft:smooth_stone
+cmd fill 207 -60 -3 218 -56 6 minecraft:air
+cmd setblock 210 -60 0 minecraft:sandstone
+cmd setblock 211 -60 0 minecraft:sandstone
+cmd setblock 212 -60 0 minecraft:sandstone
+cmd setblock 213 -60 0 minecraft:sandstone
+cmd setblock 214 -60 0 minecraft:sandstone
+cmd setblock 215 -60 0 minecraft:sandstone
+cmd setblock 213 -60 1 minecraft:sandstone
+cmd setblock 214 -60 1 minecraft:sandstone
+cmd setblock 215 -60 1 minecraft:sandstone
+cmd setblock 210 -60 3 minecraft:sandstone
+cmd setblock 211 -60 3 minecraft:sandstone
+cmd setblock 212 -60 3 minecraft:sandstone
+cmd setblock 213 -60 3 minecraft:sandstone
+cmd setblock 214 -60 3 minecraft:sandstone
+cmd setblock 215 -60 3 minecraft:sandstone
+cmd setblock 212 -59 2 minecraft:sandstone
+cmd setblock 212 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 214 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 214 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 211 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 214 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 215 -59 1 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 213 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 214 -59 1 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 211 -59 3 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 212 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 210 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 212 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 213 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 215 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 210 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 213 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 215 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 237 -61 -3 248 -61 6 minecraft:smooth_stone
+cmd fill 237 -60 -3 248 -56 6 minecraft:air
+cmd setblock 240 -60 0 minecraft:sandstone
+cmd setblock 241 -60 0 minecraft:sandstone
+cmd setblock 242 -60 0 minecraft:sandstone
+cmd setblock 243 -60 0 minecraft:sandstone
+cmd setblock 244 -60 0 minecraft:sandstone
+cmd setblock 245 -60 0 minecraft:sandstone
+cmd setblock 243 -60 1 minecraft:sandstone
+cmd setblock 244 -60 1 minecraft:sandstone
+cmd setblock 245 -60 1 minecraft:sandstone
+cmd setblock 240 -60 3 minecraft:sandstone
+cmd setblock 241 -60 3 minecraft:sandstone
+cmd setblock 242 -60 3 minecraft:sandstone
+cmd setblock 243 -60 3 minecraft:sandstone
+cmd setblock 244 -60 3 minecraft:sandstone
+cmd setblock 245 -60 3 minecraft:sandstone
+cmd setblock 242 -59 2 minecraft:sandstone
+cmd setblock 242 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 244 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 244 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 241 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 244 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 245 -59 1 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 243 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 244 -59 1 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 241 -59 3 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 242 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 240 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 242 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 243 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 245 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 240 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 243 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 245 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 267 -61 -3 278 -61 6 minecraft:smooth_stone
+cmd fill 267 -60 -3 278 -56 6 minecraft:air
+cmd setblock 270 -60 0 minecraft:sandstone
+cmd setblock 271 -60 0 minecraft:sandstone
+cmd setblock 272 -60 0 minecraft:sandstone
+cmd setblock 273 -60 0 minecraft:sandstone
+cmd setblock 274 -60 0 minecraft:sandstone
+cmd setblock 275 -60 0 minecraft:sandstone
+cmd setblock 273 -60 1 minecraft:sandstone
+cmd setblock 274 -60 1 minecraft:sandstone
+cmd setblock 275 -60 1 minecraft:sandstone
+cmd setblock 270 -60 3 minecraft:sandstone
+cmd setblock 271 -60 3 minecraft:sandstone
+cmd setblock 272 -60 3 minecraft:sandstone
+cmd setblock 273 -60 3 minecraft:sandstone
+cmd setblock 274 -60 3 minecraft:sandstone
+cmd setblock 275 -60 3 minecraft:sandstone
+cmd setblock 272 -59 2 minecraft:sandstone
+cmd setblock 272 -59 1 minecraft:redstone_lamp[lit=false]
+cmd setblock 274 -59 2 minecraft:redstone_lamp[lit=true]
+cmd setblock 274 -59 3 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 271 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 274 -59 0 minecraft:redstone_torch[lit=true]
+cmd setblock 275 -59 1 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 273 -59 1 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 274 -59 1 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 271 -59 3 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 272 -59 3 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 270 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 272 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 273 -59 0 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 275 -59 0 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 270 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 273 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 275 -59 3 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill -3 -61 25 8 -61 34 minecraft:smooth_stone
+cmd fill -3 -60 25 8 -56 34 minecraft:air
+cmd setblock 0 -60 28 minecraft:sandstone
+cmd setblock 1 -60 28 minecraft:sandstone
+cmd setblock 2 -60 28 minecraft:sandstone
+cmd setblock 3 -60 28 minecraft:sandstone
+cmd setblock 4 -60 28 minecraft:sandstone
+cmd setblock 5 -60 28 minecraft:sandstone
+cmd setblock 3 -60 29 minecraft:sandstone
+cmd setblock 4 -60 29 minecraft:sandstone
+cmd setblock 5 -60 29 minecraft:sandstone
+cmd setblock 0 -60 31 minecraft:sandstone
+cmd setblock 1 -60 31 minecraft:sandstone
+cmd setblock 2 -60 31 minecraft:sandstone
+cmd setblock 3 -60 31 minecraft:sandstone
+cmd setblock 4 -60 31 minecraft:sandstone
+cmd setblock 5 -60 31 minecraft:sandstone
+cmd setblock 2 -59 30 minecraft:sandstone
+cmd setblock 2 -59 29 minecraft:redstone_lamp[lit=false]
+cmd setblock 4 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 4 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 1 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 4 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 5 -59 29 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 3 -59 29 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 4 -59 29 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 1 -59 31 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 2 -59 31 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 0 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 2 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 3 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 5 -59 28 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 0 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 3 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 5 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 27 -61 25 38 -61 34 minecraft:smooth_stone
+cmd fill 27 -60 25 38 -56 34 minecraft:air
+cmd setblock 30 -60 28 minecraft:sandstone
+cmd setblock 31 -60 28 minecraft:sandstone
+cmd setblock 32 -60 28 minecraft:sandstone
+cmd setblock 33 -60 28 minecraft:sandstone
+cmd setblock 34 -60 28 minecraft:sandstone
+cmd setblock 35 -60 28 minecraft:sandstone
+cmd setblock 33 -60 29 minecraft:sandstone
+cmd setblock 34 -60 29 minecraft:sandstone
+cmd setblock 35 -60 29 minecraft:sandstone
+cmd setblock 30 -60 31 minecraft:sandstone
+cmd setblock 31 -60 31 minecraft:sandstone
+cmd setblock 32 -60 31 minecraft:sandstone
+cmd setblock 33 -60 31 minecraft:sandstone
+cmd setblock 34 -60 31 minecraft:sandstone
+cmd setblock 35 -60 31 minecraft:sandstone
+cmd setblock 32 -59 30 minecraft:sandstone
+cmd setblock 32 -59 29 minecraft:redstone_lamp[lit=false]
+cmd setblock 34 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 34 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 31 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 34 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 35 -59 29 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 33 -59 29 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 34 -59 29 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 31 -59 31 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 32 -59 31 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 30 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 32 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 33 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 35 -59 28 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 30 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 33 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 35 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 57 -61 25 68 -61 34 minecraft:smooth_stone
+cmd fill 57 -60 25 68 -56 34 minecraft:air
+cmd setblock 60 -60 28 minecraft:sandstone
+cmd setblock 61 -60 28 minecraft:sandstone
+cmd setblock 62 -60 28 minecraft:sandstone
+cmd setblock 63 -60 28 minecraft:sandstone
+cmd setblock 64 -60 28 minecraft:sandstone
+cmd setblock 65 -60 28 minecraft:sandstone
+cmd setblock 63 -60 29 minecraft:sandstone
+cmd setblock 64 -60 29 minecraft:sandstone
+cmd setblock 65 -60 29 minecraft:sandstone
+cmd setblock 60 -60 31 minecraft:sandstone
+cmd setblock 61 -60 31 minecraft:sandstone
+cmd setblock 62 -60 31 minecraft:sandstone
+cmd setblock 63 -60 31 minecraft:sandstone
+cmd setblock 64 -60 31 minecraft:sandstone
+cmd setblock 65 -60 31 minecraft:sandstone
+cmd setblock 62 -59 30 minecraft:sandstone
+cmd setblock 62 -59 29 minecraft:redstone_lamp[lit=false]
+cmd setblock 64 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 64 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 61 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 64 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 65 -59 29 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 63 -59 29 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 64 -59 29 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 61 -59 31 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 62 -59 31 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 60 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 62 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 63 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 65 -59 28 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 60 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 63 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 65 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 87 -61 25 98 -61 34 minecraft:smooth_stone
+cmd fill 87 -60 25 98 -56 34 minecraft:air
+cmd setblock 90 -60 28 minecraft:sandstone
+cmd setblock 91 -60 28 minecraft:sandstone
+cmd setblock 92 -60 28 minecraft:sandstone
+cmd setblock 93 -60 28 minecraft:sandstone
+cmd setblock 94 -60 28 minecraft:sandstone
+cmd setblock 95 -60 28 minecraft:sandstone
+cmd setblock 93 -60 29 minecraft:sandstone
+cmd setblock 94 -60 29 minecraft:sandstone
+cmd setblock 95 -60 29 minecraft:sandstone
+cmd setblock 90 -60 31 minecraft:sandstone
+cmd setblock 91 -60 31 minecraft:sandstone
+cmd setblock 92 -60 31 minecraft:sandstone
+cmd setblock 93 -60 31 minecraft:sandstone
+cmd setblock 94 -60 31 minecraft:sandstone
+cmd setblock 95 -60 31 minecraft:sandstone
+cmd setblock 92 -59 30 minecraft:sandstone
+cmd setblock 92 -59 29 minecraft:redstone_lamp[lit=false]
+cmd setblock 94 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 94 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 91 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 94 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 95 -59 29 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 93 -59 29 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 94 -59 29 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 91 -59 31 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 92 -59 31 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 90 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 92 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 93 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 95 -59 28 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 90 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 93 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 95 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 117 -61 25 128 -61 34 minecraft:smooth_stone
+cmd fill 117 -60 25 128 -56 34 minecraft:air
+cmd setblock 120 -60 28 minecraft:sandstone
+cmd setblock 121 -60 28 minecraft:sandstone
+cmd setblock 122 -60 28 minecraft:sandstone
+cmd setblock 123 -60 28 minecraft:sandstone
+cmd setblock 124 -60 28 minecraft:sandstone
+cmd setblock 125 -60 28 minecraft:sandstone
+cmd setblock 123 -60 29 minecraft:sandstone
+cmd setblock 124 -60 29 minecraft:sandstone
+cmd setblock 125 -60 29 minecraft:sandstone
+cmd setblock 120 -60 31 minecraft:sandstone
+cmd setblock 121 -60 31 minecraft:sandstone
+cmd setblock 122 -60 31 minecraft:sandstone
+cmd setblock 123 -60 31 minecraft:sandstone
+cmd setblock 124 -60 31 minecraft:sandstone
+cmd setblock 125 -60 31 minecraft:sandstone
+cmd setblock 122 -59 30 minecraft:sandstone
+cmd setblock 122 -59 29 minecraft:redstone_lamp[lit=false]
+cmd setblock 124 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 124 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 121 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 124 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 125 -59 29 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 123 -59 29 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 124 -59 29 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 121 -59 31 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 122 -59 31 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 120 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 122 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 123 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 125 -59 28 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 120 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 123 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 125 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 147 -61 25 158 -61 34 minecraft:smooth_stone
+cmd fill 147 -60 25 158 -56 34 minecraft:air
+cmd setblock 150 -60 28 minecraft:sandstone
+cmd setblock 151 -60 28 minecraft:sandstone
+cmd setblock 152 -60 28 minecraft:sandstone
+cmd setblock 153 -60 28 minecraft:sandstone
+cmd setblock 154 -60 28 minecraft:sandstone
+cmd setblock 155 -60 28 minecraft:sandstone
+cmd setblock 153 -60 29 minecraft:sandstone
+cmd setblock 154 -60 29 minecraft:sandstone
+cmd setblock 155 -60 29 minecraft:sandstone
+cmd setblock 150 -60 31 minecraft:sandstone
+cmd setblock 151 -60 31 minecraft:sandstone
+cmd setblock 152 -60 31 minecraft:sandstone
+cmd setblock 153 -60 31 minecraft:sandstone
+cmd setblock 154 -60 31 minecraft:sandstone
+cmd setblock 155 -60 31 minecraft:sandstone
+cmd setblock 152 -59 30 minecraft:sandstone
+cmd setblock 152 -59 29 minecraft:redstone_lamp[lit=false]
+cmd setblock 154 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 154 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 151 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 154 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 155 -59 29 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 153 -59 29 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 154 -59 29 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 151 -59 31 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 152 -59 31 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 150 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 152 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 153 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 155 -59 28 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 150 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 153 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 155 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 177 -61 25 188 -61 34 minecraft:smooth_stone
+cmd fill 177 -60 25 188 -56 34 minecraft:air
+cmd setblock 180 -60 28 minecraft:sandstone
+cmd setblock 181 -60 28 minecraft:sandstone
+cmd setblock 182 -60 28 minecraft:sandstone
+cmd setblock 183 -60 28 minecraft:sandstone
+cmd setblock 184 -60 28 minecraft:sandstone
+cmd setblock 185 -60 28 minecraft:sandstone
+cmd setblock 183 -60 29 minecraft:sandstone
+cmd setblock 184 -60 29 minecraft:sandstone
+cmd setblock 185 -60 29 minecraft:sandstone
+cmd setblock 180 -60 31 minecraft:sandstone
+cmd setblock 181 -60 31 minecraft:sandstone
+cmd setblock 182 -60 31 minecraft:sandstone
+cmd setblock 183 -60 31 minecraft:sandstone
+cmd setblock 184 -60 31 minecraft:sandstone
+cmd setblock 185 -60 31 minecraft:sandstone
+cmd setblock 182 -59 30 minecraft:sandstone
+cmd setblock 182 -59 29 minecraft:redstone_lamp[lit=false]
+cmd setblock 184 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 184 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 181 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 184 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 185 -59 29 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 183 -59 29 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 184 -59 29 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 181 -59 31 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 182 -59 31 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 180 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 182 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 183 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 185 -59 28 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 180 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 183 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 185 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 207 -61 25 218 -61 34 minecraft:smooth_stone
+cmd fill 207 -60 25 218 -56 34 minecraft:air
+cmd setblock 210 -60 28 minecraft:sandstone
+cmd setblock 211 -60 28 minecraft:sandstone
+cmd setblock 212 -60 28 minecraft:sandstone
+cmd setblock 213 -60 28 minecraft:sandstone
+cmd setblock 214 -60 28 minecraft:sandstone
+cmd setblock 215 -60 28 minecraft:sandstone
+cmd setblock 213 -60 29 minecraft:sandstone
+cmd setblock 214 -60 29 minecraft:sandstone
+cmd setblock 215 -60 29 minecraft:sandstone
+cmd setblock 210 -60 31 minecraft:sandstone
+cmd setblock 211 -60 31 minecraft:sandstone
+cmd setblock 212 -60 31 minecraft:sandstone
+cmd setblock 213 -60 31 minecraft:sandstone
+cmd setblock 214 -60 31 minecraft:sandstone
+cmd setblock 215 -60 31 minecraft:sandstone
+cmd setblock 212 -59 30 minecraft:sandstone
+cmd setblock 212 -59 29 minecraft:redstone_lamp[lit=false]
+cmd setblock 214 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 214 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 211 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 214 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 215 -59 29 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 213 -59 29 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 214 -59 29 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 211 -59 31 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 212 -59 31 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 210 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 212 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 213 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 215 -59 28 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 210 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 213 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 215 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 237 -61 25 248 -61 34 minecraft:smooth_stone
+cmd fill 237 -60 25 248 -56 34 minecraft:air
+cmd setblock 240 -60 28 minecraft:sandstone
+cmd setblock 241 -60 28 minecraft:sandstone
+cmd setblock 242 -60 28 minecraft:sandstone
+cmd setblock 243 -60 28 minecraft:sandstone
+cmd setblock 244 -60 28 minecraft:sandstone
+cmd setblock 245 -60 28 minecraft:sandstone
+cmd setblock 243 -60 29 minecraft:sandstone
+cmd setblock 244 -60 29 minecraft:sandstone
+cmd setblock 245 -60 29 minecraft:sandstone
+cmd setblock 240 -60 31 minecraft:sandstone
+cmd setblock 241 -60 31 minecraft:sandstone
+cmd setblock 242 -60 31 minecraft:sandstone
+cmd setblock 243 -60 31 minecraft:sandstone
+cmd setblock 244 -60 31 minecraft:sandstone
+cmd setblock 245 -60 31 minecraft:sandstone
+cmd setblock 242 -59 30 minecraft:sandstone
+cmd setblock 242 -59 29 minecraft:redstone_lamp[lit=false]
+cmd setblock 244 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 244 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 241 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 244 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 245 -59 29 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 243 -59 29 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 244 -59 29 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 241 -59 31 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 242 -59 31 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 240 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 242 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 243 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 245 -59 28 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 240 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 243 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 245 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd fill 267 -61 25 278 -61 34 minecraft:smooth_stone
+cmd fill 267 -60 25 278 -56 34 minecraft:air
+cmd setblock 270 -60 28 minecraft:sandstone
+cmd setblock 271 -60 28 minecraft:sandstone
+cmd setblock 272 -60 28 minecraft:sandstone
+cmd setblock 273 -60 28 minecraft:sandstone
+cmd setblock 274 -60 28 minecraft:sandstone
+cmd setblock 275 -60 28 minecraft:sandstone
+cmd setblock 273 -60 29 minecraft:sandstone
+cmd setblock 274 -60 29 minecraft:sandstone
+cmd setblock 275 -60 29 minecraft:sandstone
+cmd setblock 270 -60 31 minecraft:sandstone
+cmd setblock 271 -60 31 minecraft:sandstone
+cmd setblock 272 -60 31 minecraft:sandstone
+cmd setblock 273 -60 31 minecraft:sandstone
+cmd setblock 274 -60 31 minecraft:sandstone
+cmd setblock 275 -60 31 minecraft:sandstone
+cmd setblock 272 -59 30 minecraft:sandstone
+cmd setblock 272 -59 29 minecraft:redstone_lamp[lit=false]
+cmd setblock 274 -59 30 minecraft:redstone_lamp[lit=true]
+cmd setblock 274 -59 31 minecraft:lever[face=floor,facing=north,powered=false]
+cmd setblock 271 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 274 -59 28 minecraft:redstone_torch[lit=true]
+cmd setblock 275 -59 29 minecraft:repeater[delay=2,facing=south,locked=false,powered=false]
+cmd setblock 273 -59 29 minecraft:comparator[facing=west,mode=subtract,powered=false]
+cmd setblock 274 -59 29 minecraft:comparator[facing=north,mode=compare,powered=true]
+cmd setblock 271 -59 31 minecraft:comparator[facing=east,mode=subtract,powered=false]
+cmd setblock 272 -59 31 minecraft:comparator[facing=north,mode=compare,powered=false]
+cmd setblock 270 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 272 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=none,west=side]
+cmd setblock 273 -59 28 minecraft:redstone_wire[east=side,north=none,power=15,south=side,west=side]
+cmd setblock 275 -59 28 minecraft:redstone_wire[east=none,north=none,power=15,south=side,west=side]
+cmd setblock 270 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 273 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+cmd setblock 275 -59 31 minecraft:redstone_wire[east=side,north=none,power=0,south=none,west=side]
+wait 20
+use 3 -59 1
+use 3 -59 1
+use 4 -59 1
+use 4 -59 1
+use 1 -59 3
+use 1 -59 3
+use 2 -59 3
+use 2 -59 3
+use 33 -59 1
+use 33 -59 1
+use 34 -59 1
+use 34 -59 1
+use 31 -59 3
+use 31 -59 3
+use 32 -59 3
+use 32 -59 3
+use 63 -59 1
+use 63 -59 1
+use 64 -59 1
+use 64 -59 1
+use 61 -59 3
+use 61 -59 3
+use 62 -59 3
+use 62 -59 3
+use 93 -59 1
+use 93 -59 1
+use 94 -59 1
+use 94 -59 1
+use 91 -59 3
+use 91 -59 3
+use 92 -59 3
+use 92 -59 3
+use 123 -59 1
+use 123 -59 1
+use 124 -59 1
+use 124 -59 1
+use 121 -59 3
+use 121 -59 3
+use 122 -59 3
+use 122 -59 3
+use 153 -59 1
+use 153 -59 1
+use 154 -59 1
+use 154 -59 1
+use 151 -59 3
+use 151 -59 3
+use 152 -59 3
+use 152 -59 3
+use 183 -59 1
+use 183 -59 1
+use 184 -59 1
+use 184 -59 1
+use 181 -59 3
+use 181 -59 3
+use 182 -59 3
+use 182 -59 3
+use 213 -59 1
+use 213 -59 1
+use 214 -59 1
+use 214 -59 1
+use 211 -59 3
+use 211 -59 3
+use 212 -59 3
+use 212 -59 3
+use 243 -59 1
+use 243 -59 1
+use 244 -59 1
+use 244 -59 1
+use 241 -59 3
+use 241 -59 3
+use 242 -59 3
+use 242 -59 3
+use 273 -59 1
+use 273 -59 1
+use 274 -59 1
+use 274 -59 1
+use 271 -59 3
+use 271 -59 3
+use 272 -59 3
+use 272 -59 3
+use 3 -59 29
+use 3 -59 29
+use 4 -59 29
+use 4 -59 29
+use 1 -59 31
+use 1 -59 31
+use 2 -59 31
+use 2 -59 31
+use 33 -59 29
+use 33 -59 29
+use 34 -59 29
+use 34 -59 29
+use 31 -59 31
+use 31 -59 31
+use 32 -59 31
+use 32 -59 31
+use 63 -59 29
+use 63 -59 29
+use 64 -59 29
+use 64 -59 29
+use 61 -59 31
+use 61 -59 31
+use 62 -59 31
+use 62 -59 31
+use 93 -59 29
+use 93 -59 29
+use 94 -59 29
+use 94 -59 29
+use 91 -59 31
+use 91 -59 31
+use 92 -59 31
+use 92 -59 31
+use 123 -59 29
+use 123 -59 29
+use 124 -59 29
+use 124 -59 29
+use 121 -59 31
+use 121 -59 31
+use 122 -59 31
+use 122 -59 31
+use 153 -59 29
+use 153 -59 29
+use 154 -59 29
+use 154 -59 29
+use 151 -59 31
+use 151 -59 31
+use 152 -59 31
+use 152 -59 31
+use 183 -59 29
+use 183 -59 29
+use 184 -59 29
+use 184 -59 29
+use 181 -59 31
+use 181 -59 31
+use 182 -59 31
+use 182 -59 31
+use 213 -59 29
+use 213 -59 29
+use 214 -59 29
+use 214 -59 29
+use 211 -59 31
+use 211 -59 31
+use 212 -59 31
+use 212 -59 31
+use 243 -59 29
+use 243 -59 29
+use 244 -59 29
+use 244 -59 29
+use 241 -59 31
+use 241 -59 31
+use 242 -59 31
+use 242 -59 31
+use 273 -59 29
+use 273 -59 29
+use 274 -59 29
+use 274 -59 29
+use 271 -59 31
+use 271 -59 31
+use 272 -59 31
+use 272 -59 31
+wait 60
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_01.rsl
+use 4 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_01.rsl|1|o0 4 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_01.rsl|1|o1 2 -59 1
+use 4 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_01.rsl|0|o0 4 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_01.rsl|0|o1 2 -59 1
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_01.rsl|0|o0 4 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_01.rsl|0|o1 2 -59 1
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_02.rsl
+use 34 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_02.rsl|1|o0 34 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_02.rsl|1|o1 32 -59 1
+use 34 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_02.rsl|0|o0 34 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_02.rsl|0|o1 32 -59 1
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_02.rsl|0|o0 34 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_02.rsl|0|o1 32 -59 1
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_03.rsl
+use 64 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_03.rsl|1|o0 64 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_03.rsl|1|o1 62 -59 1
+use 64 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_03.rsl|0|o0 64 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_03.rsl|0|o1 62 -59 1
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_03.rsl|0|o0 64 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_03.rsl|0|o1 62 -59 1
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_04.rsl
+use 94 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_04.rsl|1|o0 94 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_04.rsl|1|o1 92 -59 1
+use 94 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_04.rsl|0|o0 94 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_04.rsl|0|o1 92 -59 1
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_04.rsl|0|o0 94 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_04.rsl|0|o1 92 -59 1
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_05.rsl
+use 124 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_05.rsl|1|o0 124 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_05.rsl|1|o1 122 -59 1
+use 124 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_05.rsl|0|o0 124 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_05.rsl|0|o1 122 -59 1
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_05.rsl|0|o0 124 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_05.rsl|0|o1 122 -59 1
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_06.rsl
+use 154 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_06.rsl|1|o0 154 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_06.rsl|1|o1 152 -59 1
+use 154 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_06.rsl|0|o0 154 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_06.rsl|0|o1 152 -59 1
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_06.rsl|0|o0 154 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_06.rsl|0|o1 152 -59 1
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_07.rsl
+use 184 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_07.rsl|1|o0 184 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_07.rsl|1|o1 182 -59 1
+use 184 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_07.rsl|0|o0 184 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_07.rsl|0|o1 182 -59 1
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_07.rsl|0|o0 184 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_07.rsl|0|o1 182 -59 1
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_08.rsl
+use 214 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_08.rsl|1|o0 214 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_08.rsl|1|o1 212 -59 1
+use 214 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_08.rsl|0|o0 214 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_08.rsl|0|o1 212 -59 1
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_08.rsl|0|o0 214 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_08.rsl|0|o1 212 -59 1
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_09.rsl
+use 244 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_09.rsl|1|o0 244 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_09.rsl|1|o1 242 -59 1
+use 244 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_09.rsl|0|o0 244 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_09.rsl|0|o1 242 -59 1
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_09.rsl|0|o0 244 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_09.rsl|0|o1 242 -59 1
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_10.rsl
+use 274 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_10.rsl|1|o0 274 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_10.rsl|1|o1 272 -59 1
+use 274 -59 3
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_10.rsl|0|o0 274 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_10.rsl|0|o1 272 -59 1
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_10.rsl|0|o0 274 -59 2
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_10.rsl|0|o1 272 -59 1
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_11.rsl
+use 4 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_11.rsl|1|o0 4 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_11.rsl|1|o1 2 -59 29
+use 4 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_11.rsl|0|o0 4 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_11.rsl|0|o1 2 -59 29
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_11.rsl|0|o0 4 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_11.rsl|0|o1 2 -59 29
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_12.rsl
+use 34 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_12.rsl|1|o0 34 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_12.rsl|1|o1 32 -59 29
+use 34 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_12.rsl|0|o0 34 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_12.rsl|0|o1 32 -59 29
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_12.rsl|0|o0 34 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_12.rsl|0|o1 32 -59 29
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_13.rsl
+use 64 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_13.rsl|1|o0 64 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_13.rsl|1|o1 62 -59 29
+use 64 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_13.rsl|0|o0 64 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_13.rsl|0|o1 62 -59 29
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_13.rsl|0|o0 64 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_13.rsl|0|o1 62 -59 29
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_14.rsl
+use 94 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_14.rsl|1|o0 94 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_14.rsl|1|o1 92 -59 29
+use 94 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_14.rsl|0|o0 94 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_14.rsl|0|o1 92 -59 29
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_14.rsl|0|o0 94 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_14.rsl|0|o1 92 -59 29
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_15.rsl
+use 124 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_15.rsl|1|o0 124 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_15.rsl|1|o1 122 -59 29
+use 124 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_15.rsl|0|o0 124 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_15.rsl|0|o1 122 -59 29
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_15.rsl|0|o0 124 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_15.rsl|0|o1 122 -59 29
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_16.rsl
+use 154 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_16.rsl|1|o0 154 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_16.rsl|1|o1 152 -59 29
+use 154 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_16.rsl|0|o0 154 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_16.rsl|0|o1 152 -59 29
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_16.rsl|0|o0 154 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_16.rsl|0|o1 152 -59 29
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_17.rsl
+use 184 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_17.rsl|1|o0 184 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_17.rsl|1|o1 182 -59 29
+use 184 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_17.rsl|0|o0 184 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_17.rsl|0|o1 182 -59 29
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_17.rsl|0|o0 184 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_17.rsl|0|o1 182 -59 29
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_18.rsl
+use 214 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_18.rsl|1|o0 214 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_18.rsl|1|o1 212 -59 29
+use 214 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_18.rsl|0|o0 214 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_18.rsl|0|o1 212 -59 29
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_18.rsl|0|o0 214 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_18.rsl|0|o1 212 -59 29
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_19.rsl
+use 244 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_19.rsl|1|o0 244 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_19.rsl|1|o1 242 -59 29
+use 244 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_19.rsl|0|o0 244 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_19.rsl|0|o1 242 -59 29
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_19.rsl|0|o0 244 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_19.rsl|0|o1 242 -59 29
+mark layout results/pbt_vanilla_mut/flaky_x20/layouts/copy_20.rsl
+use 274 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_20.rsl|1|o0 274 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_20.rsl|1|o1 272 -59 29
+use 274 -59 31
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_20.rsl|0|o0 274 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_20.rsl|0|o1 272 -59 29
+wait 60
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_20.rsl|0|o0 274 -59 30
+probe results/pbt_vanilla_mut/flaky_x20/layouts/copy_20.rsl|0|o1 272 -59 29
+quit

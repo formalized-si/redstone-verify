@@ -1,0 +1,69 @@
+{
+  "layout": "circuits/c17/cand_comparators.rsl",
+  "name": "c17__cand_comparators",
+  "nodes": 14,
+  "T_bound": 6,
+  "settle": {
+    "T": 6,
+    "proved": true,
+    "seconds": 93.94
+  },
+  "glitch": {
+    "N22": {
+      "glitch_free": false,
+      "error": "The prover found a potentially spurious counterexample:",
+      "old": 31,
+      "new": 26,
+      "witness_theorem": true,
+      "witness_seconds": 48.43,
+      "lean_trace": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "engine_trace": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "N23": {
+      "glitch_free": false,
+      "error": "The prover found a potentially spurious counterexample:",
+      "old": 8,
+      "new": 29,
+      "witness_theorem": true,
+      "witness_seconds": 39.38,
+      "lean_trace": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "engine_trace": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    }
+  }
+}

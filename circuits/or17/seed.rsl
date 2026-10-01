@@ -1,0 +1,5 @@
+name: or17_bus
+% 17 levers on one wire bus, repeater at x=9 refreshes signal strength
+layer
+L:i0 L:i1 L:i2 L:i3 L:i4 L:i5 L:i6 L:i7 L:i8 . L:i9 L:i10 L:i11 L:i12 L:i13 L:i14 L:i15 L:i16 . .
+w w w w w w w w w r1E w w w w w w w w w O:y

@@ -1,0 +1,136 @@
+{
+ "format": "redstone-pce certificate v1 (docs/CERTIFICATE.md)",
+ "claim": "miter.aag has output _rsv_bad = 0 under all 2^98 assignments to its 98 inputs (2 spec inputs, 96 free values of x/undriven bits)",
+ "top": "xor2",
+ "inputs": [
+  "a",
+  "b"
+ ],
+ "outputs": [
+  "y"
+ ],
+ "sha256": {
+  "input.rsl": "479816d6fe267886f16bf458dbf3a733735de789d2259cea94ceef4ca8c8155e",
+  "input_spec.v": "cce590a0ac5dd93bb956b30c08e711837dd6e0e8dfe901cf7a287773b86440c0",
+  "graph.json": "9f4b6d57e9afc965d72fea0ed5ea65854ddda425b7bb22c548a58cb1b8e9cb71",
+  "impl.v": "525723cc9d30baaf34d4def64e41de29e6576b2a6654a5c13435d2b1054a45d6",
+  "miter.v": "af1c5c59c8221680127910a2e5d149e6c90e41dfa5c33bdd361243cd164dacee",
+  "divzero_map.v": "35ecf5cd995223bd3cab7f11957bd12faeabe4120bc42f6a85b8a6a2133d019d",
+  "aiger.ys": "cd4df76a346c3e65ff60610b85daa4f823235de90fd673178177c76626e20254",
+  "miter.aag": "be2b3a65e1ae7a8542f9923ac77f6416738161164845ba8e417cb2df6fec285c",
+  "miter.cnf": "dfc44c500904fe2728f59a1e12e89bdb02a66e499fd2ce260d9ab45a0e91c111",
+  "miter.lrat": "eb9376d5d7939acce86b6224757e5c4a95c73f3afd7d6b556e56c1103a4e3d48"
+ },
+ "derivation": [
+  "cp <layout> input.rsl; cp <spec> input_spec.v",
+  "rsv graph input.rsl > graph.json",
+  "graph2v.py graph.json rs_impl meta.json > impl.v",
+  "miter.v = verify.miter_text(top, inputs, outputs)",
+  "yosys -q -e 'Resizing cell port|[Cc]onflicting|multiple drivers|implicitly declared|is used but has no driver' aiger.ys  (reads divzero_map.v, writes miter.aag)",
+  "aig2cnf.py miter.aag miter.cnf",
+  "cadical --lrat --no-binary miter.cnf miter.lrat  (untrusted)",
+  "checkers on (miter.cnf, miter.lrat): check_cert.rup_check; lrat-check; cake_lpr if installed"
+ ],
+ "aig": {
+  "inputs": 98,
+  "spec_inputs": 2,
+  "free_inputs": 96,
+  "ands": 1261,
+  "cone_ands": 1261,
+  "cone_inputs": 2,
+  "output_literal": 2718
+ },
+ "cnf": {
+  "vars": 1360,
+  "clauses": 3785
+ },
+ "lrat": {
+  "bytes": 65800,
+  "lemmas": 1747,
+  "deletions": 916
+ },
+ "trivial": {
+  "aig_output_constant": false,
+  "cone_has_no_and_gate": false,
+  "unit_propagation_refutes_cnf": false
+ },
+ "checkers": {
+  "rup_check": "empty clause derived at proof line 2663",
+  "lrat-check": "c VERIFIED",
+  "cake_lpr": "s VERIFIED UNSAT"
+ },
+ "step_time_s": {
+  "yosys": 0.0531,
+  "aig2cnf": 0.0238,
+  "cadical": 0.0041,
+  "rup_check": 0.0175,
+  "lrat-check": 0.0201,
+  "cake_lpr": 0.0119
+ },
+ "tools": {
+  "yosys": "Yosys 0.64 (git sha1 6d2c445ae, g++ 11.4.0-1ubuntu1~22.04.3 -fPIC -O3)",
+  "cadical": {
+   "path": "/usr/local/bin/cadical",
+   "version": "3.0.1"
+  },
+  "lrat_check": {
+   "path": "/home/ubuntu/wt/bundle/third_party/drat-trim/lrat-check",
+   "sha256": "609239a504b605e03d21b2f0a5dc4f4542787d6663fcee32ecc7e4e7a1eb9d78",
+   "source_sha256": "bf07c2ac96b9035da1ebcc578cb95e956a2b795629d613154cdb307f8a8f4a95",
+   "drat_trim_commit": "2e3b2dc0ecf938addbd779d42877b6ed69d9a985"
+  },
+  "cake_lpr": {
+   "path": "/home/ubuntu/wt/bundle/third_party/cake_lpr/cake_lpr",
+   "sha256": "98c1649dc01f6ba38e4424beeff1b4681069b6175d90047b8c2c73316cd9ef2f"
+  },
+  "rsv": {
+   "sha256": "8528a7c41f72dd97b880da91db32efd2b541d68ea47d7329648ff6b63da3bd66",
+   "mchprs_rev": "a056d7f3bc372db6894cf70574cfedd59db6900a"
+  },
+  "python": "3.10.12",
+  "scripts_sha256": {
+   "verify.py": "d81f670565d1a25f05a8ff1ab387e9c1f08cf0c98951492494dc91705eca9874",
+   "graph2v.py": "86712d53b220c0c38c2f3e4b1a40aa8bff33072ae7129546ed7a0e9c4e800399",
+   "aig2cnf.py": "7af6bbea9354536d7aabe10bb6bf54ab0e9712295893a7e5d55ebb28f32864e1",
+   "check_cert.py": "d968578f0f09f2ac7192ec04ae9db756ef8ec2788a1a5fd2945c55bff06babb4",
+   "v2lean.py": "0adc58b6d39b975915dcc3530f28c5e8bc5d5c512e1d6483879ace20eb418d4a",
+   "graph2lean.py": "d59257406c433b366a252a4fd6e0f09690d740fb166064af5eddc9a9922547c8"
+  },
+  "lean_toolchain": "leanprover/lean4:v4.33.1"
+ },
+ "lean": {
+  "proved": true,
+  "route": "kernel",
+  "axioms": [
+   "propext",
+   "Quot.sound"
+  ],
+  "theorem": "Generated.cert.certified : Implements layout V2L.<top>.spec",
+  "files_sha256": {
+   "spec.lean": "6626e2d60ab93e263a4da7b956f1aa6b58b609869fe78054c9a00697049cf833",
+   "cert.lean": "9fc4013e750c20c1c89674efea8646fddb7b9af3adfa1a5ec38be8092c350afb"
+  },
+  "spec": {
+   "port_inputs": 2,
+   "free_inputs": 0,
+   "and_gates": 3
+  },
+  "check": "cd lean && lake env lean <work>/cert.lean"
+ },
+ "funnel": {
+  "verdict": "ACCEPT",
+  "stages_ok": {
+   "extract": true,
+   "subset": true,
+   "ports": true,
+   "prove": true,
+   "certify": true,
+   "lean": true,
+   "cosim_redstone": true,
+   "cosim_redpiler": true
+  },
+  "layout": "/home/ubuntu/wt/bundle/circuits/xor2/seed.rsl",
+  "spec": "/home/ubuntu/wt/bundle/circuits/xor2/spec.v",
+  "work": "/home/ubuntu/wt/bundle/results/bundles/.work/xor2__seed_1mmhobdf/w"
+ }
+}

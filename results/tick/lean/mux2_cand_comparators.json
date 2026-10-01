@@ -1,0 +1,44 @@
+{
+  "layout": "circuits/mux2/cand_comparators.rsl",
+  "name": "mux2__cand_comparators",
+  "nodes": 9,
+  "T_bound": 5,
+  "settle": {
+    "T": 5,
+    "proved": true,
+    "seconds": 67.12
+  },
+  "glitch": {
+    "y": {
+      "glitch_free": false,
+      "error": "The prover found a potentially spurious counterexample:",
+      "old": 5,
+      "new": 2,
+      "witness_theorem": true,
+      "witness_seconds": 33.93,
+      "lean_trace": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "engine_trace": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  "tight": {
+    "T-1": 4,
+    "fails": true,
+    "seconds": 14.88
+  }
+}

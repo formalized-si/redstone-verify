@@ -1,0 +1,78 @@
+{
+ "name": "reda__add4",
+ "inputs": {
+  "a0": [
+   26,
+   1,
+   380
+  ],
+  "a1": [
+   40,
+   1,
+   380
+  ],
+  "a2": [
+   54,
+   1,
+   380
+  ],
+  "a3": [
+   68,
+   1,
+   380
+  ],
+  "b0": [
+   82,
+   1,
+   380
+  ],
+  "b1": [
+   96,
+   1,
+   380
+  ],
+  "b2": [
+   110,
+   1,
+   380
+  ],
+  "b3": [
+   124,
+   1,
+   380
+  ],
+  "cin": [
+   138,
+   1,
+   380
+  ]
+ },
+ "outputs": {
+  "cout": [
+   68,
+   0,
+   4
+  ],
+  "s0": [
+   82,
+   0,
+   150
+  ],
+  "s1": [
+   82,
+   0,
+   33
+  ],
+  "s2": [
+   54,
+   0,
+   34
+  ],
+  "s3": [
+   82,
+   0,
+   4
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v add4` (tool_input.v = circuits/add4/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps)."
+}

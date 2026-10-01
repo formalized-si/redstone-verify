@@ -1,0 +1,8 @@
+{
+ "tool": "redstone-compiler",
+ "kind": "shipped-verilog",
+ "spec": "circuits/half_adder/spec.v",
+ "top": "half_adder",
+ "source_file": "test/half-adder-generated-from-verilog.nbt",
+ "io": "explicit"
+}

@@ -1,0 +1,6 @@
+name: nand2_seed
+% textbook: y = NOT a OR NOT b ; two lever->wire->block->torch inverters, wire-OR into the lamp
+layer
+L:a w # tE w . .
+.   . . .  w w O:y
+L:b w # tE w . .

@@ -1,0 +1,18 @@
+name: tff
+% T flip-flop: q toggles on every rising edge of t.
+% Core: the RS NOR latch of rs_latch.rsl (torch A = q on block BA, torch B = qn on block BB,
+% plain-dust feedback). Edge detector: comparator E (subtract) with base t and side t delayed
+% by a 2-rt repeater gives a 2-rt pulse p on each rising edge of t.
+% Gates (subtract comparators facing into the latch blocks):
+%   R = p - qn (side qn lifted to 15 by a repeater) powers BA  => reset when q = 1
+%   S = p - q  (side q  lifted to 15 by a repeater) powers BB  => set   when q = 0
+% p reaches R's base through the left column and S's base along the bottom row.
+layer
+.    .    .    .    .    .    .    O:q  .    .    .    .    .
+.    .    .    w    w    sE   #    tE   w    w    w    w    .
+.    .    .    w    .    r1N  w    .    .    .    w    r1S  .
+.    .    .    w    .    w    w    w    w    tW   #    sW   w
+.    .    .    w    .    .    .    .    .    O:qn .    .    w
+L:t  w    sE   w    w    w    w    w    w    w    w    w    w
+.    w    r2N  .    .    .    .    .    .    .    .    .    .
+.    w    w    .    .    .    .    .    .    .    .    .    .

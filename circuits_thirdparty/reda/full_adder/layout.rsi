@@ -1,0 +1,40 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__full_adder",
+ "source": {
+  "file": "full_adder.litematic",
+  "sha256": "d4631bf912d508830e0c687b2e1a795491f8957372f96e3251e7cca65571c204",
+  "bytes": 1447
+ },
+ "inputs": {
+  "a": [
+   12,
+   1,
+   109
+  ],
+  "b": [
+   26,
+   1,
+   109
+  ],
+  "cin": [
+   40,
+   1,
+   109
+  ]
+ },
+ "outputs": {
+  "cout": [
+   26,
+   0,
+   30
+  ],
+  "s": [
+   26,
+   0,
+   3
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v full_adder` (tool_input.v = circuits/full_adder/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps).",
+ "data_base64": "H4sIAAAAAAAA/+2cz2/bNhTH32OYxHVbbNoG7DSgU1DsuvW407q22KlDkQw9DSjUmGmNKVYmK8vSv26X/V+jflmk+MuyHTvJ3hewQ/PD9/REPpKWZGQMsAdfvZ7OxGmenBUvkyJ5K/L5NJsBfPndHhwuPsHhHoxPLt93FTiG0WtRJBNpNAL+a3IuYHx2mabvkslE5CM4eH5ZfMxy4MevXj4fwcOXYn6aTy+K0jz6RcxEnhRi8uT99ZOywR48PBYfJHuRXc6K0r+s+S0rkvRtll5K3/DvP23Nz2l2+scc4GDCZc30XLzIRekLGnF4VNa+zibTs2lXPYbHr2anaTafzj6cTD+JPcC/ZfVP8u91fYb4Sf79s2x5WAczH6vnJM/4jbQuz6CxhcYWGtvSlHt9P4CoCv+kkBG/SVJRFGIsyYO2Dx+ft8PxYzKVhxy/ybMLkRdTIc+4bfRZ12heZDPhaPZ11ywXk6rlu6tprjcfwf5FdiVywO87yy9Uy4uyd/O+0USkyTXgD3Kkz5JT2afARTIvRnBYuZP9zov8Uqzpc3+eyTTasFN+JXyBfmPrtkRmQZHlpx977heBzrK8DHQvnRZ9h8pwpeIvI0IuXQjYP0uzLDcdLqLcP0vSufCPbpqcX/S8VwG1to/gYZd+MlMe/Q5b0wjWEUafR5GPN69dctgaN1tj5Oc+b6X07kX0G+2cwwoctsRxHY4r81HLwZ4fUTXAWE0ktPmtX4u3XXLYPMf1eXucLXEcwsHepWtzNDjeKh5St6yVBYzUfaQuqP4QEHwR3DzXamAZDgaHm+e4Bte6oNt1MKpfOtfMu4LCm1Fs1remgH1D1As74bbol+Bgtt4cRzfHQRyhH7uDR27/ltgjdbZiZeyev9ibH7hVDsb83CjHDfCeNsFxXQ5uDjfC8V7xeyMW4Ad+6/jb+NjHwX+EbXAMcFiaY4Cb3ljs53r3mlx2r+KB2cLlAc42x3nIHgPcgtVOHTYaph8WMGYBYxYwXoWz9v3Anh/PjssBZuVEipnVunot3kxeJkA1Moz77flq/juObs7BevoMVXsLZwHO/bw8JWyO4/LfxrkkRxvnHWcBe41j80nZ0oNLRtdU5XoNMzi7VXyxrDkKi10Dy/WNxaxb6LAuqP4YaMPPofepx1nA3uA8aK+lF5pcq+kaadyxDzFrYto5BjjzcAxwrQu6XYfF9Qv0GX5gHFKzX4xis77JgpR2fP2gdcHNuZ1zvSFfxf9iOLnWv8xzdgDalFYdOdTreXRztDRXK/S42u/yLs6gH7uDx3Z+ANYZ3YyqPLYssNIY3fO32ZeYKwLG/JyzdeyxXYQdHIz5q3E0ubb+dJ3LrfYs4J+Dcf1o2PdU5Rr3c8bW5OjmWr5ZOFg5Bji7U/zQXSDdLTEPi6JIeUCHvkehAU8kCHcQDrVRhge1oRroJ3Rzh0Z2GZm9pI+IZf5soWON7V5RO7+jRrBmHq0UG5gxRmp8Ulg/Rov6dqYn0i7EnB9qmc9b/CPYpqCSl1ViwoAwfCEMtP1fi1mLndBatCw76vxWH5tG6ijXVWypcAD0ZzmO1jSyPrHAN4PArNtG5/auH6HbV53rw42H5c/Q/vrVz/BhDkmk26mj6rZmK/1pH2njGnz9qAxPeQf6aGnDgQcmraZYmzG3b/7ER3UCyfdnTS6xozjeeZxtAGVM8bF8clw9RntK688d1dDrxzYF66ys1zUWH/vGn5a4HWmV68dyvakMytF9GjeCtupIs6Drvx2K3YLdwFT784o2ecrybYp0sX7F9c5aR3m0yHAgkUikzcq5E6J6f2qIIYlEIu1YoevH3s9Y6P77HZLv+jGKtF9VuH+gTyKRSCQSabCqhz7NPVkSiUS6TyqfIS8+0P33e6PqZwHdP2igK0ESiUQikUgkEolEIpFIJNKm9B8o73nl52YAAA=="
+}

@@ -1,0 +1,107 @@
+{
+ "top": "mul15_array",
+ "fam": "array",
+ "n": 15,
+ "inputs": 30,
+ "seed": 1,
+ "tag": null,
+ "date": "2026-09-29 16:44:35",
+ "cnf_vars": 1258296,
+ "cnf_clauses": 3552461,
+ "miter_cnf_sha256": "001e75a94263ad478f227b0a5845c8a1249d60a1c206be86c21031e71d9decee",
+ "cpu_affinity": [
+  11
+ ],
+ "load_start": [
+  9.06,
+  3.43,
+  1.9
+ ],
+ "lrat_bytes": 273083830,
+ "lrat_lines": 5260168,
+ "bigcheck_wait_s": 0.0,
+ "checkers": {
+  "rup_check": "VERIFIED",
+  "lrat-check": "VERIFIED",
+  "cake_lpr": "VERIFIED"
+ },
+ "verdict": "unsat",
+ "step": "done",
+ "steps": {
+  "cadical": {
+   "rc": 20,
+   "s": 16.313,
+   "cpu": 16.302,
+   "cpu_over_wall": 0.999,
+   "timeout": false,
+   "killed_other": false,
+   "load1_start": 9.06,
+   "load1_end": 9.42,
+   "load1_max": 9.42,
+   "load1_mean": 9.28,
+   "other_runnable_max": 11,
+   "other_runnable_mean": 10.33,
+   "concurrent_runs_max": 10,
+   "concurrent_runs_mean": 10.0
+  },
+  "rup_check": {
+   "rc": 0,
+   "s": 37.575,
+   "cpu": 37.551,
+   "cpu_over_wall": 0.999,
+   "timeout": false,
+   "killed_other": false,
+   "load1_start": 9.42,
+   "load1_end": 9.72,
+   "load1_max": 9.72,
+   "load1_mean": 9.61,
+   "other_runnable_max": 11,
+   "other_runnable_mean": 10.2,
+   "concurrent_runs_max": 10,
+   "concurrent_runs_mean": 10.0
+  },
+  "lrat-check": {
+   "rc": 0,
+   "s": 4.363,
+   "cpu": 4.36,
+   "cpu_over_wall": 0.999,
+   "timeout": false,
+   "killed_other": false,
+   "load1_start": 9.72,
+   "load1_end": 9.83,
+   "load1_max": 9.83,
+   "load1_mean": 9.78,
+   "other_runnable_max": 12,
+   "other_runnable_mean": 10.5,
+   "concurrent_runs_max": 10,
+   "concurrent_runs_mean": 10.0
+  },
+  "cake_lpr": {
+   "rc": 0,
+   "s": 15.905,
+   "cpu": 15.895,
+   "cpu_over_wall": 0.999,
+   "timeout": false,
+   "killed_other": false,
+   "load1_start": 9.83,
+   "load1_end": 9.87,
+   "load1_max": 9.87,
+   "load1_mean": 9.85,
+   "other_runnable_max": 10,
+   "other_runnable_mean": 9.33,
+   "concurrent_runs_max": 10,
+   "concurrent_runs_mean": 9.33
+  }
+ },
+ "cpu": {
+  "cadical": 16.302,
+  "rup_check": 37.551,
+  "lrat-check": 4.36,
+  "cake_lpr": 15.895
+ },
+ "load_end": [
+  9.87,
+  4.86,
+  2.51
+ ]
+}

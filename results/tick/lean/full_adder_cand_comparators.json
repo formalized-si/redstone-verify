@@ -1,0 +1,81 @@
+{
+  "layout": "circuits/full_adder/cand_comparators.rsl",
+  "name": "full_adder__cand_comparators",
+  "nodes": 18,
+  "T_bound": 9,
+  "settle": {
+    "T": 9,
+    "proved": true,
+    "seconds": 165.42
+  },
+  "glitch": {
+    "cout": {
+      "glitch_free": false,
+      "error": "The prover found a potentially spurious counterexample:",
+      "old": 6,
+      "new": 3,
+      "witness_theorem": true,
+      "witness_seconds": 79.46,
+      "lean_trace": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "engine_trace": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "s": {
+      "glitch_free": false,
+      "error": "The prover found a potentially spurious counterexample:",
+      "old": 2,
+      "new": 7,
+      "witness_theorem": true,
+      "witness_seconds": 76.16,
+      "lean_trace": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "engine_trace": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

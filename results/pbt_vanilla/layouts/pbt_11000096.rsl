@@ -1,0 +1,9 @@
+name: pbt_11000096
+layer
+cN L:i2 # O:o0
+. L:i1 . L:i0
+sE O:o1 . L:i3
+layer
+. . cN #
+. tW # .
+. . . .

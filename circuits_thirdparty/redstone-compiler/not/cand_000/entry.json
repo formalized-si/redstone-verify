@@ -1,0 +1,9 @@
+{
+ "tool": "redstone-compiler",
+ "kind": "compiled-candidate",
+ "spec": "circuits/not/spec.v",
+ "top": "not1",
+ "circuit": "not",
+ "tool_input": "circuits_thirdparty/redstone-compiler/not/tool_input.v",
+ "io": "tool ports (candidate json) + test-bench levers"
+}

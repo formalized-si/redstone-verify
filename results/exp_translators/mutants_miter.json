@@ -1,0 +1,260 @@
+{
+ "target": "miter",
+ "file": "verify.py",
+ "seed": 1,
+ "python": "3.10.12",
+ "stats": {
+  "sites_x_variants": 14,
+  "invalid": 0,
+  "duplicate": 0,
+  "accepted": 14
+ },
+ "identity": {
+  "id": 0,
+  "kind": "identity",
+  "op": "IDENTITY"
+ },
+ "controls": [
+  {
+   "id": "ctl_eq_not_ne",
+   "kind": "control",
+   "op": "CONTROL",
+   "old": "(_rsv_g_{o} != _rsv_i_{o})",
+   "new": "(_rsv_g_{o} == _rsv_i_{o})"
+  },
+  {
+   "id": "ctl_vacuous_miter",
+   "kind": "control",
+   "op": "CONTROL",
+   "old": "\" | \".join(f\"(_rsv_g_{o} != _rsv_i_{o})\" for o in outs)",
+   "new": "\"1'b0\""
+  }
+ ],
+ "mutants": [
+  {
+   "id": 1,
+   "kind": "ast",
+   "k": 13,
+   "op": "STR_NE_EQ",
+   "line": 164,
+   "stmt": [
+    164,
+    164
+   ],
+   "diff": [
+    "-    return s + '  assign _rsv_bad = ' + ' | '.join((f'(_rsv_g_{o} != _rsv_i_{o})' for o in outs)) + ';\\nendmodule\\n'",
+    "+    return s + '  assign _rsv_bad = ' + ' | '.join((f'(_rsv_g_{o} == _rsv_i_{o})' for o in outs)) + ';\\nendmodule\\n'"
+   ],
+   "sha": "f78c98ac5ba1ad49"
+  },
+  {
+   "id": 2,
+   "kind": "ast",
+   "k": 10,
+   "op": "ARITH_SWAP",
+   "line": 164,
+   "stmt": [
+    164,
+    164
+   ],
+   "diff": [
+    "-    return s + '  assign _rsv_bad = ' + ' | '.join((f'(_rsv_g_{o} != _rsv_i_{o})' for o in outs)) + ';\\nendmodule\\n'",
+    "+    return s + '  assign _rsv_bad = ' - ' | '.join((f'(_rsv_g_{o} != _rsv_i_{o})' for o in outs)) + ';\\nendmodule\\n'"
+   ],
+   "sha": "c152152058073011"
+  },
+  {
+   "id": 3,
+   "kind": "ast",
+   "k": 0,
+   "op": "STMT_DELETE",
+   "line": 159,
+   "stmt": [
+    159,
+    159
+   ],
+   "diff": [
+    "-    conn = lambda pre: ', '.join([f'.{p}({p})' for p in ins] + [f'.{o}(_rsv_{pre}_{o})' for o in outs])",
+    "+    pass"
+   ],
+   "sha": "02bec534861a27f8"
+  },
+  {
+   "id": 4,
+   "kind": "ast",
+   "k": 12,
+   "op": "STR_OR_AND",
+   "line": 164,
+   "stmt": [
+    164,
+    164
+   ],
+   "diff": [
+    "-    return s + '  assign _rsv_bad = ' + ' | '.join((f'(_rsv_g_{o} != _rsv_i_{o})' for o in outs)) + ';\\nendmodule\\n'",
+    "+    return s + '  assign _rsv_bad = ' + ' & '.join((f'(_rsv_g_{o} != _rsv_i_{o})' for o in outs)) + ';\\nendmodule\\n'"
+   ],
+   "sha": "511825e064d32628"
+  },
+  {
+   "id": 5,
+   "kind": "ast",
+   "k": 6,
+   "op": "STMT_DELETE",
+   "line": 163,
+   "stmt": [
+    163,
+    163
+   ],
+   "diff": [
+    "-    s += f\"  {top} _rsv_gold({conn('g')});\\n  rs_impl _rsv_gate({conn('i')});\\n\"",
+    "+    pass"
+   ],
+   "sha": "08cecff9bdfba901"
+  },
+  {
+   "id": 6,
+   "kind": "ast",
+   "k": 5,
+   "op": "STMT_DELETE",
+   "line": 162,
+   "stmt": [
+    162,
+    162
+   ],
+   "diff": [
+    "-        s += f'  wire _rsv_g_{o}, _rsv_i_{o};\\n'",
+    "+        pass"
+   ],
+   "sha": "b7771b82f75ccfe6"
+  },
+  {
+   "id": 7,
+   "kind": "ast",
+   "k": 3,
+   "op": "ARITH_SWAP",
+   "line": 160,
+   "stmt": [
+    160,
+    160
+   ],
+   "diff": [
+    "-    s = f\"module _rsv_miter({', '.join([f'input {p}' for p in ins] + ['output _rsv_bad'])});\\n\"",
+    "+    s = f\"module _rsv_miter({', '.join([f'input {p}' for p in ins] - ['output _rsv_bad'])});\\n\""
+   ],
+   "sha": "cae76450957e8ba3"
+  },
+  {
+   "id": 8,
+   "kind": "ast",
+   "k": 8,
+   "op": "STMT_DELETE",
+   "line": 164,
+   "stmt": [
+    164,
+    164
+   ],
+   "diff": [
+    "-    return s + '  assign _rsv_bad = ' + ' | '.join((f'(_rsv_g_{o} != _rsv_i_{o})' for o in outs)) + ';\\nendmodule\\n'",
+    "+    pass"
+   ],
+   "sha": "658eccba88ffebc0"
+  },
+  {
+   "id": 9,
+   "kind": "ast",
+   "k": 7,
+   "op": "RET_NEG",
+   "line": 164,
+   "stmt": [
+    164,
+    164
+   ],
+   "diff": [
+    "-    return s + '  assign _rsv_bad = ' + ' | '.join((f'(_rsv_g_{o} != _rsv_i_{o})' for o in outs)) + ';\\nendmodule\\n'",
+    "+    return -(s + '  assign _rsv_bad = ' + ' | '.join((f'(_rsv_g_{o} != _rsv_i_{o})' for o in outs)) + ';\\nendmodule\\n')"
+   ],
+   "sha": "e2d9c6f830ad1aa7"
+  },
+  {
+   "id": 10,
+   "kind": "ast",
+   "k": 11,
+   "op": "ARITH_SWAP",
+   "line": 164,
+   "stmt": [
+    164,
+    164
+   ],
+   "diff": [
+    "-    return s + '  assign _rsv_bad = ' + ' | '.join((f'(_rsv_g_{o} != _rsv_i_{o})' for o in outs)) + ';\\nendmodule\\n'",
+    "+    return s - '  assign _rsv_bad = ' + ' | '.join((f'(_rsv_g_{o} != _rsv_i_{o})' for o in outs)) + ';\\nendmodule\\n'"
+   ],
+   "sha": "93d1576e8ad25187"
+  },
+  {
+   "id": 11,
+   "kind": "ast",
+   "k": 4,
+   "op": "STMT_DELETE",
+   "line": 161,
+   "stmt": [
+    161,
+    161
+   ],
+   "diff": [
+    "-    for o in outs:",
+    "-        s += f'  wire _rsv_g_{o}, _rsv_i_{o};\\n'",
+    "+    pass"
+   ],
+   "sha": "743f30d25b043a08"
+  },
+  {
+   "id": 12,
+   "kind": "ast",
+   "k": 1,
+   "op": "ARITH_SWAP",
+   "line": 159,
+   "stmt": [
+    159,
+    159
+   ],
+   "diff": [
+    "-    conn = lambda pre: ', '.join([f'.{p}({p})' for p in ins] + [f'.{o}(_rsv_{pre}_{o})' for o in outs])",
+    "+    conn = lambda pre: ', '.join([f'.{p}({p})' for p in ins] - [f'.{o}(_rsv_{pre}_{o})' for o in outs])"
+   ],
+   "sha": "e8ecb958d6db1fba"
+  },
+  {
+   "id": 13,
+   "kind": "ast",
+   "k": 9,
+   "op": "ARITH_SWAP",
+   "line": 164,
+   "stmt": [
+    164,
+    164
+   ],
+   "diff": [
+    "-    return s + '  assign _rsv_bad = ' + ' | '.join((f'(_rsv_g_{o} != _rsv_i_{o})' for o in outs)) + ';\\nendmodule\\n'",
+    "+    return s + '  assign _rsv_bad = ' + ' | '.join((f'(_rsv_g_{o} != _rsv_i_{o})' for o in outs)) - ';\\nendmodule\\n'"
+   ],
+   "sha": "328a619bdb15c4d0"
+  },
+  {
+   "id": 14,
+   "kind": "ast",
+   "k": 2,
+   "op": "STMT_DELETE",
+   "line": 160,
+   "stmt": [
+    160,
+    160
+   ],
+   "diff": [
+    "-    s = f\"module _rsv_miter({', '.join([f'input {p}' for p in ins] + ['output _rsv_bad'])});\\n\"",
+    "+    pass"
+   ],
+   "sha": "4f418e676375c116"
+  }
+ ]
+}

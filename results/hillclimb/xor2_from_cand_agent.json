@@ -1,0 +1,51 @@
+{
+ "start": "circuits/xor2/cand_agent.rsl",
+ "steps": [
+  {
+   "iter": 0,
+   "cell": [
+    0,
+    2,
+    2
+   ],
+   "from": "w",
+   "to": "#",
+   "blocks": 34,
+   "accepted_mutants": 51
+  },
+  {
+   "iter": 1,
+   "cell": [
+    0,
+    2,
+    6
+   ],
+   "from": "w",
+   "to": "#",
+   "blocks": 33,
+   "accepted_mutants": 50
+  }
+ ],
+ "evaluated": 1071,
+ "start_blocks": 35,
+ "iters": [
+  {
+   "mutants": 357,
+   "accepted": 51,
+   "smaller": 2
+  },
+  {
+   "mutants": 357,
+   "accepted": 50,
+   "smaller": 1
+  },
+  {
+   "mutants": 357,
+   "accepted": 50,
+   "smaller": 0
+  }
+ ],
+ "end_blocks": 33,
+ "out": "xor2_cand_agent.rsl",
+ "seconds": 135.5
+}

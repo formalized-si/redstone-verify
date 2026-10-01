@@ -1,0 +1,18 @@
+name: full_adder_seed
+% two textbook half-adder cells (3-torch XOR + 3-torch AND) + wire-OR for cout
+layer
+w      w      w      w      #      tE     w      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .
+w      .      .      .      w      .      w      .      .      .      .      .      w      w      w      w      #      tE     w      .      .      .      .      .
+L:a    w      #      tE     w      .      w      .      .      .      .      .      w      .      .      .      w      .      w      .      .      .      .      .
+w      .      w      .      w      .      w      w      w      w      w      r1E    w      w      #      tE     w      .      w      .      .      .      .      .
+w      .      w      .      w      .      w      .      .      .      .      .      w      .      w      .      w      .      w      w      O:s    .      .      .
+w      .      L:b    w      #      tE     w      .      .      .      .      .      w      .      w      .      w      .      w      .      .      .      .      .
+w      .      w      .      .      .      .      .      .      .      .      .      w      .      L:cin  w      #      tE     w      .      .      .      .      .
+w      .      w      .      .      .      .      .      .      .      .      .      w      .      w      .      .      .      .      .      .      .      .      .
+w      .      w      w      #      tE     w      .      .      .      .      .      w      .      w      .      .      .      .      .      .      .      .      .
+w      .      .      .      .      .      w      w      #      tE     w      .      w      .      w      w      #      tE     w      .      .      .      .      .
+w      w      w      w      #      tE     w      .      .      .      w      .      w      .      .      .      .      .      w      w      #      tE     w      .
+.      .      .      .      .      .      .      .      .      .      w      .      w      w      w      w      #      tE     w      .      .      .      w      .
+.      .      .      .      .      .      .      .      .      .      w      .      .      .      .      .      .      .      .      .      .      .      w      .
+.      .      .      .      .      .      .      .      .      .      w      w      w      w      w      r1E    w      w      w      w      w      w      O:cout .
+.      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .      .

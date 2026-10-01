@@ -1,0 +1,13 @@
+name: ha_cand_v4
+layer
+. . . . .
+L:a r1E # sW .
+w sE # sW w
+. w # r1W #
+. . # # #
+layer
+. . O:s . .
+. . r1N . .
+. . w . .
+. . r1S . L:b
+. O:c sW w w

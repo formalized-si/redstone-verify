@@ -1,0 +1,45 @@
+{
+ "format": "rsv-import/1",
+ "name": "reda__dec2to4",
+ "source": {
+  "file": "dec2to4.litematic",
+  "sha256": "f70216e0979aaa3aadc96052bcec525949b59426f43baca36eba7e6430417a34",
+  "bytes": 908
+ },
+ "inputs": {
+  "a0": [
+   12,
+   1,
+   44
+  ],
+  "a1": [
+   26,
+   1,
+   44
+  ]
+ },
+ "outputs": {
+  "y0": [
+   28,
+   0,
+   27
+  ],
+  "y1": [
+   12,
+   0,
+   3
+  ],
+  "y2": [
+   40,
+   0,
+   3
+  ],
+  "y3": [
+   26,
+   0,
+   3
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v dec2to4` (tool_input.v = circuits/dec2to4/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps).",
+ "data_base64": "H4sIAAAAAAAA/+1YW0/bMBQ+dtK1FNCWbdKkSZOYhbQ9MrSnvQFFe2JCMPGKQutCtLSuHHcM3sbTfsZ+6pzUSWzHodzHpnxFycl3Lj4X10TtAnjwcica0z4Ph6IXivCA8iRiY4AX7zxoF0/Q9qC7Pz0qCdSFzg4V4UA6dcD/Eo4otAe0vy7Yxw482ZiKE8bB39vubXRgsUeTPo8mIvUNPtMx5aGgg5Wjs5XUwIPFPXosdVtsOhZpcMl8ZSKMD1g8lYFh43fObMas/y0BwL98yUQjusVpGgsUfFhK2R02iIZRSXdheXvcj1kSjY/3o3PqAfoh6XV5P5uVh87lfS21bM+SSbpFQbLWXemapq8cQTmCckz9/EsDL0CQ5b4vZLq7YUyFoF2pWci7tzzKB/EpjHgXurucTSgXEZXl5kZPS6NEsDGtMXtVmnE6yCwPTyNumnegNWGnlANaKz2f656TtLXcdhrQODwD9EGOeRj2ZUOhlTA57w60s3iy677gU3rLoP4pTUR9TFeJcTiaWIG9OBLQGoZxovm+cbUnjONDwXj/xIpQFDlmPC0yi2glo40lpt8r1fkyBJVZxIzxasCiQjvNm7WNhq62LcFiuf3kTvFfw72gJT9KmAsUPAsCCHJBMYBSAdSlFGposJ6QRYNFI4O29GDrNVnXV00KurKylX6hKg0s6kY0cgRGDmOEnDTU0mDRlYZfkbYFdE1aoeWYUzXlINtFxbaaMWBMCYGeYD1tCZk8j64mVLndB9DN6Mv11/OeF/TRAcuPEnQ8cQmYvCUESC6kTuQnyTy9PATOBc98qujzJ2zRYNHYoJGpB1vvaXWhUm9GNujKyorGesLlFzunrPlisDtYZOwhF41tcwxGogWNnTRy02X+qMKYOc6lDcGz++yqo9pksOfk2lZpj0i2i+S26hFV32x/eeWUcJGJMTxs5I0ri2ZyDe3lT/oxBkZIrZJbfNFrbPAcGrnpy93mBTX17YrQ4C7hnAYq/ivPt73FstYXOwhmywazDILZtZIKvss8tKjZ+jqgyEMZNLgq9GNMg/MYM100QZ9DOgmXcQ2ud541+MeBLwg8PMj72TtAesGErMqrZMiDpbJKMmxmfyR/3yV/oxX/Ka50jBVQY1D9x845NAdTgwYNHhQ1x1j5y5v+nmUeUc3B1KBBg8eAC3Un6oVXPTZHVIMGDRo8fvwBSA0MWNEkAAA="
+}

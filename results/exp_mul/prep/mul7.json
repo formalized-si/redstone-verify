@@ -1,0 +1,32 @@
+{
+ "top": "mul7",
+ "fam": "star",
+ "n": 7,
+ "date": "2026-09-29 12:02:55",
+ "extract_s": 0.31,
+ "blocks": 14628,
+ "volume": 149396,
+ "bbox": [
+  221,
+  4,
+  169
+ ],
+ "inputs": 14,
+ "outputs": 14,
+ "graph_nodes": 7313,
+ "components": 1146,
+ "nodes_non_wire": 1174,
+ "critical_path_rt": 89,
+ "layout_sha256": "f952e1a6730bbed5d27fada3b2b30bb031dac15f72962e5a056786afba0c004a",
+ "spec_sha256": "7c3d7a4e849e4fdcd9bdc6285753f0e5dbd9a20fca9b74da2b9a681a7ede7045",
+ "layout_sha256_same_as_hardmiters": true,
+ "yosys_aiger_cpu": 12.874,
+ "aig2cnf_cpu": 1.084,
+ "aig_inputs": 14894,
+ "aig_ands": 240469,
+ "cnf_vars": 255364,
+ "cnf_clauses": 721409,
+ "miter_aag_bytes": 4502293,
+ "miter_aag_sha256": "460768a7c632ceb36cb3058286b7a13116eb37d2442222332e7832f5644e0dbc",
+ "miter_cnf_sha256": "fe9ad9e1e08471ae0bf3cca88181bc92b854be92ad0fedda79f1e2514b02117f"
+}

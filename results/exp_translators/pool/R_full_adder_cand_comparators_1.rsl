@@ -1,0 +1,25 @@
+name: fa_cand_v1
+layer
+. . . . . . .
+. . . # . # .
+. . # # . # #
+# # . # . # .
+# r1E # w . . .
+w sE # sW w . .
+. w # r1W L:b . .
+layer
+# # # . # # #
+# . . w # r1W #
+O:cout . w sE # cE w
+sN w # r1E # w .
+L:a . r1N . . . .
+. . w . . . .
+. . . . . . .
+layer
+w w w # sW w w
+w . . . r1N . L:cin
+. . . . w . .
+. . . . r1S . .
+. . . . O:s . .
+. . . . . . .
+. . . . . . .

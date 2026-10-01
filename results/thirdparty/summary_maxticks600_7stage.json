@@ -1,0 +1,466 @@
+[
+ {
+  "entry": "reda__add12",
+  "tool": "reda",
+  "kind": "compiled",
+  "spec": "circuits/add12/spec.v",
+  "top": "add12",
+  "verdict": "ACCEPT",
+  "subset": "in subset",
+  "first_fail": null,
+  "reason": "",
+  "blocks": 93086,
+  "by_type": {
+   "lamp": 13,
+   "lever": 25,
+   "repeater": 3440,
+   "solid": 46530,
+   "torch": 160,
+   "wire": 42918
+  },
+  "bbox": [
+   457,
+   6,
+   1017
+  ],
+  "components": 3600,
+  "critical_path_rt": {
+   "cout": 154,
+   "s0": 46,
+   "s1": 56,
+   "s10": 148,
+   "s11": 157,
+   "s2": 76,
+   "s3": 86,
+   "s4": 96,
+   "s5": 103,
+   "s6": 116,
+   "s7": 123,
+   "s8": 134,
+   "s9": 144
+  },
+  "max_settle_ticks": 155,
+  "glitches": 24003,
+  "counterexample": null,
+  "replay": null,
+  "cosim": {
+   "redstone": {
+    "ok": true,
+    "vectors": 4096,
+    "exhaustive": false,
+    "spec_mismatches": [],
+    "mismatches": []
+   },
+   "redpiler": {
+    "ok": true,
+    "vectors": 4096,
+    "exhaustive": false,
+    "spec_mismatches": [],
+    "mismatches": []
+   }
+  },
+  "cert": {
+   "lrat_bytes": 107573406,
+   "lemmas": 1539082,
+   "cnf": {
+    "vars": 653286,
+    "clauses": 1862858
+   },
+   "aig_ands": 620952
+  },
+  "wire_shapes": {
+   "connectivity_differs": 42918,
+   "differ_from_file": 42918,
+   "examples": [
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=side,e=none,s=side,w=none",
+     "pos": [
+      238,
+      1,
+      4
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=side,w=none",
+     "pos": [
+      234,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      235,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      237,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=side,e=side,s=none,w=side",
+     "pos": [
+      238,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      239,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      240,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      241,
+      1,
+      5
+     ]
+    }
+   ],
+   "file_has_shapes": false,
+   "wires": 42918
+  },
+  "mapped_to_sandstone": {
+   "minecraft:stone": 46530
+  },
+  "added_blocks": 0,
+  "wall_s": 1491.86
+ },
+ {
+  "entry": "reda__add15",
+  "tool": "reda",
+  "kind": "compiled",
+  "spec": "circuits/add15/spec.v",
+  "top": "add15",
+  "verdict": "ACCEPT",
+  "subset": "in subset",
+  "first_fail": null,
+  "reason": "",
+  "blocks": 147868,
+  "by_type": {
+   "lamp": 16,
+   "lever": 31,
+   "repeater": 5500,
+   "solid": 73918,
+   "torch": 202,
+   "wire": 68201
+  },
+  "bbox": [
+   597,
+   6,
+   1327
+  ],
+  "components": 5702,
+  "critical_path_rt": {
+   "cout": 216,
+   "s0": 93,
+   "s1": 109,
+   "s10": 185,
+   "s11": 195,
+   "s12": 198,
+   "s13": 210,
+   "s14": 216,
+   "s2": 108,
+   "s3": 116,
+   "s4": 125,
+   "s5": 136,
+   "s6": 146,
+   "s7": 157,
+   "s8": 168,
+   "s9": 177
+  },
+  "max_settle_ticks": 197,
+  "glitches": 32416,
+  "counterexample": null,
+  "replay": null,
+  "cosim": {
+   "redstone": {
+    "ok": true,
+    "vectors": 4096,
+    "exhaustive": false,
+    "spec_mismatches": [],
+    "mismatches": []
+   },
+   "redpiler": {
+    "ok": true,
+    "vectors": 4096,
+    "exhaustive": false,
+    "spec_mismatches": [],
+    "mismatches": []
+   }
+  },
+  "cert": {
+   "lrat_bytes": 167267301,
+   "lemmas": 2431273,
+   "cnf": {
+    "vars": 1020678,
+    "clauses": 2911856
+   },
+   "aig_ands": 970618
+  },
+  "wire_shapes": {
+   "connectivity_differs": 68201,
+   "differ_from_file": 68201,
+   "examples": [
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=side,e=none,s=side,w=none",
+     "pos": [
+      294,
+      1,
+      4
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=side,e=none,s=side,w=none",
+     "pos": [
+      308,
+      1,
+      4
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=side,w=none",
+     "pos": [
+      290,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      291,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      293,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=side,e=side,s=none,w=side",
+     "pos": [
+      294,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      295,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      297,
+      1,
+      5
+     ]
+    }
+   ],
+   "file_has_shapes": false,
+   "wires": 68201
+  },
+  "mapped_to_sandstone": {
+   "minecraft:stone": 73918
+  },
+  "added_blocks": 0,
+  "wall_s": 2336.77
+ },
+ {
+  "entry": "reda__add8",
+  "tool": "reda",
+  "kind": "compiled",
+  "spec": "circuits/add8/spec.v",
+  "top": "add8",
+  "verdict": "ACCEPT",
+  "subset": "in subset",
+  "first_fail": null,
+  "reason": "",
+  "blocks": 52016,
+  "by_type": {
+   "lamp": 9,
+   "lever": 17,
+   "repeater": 1906,
+   "solid": 25999,
+   "torch": 104,
+   "wire": 23981
+  },
+  "bbox": [
+   303,
+   6,
+   735
+  ],
+  "components": 2010,
+  "critical_path_rt": {
+   "cout": 113,
+   "s0": 59,
+   "s1": 69,
+   "s2": 72,
+   "s3": 82,
+   "s4": 87,
+   "s5": 101,
+   "s6": 108,
+   "s7": 114
+  },
+  "max_settle_ticks": 115,
+  "glitches": 15452,
+  "counterexample": null,
+  "replay": null,
+  "cosim": {
+   "redstone": {
+    "ok": true,
+    "vectors": 4096,
+    "exhaustive": false,
+    "spec_mismatches": [],
+    "mismatches": []
+   },
+   "redpiler": {
+    "ok": true,
+    "vectors": 4096,
+    "exhaustive": false,
+    "spec_mismatches": [],
+    "mismatches": []
+   }
+  },
+  "cert": {
+   "lrat_bytes": 59089842,
+   "lemmas": 863736,
+   "cnf": {
+    "vars": 369296,
+    "clauses": 1052456
+   },
+   "aig_ands": 350818
+  },
+  "wire_shapes": {
+   "connectivity_differs": 23981,
+   "differ_from_file": 23981,
+   "examples": [
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=side,e=none,s=side,w=none",
+     "pos": [
+      152,
+      1,
+      4
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=side,w=none",
+     "pos": [
+      148,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      149,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      150,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      151,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=side,e=side,s=none,w=side",
+     "pos": [
+      152,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      153,
+      1,
+      5
+     ]
+    },
+    {
+     "file": "n=none,e=none,s=none,w=none",
+     "placed": "n=none,e=side,s=none,w=side",
+     "pos": [
+      154,
+      1,
+      5
+     ]
+    }
+   ],
+   "file_has_shapes": false,
+   "wires": 23981
+  },
+  "mapped_to_sandstone": {
+   "minecraft:stone": 25999
+  },
+  "added_blocks": 0,
+  "wall_s": 808.16
+ }
+]

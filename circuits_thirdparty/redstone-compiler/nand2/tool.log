@@ -1,0 +1,11 @@
+[2m2026-09-28T18:46:28.765614Z[0m [32m INFO[0m [2mredstone_compiler::global_pnr[0m[2m:[0m global PnR stage [3mmodule[0m[2m=[0mnand2 [3mstep[0m[2m=[0m1 [3mtotal[0m[2m=[0m4 [3mstage[0m[2m=[0m"generate leaf layout candidates"
+[2m2026-09-28T18:46:28.765957Z[0m [32m INFO[0m [2mredstone_compiler::local_placer[0m[2m:[0m local candidate generation started [3mplacer[0m[2m=[0m"nand2" [3msteps[0m[2m=[0m6
+[2m2026-09-28T18:47:40.702473Z[0m [32m INFO[0m [2mredstone_compiler::local_placer[0m[2m:[0m local candidate generation completed [3mplacer[0m[2m=[0m"nand2" [3mcandidates[0m[2m=[0m28 [3melapsed_ms[0m[2m=[0m71936
+[2m2026-09-28T18:47:40.730632Z[0m [32m INFO[0m [2mredstone_compiler::global_pnr[0m[2m:[0m reusing prepared local candidates: candidate_sets=1 stored_candidates=16 instance_references=16 [3mmodule[0m[2m=[0mnand2
+[2m2026-09-28T18:47:40.730690Z[0m [32m INFO[0m [2mredstone_compiler::global_pnr[0m[2m:[0m global PnR stage [3mmodule[0m[2m=[0mnand2 [3mstep[0m[2m=[0m2 [3mtotal[0m[2m=[0m4 [3mstage[0m[2m=[0m"place leaf candidate"
+[2m2026-09-28T18:47:40.730721Z[0m [32m INFO[0m [2mredstone_compiler::global_pnr[0m[2m:[0m global PnR stage [3mmodule[0m[2m=[0mnand2 [3mstep[0m[2m=[0m3 [3mtotal[0m[2m=[0m4 [3mstage[0m[2m=[0m"assemble leaf world"
+[2m2026-09-28T18:47:40.731129Z[0m [32m INFO[0m [2mredstone_compiler::global_pnr[0m[2m:[0m global PnR stage [3mmodule[0m[2m=[0mnand2 [3mstep[0m[2m=[0m4 [3mtotal[0m[2m=[0m4 [3mstage[0m[2m=[0m"complete"
+[2m2026-09-28T18:47:40.731160Z[0m [32m INFO[0m [2mredstone_compiler::global_pnr[0m[2m:[0m global PnR completed: outputs=0 routes=0 global_elapsed=533.21µs [3mmodule[0m[2m=[0mnand2
+exported rcir snapshot: path=nand2_s64.snapshot
+exported snapshot archive: path=nand2_s64.rsnap
+exit=0 seconds=73 peak_rss_kb=1974480

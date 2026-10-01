@@ -1,0 +1,147 @@
+{
+  "layout": "<host-home>/wt/formalise-final-20260929/build/final-scaling-layouts/and8/mutants/no_repeater_0.rsl",
+  "spec": "<host-home>/wt/formalise-final-20260929/build/final-scaling-layouts/and8/spec.v",
+  "stages": {
+    "extract": {
+      "ok": true,
+      "msg": "43 graph nodes",
+      "time_s": 0.0044
+    },
+    "subset": {
+      "ok": true,
+      "msg": "combinational, supported components",
+      "time_s": 0.0202
+    },
+    "ports": {
+      "ok": true,
+      "msg": "8 inputs, 1 outputs, all 1-bit",
+      "time_s": 0.0076
+    },
+    "prove": {
+      "ok": false,
+      "msg": "counterexample: i1=1, i2=1, i3=1, i4=1, i5=1, i6=1, i7=1",
+      "counterexample": {
+        "i0": 0,
+        "i1": 1,
+        "i2": 1,
+        "i3": 1,
+        "i4": 1,
+        "i5": 1,
+        "i6": 1,
+        "i7": 1
+      },
+      "time_s": 0.0228,
+      "replay": {
+        "engine": {
+          "y": 1
+        },
+        "spec": {
+          "y": 0
+        }
+      }
+    },
+    "certify": {
+      "ok": false,
+      "msg": "CNF is SAT (not equivalent)",
+      "step_time_s": {
+        "yosys": 0.0672,
+        "aig2cnf": 0.0263,
+        "cadical": 0.0051
+      },
+      "cnf": [
+        "1879",
+        "5228"
+      ],
+      "aig_ands": 1742,
+      "time_s": 0.1121
+    },
+    "lean": {
+      "ok": false,
+      "msg": "NOT PROVED (kernel route): cert.lean:84:8: error: Tactic `decide` proved that the proposition",
+      "spec": {
+        "port_inputs": 8,
+        "free_inputs": 0,
+        "and_gates": 7
+      },
+      "route": "kernel",
+      "lean_s": 2.153,
+      "sha256": {
+        "spec.lean": "2bf125d96d672a200c3590397b24c28bf5ba6007593f91cd58b219f67cf552b0",
+        "cert.lean": "df2c124ff2674318287b832f5fbee5a8064e95e52574515973b87d3e4071ea51"
+      },
+      "axioms": [
+        "propext",
+        "sorryAx",
+        "Quot.sound"
+      ],
+      "time_s": 2.374
+    },
+    "cosim_redstone": {
+      "ok": false,
+      "msg": "256 exhaustive vectors, model==engine; engine vs spec: DIFFER on 1",
+      "vectors": 256,
+      "exhaustive": true,
+      "structured_vectors": 0,
+      "random_vectors": 0,
+      "tests_vs_spec_pass": false,
+      "mismatches": [],
+      "spec_mismatches": [
+        {
+          "in": 254,
+          "engine": {
+            "y": 1
+          },
+          "spec": {
+            "y": 0
+          }
+        }
+      ],
+      "time_s": 0.0469
+    },
+    "cosim_redpiler": {
+      "ok": false,
+      "msg": "256 exhaustive vectors, model==engine; engine vs spec: DIFFER on 1",
+      "vectors": 256,
+      "exhaustive": true,
+      "structured_vectors": 0,
+      "random_vectors": 0,
+      "tests_vs_spec_pass": false,
+      "mismatches": [],
+      "spec_mismatches": [
+        {
+          "in": 254,
+          "engine": {
+            "y": 1
+          },
+          "spec": {
+            "y": 0
+          }
+        }
+      ],
+      "time_s": 0.0745
+    }
+  },
+  "metrics": {
+    "blocks": 85,
+    "volume": 200,
+    "bbox": [
+      20,
+      2,
+      5
+    ],
+    "components": 9,
+    "by_type": {
+      "lamp": 1,
+      "lever": 8,
+      "solid": 9,
+      "torch": 9,
+      "wire": 25
+    },
+    "critical_path_rt": {
+      "y": 2
+    },
+    "max_settle_ticks": 2,
+    "glitches": 0
+  },
+  "verdict": "REJECT"
+}

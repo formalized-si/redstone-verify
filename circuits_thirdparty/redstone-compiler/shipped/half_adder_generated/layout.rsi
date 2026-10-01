@@ -1,0 +1,35 @@
+{
+ "format": "rsv-import/1",
+ "name": "rc__shipped__half_adder_generated",
+ "source": {
+  "file": "half-adder-generated.nbt",
+  "sha256": "1141ec5786696aa207dbc515c58a9d5ff593f657c2f589113901949c2162f35b",
+  "bytes": 553
+ },
+ "inputs": {
+  "a": [
+   3,
+   2,
+   0
+  ],
+  "b": [
+   6,
+   0,
+   0
+  ],
+  "cin": [
+   0,
+   2,
+   2
+  ]
+ },
+ "outputs": {
+  "s": [
+   0,
+   2,
+   7
+  ]
+ },
+ "notes": "Redstone-Compiler cc997732b82d957a8b5cc80d14c07b375562dd9d test/half-adder-generated.nbt (3 levers: RC's buffered_half_adder_graph, s = a^b^cin). Outputs found by probe search (the tool records none): s: 1 matching positions (chosen [0, 2, 7] redstone_wire; all: [0, 2, 7])",
+ "data_base64": "H4sIAAAAAAAC/7WW247TMBCGJ7HHOQDiDrjhHbjmAbhEvMEq252lEdmmcgyVePp1mzqHempb291KUevm8z//jMeJa4AK5ND+JwEAx6u2Fx6/K1D3Xb/5Mxz/+SEAB9MYsr/tDLHvBzdBwvjJYMFkawY5BnhGJDC4ZPI1owAmpWs6KsGPY/IEBgPMGAegCDDZ+VrpCL/OWcSzY1aeJc+IBB2MrIXnB3lGJDCrWMqvsxer4JnYenl+JM/IJVPyTKgPx94J+3FMyI9jZIIOJuioJVPxTKxXPc81z2CCjgo8N7IEP3lCfXJO52K9HBd6bjhm1YfveEYm6GACs/L83t+necIzIdaHkltT5BmM7C/PT8kzIrDfYapBuOfFZZ2RZzDAZFysimdUpMc8nYJnZIJOaC/nnJ+KZ4pAnef8wn0oIv0juLyuxMIEHRXoH8HlVfu96nkueCb2HvTykjyDAT/5xIVzl5H36bwP4zoYyN0xys4t9k1HxtDxmPehBPmzeSL49NTuaKObR/N9MP2O7u51a4+C4O5/ne9rehiRQ9N1d6bXm20N9S/d70mbloYS1GOzaXe/QR5oMDBpfJw1OvpH+sos3PXabO0kOyarYaPMGp85H62mCy3c9wfSkH2z86ixJuyR94HKs6PzAIf+r9lOo1PYcQS35X0WfgPTs+YXRvPk6YaoKQV5QS6rmr+W6LJAb+N0UYxb+2H0d+NmOmUM8AyNnn8Uwg0AAA=="
+}

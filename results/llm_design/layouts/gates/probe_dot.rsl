@@ -1,0 +1,6 @@
+name: probe_dot
+% probe: isolated wire between block A (lever a on top) and block N; does it power N (torch on N)?
+layer
+#   w   #   tE  O:y
+layer
+L:a .   .   .   .

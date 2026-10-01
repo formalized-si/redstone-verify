@@ -1,0 +1,2082 @@
+{
+ "experiment": "E3 records comparison",
+ "generated_by": "tools/e3_records.py",
+ "inputs": {
+  "results/bench.json": "62cd9d1ee3f5f6f032f4048b9d9b2c7283bd981e72d42f871b5396696131ac4e",
+  "docs/REFERENCE_SIZES.md": "c40e7bdf8acd598e23d966a76d8c6eb0790c59cdf4d71b435518d277056c759b",
+  "paper/gen.py": "fe973ec2e49d3df718e0436060af245d1581a2d997d7c7f3107112d270944037"
+ },
+ "metric_note": "Volumes are compared with volumes and delays with delays only. 'blocks' (levers, lamps and floor included) is never compared with a volume. vol_rsv includes the y=0 floor layer, grid padding, levers and lamps; the wiki does not state its convention for I/O and base layers.",
+ "marks": "S = stated by the source, D = derived (from docs/REFERENCE_SIZES.md); support labels: manual, cosim, proof",
+ "summary": {
+  "n_best_layouts": 13,
+  "paper_filename_rule_gaming": 8,
+  "content_check": {
+   "with_named_gaming_move": 10,
+   "circuits": [
+    "not",
+    "and2",
+    "nand2",
+    "xor2",
+    "xnor2",
+    "imply2",
+    "mux2",
+    "maj3",
+    "c17",
+    "or17"
+   ],
+   "note": "lever on torch block / lever on lamp (structural detector) or a wire->block hill-climb step"
+  },
+  "clean_by_filename_rule": {
+   "n": 10,
+   "circuits": [
+    "and2",
+    "xor2",
+    "xnor2",
+    "mux2",
+    "maj3",
+    "half_adder",
+    "full_adder",
+    "dec2to4",
+    "c17",
+    "or17"
+   ]
+  },
+  "clean_by_content": {
+   "n": 6,
+   "rows": [
+    {
+     "circuit": "and2",
+     "seed": 25,
+     "clean_best": 17,
+     "layout": "circuits/and2/cand_comparator.rsl",
+     "reduction_pct": 32
+    },
+    {
+     "circuit": "xor2",
+     "seed": 51,
+     "clean_best": 33,
+     "layout": "circuits/xor2/cand_comparators.rsl",
+     "reduction_pct": 35
+    },
+    {
+     "circuit": "half_adder",
+     "seed": 96,
+     "clean_best": 34,
+     "layout": "circuits/half_adder/cand_comparators.rsl",
+     "reduction_pct": 65
+    },
+    {
+     "circuit": "full_adder",
+     "seed": 236,
+     "clean_best": 71,
+     "layout": "circuits/full_adder/cand_comparators.rsl",
+     "reduction_pct": 70
+    },
+    {
+     "circuit": "dec2to4",
+     "seed": 124,
+     "clean_best": 27,
+     "layout": "circuits/dec2to4/cand_comparators.rsl",
+     "reduction_pct": 78
+    },
+    {
+     "circuit": "or17",
+     "seed": 73,
+     "clean_best": 57,
+     "layout": "circuits/or17/cand_folded.rsl",
+     "reduction_pct": 22
+    }
+   ],
+   "note": "no lever on a torch block / on the lamp, not a hill-climb output; hand-marked 'undecided' circuits are counted here because no named move was found in them"
+  },
+  "verdict_counts": {
+   "gaming": 3,
+   "mixed": 7,
+   "undecided": 3
+  },
+  "with_volume_reference": 9,
+  "volume_verdicts": {
+   "not": "ours larger under every reading",
+   "and2": "ours larger under every reading",
+   "nand2": "ours larger under every reading",
+   "xor2": "ours larger under every reading",
+   "xnor2": "ours larger under every reading",
+   "imply2": "inconclusive: larger as reported, not larger with floor layer and padding excluded",
+   "mux2": "equal as reported",
+   "maj3": "no reference",
+   "half_adder": "ours smaller as reported (reference output inverted)",
+   "full_adder": "ours larger under every reading",
+   "dec2to4": "no reference",
+   "c17": "no reference",
+   "or17": "no reference"
+  }
+ },
+ "best_layouts": [
+  {
+   "circuit": "not",
+   "best_layout": "circuits/not/cand_lever_on_block.rsl",
+   "seed_blocks": 9,
+   "best_blocks": 4,
+   "vol_rsv": 9,
+   "vol_tight": 6,
+   "vol_tight_with_floor": 6,
+   "tight_extent_xyz": [
+    3,
+    2,
+    1
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/not/cand_lever_on_block.rsl",
+    "volume": 9
+   },
+   "delay_rt_model": 1,
+   "paper_filename_rule_gaming": true,
+   "detectors": [
+    [
+     "lever_on_block",
+     "L:a",
+     "(0, 2, 0)"
+    ],
+    [
+     "lever_on_torch_block",
+     "L:a",
+     "(0, 2, 0)"
+    ]
+   ],
+   "hillclimb": null,
+   "classification": {
+    "verdict": "gaming",
+    "genuine": "none beyond the textbook 1-torch inverter",
+    "gaming": "b1: lever stands on the block the torch hangs on; lamp is adjacent to the torch; the 5 wire/floor blocks of the seed disappear because I/O sits against the gate",
+    "missing": "none for the classification; the physical circuit equals the wiki's torch inverter plus I/O"
+   },
+   "ref_smallest_wiki_subset": {
+    "design": "Horizontal Torch Inverter",
+    "dims": "1x2x1",
+    "vol": 2,
+    "size_mark": "S",
+    "delay": 1,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/NOT",
+    "note": "components D: 1 torch",
+    "func": "yes"
+   },
+   "ref_smallest_any_verified": {
+    "kind": "wiki",
+    "design": "Horizontal Torch Inverter",
+    "dims": "1x2x1",
+    "vol": 2,
+    "size_mark": "S",
+    "delay": 1,
+    "comp": "subset",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/NOT",
+    "note": "components D: 1 torch",
+    "func": "yes"
+   },
+   "ref_fastest_wiki_subset": {
+    "design": "Horizontal Torch Inverter",
+    "delay": 1,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/NOT"
+   },
+   "no_reference_note": null,
+   "volume_verdict_vs_wiki_subset": "ours larger under every reading",
+   "ratio_vs_wiki_subset": {
+    "as_reported": 4.5,
+    "tight_no_floor": 3.0
+   },
+   "ratio_vs_any_verified": {
+    "as_reported": 4.5,
+    "tight_no_floor": 3.0
+   },
+   "delay_vs_smallest_wiki": "equal",
+   "delay_vs_fastest_wiki": "equal"
+  },
+  {
+   "circuit": "and2",
+   "best_layout": "circuits/and2/cand_hillclimb.rsl",
+   "seed_blocks": 25,
+   "best_blocks": 16,
+   "vol_rsv": 40,
+   "vol_tight": 20,
+   "vol_tight_with_floor": 40,
+   "tight_extent_xyz": [
+    5,
+    1,
+    4
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/and2/cand_comparator.rsl",
+    "volume": 40
+   },
+   "delay_rt_model": 2,
+   "paper_filename_rule_gaming": true,
+   "detectors": [],
+   "hillclimb": {
+    "log": "and2_from_cand_comparator.json",
+    "parent": "circuits/and2/cand_comparator.rsl",
+    "parent_blocks": 17,
+    "parent_volume": 40,
+    "best_blocks": 16,
+    "best_volume": 40,
+    "steps": [
+     {
+      "cell_layer_row_col": [
+       0,
+       0,
+       3
+      ],
+      "from": "w",
+      "to": "#"
+     }
+    ],
+    "all_steps_wire_to_block": true,
+    "volume_changed": false
+   },
+   "classification": {
+    "verdict": "mixed",
+    "genuine": "a: torch AND replaced by one subtract comparator + 1 torch (25 -> 17 blocks)",
+    "gaming": "b2: hill-climb step 17 -> 16 replaces one wire by a sandstone block, which needs no floor block",
+    "missing": "none"
+   },
+   "ref_smallest_wiki_subset": {
+    "design": "AND basic (A)",
+    "dims": "2x2x3",
+    "vol": 12,
+    "size_mark": "S",
+    "delay": 2,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/AND",
+    "note": "",
+    "func": "yes"
+   },
+   "ref_smallest_any_verified": {
+    "kind": "wiki",
+    "design": "AND vertical piston (G)",
+    "dims": "1x3x3",
+    "vol": 9,
+    "size_mark": "S",
+    "delay": [
+     1,
+     2
+    ],
+    "comp": "no",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/AND",
+    "note": "",
+    "func": "yes"
+   },
+   "ref_fastest_wiki_subset": {
+    "design": "AND subtraction (I)",
+    "delay": [
+     1,
+     2
+    ],
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/AND"
+   },
+   "no_reference_note": null,
+   "volume_verdict_vs_wiki_subset": "ours larger under every reading",
+   "ratio_vs_wiki_subset": {
+    "as_reported": 3.33,
+    "tight_no_floor": 1.67
+   },
+   "ratio_vs_any_verified": {
+    "as_reported": 4.44,
+    "tight_no_floor": 2.22
+   },
+   "delay_vs_smallest_wiki": "equal",
+   "delay_vs_fastest_wiki": "ours slower by 1"
+  },
+  {
+   "circuit": "nand2",
+   "best_layout": "circuits/nand2/cand_levers_on_blocks.rsl",
+   "seed_blocks": 21,
+   "best_blocks": 7,
+   "vol_rsv": 15,
+   "vol_tight": 10,
+   "vol_tight_with_floor": 10,
+   "tight_extent_xyz": [
+    5,
+    2,
+    1
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/nand2/cand_levers_on_blocks.rsl",
+    "volume": 15
+   },
+   "delay_rt_model": 1,
+   "paper_filename_rule_gaming": true,
+   "detectors": [
+    [
+     "lever_on_block",
+     "L:a",
+     "(0, 2, 0)"
+    ],
+    [
+     "lever_on_block",
+     "L:b",
+     "(4, 2, 0)"
+    ],
+    [
+     "lever_on_torch_block",
+     "L:a",
+     "(0, 2, 0)"
+    ],
+    [
+     "lever_on_torch_block",
+     "L:b",
+     "(4, 2, 0)"
+    ]
+   ],
+   "hillclimb": null,
+   "classification": {
+    "verdict": "gaming",
+    "genuine": "none beyond the wiki's 2-torch NAND",
+    "gaming": "b1: both levers stand on their torch blocks, both torches face the lamp; wire and floor of the seed disappear (21 -> 7)",
+    "missing": "none for the classification"
+   },
+   "ref_smallest_wiki_subset": {
+    "design": "NAND B",
+    "dims": "2x1x2",
+    "vol": 4,
+    "size_mark": "S",
+    "delay": 1,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/NAND",
+    "note": "",
+    "func": "yes"
+   },
+   "ref_smallest_any_verified": {
+    "kind": "wiki",
+    "design": "NAND B",
+    "dims": "2x1x2",
+    "vol": 4,
+    "size_mark": "S",
+    "delay": 1,
+    "comp": "subset",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/NAND",
+    "note": "",
+    "func": "yes"
+   },
+   "ref_fastest_wiki_subset": {
+    "design": "NAND A",
+    "delay": 1,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/NAND"
+   },
+   "no_reference_note": null,
+   "volume_verdict_vs_wiki_subset": "ours larger under every reading",
+   "ratio_vs_wiki_subset": {
+    "as_reported": 3.75,
+    "tight_no_floor": 2.5
+   },
+   "ratio_vs_any_verified": {
+    "as_reported": 3.75,
+    "tight_no_floor": 2.5
+   },
+   "delay_vs_smallest_wiki": "equal",
+   "delay_vs_fastest_wiki": "equal"
+  },
+  {
+   "circuit": "xor2",
+   "best_layout": "circuits/xor2/cand_hillclimb.rsl",
+   "seed_blocks": 51,
+   "best_blocks": 31,
+   "vol_rsv": 60,
+   "vol_tight": 25,
+   "vol_tight_with_floor": 50,
+   "tight_extent_xyz": [
+    5,
+    1,
+    5
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/xor2/cand_comparators.rsl",
+    "volume": 60
+   },
+   "delay_rt_model": 2,
+   "paper_filename_rule_gaming": true,
+   "detectors": [],
+   "hillclimb": {
+    "log": "xor2_from_cand.json",
+    "parent": "circuits/xor2/cand_comparators.rsl",
+    "parent_blocks": 33,
+    "parent_volume": 60,
+    "best_blocks": 31,
+    "best_volume": 60,
+    "steps": [
+     {
+      "cell_layer_row_col": [
+       0,
+       0,
+       4
+      ],
+      "from": "w",
+      "to": "#"
+     },
+     {
+      "cell_layer_row_col": [
+       0,
+       4,
+       2
+      ],
+      "from": "w",
+      "to": "#"
+     }
+    ],
+    "all_steps_wire_to_block": true,
+    "volume_changed": false
+   },
+   "classification": {
+    "verdict": "mixed",
+    "genuine": "a: two subtract comparators into one lamp (51 -> 33 blocks, 3 -> 4 components)",
+    "gaming": "b2: two hill-climb steps 33 -> 31, each replaces a wire by a block (saves floor); the comparator layout itself has levers directly against the comparators (I/O adjacency, not quantified)",
+    "missing": "cost of the same design with I/O at a fixed distance from the gate"
+   },
+   "ref_smallest_wiki_subset": {
+    "design": "Basic subtraction XOR",
+    "dims": "3x4x2",
+    "vol": 24,
+    "size_mark": "S",
+    "delay": 1,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/subtraction_xor_gate",
+    "note": "components D: 2 comparators",
+    "func": "yes"
+   },
+   "ref_smallest_any_verified": {
+    "kind": "wiki",
+    "design": "XOR repeaters + piston (H)",
+    "dims": "3x4x2",
+    "vol": 24,
+    "size_mark": "S",
+    "delay": [
+     0,
+     2
+    ],
+    "comp": "no",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XOR",
+    "note": "",
+    "func": "yes"
+   },
+   "ref_fastest_wiki_subset": {
+    "design": "Basic subtraction XOR",
+    "delay": 1,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/subtraction_xor_gate"
+   },
+   "no_reference_note": null,
+   "volume_verdict_vs_wiki_subset": "ours larger under every reading",
+   "ratio_vs_wiki_subset": {
+    "as_reported": 2.5,
+    "tight_no_floor": 1.04
+   },
+   "ratio_vs_any_verified": {
+    "as_reported": 2.5,
+    "tight_no_floor": 1.04
+   },
+   "delay_vs_smallest_wiki": "ours slower by 1",
+   "delay_vs_fastest_wiki": "ours slower by 1"
+  },
+  {
+   "circuit": "xnor2",
+   "best_layout": "circuits/xnor2/cand_hillclimb.rsl",
+   "seed_blocks": 53,
+   "best_blocks": 32,
+   "vol_rsv": 105,
+   "vol_tight": 60,
+   "vol_tight_with_floor": 90,
+   "tight_extent_xyz": [
+    6,
+    2,
+    5
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/xnor2/cand_comparators.rsl",
+    "volume": 105
+   },
+   "delay_rt_model": 3,
+   "paper_filename_rule_gaming": true,
+   "detectors": [
+    [
+     "lever_on_block",
+     "L:b",
+     "(6, 2, 2)"
+    ],
+    [
+     "lever_on_torch_block",
+     "L:b",
+     "(6, 2, 2)"
+    ]
+   ],
+   "hillclimb": {
+    "log": "xnor2_from_cand.json",
+    "parent": "circuits/xnor2/cand_comparators.rsl",
+    "parent_blocks": 34,
+    "parent_volume": 105,
+    "best_blocks": 32,
+    "best_volume": 105,
+    "steps": [
+     {
+      "cell_layer_row_col": [
+       0,
+       0,
+       4
+      ],
+      "from": "w",
+      "to": "#"
+     },
+     {
+      "cell_layer_row_col": [
+       0,
+       4,
+       2
+      ],
+      "from": "w",
+      "to": "#"
+     }
+    ],
+    "all_steps_wire_to_block": true,
+    "volume_changed": false
+   },
+   "classification": {
+    "verdict": "mixed",
+    "genuine": "a: comparator XOR with a torch-inverted input (53 -> 34)",
+    "gaming": "b1: lever b stands on the block its inverting torch hangs on (the layout's own comment says so); b2: two hill-climb steps 34 -> 32 (wire -> block). Note the paper's filename filter counts cand_comparators as 'clean'",
+    "missing": "cost of the inverted-input variant with lever b behind a wire lead"
+   },
+   "ref_smallest_wiki_subset": {
+    "design": "XNOR B (levers)",
+    "dims": "3x6x2",
+    "vol": 36,
+    "size_mark": "S",
+    "delay": 2,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XNOR",
+    "note": "4 torches",
+    "func": "yes"
+   },
+   "ref_smallest_any_verified": {
+    "kind": "wiki",
+    "design": "XNOR I (piston)",
+    "dims": "7x3x1",
+    "vol": 21,
+    "size_mark": "S",
+    "delay": [
+     1,
+     2
+    ],
+    "comp": "no",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XNOR",
+    "note": "",
+    "func": "yes"
+   },
+   "ref_fastest_wiki_subset": {
+    "design": "XNOR B (levers)",
+    "delay": 2,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XNOR"
+   },
+   "no_reference_note": null,
+   "volume_verdict_vs_wiki_subset": "ours larger under every reading",
+   "ratio_vs_wiki_subset": {
+    "as_reported": 2.92,
+    "tight_no_floor": 1.67
+   },
+   "ratio_vs_any_verified": {
+    "as_reported": 5.0,
+    "tight_no_floor": 2.86
+   },
+   "delay_vs_smallest_wiki": "ours slower by 1",
+   "delay_vs_fastest_wiki": "ours slower by 1"
+  },
+  {
+   "circuit": "imply2",
+   "best_layout": "circuits/imply2/cand_levers_on_blocks.rsl",
+   "seed_blocks": 23,
+   "best_blocks": 5,
+   "vol_rsv": 9,
+   "vol_tight": 6,
+   "vol_tight_with_floor": 6,
+   "tight_extent_xyz": [
+    3,
+    2,
+    1
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/imply2/cand_levers_on_blocks.rsl",
+    "volume": 9
+   },
+   "delay_rt_model": 1,
+   "paper_filename_rule_gaming": true,
+   "detectors": [
+    [
+     "lever_on_block",
+     "L:a",
+     "(0, 2, 0)"
+    ],
+    [
+     "lever_on_lamp",
+     "L:b",
+     "(2, 2, 0)"
+    ],
+    [
+     "lever_on_torch_block",
+     "L:a",
+     "(0, 2, 0)"
+    ]
+   ],
+   "hillclimb": null,
+   "classification": {
+    "verdict": "gaming",
+    "genuine": "none beyond the wiki's 1-torch IMPLY",
+    "gaming": "b1: lever b stands on the lamp itself, lever a on the torch block, torch faces the lamp (23 -> 5)",
+    "missing": "none for the classification"
+   },
+   "ref_smallest_wiki_subset": {
+    "design": "IMPLY A",
+    "dims": "2x2x2",
+    "vol": 8,
+    "size_mark": "S",
+    "delay": 1,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/IMPLIES",
+    "note": "",
+    "func": "yes"
+   },
+   "ref_smallest_any_verified": {
+    "kind": "wiki",
+    "design": "IMPLY A",
+    "dims": "2x2x2",
+    "vol": 8,
+    "size_mark": "S",
+    "delay": 1,
+    "comp": "subset",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/IMPLIES",
+    "note": "",
+    "func": "yes"
+   },
+   "ref_fastest_wiki_subset": {
+    "design": "IMPLY A",
+    "delay": 1,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/IMPLIES"
+   },
+   "no_reference_note": null,
+   "volume_verdict_vs_wiki_subset": "inconclusive: larger as reported, not larger with floor layer and padding excluded",
+   "ratio_vs_wiki_subset": {
+    "as_reported": 1.12,
+    "tight_no_floor": 0.75
+   },
+   "ratio_vs_any_verified": {
+    "as_reported": 1.12,
+    "tight_no_floor": 0.75
+   },
+   "delay_vs_smallest_wiki": "equal",
+   "delay_vs_fastest_wiki": "equal"
+  },
+  {
+   "circuit": "mux2",
+   "best_layout": "circuits/mux2/cand_comparators.rsl",
+   "seed_blocks": 43,
+   "best_blocks": 18,
+   "vol_rsv": 45,
+   "vol_tight": 30,
+   "vol_tight_with_floor": 45,
+   "tight_extent_xyz": [
+    5,
+    2,
+    3
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/mux2/cand_comparators.rsl",
+    "volume": 45
+   },
+   "delay_rt_model": 3,
+   "paper_filename_rule_gaming": false,
+   "detectors": [
+    [
+     "lever_on_block",
+     "L:s",
+     "(2, 2, 2)"
+    ],
+    [
+     "lever_on_torch_block",
+     "L:s",
+     "(2, 2, 2)"
+    ]
+   ],
+   "hillclimb": null,
+   "classification": {
+    "verdict": "mixed",
+    "genuine": "a: two subtract comparators into one lamp, wire 14 -> 1, torches 4 -> 1 (43 -> 18)",
+    "gaming": "b1: lever s stands on block S with the inverting torch on S (layout comment); other levers sit against the comparators. Not flagged by the paper's filename filter",
+    "missing": "how many of the 25 saved blocks are I/O routing: re-cost with I/O at a fixed distance"
+   },
+   "ref_smallest_wiki_subset": {
+    "design": "MUX AND-gate",
+    "dims": "3x5x3",
+    "vol": 45,
+    "size_mark": "S",
+    "delay": 2,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Miscellaneous#Multiplexer",
+    "note": "components D: 5 torch + 1 repeater",
+    "func": "yes"
+   },
+   "ref_smallest_any_verified": {
+    "kind": "wiki",
+    "design": "MUX vertical piston",
+    "dims": "1x4x6",
+    "vol": 24,
+    "size_mark": "S",
+    "delay": 1,
+    "comp": "no",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Miscellaneous#Multiplexer",
+    "note": "",
+    "func": "yes"
+   },
+   "ref_fastest_wiki_subset": {
+    "design": "MUX AND-gate",
+    "delay": 2,
+    "delay_mark": "S",
+    "src": "https://minecraft.wiki/w/Redstone_circuits/Miscellaneous#Multiplexer"
+   },
+   "no_reference_note": null,
+   "volume_verdict_vs_wiki_subset": "equal as reported",
+   "ratio_vs_wiki_subset": {
+    "as_reported": 1.0,
+    "tight_no_floor": 0.67
+   },
+   "ratio_vs_any_verified": {
+    "as_reported": 1.88,
+    "tight_no_floor": 1.25
+   },
+   "delay_vs_smallest_wiki": "ours slower by 1",
+   "delay_vs_fastest_wiki": "ours slower by 1"
+  },
+  {
+   "circuit": "maj3",
+   "best_layout": "circuits/maj3/cand_hillclimb.rsl",
+   "seed_blocks": 89,
+   "best_blocks": 29,
+   "vol_rsv": 75,
+   "vol_tight": 50,
+   "vol_tight_with_floor": 75,
+   "tight_extent_xyz": [
+    5,
+    2,
+    5
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/maj3/cand_comparators.rsl",
+    "volume": 75
+   },
+   "delay_rt_model": 3,
+   "paper_filename_rule_gaming": true,
+   "detectors": [
+    [
+     "lever_on_block",
+     "L:a",
+     "(0, 2, 2)"
+    ],
+    [
+     "lever_on_block",
+     "L:b",
+     "(2, 2, 0)"
+    ],
+    [
+     "lever_on_block",
+     "L:c",
+     "(4, 2, 2)"
+    ],
+    [
+     "lever_on_torch_block",
+     "L:a",
+     "(0, 2, 2)"
+    ],
+    [
+     "lever_on_torch_block",
+     "L:b",
+     "(2, 2, 0)"
+    ],
+    [
+     "lever_on_torch_block",
+     "L:c",
+     "(4, 2, 2)"
+    ]
+   ],
+   "hillclimb": {
+    "log": "maj3_from_cand.json",
+    "parent": "circuits/maj3/cand_comparators.rsl",
+    "parent_blocks": 30,
+    "parent_volume": 75,
+    "best_blocks": 29,
+    "best_volume": 75,
+    "steps": [
+     {
+      "cell_layer_row_col": [
+       0,
+       4,
+       3
+      ],
+      "from": "w",
+      "to": "#"
+     }
+    ],
+    "all_steps_wire_to_block": true,
+    "volume_changed": false
+   },
+   "classification": {
+    "verdict": "mixed",
+    "genuine": "a: three subtract comparators into one lamp (89 -> 30)",
+    "gaming": "b1: all three levers stand on torch/comparator back blocks (layout comment); b2: one hill-climb step 30 -> 29 (wire -> block)",
+    "missing": "re-cost with I/O at a fixed distance"
+   },
+   "ref_smallest_wiki_subset": null,
+   "ref_smallest_any_verified": null,
+   "ref_fastest_wiki_subset": null,
+   "no_reference_note": "no majority gate on the wiki or in REFERENCE_SIZES.md",
+   "volume_verdict_vs_wiki_subset": "no reference",
+   "ratio_vs_wiki_subset": null,
+   "ratio_vs_any_verified": null,
+   "delay_vs_smallest_wiki": "no reference",
+   "delay_vs_fastest_wiki": "no reference"
+  },
+  {
+   "circuit": "half_adder",
+   "best_layout": "circuits/half_adder/cand_comparators.rsl",
+   "seed_blocks": 96,
+   "best_blocks": 34,
+   "vol_rsv": 75,
+   "vol_tight": 50,
+   "vol_tight_with_floor": 75,
+   "tight_extent_xyz": [
+    5,
+    2,
+    5
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/half_adder/cand_comparators.rsl",
+    "volume": 75
+   },
+   "delay_rt_model": 4,
+   "paper_filename_rule_gaming": false,
+   "detectors": [
+    [
+     "lever_on_block",
+     "L:b",
+     "(4, 2, 3)"
+    ]
+   ],
+   "hillclimb": null,
+   "classification": {
+    "verdict": "undecided",
+    "genuine": "a likely: comparator XOR shared by sum and carry (96 -> 34); 6 -> 7 components",
+    "gaming": "no named pattern found: no lever on a torch block or lamp, no hill-climb step (0 accepted). 7 solid blocks are used as 'via' hops (layout comment); whether any is a wire in disguise is not shown",
+    "missing": "per-block ablation (replace each solid by wire or air, re-run the gate) or a run of the same design with fixed I/O placement"
+   },
+   "ref_smallest_wiki_subset": {
+    "design": "Half adder version 2",
+    "dims": "5x4x4",
+    "vol": 80,
+    "size_mark": "S",
+    "delay": null,
+    "delay_mark": null,
+    "src": "https://minecraft.wiki/w/Tutorial:Arithmetic_logic/Half_adder",
+    "note": "carry output is inverted",
+    "func": "inverted"
+   },
+   "ref_smallest_any_verified": {
+    "kind": "forum",
+    "design": "TheWatchMaker 'smallest half-adder'",
+    "dims": "4x5x1",
+    "vol": 20,
+    "size_mark": "S",
+    "delay": null,
+    "comp": "no",
+    "src": "https://www.minecraftforum.net/forums/minecraft-java-edition/redstone-discussion-and/336177-full-adder-most-compact",
+    "note": "piston design, Jan 2012, poster's claim",
+    "func": "yes"
+   },
+   "ref_fastest_wiki_subset": null,
+   "no_reference_note": null,
+   "volume_verdict_vs_wiki_subset": "ours smaller as reported (reference output inverted)",
+   "ratio_vs_wiki_subset": {
+    "as_reported": 0.94,
+    "tight_no_floor": 0.62
+   },
+   "ratio_vs_any_verified": {
+    "as_reported": 3.75,
+    "tight_no_floor": 2.5
+   },
+   "delay_vs_smallest_wiki": "no reference",
+   "delay_vs_fastest_wiki": "no reference"
+  },
+  {
+   "circuit": "full_adder",
+   "best_layout": "circuits/full_adder/cand_comparators.rsl",
+   "seed_blocks": 236,
+   "best_blocks": 71,
+   "vol_rsv": 196,
+   "vol_tight": 147,
+   "vol_tight_with_floor": 196,
+   "tight_extent_xyz": [
+    7,
+    3,
+    7
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/full_adder/cand_comparators.rsl",
+    "volume": 196
+   },
+   "delay_rt_model": 7,
+   "paper_filename_rule_gaming": false,
+   "detectors": [
+    [
+     "lever_on_block",
+     "L:a",
+     "(0, 2, 4)"
+    ],
+    [
+     "lever_on_block",
+     "L:cin",
+     "(6, 3, 1)"
+    ]
+   ],
+   "hillclimb": null,
+   "classification": {
+    "verdict": "undecided",
+    "genuine": "a likely: comparator XOR reused for two half adders (236 -> 71)",
+    "gaming": "no named pattern found: two levers stand on solid blocks (not torch blocks); 0 accepted hill-climb steps; 27 solid blocks, purpose per block not established",
+    "missing": "per-block ablation of the 27 solid blocks; I/O-placement re-cost"
+   },
+   "ref_smallest_wiki_subset": {
+    "design": "Full adder version 3",
+    "dims": "5x6x3",
+    "vol": 90,
+    "size_mark": "S",
+    "delay": null,
+    "delay_mark": null,
+    "src": "https://minecraft.wiki/w/Tutorial:Arithmetic_logic/Full_adder_3",
+    "note": "components D: 20 torches",
+    "func": "yes"
+   },
+   "ref_smallest_any_verified": {
+    "kind": "forum",
+    "design": "Grizdale (quoted by jxu, Apr 2012)",
+    "dims": "1x9x4",
+    "vol": 36,
+    "size_mark": "S",
+    "delay": null,
+    "comp": "no",
+    "src": "https://www.minecraftforum.net/forums/minecraft-java-edition/redstone-discussion-and/339217-flat-adder",
+    "note": "second-hand quote; design type not stated",
+    "func": "yes"
+   },
+   "ref_fastest_wiki_subset": null,
+   "no_reference_note": null,
+   "volume_verdict_vs_wiki_subset": "ours larger under every reading",
+   "ratio_vs_wiki_subset": {
+    "as_reported": 2.18,
+    "tight_no_floor": 1.63
+   },
+   "ratio_vs_any_verified": {
+    "as_reported": 5.44,
+    "tight_no_floor": 4.08
+   },
+   "delay_vs_smallest_wiki": "no reference",
+   "delay_vs_fastest_wiki": "no reference"
+  },
+  {
+   "circuit": "dec2to4",
+   "best_layout": "circuits/dec2to4/cand_comparators.rsl",
+   "seed_blocks": 124,
+   "best_blocks": 27,
+   "vol_rsv": 48,
+   "vol_tight": 24,
+   "vol_tight_with_floor": 48,
+   "tight_extent_xyz": [
+    6,
+    1,
+    4
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/dec2to4/cand_comparators.rsl",
+    "volume": 48
+   },
+   "delay_rt_model": 3,
+   "paper_filename_rule_gaming": false,
+   "detectors": [
+    [
+     "torch_hung_on_lamp",
+     "tE",
+     "(5, 1, 0)"
+    ]
+   ],
+   "hillclimb": null,
+   "classification": {
+    "verdict": "undecided",
+    "genuine": "a likely: subtract comparators replace the AND-decoder (124 -> 27)",
+    "gaming": "output lamps are reused as internal conductors (comment: torch hung on lamp y1; lamp y2 conducts to the y3 comparator). That is I/O reuse of the kind the paper warns about, but it is not on the paper's list of moves and its share of the saving is not measured",
+    "missing": "re-cost with lamps replaced by plain blocks plus an observer output, or with outputs isolated"
+   },
+   "ref_smallest_wiki_subset": null,
+   "ref_smallest_any_verified": null,
+   "ref_fastest_wiki_subset": null,
+   "no_reference_note": "the wiki decoders are 3-to-8 and 4-to-16 lines, sized per output line (5x3x2 to 5x5x3; 3x3x2 to 3x5x2); no 2-to-4 decoder",
+   "volume_verdict_vs_wiki_subset": "no reference",
+   "ratio_vs_wiki_subset": null,
+   "ratio_vs_any_verified": null,
+   "delay_vs_smallest_wiki": "no reference",
+   "delay_vs_fastest_wiki": "no reference"
+  },
+  {
+   "circuit": "c17",
+   "best_layout": "circuits/c17/cand_comparators.rsl",
+   "seed_blocks": 162,
+   "best_blocks": 41,
+   "vol_rsv": 105,
+   "vol_tight": 70,
+   "vol_tight_with_floor": 105,
+   "tight_extent_xyz": [
+    5,
+    2,
+    7
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/c17/cand_comparators.rsl",
+    "volume": 105
+   },
+   "delay_rt_model": 4,
+   "paper_filename_rule_gaming": false,
+   "detectors": [
+    [
+     "lever_on_block",
+     "L:N3",
+     "(1, 2, 6)"
+    ],
+    [
+     "lever_on_torch_block",
+     "L:N3",
+     "(1, 2, 6)"
+    ]
+   ],
+   "hillclimb": null,
+   "classification": {
+    "verdict": "mixed",
+    "genuine": "a: NAND network mapped to subtract comparators (162 -> 41)",
+    "gaming": "b1: lever N3 stands on the block the torch hangs on (detector); not flagged by the filename filter",
+    "missing": "re-cost with I/O at a fixed distance"
+   },
+   "ref_smallest_wiki_subset": null,
+   "ref_smallest_any_verified": null,
+   "ref_fastest_wiki_subset": null,
+   "no_reference_note": "ISCAS-85 c17 is a benchmark netlist, not a community design",
+   "volume_verdict_vs_wiki_subset": "no reference",
+   "ratio_vs_wiki_subset": null,
+   "ratio_vs_any_verified": null,
+   "delay_vs_smallest_wiki": "no reference",
+   "delay_vs_fastest_wiki": "no reference"
+  },
+  {
+   "circuit": "or17",
+   "best_layout": "circuits/or17/cand_hillclimb.rsl",
+   "seed_blocks": 73,
+   "best_blocks": 56,
+   "vol_rsv": 72,
+   "vol_tight": 36,
+   "vol_tight_with_floor": 72,
+   "tight_extent_xyz": [
+    12,
+    1,
+    3
+   ],
+   "min_volume_accepted": {
+    "layout": "circuits/or17/cand_folded.rsl",
+    "volume": 72
+   },
+   "delay_rt_model": 0,
+   "paper_filename_rule_gaming": true,
+   "detectors": [],
+   "hillclimb": {
+    "log": "or17_from_cand_folded.json",
+    "parent": "circuits/or17/cand_folded.rsl",
+    "parent_blocks": 57,
+    "parent_volume": 72,
+    "best_blocks": 56,
+    "best_volume": 72,
+    "steps": [
+     {
+      "cell_layer_row_col": [
+       0,
+       1,
+       10
+      ],
+      "from": "w",
+      "to": "#"
+     }
+    ],
+    "all_steps_wire_to_block": true,
+    "volume_changed": false
+   },
+   "classification": {
+    "verdict": "mixed",
+    "genuine": "a: fold the 17 levers to both sides of an 11-block bus, no repeater needed (73 -> 57); genuine only if the spec allows levers on both sides",
+    "gaming": "b2: hill-climb step 57 -> 56 (wire -> block). The fold itself puts every lever within 10 blocks of the lamp, i.e. it exploits free lever placement",
+    "missing": "whether the paper's spec fixes lever placement; if it does not, the fold is fair"
+   },
+   "ref_smallest_wiki_subset": null,
+   "ref_smallest_any_verified": null,
+   "ref_fastest_wiki_subset": null,
+   "no_reference_note": "the wiki OR gate is sized for n isolated inputs by formula only (repeater-isolated 2xnx3, slab-isolated 3xnx3); a 17-input un-isolated OR has no stated size, and the isolation requirement is a different spec",
+   "volume_verdict_vs_wiki_subset": "no reference",
+   "ratio_vs_wiki_subset": null,
+   "ratio_vs_any_verified": null,
+   "delay_vs_smallest_wiki": "no reference",
+   "delay_vs_fastest_wiki": "no reference"
+  }
+ ],
+ "block_count_context": [
+  {
+   "circuit": "xor2",
+   "source": "Redstone-Compiler xor-gate-shortest.nbt",
+   "blocks": 19,
+   "mark": "D",
+   "note": "counts include input levers"
+  },
+  {
+   "circuit": "xor2",
+   "source": "MinecraftHDL XOR",
+   "blocks": 23,
+   "mark": "D",
+   "note": "7 torch, 1 repeater, rest wool/dust"
+  },
+  {
+   "circuit": "xor2",
+   "source": "REDA XOR cell with routing and I/O",
+   "blocks": 414,
+   "mark": "S",
+   "note": "compiler output, not a hand design"
+  },
+  {
+   "circuit": "and2",
+   "source": "Redstone-Compiler and test circuit",
+   "blocks": 12,
+   "mark": "D",
+   "note": "counts include input levers"
+  },
+  {
+   "circuit": "and2",
+   "source": "MinecraftHDL AND(2)",
+   "blocks": 12,
+   "mark": "D",
+   "note": "the paper of that tool says 'a minimum of ten blocks' (S)"
+  },
+  {
+   "circuit": "and2",
+   "source": "REDA AND cell with routing and I/O",
+   "blocks": 164,
+   "mark": "S",
+   "note": "compiler output"
+  },
+  {
+   "circuit": "not",
+   "source": "REDA NOT cell with routing and I/O",
+   "blocks": 38,
+   "mark": "S",
+   "note": "compiler output"
+  },
+  {
+   "circuit": "xnor2",
+   "source": "REDA XNOR cell with routing and I/O",
+   "blocks": 374,
+   "mark": "S",
+   "note": "compiler output"
+  },
+  {
+   "circuit": "mux2",
+   "source": "MinecraftHDL MUX 2:1",
+   "blocks": 22,
+   "mark": "D",
+   "note": ""
+  },
+  {
+   "circuit": "mux2",
+   "source": "REDA MUX cell with routing and I/O",
+   "blocks": 494,
+   "mark": "S",
+   "note": "compiler output"
+  },
+  {
+   "circuit": "full_adder",
+   "source": "Redstone-Compiler full-adder.nbt",
+   "blocks": 59,
+   "mark": "D",
+   "note": "counts include input levers"
+  },
+  {
+   "circuit": "full_adder",
+   "source": "lolo_2345, minecraftforum, Jun 2024",
+   "blocks": 45,
+   "mark": "S",
+   "note": "'contains 45 blocks in total'; what is counted (floor? I/O?) is not stated"
+  },
+  {
+   "circuit": "full_adder",
+   "source": "REDA full adder benchmark",
+   "blocks": 1065,
+   "mark": "S",
+   "note": "compiler output"
+  }
+ ],
+ "reference_table": [
+  {
+   "circuit": "not",
+   "kind": "wiki",
+   "design": "Horizontal Torch Inverter",
+   "dims": "1x2x1",
+   "vol": 2,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/NOT",
+   "note": "components D: 1 torch",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "not",
+   "kind": "wiki",
+   "design": "Vertical Torch Inverter",
+   "dims": "1x1x3",
+   "vol": 3,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/NOT",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "not",
+   "kind": "compiler",
+   "design": "MinecraftHDL NOT cell",
+   "dims": "1x1x3",
+   "vol": 3,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "D",
+   "comp": "subset",
+   "src": "https://github.com/itsfrank/MinecraftHDL/blob/c66690ae2f1ee2b04aae214a694eb6fe0e03d326/src/main/java/minecrafthdl/synthesis/LogicGates.java#L88",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "not",
+   "kind": "compiler",
+   "design": "REDA NOR1 cell",
+   "dims": "2x1x3",
+   "vol": 6,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://github.com/Pr0gCat/REDA/blob/d8f3af049f2396f29023a4d62cdb15583d3e8035/src/compile/topology.rs#L1386",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "and2",
+   "kind": "wiki",
+   "design": "AND basic (A)",
+   "dims": "2x2x3",
+   "vol": 12,
+   "size_mark": "S",
+   "delay": 2,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/AND",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "and2",
+   "kind": "wiki",
+   "design": "AND adjacent-input (B)",
+   "dims": "3x2x2",
+   "vol": 12,
+   "size_mark": "S",
+   "delay": 2,
+   "delay_mark": "S",
+   "comp": "unclear",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/AND",
+   "note": "table row (0 torch, 1 piston) contradicts the schematic (3 torch)",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "and2",
+   "kind": "wiki",
+   "design": "AND piston + repeater (C)",
+   "dims": "2x3x2",
+   "vol": 12,
+   "size_mark": "S",
+   "delay": [
+    1,
+    1
+   ],
+   "delay_mark": "S",
+   "comp": "no",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/AND",
+   "note": "delay 1 on Bedrock; Java 1, or instant when the top input turns off",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "and2",
+   "kind": "wiki",
+   "design": "AND vertical (D)",
+   "dims": "1x4x4",
+   "vol": 16,
+   "size_mark": "S",
+   "delay": 2,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/AND",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "and2",
+   "kind": "wiki",
+   "design": "AND vertical + repeater (E)",
+   "dims": "1x5x3",
+   "vol": 15,
+   "size_mark": "S",
+   "delay": 2,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/AND",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "and2",
+   "kind": "wiki",
+   "design": "AND piston (F)",
+   "dims": "2x3x3",
+   "vol": 18,
+   "size_mark": "S",
+   "delay": [
+    0,
+    1
+   ],
+   "delay_mark": "S",
+   "comp": "no",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/AND",
+   "note": "caption 2x3x3 (18), table says 12; delay 1 turning off, instant turning on",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "and2",
+   "kind": "wiki",
+   "design": "AND vertical piston (G)",
+   "dims": "1x3x3",
+   "vol": 9,
+   "size_mark": "S",
+   "delay": [
+    1,
+    2
+   ],
+   "delay_mark": "S",
+   "comp": "no",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/AND",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "and2",
+   "kind": "wiki",
+   "design": "AND subtraction (I)",
+   "dims": "3x3x2",
+   "vol": 18,
+   "size_mark": "S",
+   "delay": [
+    1,
+    2
+   ],
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/AND",
+   "note": "1 torch + 1 comparator; bottom input 1 rt, other 2 rt",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "and2",
+   "kind": "compiler",
+   "design": "MinecraftHDL AND(2)",
+   "dims": "3x2x4",
+   "vol": 24,
+   "size_mark": "S",
+   "delay": 2,
+   "delay_mark": "D",
+   "comp": "subset",
+   "src": "https://github.com/itsfrank/MinecraftHDL/blob/c66690ae2f1ee2b04aae214a694eb6fe0e03d326/src/main/java/minecrafthdl/synthesis/LogicGates.java#L104",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "and2",
+   "kind": "compiler",
+   "design": "Redstone-Compiler and test circuit",
+   "dims": "5x2x3",
+   "vol": 30,
+   "size_mark": "D",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "subset",
+   "src": "https://github.com/Redstone-Compiler/redstone-compiler/blob/cc997732b82d957a8b5cc80d14c07b375562dd9d/test/xor-gate-shortest.nbt",
+   "note": "counts include input levers (12 blocks, D)",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "nand2",
+   "kind": "wiki",
+   "design": "NAND A",
+   "dims": "1x2x3",
+   "vol": 6,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/NAND",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "nand2",
+   "kind": "wiki",
+   "design": "NAND B",
+   "dims": "2x1x2",
+   "vol": 4,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/NAND",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "nand2",
+   "kind": "wiki",
+   "design": "NAND C",
+   "dims": "3x3x1",
+   "vol": 9,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/NAND",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "xor2",
+   "kind": "wiki",
+   "design": "XOR for two levers (D)",
+   "dims": "3x3x3",
+   "vol": 27,
+   "size_mark": "S",
+   "delay": 2,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XOR",
+   "note": "needs levers; 'tiny'",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "xor2",
+   "kind": "wiki",
+   "design": "XOR common (F)",
+   "dims": "3x3x4",
+   "vol": 36,
+   "size_mark": "S",
+   "delay": 3,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XOR",
+   "note": "an older hidden version of the table says 3x3x3",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "xor2",
+   "kind": "wiki",
+   "design": "XOR repeaters + piston (H)",
+   "dims": "3x4x2",
+   "vol": 24,
+   "size_mark": "S",
+   "delay": [
+    0,
+    2
+   ],
+   "delay_mark": "S",
+   "comp": "no",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XOR",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "xor2",
+   "kind": "wiki",
+   "design": "XOR input repeaters (I)",
+   "dims": "3x4x3",
+   "vol": 36,
+   "size_mark": "S",
+   "delay": [
+    2,
+    3
+   ],
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XOR",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "xor2",
+   "kind": "wiki",
+   "design": "XOR transparency-based (J)",
+   "dims": "3x4x4",
+   "vol": 48,
+   "size_mark": "S",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XOR",
+   "note": "delay printed as '2-1', not a usable number",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "xor2",
+   "kind": "wiki",
+   "design": "Basic subtraction XOR",
+   "dims": "3x4x2",
+   "vol": 24,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/subtraction_xor_gate",
+   "note": "components D: 2 comparators",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "xor2",
+   "kind": "compiler",
+   "design": "MinecraftHDL XOR",
+   "dims": "3x2x7",
+   "vol": 42,
+   "size_mark": "S",
+   "delay": 4,
+   "delay_mark": "D",
+   "comp": "subset",
+   "src": "https://github.com/itsfrank/MinecraftHDL/blob/c66690ae2f1ee2b04aae214a694eb6fe0e03d326/src/main/java/minecrafthdl/synthesis/LogicGates.java#L162",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "xor2",
+   "kind": "compiler",
+   "design": "Redstone-Compiler xor-gate-shortest",
+   "dims": "3x4x4",
+   "vol": 48,
+   "size_mark": "D",
+   "delay": 3,
+   "delay_mark": "D",
+   "comp": "subset",
+   "src": "https://github.com/Redstone-Compiler/redstone-compiler/blob/cc997732b82d957a8b5cc80d14c07b375562dd9d/test/xor-gate-shortest.nbt",
+   "note": "19 blocks incl. input levers (D); delay about 3 torch levels",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "xor2",
+   "kind": "forum",
+   "design": "metamilo 'smallest one-wide tileable XOR'",
+   "dims": "1x4x7",
+   "vol": 28,
+   "size_mark": "S",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "no",
+   "src": "https://www.minecraftforum.net/forums/minecraft-java-edition/redstone-discussion-and/redstone-creations/2943682-very-small-fast-and-tileable-xor-gate-1x4x7",
+   "note": "sticky pistons, hopper loop, observer; poster later says it is an XNOR",
+   "func": "no",
+   "unverified": false
+  },
+  {
+   "circuit": "xnor2",
+   "kind": "wiki",
+   "design": "XNOR A",
+   "dims": "3x8x2",
+   "vol": 48,
+   "size_mark": "S",
+   "delay": 3,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XNOR",
+   "note": "8 torches",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "xnor2",
+   "kind": "wiki",
+   "design": "XNOR B (levers)",
+   "dims": "3x6x2",
+   "vol": 36,
+   "size_mark": "S",
+   "delay": 2,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XNOR",
+   "note": "4 torches",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "xnor2",
+   "kind": "wiki",
+   "design": "XNOR F",
+   "dims": "5x5x2",
+   "vol": 50,
+   "size_mark": "S",
+   "delay": 2,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XNOR",
+   "note": "output points backward",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "xnor2",
+   "kind": "wiki",
+   "design": "XNOR I (piston)",
+   "dims": "7x3x1",
+   "vol": 21,
+   "size_mark": "S",
+   "delay": [
+    1,
+    2
+   ],
+   "delay_mark": "S",
+   "comp": "no",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/XNOR",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "imply2",
+   "kind": "wiki",
+   "design": "IMPLY A",
+   "dims": "2x2x2",
+   "vol": 8,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/IMPLIES",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "imply2",
+   "kind": "wiki",
+   "design": "IMPLY B",
+   "dims": "2x3x3",
+   "vol": 18,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/IMPLIES",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "imply2",
+   "kind": "wiki",
+   "design": "IMPLY C",
+   "dims": "2x3x3",
+   "vol": 18,
+   "size_mark": "S",
+   "delay": [
+    1,
+    2
+   ],
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/IMPLIES",
+   "note": "isolates both inputs and the output; 2 rt when output is 1, 1 when 0",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "imply2",
+   "kind": "wiki",
+   "design": "IMPLY D",
+   "dims": "1x3x3",
+   "vol": 9,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Logic/IMPLIES",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "mux2",
+   "kind": "wiki",
+   "design": "MUX AND-gate",
+   "dims": "3x5x3",
+   "vol": 45,
+   "size_mark": "S",
+   "delay": 2,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Miscellaneous#Multiplexer",
+   "note": "components D: 5 torch + 1 repeater",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "mux2",
+   "kind": "wiki",
+   "design": "MUX dust-cut",
+   "dims": "3x3x3",
+   "vol": 27,
+   "size_mark": "S",
+   "delay": [
+    0,
+    1.5
+   ],
+   "delay_mark": "S",
+   "comp": "no",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Miscellaneous#Multiplexer",
+   "note": "piston + slab; 0 rt, 1.5 on high-to-low",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "mux2",
+   "kind": "wiki",
+   "design": "MUX piston",
+   "dims": "4x4x2",
+   "vol": 32,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "S",
+   "comp": "no",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Miscellaneous#Multiplexer",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "mux2",
+   "kind": "wiki",
+   "design": "MUX vertical piston",
+   "dims": "1x4x6",
+   "vol": 24,
+   "size_mark": "S",
+   "delay": 1,
+   "delay_mark": "S",
+   "comp": "no",
+   "src": "https://minecraft.wiki/w/Redstone_circuits/Miscellaneous#Multiplexer",
+   "note": "",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "mux2",
+   "kind": "compiler",
+   "design": "MinecraftHDL MUX 2:1",
+   "dims": "5x2x6",
+   "vol": 60,
+   "size_mark": "S",
+   "delay": 3,
+   "delay_mark": "D",
+   "comp": "subset",
+   "src": "https://github.com/itsfrank/MinecraftHDL/blob/c66690ae2f1ee2b04aae214a694eb6fe0e03d326/src/main/java/minecrafthdl/synthesis/LogicGates.java#L228",
+   "note": "3 rt on data paths, 4 on the select path",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "half_adder",
+   "kind": "wiki",
+   "design": "Half adder version 2",
+   "dims": "5x4x4",
+   "vol": 80,
+   "size_mark": "S",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Tutorial:Arithmetic_logic/Half_adder",
+   "note": "carry output is inverted",
+   "func": "inverted",
+   "unverified": false
+  },
+  {
+   "circuit": "half_adder",
+   "kind": "forum",
+   "design": "TheWatchMaker 'smallest half-adder'",
+   "dims": "4x5x1",
+   "vol": 20,
+   "size_mark": "S",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "no",
+   "src": "https://www.minecraftforum.net/forums/minecraft-java-edition/redstone-discussion-and/336177-full-adder-most-compact",
+   "note": "piston design, Jan 2012, poster's claim",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "half_adder",
+   "kind": "compiler",
+   "design": "Redstone-Compiler half-adder.nbt",
+   "dims": "5x5x5",
+   "vol": 125,
+   "size_mark": "D",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "subset",
+   "src": "https://github.com/Redstone-Compiler/redstone-compiler/blob/cc997732b82d957a8b5cc80d14c07b375562dd9d/test/full-adder.nbt",
+   "note": "the file is really a 3-input sum circuit (D)",
+   "func": "no",
+   "unverified": false
+  },
+  {
+   "circuit": "full_adder",
+   "kind": "wiki",
+   "design": "Full adder version 3",
+   "dims": "5x6x3",
+   "vol": 90,
+   "size_mark": "S",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Tutorial:Arithmetic_logic/Full_adder_3",
+   "note": "components D: 20 torches",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "full_adder",
+   "kind": "wiki",
+   "design": "Full adder version 2",
+   "dims": "6x12x5",
+   "vol": 360,
+   "size_mark": "S",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "subset",
+   "src": "https://minecraft.wiki/w/Tutorial:Arithmetic_logic/Full_adder_2",
+   "note": "size includes I/O; carry in/out inverted",
+   "func": "inverted",
+   "unverified": false
+  },
+  {
+   "circuit": "full_adder",
+   "kind": "forum",
+   "design": "Grizdale (quoted by jxu, Apr 2012)",
+   "dims": "1x9x4",
+   "vol": 36,
+   "size_mark": "S",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "no",
+   "src": "https://www.minecraftforum.net/forums/minecraft-java-edition/redstone-discussion-and/339217-flat-adder",
+   "note": "second-hand quote; design type not stated",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "full_adder",
+   "kind": "forum",
+   "design": "howlingmonkey (quoted by zhyrek, 2011)",
+   "dims": "5x6x3",
+   "vol": 90,
+   "size_mark": "S",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "no",
+   "src": "https://www.minecraftforum.net/forums/minecraft-java-edition/redstone-discussion-and/348661-smallest-full-adder-how-to-do-redstone-efficiently",
+   "note": "may be the same design as wiki version 3 (not confirmed)",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "full_adder",
+   "kind": "forum",
+   "design": "Exasperation, 7 torches",
+   "dims": "2x10x8",
+   "vol": 160,
+   "size_mark": "S",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "no",
+   "src": "https://www.minecraftforum.net/forums/minecraft-java-edition/redstone-discussion-and/348661-smallest-full-adder-how-to-do-redstone-efficiently",
+   "note": "ripple takes 3n+4 torch delays",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "full_adder",
+   "kind": "forum",
+   "design": "TheWatchMaker 'smallest adder'",
+   "dims": "9x4x1",
+   "vol": 36,
+   "size_mark": "S",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "no",
+   "src": "https://www.minecraftforum.net/forums/minecraft-java-edition/redstone-discussion-and/336177-full-adder-most-compact",
+   "note": "piston; 'adder', 1-bit width not stated",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "full_adder",
+   "kind": "forum",
+   "design": "embizone 'most compact binary adder' (per bit)",
+   "dims": "8x4x2",
+   "vol": 64,
+   "size_mark": "S",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "no",
+   "src": "https://forum.openredstone.org/thread-10253.html",
+   "note": "the post states '64 blocks per bit' = the 8x4x2 volume",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "full_adder",
+   "kind": "forum",
+   "design": "jxu '4-tick adder, 2-wide tileable'",
+   "dims": "12x2x5",
+   "vol": 120,
+   "size_mark": "S",
+   "delay": [
+    4,
+    5
+   ],
+   "delay_mark": "S",
+   "comp": "no",
+   "src": "https://www.minecraftforum.net/forums/minecraft-java-edition/redstone-discussion-and/346910-4-tick-adder-2-wide-tileable-instacarry",
+   "note": "a later reply says it is really 5 ticks",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "full_adder",
+   "kind": "forum",
+   "design": "konsumlamm 'first pistonless 2 tick full adder'",
+   "dims": null,
+   "vol": null,
+   "size_mark": null,
+   "delay": 2,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://forum.openredstone.org/printthread.php?tid=12167",
+   "note": "no size given; not built for compactness",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "full_adder",
+   "kind": "forum",
+   "design": "minecraft-schematics #30956 'Ultra compact V1.2'",
+   "dims": "5x8x2",
+   "vol": 80,
+   "size_mark": "S",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "no",
+   "src": "https://www.minecraft-schematics.com/schematic/30956/",
+   "note": "UNVERIFIED: 403, numbers from a search snippet",
+   "func": "yes",
+   "unverified": true
+  },
+  {
+   "circuit": "full_adder",
+   "kind": "compiler",
+   "design": "Redstone-Compiler full-adder.nbt",
+   "dims": "5x5x7",
+   "vol": 175,
+   "size_mark": "D",
+   "delay": null,
+   "delay_mark": null,
+   "comp": "subset",
+   "src": "https://github.com/Redstone-Compiler/redstone-compiler/blob/cc997732b82d957a8b5cc80d14c07b375562dd9d/test/full-adder.nbt",
+   "note": "59 blocks incl. input levers (D)",
+   "func": "yes",
+   "unverified": false
+  },
+  {
+   "circuit": "full_adder",
+   "kind": "compiler",
+   "design": "REDA full adder benchmark",
+   "dims": "35x5x107",
+   "vol": 18725,
+   "size_mark": "S",
+   "delay": 23,
+   "delay_mark": "S",
+   "comp": "subset",
+   "src": "https://github.com/Pr0gCat/REDA/blob/d8f3af049f2396f29023a4d62cdb15583d3e8035/README.md#L47",
+   "note": "1,065 blocks, 22 NOR",
+   "func": "yes",
+   "unverified": false
+  }
+ ],
+ "no_reference_notes": {
+  "maj3": "no majority gate on the wiki or in REFERENCE_SIZES.md",
+  "dec2to4": "the wiki decoders are 3-to-8 and 4-to-16 lines, sized per output line (5x3x2 to 5x5x3; 3x3x2 to 3x5x2); no 2-to-4 decoder",
+  "c17": "ISCAS-85 c17 is a benchmark netlist, not a community design",
+  "or17": "the wiki OR gate is sized for n isolated inputs by formula only (repeater-isolated 2xnx3, slab-isolated 3xnx3); a 17-input un-isolated OR has no stated size, and the isolation requirement is a different spec"
+ }
+}

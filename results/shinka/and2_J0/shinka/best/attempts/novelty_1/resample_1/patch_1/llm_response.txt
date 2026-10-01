@@ -1,0 +1,30 @@
+<NAME>
+and2_sub_lever_on_block
+</NAME>
+<DESCRIPTION>
+I tested candidate layouts locally with the repo's `tools/shinka_redstone/evaluate.py`. The accepted layout scores 2.50 with 10 blocks, against 13 (1.92) for the current program.
+**What the test runs showed:**
+- A floor lever does not power a neighbouring solid block. A lever with a torch's support block directly beside it failed the proof.
+- A lever sitting on top of a sandstone block on layer 2 does power that block.
+- A wall torch hung on that block gives NOT b.
+- A torch next to a comparator side input does not work. A wire is needed between them.
+**The change:** the old chain was lever, wire, sandstone. I removed the wire and put lever b on layer 2, directly above the sandstone, which powers it. That saves the wire's block and its floor block.
+**Circuit:** the wall torch (tE) on the sandstone gives NOT b. A wire carries it to the side input of the subtract comparator. The comparator's rear input is lever a, so y = a − NOT b = a AND b. The gate accepted this layout, with 10 blocks.
+</DESCRIPTION>
+<CODE>
+```python
+# EVOLVE-BLOCK-START
+LAYOUT = '''
+name: and2_sub
+% y = a - NOT b via subtract comparator; lever b sits on top of the sandstone that hangs the NOT torch
+layer
+# tE w .
+. L:a sE O:y
+layer
+L:b . . .
+'''
+# EVOLVE-BLOCK-END
+def run_experiment():
+    return LAYOUT
+```
+</CODE>

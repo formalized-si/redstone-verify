@@ -1,0 +1,23 @@
+{
+ "layout": "<host-home>/wt/t/circuits_thirdparty/rtl2mc/half_adder/layout.rsi",
+ "spec": "<host-home>/wt/t/circuits/half_adder/spec.v",
+ "stages": {
+  "extract": {
+   "ok": false,
+   "msg": "Error: outside the subset: minecraft:redstone_block x5 (first at [48, 5, 0])",
+   "time_s": 0.0205
+  }
+ },
+ "verdict": "REJECT",
+ "import_stats": null,
+ "entry": {
+  "tool": "rtl2mc",
+  "kind": "compiled",
+  "spec": "circuits/half_adder/spec.v",
+  "top": "half_adder",
+  "circuit": "half_adder",
+  "tool_input": "circuits_thirdparty/rtl2mc/half_adder/tool_input.v",
+  "io": "tool source/output positions"
+ },
+ "wall_s": 0.11
+}

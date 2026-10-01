@@ -1,0 +1,114 @@
+{
+ "load_start": [
+  18.69,
+  22.66,
+  23.98
+ ],
+ "funnel": {
+  "verdict": "ACCEPT",
+  "prove_ok": true,
+  "counterexample": null,
+  "stage_times": {
+   "extract": 0.0186,
+   "subset": 0.0647,
+   "ports": 0.024,
+   "prove": 0.1199,
+   "certify": 0.4461,
+   "cosim_redstone": 1.3991,
+   "cosim_redpiler": 1.9844
+  },
+  "random_tests_pass": true,
+  "verify_py_s": 4.186
+ },
+ "n_inputs": 18,
+ "random": {
+  "verdict": "pass",
+  "vectors": 4096,
+  "failing": 0,
+  "first_cex": null,
+  "unsettled": 0,
+  "engine_s": 1.006,
+  "spec_s": 0.058,
+  "time_s": 1.064,
+  "exhaustive_flag": false
+ },
+ "struct1": {
+  "verdict": "pass",
+  "vectors": 38,
+  "failing": 0,
+  "first_cex": null,
+  "unsettled": 0,
+  "engine_s": 0.0182,
+  "spec_s": 0.0358,
+  "time_s": 0.054,
+  "exhaustive_flag": false,
+  "families": {
+   "zero": false,
+   "ones": false,
+   "walk1": false,
+   "walk0": false
+  }
+ },
+ "struct2": {
+  "verdict": "pass",
+  "vectors": 344,
+  "failing": 0,
+  "first_cex": null,
+  "unsettled": 0,
+  "engine_s": 0.106,
+  "spec_s": 0.0444,
+  "time_s": 0.1504,
+  "exhaustive_flag": false,
+  "families": {
+   "zero": false,
+   "ones": false,
+   "walk1": false,
+   "walk0": false,
+   "hot2": false,
+   "cold2": false
+  }
+ },
+ "bitsim": {
+  "verdict": "pass",
+  "first_cex_aig": null,
+  "vectors_enumerated": 262144,
+  "failing_seen": 0,
+  "inputs": 18,
+  "ands_yosys": 1052,
+  "ands_strashed": 339,
+  "depth": 101,
+  "rows": 37,
+  "build_s": 0.0043,
+  "time_s": 0.0059
+ },
+ "abc_dcec": {
+  "verdict": "pass",
+  "time_s": 0.0511
+ },
+ "abc_cec": {
+  "verdict": "pass",
+  "time_s": 0.0663
+ },
+ "proof": {
+  "verdict": "pass",
+  "time_s": 0.079
+ },
+ "cert": {
+  "verdict": "pass",
+  "proof_bytes": 239,
+  "cnf_vars_clauses": [
+   "70",
+   "204"
+  ],
+  "aiger_s": 0.1974,
+  "cnf_s": 0.0526,
+  "cadical_s": 0.0076,
+  "drat_trim_s": 0.0464,
+  "time_s": 0.3039
+ },
+ "load_end": [
+  17.41,
+  22.25,
+  23.83
+ ]
+}

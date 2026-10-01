@@ -1,0 +1,177 @@
+hud off
+fov 50
+cmd gamemode spectator
+cmd time set 6000
+cmd gamerule doDaylightCycle false
+cmd weather clear
+cmd gamerule doWeatherCycle false
+cmd gamerule doMobSpawning false
+cmd kill @e[type=!player]
+cmd tick unfreeze
+cmd forceload remove all
+cmd forceload add 2992 2992 3018 3015
+cmd forceload add 3026 2992 3052 3015
+wait 200
+cmd tick rate 20
+cmd tick freeze
+wait 10
+cmd fill 2997 -61 2997 3012 -61 3009 minecraft:smooth_stone
+cmd fill 2997 -60 2997 3012 -53 3009 minecraft:air
+cmd fill 3031 -61 2997 3046 -61 3009 minecraft:smooth_stone
+cmd fill 3031 -60 2997 3046 -53 3009 minecraft:air
+wait 20
+mark burncontrol
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd setblock 3002 -59 3002 minecraft:redstone_torch[lit=true]
+cmd tick step 4
+wait 6
+probe c0|start 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c1|0 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 3
+wait 4
+probe c1|0b 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c1|1 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 3
+wait 4
+probe c1|1b 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c1|2 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 3
+wait 4
+probe c1|2b 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c1|3 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 3
+wait 4
+probe c1|3b 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c1|4 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 3
+wait 4
+probe c1|4b 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c1|5 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 3
+wait 4
+probe c1|5b 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c1|6 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 3
+wait 4
+probe c1|6b 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c1|7 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 3
+wait 4
+probe c1|7b 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c1|8 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 3
+wait 4
+probe c1|8b 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c1|9 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 3
+wait 4
+probe c1|9b 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c1|10 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 3
+wait 4
+probe c1|10b 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c1|11 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 3
+wait 4
+probe c1|11b 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick unfreeze
+probe c3|rt0 3002 -59 3002
+wait 25
+probe c3|rt25 3002 -59 3002
+wait 25
+probe c3|rt50 3002 -59 3002
+wait 25
+probe c3|rt75 3002 -59 3002
+wait 25
+probe c3|rt100 3002 -59 3002
+wait 25
+probe c3|rt125 3002 -59 3002
+wait 25
+probe c3|rt150 3002 -59 3002
+wait 25
+probe c3|rt175 3002 -59 3002
+wait 25
+probe c3|rt200 3002 -59 3002
+wait 25
+probe c3|rt225 3002 -59 3002
+wait 25
+probe c3|rt250 3002 -59 3002
+wait 25
+probe c3|rt275 3002 -59 3002
+wait 25
+probe c3|rt300 3002 -59 3002
+wait 25
+probe c3|rt325 3002 -59 3002
+wait 25
+probe c3|rt350 3002 -59 3002
+wait 25
+probe c3|rt375 3002 -59 3002
+wait 25
+probe c3|rt400 3002 -59 3002
+cmd tick freeze
+wait 5
+cmd setblock 3002 -60 3002 minecraft:redstone_block
+cmd tick step 3
+wait 4
+probe c4|blockon 3002 -59 3002
+cmd setblock 3002 -60 3002 minecraft:stone
+cmd tick step 1
+wait 4
+probe c4|off1 3002 -59 3002
+cmd tick step 1
+wait 4
+probe c4|off2 3002 -59 3002
+cmd tick step 3
+wait 4
+probe c4|off5 3002 -59 3002
+cmd tick unfreeze
+quit

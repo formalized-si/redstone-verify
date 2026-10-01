@@ -1,0 +1,16 @@
+{
+ "start": "circuits/not/seed.rsl",
+ "steps": [],
+ "evaluated": 76,
+ "start_blocks": 9,
+ "end_blocks": 9,
+ "out": "not_from_seed.rsl",
+ "seconds": 11.6,
+ "iters": [
+  {
+   "mutants": 76,
+   "accepted": 6,
+   "smaller": 0
+  }
+ ]
+}

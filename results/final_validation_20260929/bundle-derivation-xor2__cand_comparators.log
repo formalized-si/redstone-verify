@@ -1,0 +1,31 @@
+certificate <host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/xor2__cand_comparators/certificate.json: top xor2, 2 inputs, 1 outputs
+  [ok] hashes    10 files match certificate.json
+  [ok] encoding  aig2cnf.py miter.aag == miter.cnf
+  [ok] interface AIG output _rsv_bad; 2 named inputs = spec inputs, 52 free (2 inputs, 743 of 743 ANDs in the output cone); CNF 798 vars, 2231 clauses
+  [ok] proof     rup_check: empty clause derived at proof line 1541; lrat-check: c VERIFIED; cake_lpr: s VERIFIED UNSAT (37110 bytes of LRAT)
+  [ok] graph     rsv graph input.rsl == graph.json
+  [ok] model     graph2v.py graph.json == impl.v
+  [ok] miter     spec ports (Yosys) == levers/lamps, 1-bit; miter.v regenerated identically
+  [ok] aiger     yosys aiger.ys (unoptimised) == miter.aag
+
+ESTABLISHED
+  (A) miter.aag (sha256 b2ba6c96bd1f6cc2..) has output _rsv_bad = 0 under all 2^54
+      assignments to its 54 inputs (2 named after the spec inputs, 52 unnamed).
+  (B) Hence, for layout input.rsl (sha256 4c4ea863af024715..) and spec input_spec.v
+      (sha256 cce590a0ac5dd93b..), top xor2: for every lever assignment, and every value of every
+      x in the spec (x constants, undriven nets, out-of-range selects, division by zero), each lamp
+      of the graph2v model of the layout's redpiler graph equals the spec output of the same name.
+      The chain input.rsl -> graph.json -> impl.v -> miter.v -> miter.aag was recomputed here.
+
+TRUSTED for (A): tools/aig2cnf.py (Tseitin encoder); the proof checkers, of which all that ran
+  accepted, so ONE correct checker suffices: rup_check in this file, cake_lpr (verified in CakeML;
+  its C wrapper is trusted; required), lrat-check (drat-trim @ 2e3b2dc0; known unsound, it
+  accepts the proof "k 0 0"); Python (hashlib, file comparison) and this script.
+  NOT trusted: CaDiCaL, and whoever produced DIR (every file is re-hashed or recomputed).
+TRUSTED in addition for (B): rsv + MCHPRS @ a056d7f3 (placement, redpiler extraction),
+  tools/graph2v.py (the semantics), verify.py (port checks, miter text, Yosys script, divzero map),
+  Yosys (Yosys 0.64: read_verilog, hierarchy, proc, flatten, techmap, chtype,
+  setundef, aigmap, check, write_aiger).
+NOT COVERED: timing, glitches and settling; agreement of the model with vanilla Minecraft
+  (only the funnel's cosim, not re-run here, checks the model against the MCHPRS engines);
+  that the spec says what its author meant. See docs/CERTIFICATE.md.

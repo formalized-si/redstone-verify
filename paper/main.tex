@@ -1,0 +1,633 @@
+\documentclass[10pt,conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cleveref}
+
+\lstset{basicstyle=\ttfamily\footnotesize,columns=fullflexible,keepspaces=true,frame=none,
+  xleftmargin=0.5em,aboveskip=3pt,belowskip=3pt}
+\newcommand{\tool}[1]{\texttt{#1}}
+\newcommand{\ACC}{\textsc{accept}}
+\newcommand{\REJ}{\textsc{reject}}
+\input{numbers.tex}
+
+\begin{document}
+
+\title{Certified Equivalence for Minecraft Redstone:\\
+A Verification Funnel and an Audit of Its Soundness}
+
+\newif\ifanon \anonfalse % \anontrue for double-blind submission
+\ifanon
+\author{\IEEEauthorblockN{Anonymous Authors}}
+\else
+\author{\IEEEauthorblockN{Mike Murunov and Maksim Borisov}
+\IEEEauthorblockA{GenProof\\
+\{mike, max\}@genproof.com}}
+\fi
+
+\maketitle
+
+\begin{abstract}
+A checked certificate can certify the wrong statement. We study this on Minecraft redstone, where tools compile
+Verilog into circuits but none proves that a build computes its specification. Our gate accepts a layout only with a
+machine-checkable certificate. SAT proves the graph the engine extracts, under our executable semantics, equivalent to the specification;
+an LRAT proof is checked by our own RUP checker and by the verified checker cake\_lpr; Lean~4 re-proves the claim from the same extracted graph.
+Auditing the gate ourselves found \NumWrongAccepts{} wrong acceptances, several with a checked certificate for the
+wrong statement, two ways to forge a certificate (one an unsound LRAT checker in drat-trim). The model's link to the game is tested, not proved: in steady state it agrees with
+two engine backends on \NumPbtOk{} random layouts and with a vanilla Minecraft oracle on \NumVanillaLayouts{} benchmark and \NumPbtVanillaLayouts{} random layouts. Generic tests miss weak-carry faults that the proof (and ABC) refutes. At default limits the gate certifies
+\NumTpCompAcc{} of \NumTpComp{} layouts that three third-party compilers produce from our specifications, and finds wrong layouts in two of them.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Minecraft redstone, equivalence checking, proof certificates, LRAT, Lean, differential testing, AI agents
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+A checked certificate can certify the wrong statement. In the first version of our gate, a plain wire was accepted as an
+implementation of the constant~0, with a proof that drat-trim verified. The proof was correct. A specification input named
+\texttt{g\_y} had merged with a net of the gate's own miter, so the proof was about a different circuit (\cref{sec:audit}).
+Most holes we found later were of this kind: not in the solver or the checker, but in the code that decides \emph{what} is proved.
+
+We study this on Minecraft redstone. Players have built adders, CPUs and whole computers out of it, and several tools
+compile hardware descriptions into it: MinecraftHDL~\cite{penhale2017minecrafthdl}, rtl2mc~\cite{rtl2mc},
+REDA~\cite{reda}, Redstone-Compiler~\cite{redstonecompiler}. The community catalogues dozens of designs for each logic
+gate~\cite{mcwikilogic}. We wanted an optimiser for such circuits, human or AI, whose output is judged by something it cannot
+fool. For redstone we found no search in the style of FunSearch, AlphaEvolve or
+ShinkaEvolve~\cite{romeraparedes2024funsearch,novikov2025alphaevolve,lange2025shinka} whose output is checked by
+property-based testing or formal verification.
+
+The compilers above validate their output empirically, in
+simulation or on a vanilla server. We want a gate that accepts a \emph{simplified} circuit only if it
+provably still computes the specification. This is the proof-carrying-code
+idea~\cite{necula1997pcc}: the producer is untrusted, the check is cheap and trusted. It works only if
+the gate is sound, and passing tests is not enough. \Cref{fig:or17} shows two 17-input OR buses. Both
+pass 4096 random engine tests; only one is correct. In the other, the signal of the four leftmost
+levers dies in the wire before it reaches the lamp. The bug shows only when the other 13 inputs are
+off. A random vector hits that case with probability about 1/8700, so 4096 random vectors miss it
+63\,\% of the time. Structured tests catch this bug, and the funnel's co-simulation now runs them. \Cref{sec:bench} gives
+a bug that they miss.
+
+\begin{figure}[t]
+\centering\small
+\begin{lstlisting}[basicstyle=\ttfamily\scriptsize]
+L:i0 .. L:i8 .   L:i9 .. L:i16 . .
+w    .. w    r1E w    .. w     w O:y   seed
+w    .. w    w   w    .. w     w O:y   mutant
+\end{lstlisting}
+\caption{Two 17-input OR buses in RSL layout syntax (\cref{sec:funnel}); ``..'' elides
+repeated columns. The seed is accepted. The mutant, with the repeater \texttt{r1E} replaced by
+wire, passes 4096 random vectors on the engine; the SAT proof returns the counterexample
+$i_3{=}1$, all others 0, and the engine confirms it.}
+\label{fig:or17}
+\end{figure}
+
+This paper makes four contributions.
+\begin{enumerate}
+\item A \textbf{verification gate} for redstone layouts and a precise statement of what it guarantees (\cref{sec:funnel}). It extracts the graph with the
+MCHPRS~\cite{mchprs} frontend, gives it a small executable semantics, proves equivalence with a Verilog
+specification by SAT, certifies the proof, and co-simulates on two engine backends. The guarantee covers the steady state of the extracted model;
+its link to the game is tested, not proved. As far as we know, it
+is the first tool that gives a checkable equivalence certificate for a redstone build.
+\item An \textbf{audit of the gate} (\cref{sec:audit,sec:pbt,sec:lessons}): two rounds of adversarial
+inputs, differential testing against both MCHPRS backends, and a vanilla Minecraft oracle. Every hole
+comes with its fix and a regression case. We distil them into a threat model and a table of failure
+classes that we expect to carry over to other pipelines in which a producer proposes and a checker certifies.
+\item A second \textbf{route in Lean}, independent of the Verilog translation and the CNF encoder but not of the extractor (\cref{sec:lean}). The gate proves an \texttt{Implements} theorem for every
+layout it accepts. Kernel-only theorems cover four circuit families of every width. An exact tick model
+gives settle bounds and three sequential circuits.
+\item An \textbf{experimental evaluation} (\cref{sec:bench}): a benchmark of gates, adders up to 15 bits, comparators, a
+multiplier, ISCAS-85 c17~\cite{brglez1985iscas} and wide buses; mutation analysis and testing baselines that are fair to testing;
+layouts from three third-party compilers; and AI agents and a model-driven search as producers, which serve as motivation and a demonstration,
+not as a study of search.
+\end{enumerate}
+
+\Cref{fig:shots} shows some of the circuits in the game. The main lesson is not specific to Minecraft. A
+certificate is only as good as the claim it certifies. Most of the holes were not in the solver or the
+checker. They were in the glue around them: port lists, names, stale files, and the question of which
+layouts can be built at all.
+
+\begin{figure*}[t]
+\centering
+\newcommand{\shot}[2]{\begin{minipage}[t]{0.245\textwidth}\centering
+  \includegraphics[width=\linewidth]{figs/mc/#1.jpg}\\[-1pt]{\scriptsize #2}\end{minipage}}
+\shot{xor2__cand_hillclimb}{(a) XOR, comparators + hill climb, 31 blocks}\hfill
+\shot{full_adder__cand_comparators}{(b) full adder, AI agent, 71 (3 layers)}\hfill
+\shot{or17__seed}{(c) OR-17 seed, only $i_3$ on: lamp lit}\hfill
+\shot{or17__mutants__no_repeater}{(d) OR-17 mutant, only $i_3$ on: dark}
+\caption{Benchmark layouts in vanilla Minecraft Java 1.21.1, placed and driven by the client mod
+(\cref{sec:pbt}). Inputs
+are set to the vector that lights the most lamps, except in (c, d), which show the proof's
+counterexample for the mutant of \cref{fig:or17}: 4096 random tests missed it, the game confirms it.}
+\label{fig:shots}
+\end{figure*}
+
+\section{Background}
+\label{sec:background}
+
+\paragraph*{Redstone} A redstone signal has a strength from 0 to 15. Levers, torches and repeaters emit
+15. Each block of wire (``dust'') lowers the strength by one, so a signal dies after 15 blocks. A torch
+is an inverter: it turns off when the block it hangs on is powered. Merging wires is a free OR, and a
+torch on a block fed by several wires is a NOR. A repeater restores the strength to 15 and delays by
+1--4 redstone ticks. A comparator reads the strength behind it ($b$) and the maximum at its two sides
+($s$). In compare mode it outputs $b$ if $b\ge s$, otherwise 0. In subtract mode it outputs
+$\max(b-s,0)$. So a subtract comparator with a strong side input computes $b\wedge\neg s$ in one block;
+the compact designs of \cref{sec:bench} rely on this. Wire, repeaters, comparators, levers and floor
+torches must stand on a full block, and a wall torch must hang on one.
+
+\paragraph*{MCHPRS and redpiler} MCHPRS~\cite{mchprs} is a Rust server for computational redstone. Its
+\tool{redstone} crate ports the vanilla component logic; we call it the \emph{vanilla-port} backend. Its
+compiler, \emph{redpiler}, turns a world into a graph. Nodes are components; an edge carries the wire
+distance and a type, \emph{default} or \emph{side}. A backend interprets this graph much faster than the
+block-level engine. We pin MCHPRS at commit \texttt{a056d7f3} and use it as a library.
+
+\paragraph*{Certified equivalence} Two combinational circuits are equivalent if their \emph{miter} can
+never output 1. The miter feeds both circuits the same inputs and ORs the XORs of their outputs.
+Checkers reduce this to SAT~\cite{mishchenko2006cec}. An UNSAT answer is only as trustworthy as the
+solver. Solvers such as CaDiCaL~\cite{biere2024cadical} therefore emit a clausal proof (DRAT) that a small
+checker, drat-trim~\cite{wetzler2014dratrim}, replays. The LRAT variant adds hints that make checking
+simple enough for verified checkers~\cite{cruzfilipe2017lrat,tan2021cakelpr}.
+
+\section{The Verification Funnel}
+\label{sec:funnel}
+
+A candidate is a text layout in RSL, a format we designed to be easy for people and AI agents to write
+(\cref{fig:or17}). Rows run north to south, tokens west to east, and \texttt{layer} starts the next
+level up. Tokens name blocks: \texttt{w} wire, \texttt{\#} sandstone, \texttt{tE} a wall torch
+lighting east, \texttt{r1E} a repeater with delay 1 facing east, \texttt{sE} a subtract
+comparator, \texttt{L:a} a lever that is input \texttt{a}, \texttt{O:y} a lamp that is output
+\texttt{y}. A sandstone floor is added under the first layer. The funnel (\tool{tools/verify.py}) has
+eight stages (\cref{fig:funnel}). It \ACC{}s a layout only if all of them pass.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=2.2mm, every node/.style={font=\scriptsize},
+  st/.style={draw, rounded corners=1pt, minimum height=4.6mm, inner xsep=2pt, align=center},
+  ar/.style={-{Latex[length=1.4mm]}}]
+\node[st] (l) {layout\\\texttt{.rsl}};
+\node[st, right=of l] (x) {1 extract\\\scriptsize MCHPRS world\\\scriptsize redpiler graph};
+\node[st, right=of x] (s) {2 subset\\\scriptsize \texttt{graph2v}\\\scriptsize Verilog model};
+\node[st, right=of s] (p) {3 ports\\\scriptsize Yosys\\\scriptsize interface};
+\node[st, below=4mm of p] (pr) {4 prove\\\scriptsize Yosys SAT\\\scriptsize on miter};
+\node[st, left=of pr] (c) {5 certify\\\scriptsize Tseitin CNF, CaDiCaL\\\scriptsize LRAT, cake\_lpr};
+\node[st, left=of c] (le) {6 Lean\\\scriptsize \texttt{Implements}\\\scriptsize kernel or \texttt{bv\_decide}};
+\node[st, left=of le] (co) {7 cosim ($\times$2)\\\scriptsize vanilla-port,\\\scriptsize redpiler};
+\node[st, below=3mm of co] (m) {8 metrics};
+\node[st, above=4mm of s] (sp) {spec\\\texttt{spec.v}};
+\draw[ar] (l)--(x); \draw[ar] (x)--(s); \draw[ar] (s)--(p); \draw[ar] (p)--(pr);
+\draw[ar] (pr)--(c); \draw[ar] (c)--(le); \draw[ar] (le)--(co); \draw[ar] (co)--(m); \draw[ar] (sp)-|(p);
+\end{tikzpicture}
+\caption{The funnel. A layout is accepted only if every stage passes.}
+\label{fig:funnel}
+\end{figure}
+
+\paragraph*{1 Extract} The \tool{rsv} helper (Rust, \NumLinesRsv{} lines) builds the layout in an MCHPRS test
+world as a player would: wire shapes follow the vanilla placement rules. Since the audit it also
+rejects layouts that cannot be built (\cref{sec:audit}). It settles the world with all levers off. It
+then runs the redpiler frontend passes (\tool{IdentifyNodes}, \tool{InputSearch}, \tool{ClampWeights})
+with no optimisation. The result is the component graph.
+
+\paragraph*{2 Subset and model} \tool{graph2v.py} (\NumLinesGraphV{} lines) \emph{is} the formal semantics. It
+rejects components outside the supported subset, such as locking repeaters and comparators that read
+containers. It also rejects cyclic graphs, which are sequential. Every other node becomes a 4-bit
+Verilog wire, and an edge with distance $d$ delivers $\max(v-d,0)$:
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+lever & $15\cdot\mathit{in}$ \\
+torch & $15$ if $\max(\text{inputs})=0$, else 0 \\
+repeater & $15$ if $\max(\text{base})>0$, else 0 \\
+comparator & $b=\max(\text{base}),\ s=\max(\text{side})$;\\
+& compare: $b\ge s\,?\,b:0$;\ \ subtract: $\max(b-s,0)$\\
+lamp & lit iff $\max(\text{inputs})>0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Wire nodes are observers only: redpiler already links every source to its consumers with the wire
+distance. The graph is acyclic, so the steady state is unique. Equivalence means: for every lever
+assignment, after settling, every lamp equals the specification output of the same name. Strength must
+be 4-bit, not Boolean. One of our first mutants has a comparator side input one block too long, with
+strength 14 against 15. It is equivalent under a Boolean abstraction and wrong on the engines.
+
+\paragraph*{3 Ports} The specification's interface is read from Yosys' elaboration, not parsed from
+text. Four rules apply. Every port is a 1-bit \texttt{input} or \texttt{output}. The specification has
+no flip-flops or latches. No port name collides with a name the funnel generates. The ports equal the
+layout's lever and lamp names.
+
+\paragraph*{4 Prove} A generated miter instantiates the specification and the model. Its internal
+names carry a reserved prefix. Yosys~\cite{wolf2013yosys_paper} runs \texttt{prep}, then
+\texttt{setundef -undriven -anyseq}. This turns every \texttt{x} or undriven bit of the specification
+into an unconstrained input. The proof must hold for every value it takes. \texttt{sat -prove} then
+either proves the miter output constantly 0 or returns a counterexample. The funnel replays the
+counterexample on the engine and reports both values.
+
+\paragraph*{5 Certify} Yosys writes the same miter as AIGER~\cite{biere2007aiger} \emph{without any
+optimisation pass}. The script is: read, \texttt{proc -noopt}, flatten, a 20-line rule that makes
+division by zero unconstrained, \texttt{setundef}, \texttt{techmap}, \texttt{aigmap}, and
+\texttt{check -assert} against logic loops. A 110-line trusted encoder, \tool{aig2cnf.py}, turns the AIG
+into CNF by plain Tseitin encoding. It emits three clauses per AND gate, simplifies nothing and rejects
+anything non-canonical. CaDiCaL (untrusted) writes an LRAT proof. The proof must pass our own RUP
+checker and the verified checker cake\_lpr~\cite{tan2021cakelpr}; without it the gate cannot accept. drat-trim's
+\texttt{lrat-check} runs as a third opinion only, because we found it unsound (\cref{sec:audit}).
+\NumBoundFiles{} files are bound: layout, specification, graph, model, miter, division rule, Yosys script, AIG, CNF and proof.
+Input hashes are pinned before the solver runs and checked afterwards; the proof is then hashed.
+\tool{check\_cert.py} re-derives the whole chain from the layout byte for byte and re-checks the proof.
+\input{cert_sentence.tex}
+
+\paragraph*{What an \ACC{} certifies} Suppose the certificate checks. Then, for every lever assignment
+of the layout with the recorded hash and every value of every undefined bit of the specification with
+the recorded hash, each lamp of the \tool{graph2v} model of the layout's redpiler graph is lit exactly
+when the specification output of the same name is 1.
+
+The claim has two layers. The \emph{proof layer} says the AIG's output is 0 on all inputs. It rests
+only on \tool{aig2cnf.py} and one correct LRAT checker. A bundle of CNF, proof and hashes
+lets anyone check it with \texttt{cake\_lpr} alone. The \emph{derivation layer} says that this AIG
+is the miter of that specification and that model. It rests on the redpiler frontend and \tool{rsv},
+on \tool{graph2v.py}, on the miter text written by \tool{verify.py}, and on Yosys' front end and mapping
+passes. \Cref{sec:lean} bypasses the model's Yosys mapping, miter text and CNF step; specification mapping remains trusted. Whether the model
+matches the game is not part of the claim. Co-simulation and the oracles of \cref{sec:pbt} address it.
+
+\paragraph*{6 Lean} The gate proves the same claim again in Lean (\cref{sec:lean}). \tool{v2lean.py}
+(about 200 lines) reads the specification with the certify stage's Yosys script and prints a Lean
+specification. Undefined bits become extra quantified inputs, as in the certificate. Lean must prove
+\texttt{Implements} for the layout's graph against it. Layouts with at most 8 inputs and no undefined
+bits take a kernel-only route; the others use \texttt{bv\_decide}. Lean has default step limits and a 30-minute budget; exhausting either is a \REJ{} and a resource failure, not a refutation. \input{leangate_sentence.tex}
+
+\paragraph*{7 Co-simulate} The layout runs on the vanilla-port engine and on redpiler. It gets all
+$2^n$ lever assignments for $n\le16$. Above that it gets $2n{+}2$ structured vectors (all-zero, all-one,
+walking one, walking zero), then 4096 fixed pseudo-random ones. For each vector the run
+must settle within 200 ticks. The lamps must equal the model, which checks the semantics against the
+engine. They must also equal the specification. With a matching model the proof implies this, so it
+fails only if the funnel itself is broken. We added it after the audit as a second line of defence.
+
+\paragraph*{8 Metrics} Block count (including levers, lamps and the floor), bounding-box volume,
+component count, critical path in redstone ticks from the model, and settle ticks and glitches
+from the engine run.
+
+\section{Proofs in Lean}
+\label{sec:lean}
+
+We restated the semantics in Lean~4 (core library only) and proved every accepted layout again there.
+This path shares nothing with the funnel's SAT proof except the extracted graph and, in the gate, the
+reading of the specification.
+
+\paragraph*{Semantics and the steady-state theorem} \texttt{Semantics.lean} defines node kinds, links
+with distance and side flag, 4-bit strengths (\texttt{BitVec 4}) and the node functions of
+\cref{sec:funnel}. A state $s$ is \emph{steady} under inputs $x$ if every node's value equals its node
+function applied to what its links deliver. Take any graph with a topological order. We prove once that
+a steady state exists, is unique, and equals topological evaluation (\texttt{steady\_exists\_unique},
+\texttt{steady\_iff\_topoEval}). The funnel only argued this informally. The theorems use no axioms
+beyond \texttt{propext} and \texttt{Quot.sound}, and no \texttt{sorry}.
+
+\paragraph*{Per-layout theorems} \tool{graph2lean.py} writes a layout's graph as Lean data, independently
+of \tool{graph2v.py}. It states
+\begin{align*}\mathsf{Implements}\ L\ S \;:\equiv\;& \text{ports match} \wedge \text{well-formed}\\
+&\wedge \text{topologically sorted}\\
+&\wedge\ \forall x\,s.\ \mathsf{Steady}\,x\,s \rightarrow \mathsf{read}\,s = S(x).\end{align*}
+We prove the last conjunct by unfolding it to one 4-bit equation per node and calling
+\texttt{bv\_decide}~\cite{leansat}. It bit-blasts, runs CaDiCaL and checks the LRAT proof with a
+verified checker. For layouts with at most 8 inputs we also prove it by \texttt{decide +kernel}, which
+trusts only the Lean kernel. The specifications are written in Lean by hand and cross-checked against
+the Verilog. Up to 16 inputs the check is exhaustive. Above that (the wide buses, add8--add15, eq12,
+eq16) it matches the Verilog expression structurally and samples about ten thousand vectors. So the
+frozen hash does not fully carry over to this route. The gate's stage 6 closes this gap: its
+specification comes from \tool{v2lean.py}, and for 26 specifications we prove it equal to the hand-written
+one. 15 equalities are checked on every input in the kernel, 5 by \texttt{simp} and \texttt{ac\_rfl},
+and 6 by \texttt{bv\_decide}. Three deliberately wrong specifications fail this check.
+\input{lean_sentence.tex}
+\input{negctl_sentence.tex}
+
+\paragraph*{Every width at once} Four generators build the buses, adders and comparators. We wrote each
+again in Lean and proved \texttt{Implements} for every width $n$, in the kernel only. The bus proofs
+go by induction over repeater segments, since each repeater restores the signal to 15. The adder
+proof rests on a tile lemma, checked on all 8 inputs, then induction over tiles and core's
+\texttt{BitVec} carry lemmas. The comparator proof uses an XOR tile lemma and the bus induction.
+A script compares the Lean generators with the extracted graphs node for node: 91
+of 91 match, the 11 committed layouts plus widths 1 to 20 of all four families. Agreement of the Python and Lean
+generators is tested only at those widths. With these theorems, only the hand-drawn
+OR-17 layouts, among the 14 accepted benchmark layouts above 8 inputs, still need \texttt{bv\_decide}.
+
+\paragraph*{Timing: an exact tick model} The steady-state semantics says nothing about delays. A
+second Lean model (\texttt{TickExact.lean}) follows redpiler's scheduler at the pinned commit. Each node
+has an output, a pending flag and the strength each incoming link delivers. The queue has four time
+slots and four priorities, each a FIFO. Redpiler visits a node's consumers in an order that comes from
+a randomly seeded hash map. So this order is an input of the model, and \texttt{rsv trace --log}
+records the order a run used. Our rule is that no semantics enters without co-simulation, so we
+compared first. \input{tick_sentence.tex}
+Most of these glitches were invisible to the funnel's co-simulation, which switches inputs only from
+the all-off state.
+
+\paragraph*{Sequential circuits} The funnel handles combinational layouts only. With the exact model we
+proved three small sequential ones against state machines: an RS latch of two cross-coupled torches, a
+T flip-flop (the latch plus a comparator edge detector) and a 2-bit counter of two chained flip-flops.
+The theorem says: after any input sequence in which each change is followed by $T$ ticks, nothing is
+scheduled and the lamps equal the machine's output. The proof is an inductive invariant over all
+reachable pairs of circuit and machine state. A general lemma shows that link steps whose consumers
+use different queues commute. It reduces the counter's 18,432 possible redpiler orders to one check.
+\input{seq_sentence.tex}
+A theorem about a circuit that cannot run would be empty. \texttt{Check.lean} shows for the XOR and the full adder that a steady state exists for every input, is unique and reads the specification's
+output. For the sequential circuits, the invariant's check reaches every machine state.
+
+\paragraph*{Trusted base} On this path the trusted base is the Lean kernel, the compiled
+\texttt{bv\_decide} checker, \tool{graph2lean.py}, the redpiler frontend, and the hand-written Lean
+specifications with their cross-check. Lean~4.33 records the \texttt{bv\_decide} verdict as an extra
+axiom; the kernel-only route avoids it. Yosys, ABC, the miter text, the CNF encoder and every external
+proof checker are gone. The gate's stage 6 trusts \tool{v2lean.py} and Yosys' elaboration and mapping of
+\texttt{spec.v} instead of the hand-written specifications; the two are proved equal.
+
+\paragraph*{Auditing the proofs} \input{axioms_sentence.tex}
+\input{tab_axioms.tex}
+
+\section{Auditing the Gate}
+\label{sec:audit}
+
+The funnel shipped with a green regression suite: every seed and candidate accepted, both mutants
+rejected. We then attacked it the way a search procedure eventually will, with inputs its authors had
+not intended. \Cref{tab:audit} lists every case (\cref{tab:stages}: which stage rejected it). The ``before'' column comes from running the original
+code on the same inputs.
+
+\input{tab_audit.tex}
+
+\input{tab_stages.tex}
+
+\paragraph*{Name hygiene} The first miter declared wires \texttt{g\_y} and \texttt{i\_y} for an
+output \texttt{y}. A specification input also named \texttt{g\_y} became the same net as the gold
+instance's output. That net had two drivers, and the miter no longer compared what it was meant to
+compare. The funnel accepted a plain wire as an implementation of the constant 0, with a DRAT
+certificate that drat-trim verified. The certificate was correct; it certified the wrong miter. Yosys
+did print a warning (\emph{Drivers conflicting with a constant driver}), but nothing read it. 
+
+\paragraph*{Interface extraction} A regular expression parsed the ports. It took the last word of each
+comma-separated item. \texttt{output [1:0] y} became a 1-bit \texttt{y}, and Yosys resized the
+connection to one bit with only a warning in its log. In \texttt{output y, z}, the second port had no
+direction keyword. It disappeared and was never compared. Both were accepted with certificates. The
+fix reads the interface from Yosys' own elaboration. Yosys warnings that signal a malformed miter are
+now fatal: resized ports, conflicting or missing drivers, implicit declarations. This rule alone would
+have caught the name clash and the truncated bus, but not the lost port.
+
+\paragraph*{Undefined values} Without \texttt{setundef}, Yosys' optimisation passes may replace
+\texttt{1'bx} by any constant; here it became 0. A specification \verb|y = a ? 0 : 1'bx| was proved
+equal to a lamp that is never lit. Only a failed CNF export and a crash in co-simulation stopped the
+\ACC{}. Whether \texttt{x} is a don't-care is a policy choice. We chose the strict reading, an
+unconstrained value, because a frozen specification should say what it means.
+
+\paragraph*{Physical validity} MCHPRS' engine crate never removes a block that has lost its
+support; the server's interaction layer does that. So a wire floating in the air, or standing on a
+lever, is simulated as if it were attached. The funnel accepted a layout whose only path from input to
+output ran through such a wire. No player can build it: in the game the wire pops off. \tool{rsv} now
+applies the support rules of MCHPRS' \texttt{is\_valid\_position} plus the vanilla wall-torch rule. It
+also rejects duplicate port names. The property-based testing (PBT) campaign (\cref{sec:pbt}) found the same hole independently.
+
+\paragraph*{Stale state} With \texttt{--keep}, generated files lived in a user-chosen directory. When
+exporting the current miter failed, the certify stage found the previous run's CNF and DRAT files
+and verified them. The suite runner had the same bug one level up. When the funnel crashed, it read
+the last run's JSON report and printed ``7/7 as expected''. Both now delete their artifacts first,
+and every step checks its own return code.
+
+\paragraph*{Second round: the certificate itself} Rebuilding the certify stage (\cref{sec:funnel})
+turned up five more cases.
+
+\emph{The proof checker was unsound.} drat-trim's \texttt{lrat-check} (commit \texttt{2e3b2dc}) prints
+\texttt{c VERIFIED} for an LRAT ``proof'' that is a single empty clause without hints. The proof line
+\texttt{3 0 0} is accepted for the satisfiable CNF
+$(x_1\vee x_2)\wedge\neg x_1$. The check that rejects a lemma with neither a conflict nor RAT candidates
+is commented out in its source (\texttt{lrat-check.c}, line 161). This regresses a closed upstream issue.
+We reported it\ifanon\else~\cite{dratissue}\fi{} with a one-line fix\ifanon\else~\cite{dratpr}\fi. The funnel now relies on its own RUP checker and on cake\_lpr. \texttt{lrat-check} stays
+only as a third opinion.
+
+\emph{The solver could swap its input.} The checkers re-read the CNF after the untrusted solver had
+run. A solver that replaced it with a trivially unsatisfiable one received a valid certificate. Hashes
+pinned before the solver runs close this.
+
+\emph{A fix opened a hole.} In the first round we added a \texttt{techmap} so that arithmetic
+specifications get certificates. It lowers \texttt{x \% 0} to a fixed value. A specification with a
+division by zero was then accepted with a checked certificate. Verilog defines the result as
+\texttt{x}; a 20-line rule now makes it unconstrained.
+
+Two further specifications, a combinational loop and an out-of-range bit select, passed the Yosys SAT
+proof vacuously. They had been rejected only because AIGER export happened to fail.
+
+\paragraph*{Diagnostics} Several failures were right for the wrong reason. A Yosys error was reported
+as ``counterexample: all inputs 0''; \texttt{x} and \texttt{z} values crashed Python. No verdict was
+wrong, but an AI agent in the loop reads these messages as feedback. Three more probes held from the start. All \NumAdvCases{} cases are regression tests (\tool{make adversarial}); the fixes changed no verdict on our circuits.
+
+\section{Validating the Semantics by Differential PBT}
+\label{sec:pbt}
+
+The proof is about the model, so the model must match the game. \tool{tools/pbt.py} generates
+random small layouts of 3--7 by 2--6 cells, with one or two layers, 1--4 levers and 1--2 lamps. All
+component types appear in all orientations. For every layout inside the subset, it compares three simulators on every
+lever assignment: the model in Icarus Verilog~\cite{icarus}, the vanilla-port engine and redpiler. This
+is differential testing~\cite{mckeeman1998differential,yang2011csmith,herklotz2020verismith}. Failing
+layouts are shrunk by replacing blocks with air, wire or sandstone while the failure
+persists~\cite{claessen2000quickcheck}.
+
+\paragraph*{First campaign} The generator did not know about support. A partial run reported three
+model/engine mismatches and 42 redpiler panics (\emph{Exceeded the maximum number of default inputs 255}).
+All \NumPbtOldMin{} shrunk examples were unbuildable (wire on wire, on a lever, over air): without the optimising
+\tool{DedupLinks} pass, the frontend's wire search creates duplicate input links through stacked wire and
+exceeds the backend's 8-bit per-strength input counters. On such layouts the two MCHPRS backends also
+disagreed with each other. These findings concern MCHPRS' robustness, not real builds. 
+\paragraph*{Second campaign} With a support-aware generator and the new check in \tool{rsv},
+\input{pbt_sentence.tex}
+
+\paragraph*{Scope} This validates the semantics against MCHPRS.
+MCHPRS models neither quasi-connectivity nor torch burnout, and its wire uses a non-vanilla update
+order. We do not expect these to change the steady state of an acyclic circuit; the vanilla check below covers only such circuits.
+
+\paragraph*{Vanilla Minecraft as a second oracle} A \NumLinesMod-line client mod for Minecraft Java 1.21.1
+(Fabric) runs a script inside a singleplayer world. It places every block with the state MCHPRS
+computed, flips levers through the game's own \texttt{onUse} code, reads lamp states back, and takes
+the screenshots of \cref{fig:shots}. Probed vectors are reached by real lever uses in Gray-code
+order. \input{vanilla_sentence.tex}
+\input{pbtvanilla_sentence.tex}
+The harness needed the same care as the funnel: \texttt{/setblock} leaves a comparator's stored output
+stale and schedules no update, which fooled our first all-off probe. We now use each comparator twice
+(the mode toggles and back) and reach every vector by lever uses.
+
+\section{Benchmark}
+\label{sec:bench}
+
+\paragraph*{Circuits} The specifications were frozen, with SHA-256 hashes recorded, before any layout
+was searched. \emph{Gates}: NOT, AND, NAND, XOR, XNOR, IMPLY. \emph{Small blocks}: 2:1 multiplexer, 3-input majority, half and full
+adder, 2-to-4 decoder. \emph{Netlist}: ISCAS-85 c17. \emph{Arithmetic}: ripple-carry adders with 4, 8, 12 and 15 bits (largest: 31
+inputs, 2,624 blocks), equality comparators with 8, 12 and 16 bits, and a 2$\times$2 multiplier. \emph{Wide}: OR and AND buses with
+17, 24 and 32 inputs. \emph{Computer parts}: 4- and 8-bit ALUs and analog seven-segment decoders. Mutants drop a repeater, rotate a
+component or switch a comparator's mode.
+
+Gate-level \emph{seeds} use textbook torch logic; generated arithmetic and analog decoders also use
+comparators. Each seed may have compact \emph{candidates}. Larger sets: the Lean proofs cover 49 layouts and 77 mutants, \texttt{make check} 62 and 116 (\cref{tab:coverage}: evidence by set).
+
+\paragraph*{Who designed the layouts} The AND, NOT and OR-17 layouts come from the project's first
+version. AI agents (Claude Opus 5.5 sub-agents, one run per task; an assistant working with the first author for the first few) designed the
+other small layouts against the funnel and the tileable adder cell and generators. Each got the RSL documentation, a page of
+mechanics hints and a fast truth-table tool, and logged every evaluation. The logs are self-reports:
+\NumLlmAccepted{} designs were accepted after \NumLlmEvals{} truth-table evaluations and \NumLlmProbes{} mechanics probes. Every submitted
+layout passed, so rejection feedback was never exercised.
+This is a first look at the loop we want to automate, not an evaluation of it.
+
+\input{tab_bench.tex}
+
+\input{tab_coverage.tex}
+
+\paragraph*{Search against the gate} ShinkaEvolve~\cite{lange2025shinka} driving Claude Sonnet 5.5 found a 10-block AND (our previous best, \cref{tab:bench}, was 16) in 4 and 7 generations, against the epoch-0 and the current gate. Proof, LRAT certificate, Lean and the vanilla game accept it. It puts the lever on the torch's block, the gaming move of \cref{tab:lessons}. None of the 34 layouts that the epoch-0 gate accepted fails the current gate.
+
+\paragraph*{Results} \input{bench_sentence.tex}
+
+\paragraph*{Third-party compilers} The gate also checks other tools' output. An import format embeds a
+compiler's own structure file with an I/O map, and the certificate hashes the compiler's bytes. These
+tools often end in a wire, not a lamp, so we added \emph{observer outputs}: a wire or component position
+whose value is strength${}>0$. This semantic extension came with a recorded decision and a rerun of the PBT campaign
+(20,000 layouts, epoch-1 generator) first: 0 mismatches with either engine. We ran REDA, Redstone-Compiler and
+rtl2mc on our specifications. \input{tp_sentence.tex}
+Two tools ship wrong layouts that their own checks pass. REDA's simulator calls its layouts correct, but it
+places wire on wire or on a repeater, and vanilla drops such wire. Its XOR, XNOR and OR-17 then compute
+the wrong function, as a vanilla run confirms; for the OR-17 all 4,096 random vectors pass. Our source audit suggests that Redstone-Compiler checks candidates with input switches in place,
+then removes them and exports without rechecking; we did not instrument this path. In
+its exported AND and NAND an inverter then drives its own input. The engines never settle. Vanilla burns the torch out after eight pulses and the circuit freezes; the NAND is then wrong and the AND matches its table. rtl2mc uses
+redstone blocks as constant power, outside our subset. We reported both upstream\ifanon\else~\cite{redaissue,redapr,rcissue}\fi.
+
+\paragraph*{Mutation analysis} We use standard mutation analysis~\cite{demillo1978hints,jia2011mutation}. \input{mut_sentence.tex}
+
+\input{tab_baselines.tex}
+
+\paragraph*{Testing baselines} \input{baselines_sentence.tex}
+On that sample, proof adds an independently checked certificate, not detection power over ABC.
+\input{exp_weak_sentence.tex}
+
+\paragraph*{Certified local search} The mutation analysis also turned up \emph{smaller} accepted
+mutants. A greedy hill climber (\tool{tools/hillclimb.py}) repeatedly moves to the smallest accepted
+single-block mutant. It is the simplest search that uses the funnel as its only judge. Every
+intermediate layout carries a proof and a certificate. \input{hc_sentence.tex}
+
+\paragraph*{Scaling} \Cref{fig:scaling} compares the time of the proof plus certificate with
+exhaustive simulation on the vanilla-port engine for OR and AND buses of growing width.
+\input{scaling_sentence.tex}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/scaling.pdf}
+\caption{Proof plus LRAT certificate (median of 3), exhaustive engine simulation, and exhaustive
+bit-parallel model enumeration (median of 5) for OR-$N$ and AND-$N$ buses. Sequential runs on an
+otherwise idle AMD EPYC 7R13 host. Dashed engine curves extrapolate beyond 20 inputs.}
+\label{fig:scaling}
+\end{figure}
+
+\input{tab_hard.tex}
+
+\paragraph*{Hard miters} We checked ripple adders against carry-lookahead and Kogge--Stone
+specifications, and array multipliers against a Wallace tree, all frozen before evaluation
+(\cref{tab:hard}, 600\,s CPU budget). Adders stayed easy. For multipliers, the gate's Lean route
+fails first, at 14 inputs on Lean's heartbeat limit (at 16 on \texttt{simp}'s step limit), a resource limit rather than the CPU budget; the other stages pass that layout. Yosys reaches its
+limit at 18 inputs; ABC and CaDiCaL do at 20 to 22, or never on the array specification.
+\input{hard_sentence.tex}
+\input{exp_mul_sentence.tex}
+
+\paragraph*{Independent checks} \input{exp_support_sentence.tex}
+
+\section{Lessons for Certificate Pipelines}
+\label{sec:lessons}
+
+\paragraph*{Threat model} Three parties can make the gate lie. The \emph{producer} is an untrusted
+search, such as an AI agent or a hill climber. It controls layouts only. The \emph{specification author} is
+trusted but fallible, and specifications are frozen before search. The \emph{environment} is the
+gate's own state: files, tool versions, earlier runs. The first round (\cref{tab:audit}) found six wrong
+\ACC{}s. The producer can reach two, the floating wire and the wire on a lever, which share one root
+cause. Three need a malformed specification: the name clash, the truncated bus and the lost port. One
+comes from the environment: the stale certificate. The second round adds a wrong \ACC{} on the
+specification side (the division by zero that a first-round fix introduced), two ways for an untrusted
+solver to forge a certificate (an unsound checker, a swapped input) and two vacuous proofs rejected only
+by accident. 
+
+\paragraph*{How the holes were found} An AI assistant (Claude) working with the first author read the gate stage by stage and asked
+what input would make a stage report success without checking its claim; the 16 first-round probes took about an hour. We make no completeness claim.
+
+\begin{table}[t]
+\caption{Failure classes of a certificate pipeline, where they sit, the instance found here, and the generic check.}
+\label{tab:lessons}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.2\columnwidth}p{0.31\columnwidth}p{0.43\columnwidth}@{}}
+\toprule
+class & instance here & generic check \\
+\midrule
+interface binding & truncated bus; lost port in \texttt{output y, z} & take ports from the tool's elaboration; assert every output is compared \\
+name hygiene & gold output merged with an input net & build the miter structurally; make conflicting-driver warnings fatal \\
+undefined values & \texttt{1'bx} read as a don't-care & state the policy; encode \texttt{x} as a free input \\
+physical realizability & floating wire accepted & validate the artifact against the platform's rules before extraction \\
+certificate binding & proof reused from an earlier run & content-address every artifact; check hashes, not file presence \\
+vacuity & optimiser decided the miter; 5-byte proof & plain encoding; treat a very short proof as a warning, not a verdict \\
+diagnostics & Yosys error shown as a counterexample & the gate's messages are feedback to the search; test them too \\
+oracle hygiene & stale comparator output in the vanilla harness & scrutinise the validation harness like the gate \\
+trusted checker & \texttt{lrat-check} accepts an empty proof & use a verified checker; test checkers with forged proofs \\
+input binding & solver swaps the CNF it was given & pin hashes before untrusted steps run \\
+regression by fix & \texttt{techmap} made \texttt{x \% 0} a constant & rerun the whole adversarial suite after every fix \\
+objective gaming & levers on lamps; blocks instead of wire to save floor & the objective is a specification too \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph*{The glue is the risk} \Cref{tab:lessons} generalises the audit. Apart from one unsound proof checker, no failure was in
+the solver or the checker; nearly all were in the code that decides \emph{what} is proved, as~\cite{fonseca2017verified} found for verified
+distributed systems, and the reason certified encodings exist~\cite{gocht2022certified,codel2023verified}. Two classes
+are specific to search: a producer finds whatever the gate does not check, including physically impossible artifacts, and optimises
+the objective as written, which is how specification gaming arises~\cite{krakovna2020gaming,skalse2022reward}.
+
+\section{Related Work}
+\label{sec:related}
+
+\paragraph*{HDL to redstone} MinecraftHDL~\cite{penhale2017minecrafthdl} synthesises Verilog with Yosys into torch-based
+standard cells; PERSHING~\cite{pershing2016} places and routes BLIF netlists; rtl2mc~\cite{rtl2mc}, REDA~\cite{reda} and
+Redstone-Compiler~\cite{redstonecompiler} are recent open-source flows. rtl2mc and REDA check their output against simulation
+and vanilla servers; none emits an independently checkable equivalence certificate. A 2026 study checks logic gates in a digital
+twin by truth tables~\cite{digitaltwin2026}.
+
+\paragraph*{LLM-driven search with automatic evaluation} FunSearch, AlphaEvolve and
+ShinkaEvolve~\cite{romeraparedes2024funsearch,novikov2025alphaevolve,lange2025shinka} evolve programs scored by automatic
+evaluators; CircuitEvo~\cite{circuitevo2026} and EvolVE~\cite{evolve2026} apply this to logic circuits and Verilog, enforcing
+correctness by construction or by tests. This gate is a certificate-producing evaluator for such loops.
+
+\paragraph*{Certified reasoning} Resolution proofs for combinational equivalence are
+established~\cite{chatterjee2007resolution,kuehlmann1997cuts}. DRAT/LRAT proofs and their
+checkers~\cite{wetzler2014dratrim,cruzfilipe2017lrat} are standard in SAT competitions; verified LRAT
+checkers exist in ACL2, CakeML and Isabelle-LLVM~\cite{heule2017dpr_alt,tan2021cakelpr,lammich2024lrat}. Translation validation~\cite{pnueli1998tv,necula2000tv} checks each translator output; SAT-based exact synthesis~\cite{kojevnikov2009circuits,haaswijk2020exact} proves gate networks smallest, which we do not. Unlike translation validation of a compiler, the statement being proved here is itself produced by glue code, and that glue is where we found the holes.
+
+\section{Limitations and Future Work}
+\label{sec:limits}
+
+\emph{Timing and sequential circuits.} The gate certifies the steady state only. The exact tick model is tied to the engines by
+co-simulation and by reading the MCHPRS source, not by proof, and does not model vanilla's early lamp turn-off. The sequential results
+cover three small circuits; the counter's proof needs \texttt{native\_decide} (kernel evaluation ran out of memory at 55\,GB). Outside
+Lean, witness certificates~\cite{yu2021certhwmc,certifaiger} are the natural route for sequential equivalence.
+
+\emph{Oracles.} The 20,000-layout campaign compares only with MCHPRS; the vanilla game checks the benchmark and \NumPbtVanillaLayouts{} random layouts, none with loops or burnout.
+
+\emph{Metric and composition.} Counting all blocks rewards levers next to lamps and wire replaced by blocks. The certificate
+establishes steady-state equivalence of the extracted model, not substitutability under changes to I/O geometry, loading or timing.
+
+\emph{Search.} The AI-agent and ShinkaEvolve results are few runs by one model with self-reported logs; a controlled study is future work.
+
+\section{Conclusion}
+
+A redstone layout can carry a proof that it computes its specification, and a verified checker checks that proof in seconds, even
+for a 15-bit adder. The harder lesson is that a correct certificate can be about the wrong statement: most holes we found were in the
+code that decides what is proved, and would have let a search collect certified but meaningless wins. Generic tests miss weak-carry
+faults (ABC still finds them); the proof adds a certificate and independence from any fault model. The game agreed with every
+certified layout we loaded into it. The implementation, certificates and scripts are in the artifact.
+
+\section*{Acknowledgments}
+Claude Code 2.1 (Opus 5.5)~\cite{claudecode} wrote most code, ran experiments, assisted the audit
+and drafted text throughout this paper. Codex~\cite{openaicodex} assisted experiment integration
+and revision. The first author wrote the first sentence of the introduction. The authors set goals, made decisions, reviewed all text and retain responsibility for it.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

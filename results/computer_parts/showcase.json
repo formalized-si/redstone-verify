@@ -1,0 +1,45 @@
+{
+  "_note": "Input vectors for the Minecraft screenshots of the computer parts. `vector` uses the rsv/verify.py convention: bit k is input k of the inputs sorted by name (the order below). `lamps_on` was read from the MCHPRS engine (rsv cosim --vectors). Use with tools/mc_script.py --show LAYOUT=VECTOR. Coordinates are RSL (x = column, layer, z = row) of the seed file.",
+  "circuits": [
+    {
+      "circuit": "alu4",
+      "layout": "circuits/alu4/seed.rsl",
+      "picture": "11 + 6 = 17: a = 1011, b = 0110, op = 00 (add); lamps cout y3 y2 y1 y0 = 1 0 0 0 1",
+      "inputs": ["a0", "a1", "a2", "a3", "b0", "b1", "b2", "b3", "op0", "op1"],
+      "levers_on": ["a0", "a1", "a3", "b1", "b2"],
+      "vector": 107,
+      "lamps_on": ["cout", "y0"],
+      "view": "bit 0 is in the east (mirrored layout): looking north, b levers (row 2), a levers (row 13) and y lamps (row 20) read MSB to LSB from left to right; cout lamp at the far west (x 0, row 25), op levers at the far east (x 54, rows 25/27)"
+    },
+    {
+      "circuit": "alu8",
+      "layout": "circuits/alu8/seed.rsl",
+      "picture": "100 + 55 = 155: a = 01100100, b = 00110111, op = 00 (add); y7..y0 = 10011011, cout = 0",
+      "inputs": ["a0", "a1", "a2", "a3", "a4", "a5", "a6", "a7", "b0", "b1", "b2", "b3", "b4", "b5", "b6", "b7", "op0", "op1"],
+      "levers_on": ["a2", "a5", "a6", "b0", "b1", "b2", "b4", "b5"],
+      "vector": 14180,
+      "lamps_on": ["y0", "y1", "y3", "y4", "y7"],
+      "view": "as alu4, eight slices; y lamps on row 20 from y7 (x 11) to y0 (x 102)"
+    },
+    {
+      "circuit": "sevenseg",
+      "layout": "circuits/sevenseg/seed.rsl",
+      "picture": "the digit 5 (segments a c d f g)",
+      "inputs": ["d0", "d1", "d2", "d3"],
+      "levers_on": ["d0", "d2"],
+      "vector": 5,
+      "lamps_on": ["a", "c", "d", "f", "g"],
+      "view": "the digit stands on layer 3 on a raised panel (x 20..26, rows 8..18) above the V source in the north middle of the layout; a is the top (north) lamp, d the bottom one"
+    },
+    {
+      "circuit": "sevenseg2",
+      "layout": "circuits/sevenseg2/seed.rsl",
+      "picture": "the byte 0x42 shown as '42': high digit 4 (b1 c1 f1 g1) on the left, low digit 2 (a0 b0 d0 e0 g0) on the right",
+      "inputs": ["x0", "x1", "x2", "x3", "x4", "x5", "x6", "x7"],
+      "levers_on": ["x1", "x6"],
+      "vector": 66,
+      "lamps_on": ["a0", "b0", "d0", "e0", "g0", "b1", "c1", "f1", "g1"],
+      "view": "two raised panels in the middle of the layout (high digit x 38..44, low digit x 50..56, rows 8..18, layer 3)"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{"design": "xor2", "role": "seed", "attempt": 1, "file": "seed.rsl", "tool": "tt", "result": "ok", "blocks": 51, "note": "3-torch XOR, first try"}
+{"design": "xor2", "role": "cand", "attempt": 1, "file": "cand_comparators.rsl", "tool": "tt", "result": "ok", "blocks": 33, "note": "2 subtract comparators into one lamp, repeaters on side inputs"}
+{"design": "not", "role": "cand", "attempt": 1, "file": "cand_lever_on_block.rsl", "tool": "tt", "result": "ok", "blocks": 4, "note": "lever on the torch block"}
+{"design": "mux2", "role": "seed", "attempt": 1, "file": "seed.rsl", "tool": "tt", "result": "ok", "blocks": 43, "note": "4 torches"}
+{"design": "xor2", "role": "seed", "attempt": 2, "file": "seed.rsl", "tool": "verify", "result": "ACCEPT", "blocks": 51}
+{"design": "xor2", "role": "cand", "attempt": 2, "file": "cand_comparators.rsl", "tool": "verify", "result": "ACCEPT", "blocks": 33}
+{"design": "not", "role": "cand", "attempt": 2, "file": "cand_lever_on_block.rsl", "tool": "verify", "result": "ACCEPT", "blocks": 4}
+{"design": "mux2", "role": "seed", "attempt": 2, "file": "seed.rsl", "tool": "verify", "result": "ACCEPT", "blocks": 43}

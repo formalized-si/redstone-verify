@@ -1,0 +1,75 @@
+{
+ "layout": "build/hardmiters_layouts/mul10/seed.rsl",
+ "spec": "circuits/mul10/spec.v",
+ "top": "mul10",
+ "cap_s": 600,
+ "load_start": [
+  11.6,
+  15.0,
+  20.9
+ ],
+ "date": "2026-09-28 20:51",
+ "extract_s": 0.671,
+ "blocks": 30792,
+ "volume": 297980,
+ "bbox": [
+  317,
+  4,
+  235
+ ],
+ "inputs": 20,
+ "outputs": 20,
+ "graph_nodes": 15380,
+ "components": 2418,
+ "nodes_non_wire": 2458,
+ "critical_path_rt": 131,
+ "layout_sha256": "76b84ec7ec2237d7efd919b27d1b541ea942781bbf3cc4f8980d00faa341dae1",
+ "spec_sha256": "e30fd970eddf6f69706fdc0822469a9a77a10a3ac2a725fc8be0ef1a8c033b18",
+ "certify": {
+  "aig_inputs": 31832,
+  "aig_ands": 512458,
+  "cnf_vars": 544291,
+  "cnf_clauses": 1537376,
+  "cnf_bytes": 29814076,
+  "lrat_bytes": 3928951537,
+  "lrat_lemmas": 4764457,
+  "checkers": {
+   "rup_check": "not run: proof > 3 GB (it is read into memory)",
+   "lrat-check": "VERIFIED",
+   "cake_lpr": "VERIFIED"
+  },
+  "verdict": "unchecked",
+  "step_s": {
+   "yosys_aiger": 27.155,
+   "aig2cnf": 2.463,
+   "cadical": 251.057,
+   "lrat-check": 47.771,
+   "cake_lpr": 138.358
+  },
+  "step_cpu": {
+   "yosys_aiger": 33.063,
+   "aig2cnf": 2.462,
+   "cadical": 250.988,
+   "lrat-check": 47.765,
+   "cake_lpr": 138.347
+  },
+  "total_s": 466.804,
+  "total_cpu": 472.625
+ },
+ "abc": {
+  "verdict": "timeout",
+  "s": 600.241,
+  "cpu": 599.959,
+  "abc_reported_s": null,
+  "message": "======== ABC command line \"read_aiger miter_bin.aig; &get; &cec -m\"\nAssuming the current network is a single-output miter."
+ },
+ "load_end": [
+  14.3,
+  13.8,
+  14.5
+ ],
+ "skipped": {
+  "prove": "timed out at mul9"
+ },
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

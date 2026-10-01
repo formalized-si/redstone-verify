@@ -1,0 +1,266 @@
+{
+ "layout": "<host-home>/wt/t/circuits_thirdparty/reda/or24/layout.rsi",
+ "spec": "<host-home>/wt/t/circuits/or24/spec.v",
+ "stages": {
+  "extract": {
+   "ok": true,
+   "msg": "4126 graph nodes",
+   "time_s": 0.4484
+  },
+  "subset": {
+   "ok": true,
+   "msg": "combinational, supported components",
+   "time_s": 0.0759
+  },
+  "ports": {
+   "ok": true,
+   "msg": "24 inputs, 1 outputs, all 1-bit",
+   "time_s": 0.0122
+  },
+  "prove": {
+   "ok": true,
+   "msg": "SAT: miter output unreachable for all inputs",
+   "time_s": 1.3263
+  },
+  "certify": {
+   "ok": true,
+   "msg": "LRAT proof checked by rup_check, lrat-check, cake_lpr",
+   "cnf": [
+    "60505",
+    "172250"
+   ],
+   "aig_ands": 57416,
+   "proof_bytes": 4175452,
+   "step_time_s": {
+    "yosys": 4.8706,
+    "aig2cnf": 0.5004,
+    "cadical": 0.3507,
+    "rup_check": 1.5982,
+    "lrat-check": 0.2539,
+    "cake_lpr": 1.0858
+   },
+   "checkers": {
+    "rup_check": "empty clause derived at proof line 128532",
+    "lrat-check": "c VERIFIED",
+    "cake_lpr": "s VERIFIED UNSAT"
+   },
+   "aig_cone_ands": 57416,
+   "lrat_lemmas": 81252,
+   "trivial": false,
+   "time_s": 9.8596
+  },
+  "cosim_redstone": {
+   "ok": true,
+   "msg": "4096 random vectors, model==engine; engine vs spec: agree",
+   "vectors": 4096,
+   "exhaustive": false,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 48.957
+  },
+  "cosim_redpiler": {
+   "ok": true,
+   "msg": "4096 random vectors, model==engine; engine vs spec: agree",
+   "vectors": 4096,
+   "exhaustive": false,
+   "tests_vs_spec_pass": true,
+   "mismatches": [],
+   "spec_mismatches": [],
+   "time_s": 107.9669
+  }
+ },
+ "metrics": {
+  "blocks": 8250,
+  "volume": 282948,
+  "bbox": [
+   323,
+   6,
+   146
+  ],
+  "components": 320,
+  "by_type": {
+   "lamp": 1,
+   "lever": 24,
+   "repeater": 296,
+   "solid": 4124,
+   "torch": 24,
+   "wire": 3781
+  },
+  "critical_path_rt": {
+   "y": 34
+  },
+  "max_settle_ticks": 34,
+  "glitches": 0
+ },
+ "verdict": "ACCEPT",
+ "certificate": {
+  "file": "reda__or24/certificate.json",
+  "sha256": "ae7a73c3807ab8e8a3f9b05a29724c3fdc1c7862a15b66a8e6aaca3eb0d5aad9",
+  "verdict": "VERIFIED",
+  "aig": {
+   "inputs": 3088,
+   "spec_inputs": 24,
+   "free_inputs": 3064,
+   "ands": 57416,
+   "cone_ands": 57416,
+   "cone_inputs": 24,
+   "output_literal": 121008
+  },
+  "cnf": {
+   "vars": 60505,
+   "clauses": 172250
+  },
+  "lrat": {
+   "bytes": 4175452,
+   "lemmas": 81252,
+   "deletions": 47280
+  },
+  "trivial": {
+   "aig_output_constant": false,
+   "cone_has_no_and_gate": false,
+   "unit_propagation_refutes_cnf": false
+  },
+  "files_sha256": {
+   "input.rsl": "113a5b984ed0f6e53b9998c248f3433acf0220411ac6d523f76f75aa3b2563c1",
+   "input_spec.v": "0e00026b7ca38140d729d53e02f8ae5cfd3582a5d1f769951836fbda8296a344",
+   "graph.json": "d57a01d5cd283a791b266dd721c4d033674229c5bd0f6dc332a584c8021d506c",
+   "impl.v": "2529134609ea27cb703b744d19d504f0b3de66f823d640eb2b9004a97607320e",
+   "miter.v": "8a51c9996fc86ba7ca8c06104aafd42daa4e5b9281adf6e7d6089391057bab1d",
+   "divzero_map.v": "35ecf5cd995223bd3cab7f11957bd12faeabe4120bc42f6a85b8a6a2133d019d",
+   "aiger.ys": "cd4df76a346c3e65ff60610b85daa4f823235de90fd673178177c76626e20254",
+   "miter.aag": "e376bdc3aa4a9b9c026bef0b15c456a036ff903f3adf3374493077a316e0e076",
+   "miter.cnf": "2c922986f377b6b7458c040e10635a6f7588c7adb0a924b54aaf1843d3a50a86",
+   "miter.lrat": "dc9b39a313fe42165a8c451ea3aa301ad0566a37d490a635aab6b6bab1b6481c"
+  }
+ },
+ "import_stats": {
+  "bbox": [
+   323,
+   6,
+   146
+  ],
+  "blocks": 8250,
+  "by_type": {
+   "lamp": 1,
+   "lever": 24,
+   "repeater": 296,
+   "solid": 4124,
+   "torch": 24,
+   "wire": 3781
+  },
+  "floor_blocks": 0,
+  "import": {
+   "added_blocks": 0,
+   "format": "litematic",
+   "mapped_to_sandstone": {
+    "minecraft:stone": 4124
+   },
+   "name": "reda__or24",
+   "observer_outputs": {},
+   "shift": [
+    0,
+    0,
+    0
+   ],
+   "source": {
+    "bytes": 4484,
+    "file": "or24.litematic",
+    "sha256": "e33c3c271cc73f281adb43b49ec7e7ff8617e4c30b541a481ec90716135e8faf"
+   },
+   "structure_blocks": 8250,
+   "wire_shapes": {
+    "connectivity_differs": 3781,
+    "differ_from_file": 3781,
+    "examples": [
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=side,e=none,s=side,w=none",
+      "pos": [
+       166,
+       1,
+       4
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=side,w=none",
+      "pos": [
+       162,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       163,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       164,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       165,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=side,e=side,s=none,w=side",
+      "pos": [
+       166,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       167,
+       1,
+       5
+      ]
+     },
+     {
+      "file": "n=none,e=none,s=none,w=none",
+      "placed": "n=none,e=side,s=none,w=side",
+      "pos": [
+       169,
+       1,
+       5
+      ]
+     }
+    ],
+    "file_has_shapes": false,
+    "wires": 3781
+   }
+  },
+  "name": "reda__or24",
+  "volume": 282948
+ },
+ "entry": {
+  "tool": "reda",
+  "kind": "compiled",
+  "spec": "circuits/or24/spec.v",
+  "top": "or24",
+  "circuit": "or24",
+  "tool_input": "circuits_thirdparty/reda/or24/tool_input.v",
+  "io": "tool pinout"
+ },
+ "wall_s": 168.73
+}

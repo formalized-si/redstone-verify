@@ -1,0 +1,33 @@
+{
+ "name": "reda__full_adder",
+ "inputs": {
+  "a": [
+   12,
+   1,
+   109
+  ],
+  "b": [
+   26,
+   1,
+   109
+  ],
+  "cin": [
+   40,
+   1,
+   109
+  ]
+ },
+ "outputs": {
+  "cout": [
+   26,
+   0,
+   30
+  ],
+  "s": [
+   26,
+   0,
+   3
+  ]
+ },
+ "notes": "REDA d8f3af049f2396f29023a4d62cdb15583d3e8035: `build_circuit verilog tool_input.v full_adder` (tool_input.v = circuits/full_adder/spec.v, byte-identical); I/O positions from the tool's printed pinout (levers, lamps)."
+}

@@ -1,0 +1,17 @@
+wrote output/full_adder.blocks.txt
+wrote output/full_adder.pinout.json
+circuit: full_adder
+bounding box: 64 x 7 x 113
+non-air blocks: 1636
+gate count: 15
+wrote output/full_adder.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a            (12, 1, 109)
+    b            (26, 1, 109)
+    cin          (40, 1, 109)
+  outputs (lamp, unless pinned):
+    cout         (26, 0, 30)
+    s            (26, 0, 3)
+exit=0 seconds=11 top=full_adder

@@ -1,0 +1,80 @@
+{
+  "bench": {
+    "runs": 820,
+    "exact/redpiler": "820/820",
+    "exact/redstone": "715/820",
+    "exact with a fixed id-order table/redpiler": "820/820",
+    "redpiler/redstone (engines vs each other)": "715/820",
+    "pct": {
+      "exact/redpiler": 100.0,
+      "exact/redstone": 87.2,
+      "redpiler/redstone": 87.2
+    },
+    "fwd_link_order_mismatches": 0
+  },
+  "bench_single": {
+    "runs": 820,
+    "exact/redpiler": "820/820",
+    "exact/redstone": "710/820",
+    "exact with a fixed id-order table/redpiler": "820/820",
+    "redpiler/redstone (engines vs each other)": "710/820",
+    "pct": {
+      "exact/redpiler": 100.0,
+      "exact/redstone": 86.59,
+      "redpiler/redstone": 86.59
+    },
+    "fwd_link_order_mismatches": 0
+  },
+  "pairs": {
+    "runs": 2596,
+    "exact/redpiler": "2596/2596",
+    "exact/redstone": "2569/2596",
+    "exact with a fixed id-order table/redpiler": "2596/2596",
+    "redpiler/redstone (engines vs each other)": "2569/2596",
+    "pct": {
+      "exact/redpiler": 100.0,
+      "exact/redstone": 98.96,
+      "redpiler/redstone": 98.96
+    },
+    "fwd_link_order_mismatches": 0
+  },
+  "pairs_single": {
+    "runs": 636,
+    "exact/redpiler": "636/636",
+    "exact/redstone": "626/636",
+    "exact with a fixed id-order table/redpiler": "636/636",
+    "redpiler/redstone (engines vs each other)": "626/636",
+    "pct": {
+      "exact/redpiler": 100.0,
+      "exact/redstone": 98.43,
+      "redpiler/redstone": 98.43
+    },
+    "fwd_link_order_mismatches": 0
+  },
+  "random": {
+    "runs": 2705,
+    "exact/redpiler": "2705/2705",
+    "exact/redstone": "2692/2705",
+    "exact with a fixed id-order table/redpiler": "2704/2705",
+    "redpiler/redstone (engines vs each other)": "2692/2705",
+    "pct": {
+      "exact/redpiler": 100.0,
+      "exact/redstone": 99.52,
+      "redpiler/redstone": 99.52
+    },
+    "fwd_link_order_mismatches": 0
+  },
+  "random_single": {
+    "runs": 2705,
+    "exact/redpiler": "2705/2705",
+    "exact/redstone": "2701/2705",
+    "exact with a fixed id-order table/redpiler": "2705/2705",
+    "redpiler/redstone (engines vs each other)": "2701/2705",
+    "pct": {
+      "exact/redpiler": 100.0,
+      "exact/redstone": 99.85,
+      "redpiler/redstone": 99.85
+    },
+    "fwd_link_order_mismatches": 0
+  }
+}

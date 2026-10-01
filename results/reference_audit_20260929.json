@@ -1,0 +1,641 @@
+{
+  "checked_at": 1790715245.083818,
+  "missing_citations": [],
+  "rows": [
+    {
+      "key": "necula1997pcc",
+      "title": "Proof-Carrying Code",
+      "doi": "10.1145/263699.263712",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Proof-carrying code",
+      "match": 1.0,
+      "source": "https://doi.org/10.1145/263699.263712"
+    },
+    {
+      "key": "wetzler2014dratrim",
+      "title": "{DRAT-trim}: Efficient Checking and Trimming Using Expressive Clausal Proofs",
+      "doi": "10.1007/978-3-319-09284-3_31",
+      "cited": true,
+      "http": 200,
+      "registered_title": "DRAT-trim: Efficient Checking and Trimming Using Expressive Clausal Proofs",
+      "match": 1.0,
+      "source": "https://doi.org/10.1007/978-3-319-09284-3_31"
+    },
+    {
+      "key": "cruzfilipe2017lrat",
+      "title": "Efficient Certified {RAT} Verification",
+      "doi": "10.1007/978-3-319-63046-5_14",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Efficient Certified RAT Verification",
+      "match": 1.0,
+      "source": "https://doi.org/10.1007/978-3-319-63046-5_14"
+    },
+    {
+      "key": "tan2021cakelpr",
+      "title": "{cake\\_lpr}: Verified Propagation Redundancy Checking in {CakeML}",
+      "doi": "10.1007/978-3-030-72013-1_12",
+      "cited": true,
+      "http": 200,
+      "registered_title": "cake_lpr: Verified Propagation Redundancy Checking in CakeML",
+      "match": 1.0,
+      "source": "https://doi.org/10.1007/978-3-030-72013-1_12"
+    },
+    {
+      "key": "biere2024cadical",
+      "title": "{CaDiCaL} 2.0",
+      "doi": "10.1007/978-3-031-65627-9_7",
+      "cited": true,
+      "http": 200,
+      "registered_title": "CaDiCaL 2.0",
+      "match": 1.0,
+      "source": "https://doi.org/10.1007/978-3-031-65627-9_7"
+    },
+    {
+      "key": "brayton2010abc",
+      "title": "{ABC}: An Academic Industrial-Strength Verification Tool",
+      "doi": "10.1007/978-3-642-14295-6_5",
+      "cited": false,
+      "http": 200,
+      "registered_title": "ABC: An Academic Industrial-Strength Verification Tool",
+      "match": 1.0,
+      "source": "https://doi.org/10.1007/978-3-642-14295-6_5"
+    },
+    {
+      "key": "mishchenko2006cec",
+      "title": "Improvements to Combinational Equivalence Checking",
+      "doi": "10.1109/ICCAD.2006.320087",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Improvements to Combinational Equivalence Checking",
+      "match": 1.0,
+      "source": "https://doi.org/10.1109/ICCAD.2006.320087"
+    },
+    {
+      "key": "wolf2013yosys",
+      "title": "Yosys Open {SYnthesis} Suite",
+      "doi": null,
+      "cited": false
+    },
+    {
+      "key": "mchprs",
+      "title": "{MCHPRS}: Minecraft High-Performance Redstone Server",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "icarus",
+      "title": "{Icarus Verilog}",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "claessen2000quickcheck",
+      "title": "{QuickCheck}: A Lightweight Tool for Random Testing of {Haskell} Programs",
+      "doi": "10.1145/351240.351266",
+      "cited": true,
+      "http": 429,
+      "retry_http": 200,
+      "registered_title": "QuickCheck"
+    },
+    {
+      "key": "mckeeman1998differential",
+      "title": "Differential Testing for Software",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "yang2011csmith",
+      "title": "Finding and Understanding Bugs in {C} Compilers",
+      "doi": "10.1145/1993498.1993532",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Finding and understanding bugs in C compilers",
+      "match": 1.0,
+      "source": "https://doi.org/10.1145/1993498.1993532"
+    },
+    {
+      "key": "herklotz2020verismith",
+      "title": "Finding and Understanding Bugs in {FPGA} Synthesis Tools",
+      "doi": "10.1145/3373087.3375310",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Finding and Understanding Bugs in FPGA Synthesis Tools",
+      "match": 1.0,
+      "source": "https://doi.org/10.1145/3373087.3375310"
+    },
+    {
+      "key": "demillo1978hints",
+      "title": "Hints on Test Data Selection: Help for the Practicing Programmer",
+      "doi": "10.1109/C-M.1978.218136",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Hints on Test Data Selection: Help for the Practicing Programmer",
+      "match": 1.0,
+      "source": "https://doi.org/10.1109/C-M.1978.218136"
+    },
+    {
+      "key": "jia2011mutation",
+      "title": "An Analysis and Survey of the Development of Mutation Testing",
+      "doi": "10.1109/TSE.2010.62",
+      "cited": true,
+      "http": 200,
+      "registered_title": "An Analysis and Survey of the Development of Mutation Testing",
+      "match": 1.0,
+      "source": "https://doi.org/10.1109/TSE.2010.62"
+    },
+    {
+      "key": "brglez1985iscas",
+      "title": "A Neutral Netlist of 10 Combinational Benchmark Circuits and a Target Translator in {Fortran}",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "novikov2025alphaevolve",
+      "title": "{AlphaEvolve}: A Coding Agent for Scientific and Algorithmic Discovery",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "lange2025shinka",
+      "title": "{ShinkaEvolve}: Towards Open-Ended and Sample-Efficient Program Evolution",
+      "doi": null,
+      "cited": true,
+      "manual_primary_confirmation": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7886b9bafe76c52fd568db10ff9772df-Abstract-Conference.html"
+    },
+    {
+      "key": "romeraparedes2024funsearch",
+      "title": "Mathematical Discoveries from Program Search with Large Language Models",
+      "doi": "10.1038/s41586-023-06924-6",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Mathematical discoveries from program search with large language models",
+      "match": 1.0,
+      "source": "https://doi.org/10.1038/s41586-023-06924-6"
+    },
+    {
+      "key": "penhale2017minecrafthdl",
+      "title": "{MinecraftHDL}: A Digital Synthesis Flow for {Minecraft} Circuits",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "rtl2mc",
+      "title": "rtl2mc: {SystemVerilog} to {Minecraft} redstone",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "reda",
+      "title": "{REDA}: Redstone {EDA}",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "redstonecompiler",
+      "title": "redstone-compiler",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "mcwikilogic",
+      "title": "Redstone circuits/Logic",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "amaru2015epfl",
+      "title": "The {EPFL} Combinational Benchmark Suite",
+      "doi": null,
+      "cited": false,
+      "manual_primary_confirmation": "https://www.epfl.ch/labs/lsi/page-102566-en-html/benchmarks/"
+    },
+    {
+      "key": "yu2021certhwmc",
+      "title": "Progress in Certifying Hardware Model Checking Results",
+      "doi": "10.1007/978-3-030-81688-9_17",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Progress in Certifying Hardware Model Checking Results",
+      "match": 1.0,
+      "source": "https://doi.org/10.1007/978-3-030-81688-9_17"
+    },
+    {
+      "key": "scicrafter2026",
+      "title": "Can Current Agents Close the Discovery-to-Application Gap? {A} Case Study in {Minecraft}",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "digitaltwin2026",
+      "title": "Digital Twin for Designing Logic Gates in {Minecraft} Through Automated Circuit Verification and Real-Time Simulation",
+      "doi": "10.3390/electronics15030499",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Digital Twin for Designing Logic Gates in Minecraft Through Automated Circuit Verification and Real-Time Simulation",
+      "match": 1.0,
+      "source": "https://doi.org/10.3390/electronics15030499"
+    },
+    {
+      "key": "circuitevo2026",
+      "title": "Evolving Graph Structured Programs for Circuit Generation with Large Language Models",
+      "doi": null,
+      "cited": true,
+      "manual_primary_confirmation": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3b6d138cdbc217ba3c05bd71ee9a33fd-Abstract-Conference.html"
+    },
+    {
+      "key": "evolve2026",
+      "title": "{EvolVE}: Evolutionary Search for {LLM}-based {Verilog} Generation and Optimization",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "pershing2016",
+      "title": "{PERSHING}: An Automatic Place-and-Route Tool for {Minecraft} Redstone Circuits",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "leansat",
+      "title": "Interactive Bitvector Reasoning using Verified Bit-Blasting",
+      "doi": "10.1145/3763167",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Interactive Bitvector Reasoning using Verified Bit-Blasting",
+      "match": 1.0,
+      "source": "https://doi.org/10.1145/3763167"
+    },
+    {
+      "key": "certifaiger",
+      "title": "Hardware Model Checking Certification with {Certifaiger} and {Cerbtora}",
+      "doi": "10.1007/978-3-032-32589-1_17",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Hardware Model Checking Certification with\u00a0Certifaiger and\u00a0Cerbtora",
+      "match": 1.0,
+      "source": "https://doi.org/10.1007/978-3-032-32589-1_17"
+    },
+    {
+      "key": "fonseca2017verified",
+      "title": "An Empirical Study on the Correctness of Formally Verified Distributed Systems",
+      "doi": "10.1145/3064176.3064183",
+      "cited": true,
+      "http": 200,
+      "registered_title": "An Empirical Study on the Correctness of Formally Verified Distributed Systems",
+      "match": 1.0,
+      "source": "https://doi.org/10.1145/3064176.3064183"
+    },
+    {
+      "key": "gocht2022certified",
+      "title": "Certified {CNF} Translations for Pseudo-{B}oolean Solving",
+      "doi": "10.4230/LIPIcs.SAT.2022.16",
+      "cited": true,
+      "http": 404,
+      "manual_primary_confirmation": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SAT.2022.16",
+      "note": "DOI and title confirmed at primary publisher; Crossref 404 is not a missing DOI."
+    },
+    {
+      "key": "codel2023verified",
+      "title": "Verified Encodings for {SAT} Solvers",
+      "doi": "10.34727/2023/isbn.978-3-85448-060-0_22",
+      "cited": true,
+      "http": 404,
+      "manual_primary_confirmation": "https://repositum.tuwien.at/handle/20.500.12708/188821?mode=full",
+      "note": "DOI and title confirmed at primary publisher; Crossref 404 is not a missing DOI."
+    },
+    {
+      "key": "chatterjee2007resolution",
+      "title": "On Resolution Proofs for Combinational Equivalence",
+      "doi": "10.1145/1278480.1278631",
+      "cited": true,
+      "http": 200,
+      "registered_title": "On resolution proofs for combinational equivalence",
+      "match": 1.0,
+      "source": "https://doi.org/10.1145/1278480.1278631"
+    },
+    {
+      "key": "beer1997vacuity",
+      "title": "Efficient Detection of Vacuity in {ACTL} Formulas",
+      "doi": "10.1007/3-540-63166-6_28",
+      "cited": true,
+      "http": 429,
+      "manual_primary_confirmation": "https://link.springer.com/chapter/10.1007/3-540-63166-6_28"
+    },
+    {
+      "key": "beer2001vacuity",
+      "title": "Efficient Detection of Vacuity in Temporal Model Checking",
+      "doi": "10.1023/A:1008779610539",
+      "cited": false,
+      "http": 200,
+      "registered_title": "Efficient Detection of Vacuity in Temporal Model Checking",
+      "match": 1.0,
+      "source": "https://doi.org/10.1023/A:1008779610539"
+    },
+    {
+      "key": "skalse2022reward",
+      "title": "Defining and Characterizing Reward Hacking",
+      "doi": "10.52202/068431-0687",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Defining and Characterizing Reward Hacking",
+      "match": 1.0,
+      "source": "https://doi.org/10.52202/068431-0687"
+    },
+    {
+      "key": "krakovna2020gaming",
+      "title": "Specification Gaming: The Flip Side of {AI} Ingenuity",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "kuehlmann1997cuts",
+      "title": "Equivalence Checking Using Cuts and Heaps",
+      "doi": "10.1145/266021.266090",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Equivalence checking using cuts and heaps",
+      "match": 1.0,
+      "source": "https://doi.org/10.1145/266021.266090"
+    },
+    {
+      "key": "larrabee1992atpg",
+      "title": "Test Pattern Generation Using {B}oolean Satisfiability",
+      "doi": "10.1109/43.108614",
+      "cited": false,
+      "http": 200,
+      "registered_title": "Test pattern generation using Boolean satisfiability",
+      "match": 1.0,
+      "source": "https://doi.org/10.1109/43.108614"
+    },
+    {
+      "key": "wolf2013yosys_paper",
+      "title": "{Yosys} -- A Free {Verilog} Synthesis Suite",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "biere2007aiger",
+      "title": "The {AIGER} And-Inverter Graph ({AIG}) Format Version 20071012",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "heule2017dpr_alt",
+      "title": "Efficient, Verified Checking of Propositional Proofs",
+      "doi": "10.1007/978-3-319-66107-0_18",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Efficient, Verified Checking of Propositional Proofs",
+      "match": 1.0,
+      "source": "https://doi.org/10.1007/978-3-319-66107-0_18"
+    },
+    {
+      "key": "lammich2024lrat",
+      "title": "Fast and Verified {UNSAT} Certificate Checking",
+      "doi": "10.1007/978-3-031-63498-7_26",
+      "cited": true,
+      "http": 200,
+      "registered_title": "Fast and\u00a0Verified UNSAT Certificate Checking",
+      "match": 1.0,
+      "source": "https://doi.org/10.1007/978-3-031-63498-7_26"
+    },
+    {
+      "key": "rtlrewriter2024",
+      "title": "{RTLRewriter}: Methodologies for Large Models aided {RTL} Code Optimization",
+      "doi": "10.1145/3676536.3676775",
+      "cited": true,
+      "http": 200,
+      "registered_title": "RTLRewriter: Methodologies for Large Models aided RTL Code Optimization",
+      "match": 1.0,
+      "source": "https://doi.org/10.1145/3676536.3676775"
+    },
+    {
+      "key": "verilogeval2023",
+      "title": "Invited Paper: {VerilogEval}: Evaluating Large Language Models for {Verilog} Code Generation",
+      "doi": "10.1109/ICCAD57390.2023.10323812",
+      "cited": false,
+      "http": 200,
+      "registered_title": "Invited Paper: VerilogEval: Evaluating Large Language Models for Verilog Code Generation",
+      "match": 1.0,
+      "source": "https://doi.org/10.1109/ICCAD57390.2023.10323812"
+    },
+    {
+      "key": "symrtlo2025",
+      "title": "{SymRTLO}: Enhancing {RTL} Code Optimization with {LLMs} and Neuron-Inspired Symbolic Reasoning",
+      "doi": "10.52202/085713-1670",
+      "cited": true,
+      "http": 200,
+      "registered_title": "SymRTLO: Enhancing RTL Code Optimization with LLMs and Neuron-Inspired Symbolic Reasoning",
+      "match": 1.0,
+      "source": "https://doi.org/10.52202/085713-1670"
+    },
+    {
+      "key": "dratissue",
+      "title": "{\\texttt{lrat-check}} says ``{VERIFIED}'' for a proof that proves nothing (regression {\\#31})",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "dratpr",
+      "title": "{lrat-check}: reject an empty lemma that does not end in a conflict",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "redaissue",
+      "title": "{\\texttt{build\\_circuit}} writes a redstone dust with no block under it ({xor2}, {xnor2}, {or17})",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "redapr",
+      "title": "{\\texttt{build\\_circuit}}: refuse a layout with an unsupported component",
+      "doi": null,
+      "cited": true
+    },
+    {
+      "key": "rcissue",
+      "title": "{and2} and {nand2} output worlds contain a torch loop through an input wire",
+      "doi": null,
+      "cited": true
+    }
+  ],
+  "url_checks": [
+    {
+      "key": "wolf2013yosys",
+      "url": "https://yosyshq.net/yosys/",
+      "status": 200,
+      "final_url": "https://yosyshq.net/yosys/",
+      "page_title": "Yosys Open SYnthesis Suite :: About"
+    },
+    {
+      "key": "mchprs",
+      "url": "https://github.com/MCHPR/MCHPRS",
+      "status": 200,
+      "final_url": "https://github.com/MCHPR/MCHPRS",
+      "page_title": "GitHub - MCHPR/MCHPRS: A multithreaded Minecraft server built for redstone. \u00b7 GitHub"
+    },
+    {
+      "key": "icarus",
+      "url": "https://steveicarus.github.io/iverilog/",
+      "status": 200,
+      "final_url": "https://steveicarus.github.io/iverilog/",
+      "page_title": "Icarus Verilog documentation"
+    },
+    {
+      "key": "novikov2025alphaevolve",
+      "url": "https://arxiv.org/abs/2506.13131",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2506.13131",
+      "page_title": "[2506.13131] AlphaEvolve: A coding agent for scientific and algorithmic discovery"
+    },
+    {
+      "key": "lange2025shinka",
+      "url": "https://openreview.net/forum?id=lKEdGCoDNC",
+      "status": 200,
+      "final_url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DlKEdGCoDNC",
+      "page_title": "Verifying your browser | OpenReview"
+    },
+    {
+      "key": "penhale2017minecrafthdl",
+      "url": "https://github.com/itsfrank/MinecraftHDL",
+      "status": 200,
+      "final_url": "https://github.com/itsfrank/MinecraftHDL",
+      "page_title": "GitHub - itsfrank/MinecraftHDL: A Verilog synthesis flow for Minecraft redstone circuits \u00b7 GitHub"
+    },
+    {
+      "key": "rtl2mc",
+      "url": "https://github.com/NTP17/rtl2mc",
+      "status": 200,
+      "final_url": "https://github.com/NTP17/rtl2mc",
+      "page_title": "GitHub - NTP17/rtl2mc: Convert synthesizable SystemVerilog RTL into world-ready Minecraft redstone circuits \u00b7 GitHub"
+    },
+    {
+      "key": "reda",
+      "url": "https://github.com/Pr0gCat/REDA",
+      "status": 200,
+      "final_url": "https://github.com/Pr0gCat/REDA",
+      "page_title": "GitHub - Pr0gCat/REDA \u00b7 GitHub"
+    },
+    {
+      "key": "redstonecompiler",
+      "url": "https://github.com/Redstone-Compiler/redstone-compiler",
+      "status": 200,
+      "final_url": "https://github.com/Redstone-Compiler/redstone-compiler",
+      "page_title": "GitHub - Redstone-Compiler/redstone-compiler: Minecraft Redstone Compiler \u00b7 GitHub"
+    },
+    {
+      "key": "mcwikilogic",
+      "url": "https://minecraft.wiki/w/Redstone_circuits/Logic",
+      "status": 200,
+      "final_url": "https://minecraft.wiki/w/Redstone_circuits/Logic",
+      "page_title": "Redstone circuits/Logic \u2013 Minecraft Wiki"
+    },
+    {
+      "key": "scicrafter2026",
+      "url": "https://arxiv.org/abs/2604.24697",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2604.24697",
+      "page_title": "[2604.24697] Can Current Agents Close the Discovery-to-Application Gap? A Case Study in Minecraft"
+    },
+    {
+      "key": "circuitevo2026",
+      "url": "https://openreview.net/forum?id=DUtS9K9HH6",
+      "status": 200,
+      "final_url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DDUtS9K9HH6",
+      "page_title": "Verifying your browser | OpenReview"
+    },
+    {
+      "key": "evolve2026",
+      "url": "https://arxiv.org/abs/2601.18067",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2601.18067",
+      "page_title": "[2601.18067] EvolVE: Evolutionary Search for LLM-based Verilog Generation and Optimization"
+    },
+    {
+      "key": "pershing2016",
+      "url": "https://sigtbd.csail.mit.edu/pubs/2016/paper4.pdf",
+      "status": 200,
+      "final_url": "https://sigtbd.csail.mit.edu/pubs/2016/paper4.pdf",
+      "page_title": null
+    },
+    {
+      "key": "krakovna2020gaming",
+      "url": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+      "status": 200,
+      "final_url": "https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+      "page_title": "Specification gaming: the flip side of AI ingenuity \u00e2\u0080\u0094 Google DeepMind"
+    },
+    {
+      "key": "wolf2013yosys_paper",
+      "url": "https://yosyshq.net/yosys/files/yosys-austrochip2013.pdf",
+      "status": 200,
+      "final_url": "https://yosyshq.net/yosys/files/yosys-austrochip2013.pdf",
+      "page_title": null
+    },
+    {
+      "key": "biere2007aiger",
+      "url": "https://fmv.jku.at/papers/Biere-FMV-TR-07-1.pdf",
+      "status": 200,
+      "final_url": "https://fmv.jku.at/papers/Biere-FMV-TR-07-1.pdf",
+      "page_title": null
+    },
+    {
+      "key": "dratissue",
+      "url": "https://github.com/marijnheule/drat-trim/issues/42",
+      "status": 200,
+      "final_url": "https://github.com/marijnheule/drat-trim/issues/42",
+      "page_title": "`lrat-check` says &quot;VERIFIED&quot; for a proof that proves nothing (regression #31) \u00b7 Issue #42 \u00b7 marijnheule/drat-trim \u00b7 GitHub"
+    },
+    {
+      "key": "dratpr",
+      "url": "https://github.com/marijnheule/drat-trim/pull/43",
+      "status": 200,
+      "final_url": "https://github.com/marijnheule/drat-trim/pull/43",
+      "page_title": "lrat-check: reject an empty lemma that does not end in a conflict by the-author \u00b7 Pull Request #43 \u00b7 marijnheule/drat-trim \u00b7 GitHub"
+    },
+    {
+      "key": "redaissue",
+      "url": "https://github.com/Pr0gCat/REDA/issues/1",
+      "status": 200,
+      "final_url": "https://github.com/Pr0gCat/REDA/issues/1",
+      "page_title": "build_circuit writes a redstone dust with no block under it (xor2, xnor2, or17) \u00b7 Issue #1 \u00b7 Pr0gCat/REDA \u00b7 GitHub"
+    },
+    {
+      "key": "redapr",
+      "url": "https://github.com/Pr0gCat/REDA/pull/2",
+      "status": 200,
+      "final_url": "https://github.com/Pr0gCat/REDA/pull/2",
+      "page_title": "fix(build_circuit): refuse a layout with an unsupported component by the-author \u00b7 Pull Request #2 \u00b7 Pr0gCat/REDA \u00b7 GitHub"
+    },
+    {
+      "key": "rcissue",
+      "url": "https://github.com/Redstone-Compiler/redstone-compiler/issues/56",
+      "status": 200,
+      "final_url": "https://github.com/Redstone-Compiler/redstone-compiler/issues/56",
+      "page_title": "and2 and nand2 output worlds contain a torch loop through an input wire \u00b7 Issue #56 \u00b7 Redstone-Compiler/redstone-compiler \u00b7 GitHub"
+    },
+    {
+      "key": "claudecode",
+      "url": "https://code.claude.com/docs/en/overview",
+      "status": 200,
+      "final_url": "https://code.claude.com/docs/en/overview",
+      "page_title": "Overview - Claude Code Docs"
+    },
+    {
+      "key": "openaicodex",
+      "url": "https://openai.com/codex/",
+      "status": 200,
+      "final_url": "https://openai.com/codex/",
+      "page_title": "Codex | AI Coding Partner from OpenAI | OpenAI"
+    }
+  ],
+  "entry_count": 58,
+  "cited_count": 52,
+  "scope": "Citation-key resolution, DOI title metadata and URL availability. Does not certify that every cited statement follows from its source.",
+  "limitations": [
+    "ISCAS-1985 and McKeeman-1998 bibliographic entries have no direct DOI/URL lookup in this report.",
+    "OpenReview browser challenge prevents checking the forum pages; titles and ICLR-2026 publication are independently confirmed by official ICLR proceedings."
+  ]
+}

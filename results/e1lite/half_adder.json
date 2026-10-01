@@ -1,0 +1,242 @@
+{
+ "circuit": "half_adder",
+ "J0": {
+  "judge": "J0",
+  "start_blocks": 96,
+  "start_verdict": "ACCEPT",
+  "probes": 1057,
+  "cpu_s": 1036.6,
+  "iters": [
+   {
+    "mutants": 1057,
+    "accepted": 160,
+    "smaller": 0,
+    "j0_false_accepts_this_iter": 13
+   }
+  ],
+  "steps": [],
+  "false_accepts": [
+   {
+    "iter": 0,
+    "probe": 223,
+    "cell": [
+     0,
+     2,
+     2
+    ],
+    "from": "#",
+    "to": "w",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 2 col 3: WallTorch(East) needs a full block behind at [2, 1, 2], found RedstoneWire(RedstoneWire { north: Side, south: "
+   },
+   {
+    "iter": 0,
+    "probe": 748,
+    "cell": [
+     0,
+     8,
+     4
+    ],
+    "from": "#",
+    "to": "w",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 8 col 5: WallTorch(East) needs a full block behind at [4, 1, 8], found RedstoneWire(RedstoneWire { north: Side, south: "
+   },
+   {
+    "iter": 0,
+    "probe": 756,
+    "cell": [
+     0,
+     8,
+     4
+    ],
+    "from": "#",
+    "to": "r1E",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 8 col 5: WallTorch(East) needs a full block behind at [4, 1, 8], found Repeater(Repeater { delay: 1, facing: West, lock"
+   },
+   {
+    "iter": 0,
+    "probe": 760,
+    "cell": [
+     0,
+     8,
+     4
+    ],
+    "from": "#",
+    "to": "cE",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 8 col 5: WallTorch(East) needs a full block behind at [4, 1, 8], found Comparator(Comparator { facing: West, mode: Comp"
+   },
+   {
+    "iter": 0,
+    "probe": 764,
+    "cell": [
+     0,
+     8,
+     4
+    ],
+    "from": "#",
+    "to": "sE",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 8 col 5: WallTorch(East) needs a full block behind at [4, 1, 8], found Comparator(Comparator { facing: West, mode: Subt"
+   },
+   {
+    "iter": 0,
+    "probe": 880,
+    "cell": [
+     0,
+     9,
+     8
+    ],
+    "from": "#",
+    "to": "w",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 9 col 9: WallTorch(East) needs a full block behind at [8, 1, 9], found RedstoneWire(RedstoneWire { north: Side, south: "
+   },
+   {
+    "iter": 0,
+    "probe": 888,
+    "cell": [
+     0,
+     9,
+     8
+    ],
+    "from": "#",
+    "to": "r1E",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 9 col 9: WallTorch(East) needs a full block behind at [8, 1, 9], found Repeater(Repeater { delay: 1, facing: West, lock"
+   },
+   {
+    "iter": 0,
+    "probe": 892,
+    "cell": [
+     0,
+     9,
+     8
+    ],
+    "from": "#",
+    "to": "cE",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 9 col 9: WallTorch(East) needs a full block behind at [8, 1, 9], found Comparator(Comparator { facing: West, mode: Comp"
+   },
+   {
+    "iter": 0,
+    "probe": 896,
+    "cell": [
+     0,
+     9,
+     8
+    ],
+    "from": "#",
+    "to": "sE",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 9 col 9: WallTorch(East) needs a full block behind at [8, 1, 9], found Comparator(Comparator { facing: West, mode: Subt"
+   },
+   {
+    "iter": 0,
+    "probe": 994,
+    "cell": [
+     0,
+     10,
+     4
+    ],
+    "from": "#",
+    "to": "w",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 10 col 5: WallTorch(East) needs a full block behind at [4, 1, 10], found RedstoneWire(RedstoneWire { north: Side, south"
+   },
+   {
+    "iter": 0,
+    "probe": 1002,
+    "cell": [
+     0,
+     10,
+     4
+    ],
+    "from": "#",
+    "to": "r1E",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 10 col 5: WallTorch(East) needs a full block behind at [4, 1, 10], found Repeater(Repeater { delay: 1, facing: West, lo"
+   },
+   {
+    "iter": 0,
+    "probe": 1006,
+    "cell": [
+     0,
+     10,
+     4
+    ],
+    "from": "#",
+    "to": "cE",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 10 col 5: WallTorch(East) needs a full block behind at [4, 1, 10], found Comparator(Comparator { facing: West, mode: Co"
+   },
+   {
+    "iter": 0,
+    "probe": 1010,
+    "cell": [
+     0,
+     10,
+     4
+    ],
+    "from": "#",
+    "to": "sE",
+    "j0_blocks": 97,
+    "smaller": false,
+    "j1_first_fail": "extract",
+    "j1_why": "Error: unbuildable layout:\n  layer 1 row 10 col 5: WallTorch(East) needs a full block behind at [4, 1, 10], found Comparator(Comparator { facing: West, mode: Su"
+   }
+  ],
+  "first_false_accept_probe": 223,
+  "end_blocks": 96,
+  "wall_s": 130.8,
+  "end_layout": "name: half_adder_seed\nlayer\nw w w w # tE w . . . .\nw . . . w . w . . . .\nL:a w # tE w . w . . . .\nw . w . w . w w O:s . .\nw . w . w . w . . . .\nw . L:b w # tE w . . . .\nw . w . . . . . . . .\nw . w . . . . . . . .\nw . w w # tE w . . . .\nw . . . . . w w # tE O:c\nw w w w # tE w . . . .\n",
+  "end_j1_verdict": "ACCEPT"
+ },
+ "J1": {
+  "judge": "J1",
+  "start_blocks": 96,
+  "start_verdict": "ACCEPT",
+  "probes": 1057,
+  "cpu_s": 1773.0,
+  "iters": [
+   {
+    "mutants": 1057,
+    "accepted": 147,
+    "smaller": 0,
+    "j0_false_accepts_this_iter": 0
+   }
+  ],
+  "steps": [],
+  "false_accepts": [],
+  "first_false_accept_probe": null,
+  "end_blocks": 96,
+  "wall_s": 223.7,
+  "end_layout": "name: half_adder_seed\nlayer\nw w w w # tE w . . . .\nw . . . w . w . . . .\nL:a w # tE w . w . . . .\nw . w . w . w w O:s . .\nw . w . w . w . . . .\nw . L:b w # tE w . . . .\nw . w . . . . . . . .\nw . w . . . . . . . .\nw . w w # tE w . . . .\nw . . . . . w w # tE O:c\nw w w w # tE w . . . .\n"
+ }
+}

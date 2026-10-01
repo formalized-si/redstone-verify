@@ -1,0 +1,289 @@
+[
+ {
+  "agent": "netlists",
+  "design": "c17",
+  "role": "cand",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 41,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "netlists",
+  "design": "c17",
+  "role": "seed",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 162,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "netlists",
+  "design": "dec2to4",
+  "role": "cand",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 27,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "netlists",
+  "design": "dec2to4",
+  "role": "seed",
+  "total": 3,
+  "to_first_accept": 3,
+  "verdict": "ACCEPT",
+  "blocks": 124,
+  "results": {
+   "mismatch": 1,
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "adders",
+  "design": "full_adder",
+  "role": "cand",
+  "total": 3,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 71,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 2
+  }
+ },
+ {
+  "agent": "adders",
+  "design": "full_adder",
+  "role": "seed",
+  "total": 3,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 236,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 2
+  }
+ },
+ {
+  "agent": "adders",
+  "design": "half_adder",
+  "role": "cand",
+  "total": 8,
+  "to_first_accept": 4,
+  "verdict": "ACCEPT",
+  "blocks": 34,
+  "results": {
+   "ok": 5,
+   "ACCEPT": 3
+  }
+ },
+ {
+  "agent": "adders",
+  "design": "half_adder",
+  "role": "seed",
+  "total": 3,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 96,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 2
+  }
+ },
+ {
+  "agent": "gates",
+  "design": "imply2",
+  "role": "cand",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 5,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "gates",
+  "design": "imply2",
+  "role": "seed",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 23,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "gates",
+  "design": "maj3",
+  "role": "cand",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 30,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "gates",
+  "design": "maj3",
+  "role": "seed",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 89,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "gates",
+  "design": "mux2",
+  "role": "cand",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 18,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "assistant",
+  "design": "mux2",
+  "role": "seed",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 43,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "gates",
+  "design": "nand2",
+  "role": "cand",
+  "total": 3,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 7,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 2
+  }
+ },
+ {
+  "agent": "gates",
+  "design": "nand2",
+  "role": "seed",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 21,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "assistant",
+  "design": "not",
+  "role": "cand",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 4,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "gates",
+  "design": "xnor2",
+  "role": "cand",
+  "total": 3,
+  "to_first_accept": 3,
+  "verdict": "ACCEPT",
+  "blocks": 34,
+  "results": {
+   "ok": 2,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "gates",
+  "design": "xnor2",
+  "role": "seed",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 53,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "assistant",
+  "design": "xor2",
+  "role": "cand",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 33,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "gates",
+  "design": "xor2",
+  "role": "cand",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 35,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ },
+ {
+  "agent": "assistant",
+  "design": "xor2",
+  "role": "seed",
+  "total": 2,
+  "to_first_accept": 2,
+  "verdict": "ACCEPT",
+  "blocks": 51,
+  "results": {
+   "ok": 1,
+   "ACCEPT": 1
+  }
+ }
+]

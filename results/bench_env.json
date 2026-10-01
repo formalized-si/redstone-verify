@@ -1,0 +1,7 @@
+{
+ "machine": "ip-private",
+ "cpu": "AMD EPYC 7R13 Processor",
+ "cores": 32,
+ "load_1min_end": 1.02734375,
+ "max_row_load": 1.34
+}

@@ -1,0 +1,75 @@
+{
+ "layout": "circuits/mul3/mutants/c4_rotated.rsl",
+ "spec": "circuits/mul3/spec.v",
+ "top": "mul3",
+ "cap_s": 600,
+ "load_start": [
+  5.2,
+  5.2,
+  4.0
+ ],
+ "date": "2026-09-28 20:15",
+ "extract_s": 0.063,
+ "blocks": 2288,
+ "volume": 30132,
+ "bbox": [
+  93,
+  4,
+  81
+ ],
+ "inputs": 6,
+ "outputs": 6,
+ "graph_nodes": 1149,
+ "components": 178,
+ "nodes_non_wire": 190,
+ "critical_path_rt": 33,
+ "layout_sha256": "27697863c3a2846123c9c2e5db37f1cc85ec9d4390bc37871e31d0314798fea4",
+ "spec_sha256": "9c751801c5e7e8123d4abaa811405abc8d16638113da9ee5fb2917f4e9d7531b",
+ "prove": {
+  "verdict": "refuted",
+  "s": 0.277,
+  "cpu": 0.276
+ },
+ "certify": {
+  "aig_inputs": 2146,
+  "aig_ands": 34871,
+  "cnf_vars": 37018,
+  "cnf_clauses": 104615,
+  "cnf_bytes": 1764736,
+  "verdict": "refuted",
+  "step": "cadical",
+  "step_s": {
+   "yosys_aiger": 1.656,
+   "aig2cnf": 0.158,
+   "cadical": 0.056
+  },
+  "step_cpu": {
+   "yosys_aiger": 2.065,
+   "aig2cnf": 0.157,
+   "cadical": 0.054
+  }
+ },
+ "abc": {
+  "verdict": "refuted",
+  "s": 0.028,
+  "cpu": 0.027,
+  "abc_reported_s": 0.0,
+  "message": "Networks are NOT EQUIVALENT.  Time =     0.00 sec"
+ },
+ "lean": {
+  "s": 35.923,
+  "cpu": 42.8,
+  "kernel_route": true,
+  "simp_s": 10.7,
+  "tactic_s": 4.14,
+  "kernel_s": 12.3,
+  "verdict": "refuted",
+  "message": "<host-home>/hm_h/work/mul3_c4_rotated/H_mul3.lean:216:2: error: The prover found a potentially spurious counterexample:"
+ },
+ "load_end": [
+  9.1,
+  6.2,
+  4.3
+ ],
+ "machine": "build-host: AMD EPYC 7R13, 32 vCPU, 123 GB (shared)"
+}

@@ -1,0 +1,16 @@
+wrote output/mux2.blocks.txt
+wrote output/mux2.pinout.json
+circuit: mux2
+bounding box: 50 x 7 x 45
+non-air blocks: 174
+gate count: 6
+wrote output/mux2.litematic
+
+pinout (schematic-local coordinates: x,y,z from the corner the .litematic is pasted at)
+  inputs (lever, unless pinned):
+    a            (22, 1, 42)
+    b            (37, 1, 41)
+    s            (43, 1, 36)
+  outputs (lamp, unless pinned):
+    y            (42, 0, 25)
+exit=0 seconds=10 top=mux2

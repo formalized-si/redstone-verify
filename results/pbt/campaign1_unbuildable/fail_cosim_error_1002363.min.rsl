@@ -1,0 +1,9 @@
+name: pbt_1002363_min
+layer
+. . w . L:i2 .
+. L:i0 w O:o0 . .
+. . . . L:i1 O:o1
+layer
+. . w . . .
+. . w . . .
+. . . . . .

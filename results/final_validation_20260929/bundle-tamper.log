@@ -1,0 +1,25 @@
+python3 tools/test_bundle.py --bundle <host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/not__seed
+bundle <host-home>/wt/formalise-final-20260929/results/final_validation_20260929/bundles/not__seed
+cake_lpr <host-home>/wt/formalise-final-20260929/third_party/cake_lpr/cake_lpr
+  [ok] control: untouched bundle                                      rc=0 (want 0)  RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that cover
+  [ok] control: --encoding on the untouched bundle                    rc=0 (want 0)  RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that cover
+  [ok] one byte flipped in miter.lrat                                 rc=1 (want 1)  FAIL  miter.lrat: sha256 2c664d1c374345a8eb7434d534facd86d6b8b0a3e32f9bda47b0183706c12b36 
+  [ok] one byte flipped in miter.cnf                                  rc=1 (want 1)  FAIL  miter.cnf: sha256 ef33ecebcc94c7844d474cc8bac784c05c717acd954ca5498f878f791da9ee33 d
+  [ok] one hex digit flipped in certificate.json's hash of miter.lrat rc=1 (want 1)  FAIL  miter.lrat: sha256 07bf94f0f18f8af51a6dd194150ec26fbe518188367c8959af44ad09a8c068b8 
+  [ok] one hex digit flipped in certificate.json's hash of miter.cnf  rc=1 (want 1)  FAIL  miter.cnf: sha256 b42ae1a2497cf176366c7b794e16b6d7353f37e667f86754178380a67ded29d4 d
+  [ok] one byte flipped in miter.lrat, CHECKSUMS regenerated          rc=1 (want 1)  FAIL  miter.lrat: sha256 2c664d1c374345a8eb7434d534facd86d6b8b0a3e32f9bda47b0183706c12b36 
+  [ok] one byte flipped in miter.cnf, CHECKSUMS regenerated           rc=1 (want 1)  FAIL  miter.cnf: sha256 ef33ecebcc94c7844d474cc8bac784c05c717acd954ca5498f878f791da9ee33 d
+  [ok] certificate.json hash of miter.lrat flipped, CHECKSUMS regenerated rc=1 (want 1)  FAIL  miter.lrat: sha256 07bf94f0f18f8af51a6dd194150ec26fbe518188367c8959af44ad09a8c068b8 
+  [ok] one byte flipped in miter.lrat, all hashes updated: cake_lpr must reject rc=1 (want 1)  FAIL  cake_lpr did not print 's VERIFIED UNSAT' (rc=0): c Checking failed at line: 110. Re
+  [ok] one byte flipped in miter.cnf, all hashes updated: cake_lpr must reject rc=1 (want 1)  FAIL  cake_lpr did not print 's VERIFIED UNSAT' (rc=0): c Checking failed at line: 76. Rea
+  [ok] proof replaced by the one line 'k 0 0', all hashes updated     rc=1 (want 1)  FAIL  cake_lpr did not print 's VERIFIED UNSAT' (rc=0): c Checking failed at line: 0. Reas
+  [ok] empty proof, all hashes updated                                rc=1 (want 1)  FAIL  cake_lpr did not print 's VERIFIED UNSAT' (rc=0): c empty clause not derived at end 
+  [ok] certificate.json does not bind miter.lrat                      rc=1 (want 1)  FAIL  certificate.json binds other than exactly 10 files
+  [ok] miter.lrat deleted                                             rc=1 (want 1)  FAIL  miter.lrat is missing
+  [ok] CHECKSUMS deleted                                              rc=1 (want 1)  FAIL  CHECKSUMS is missing
+  [ok] README.md changed (CHECKSUMS catches files certificate.json does not bind) rc=1 (want 1)  FAIL  README.md: sha256 2ff77c13726bf7b688a233512b31d1debb273e62f14529e57209c06a16d064a4 d
+  [ok] cake_lpr missing: 'cannot run' (2), never a pass               rc=2 (want 2)  ERROR cake_lpr not found (put it on PATH or set CAKE_LPR=/path/to/cake_lpr)
+  [ok] a 'checker' that prints nothing and exits 0 is not accepted    rc=1 (want 1)  FAIL  cake_lpr did not print 's VERIFIED UNSAT' (rc=0): no output
+  [ok] miter.aag damaged, all hashes updated: plain check.sh does not notice (documented limit) rc=0 (want 0)  RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that cover
+  [ok] ... and --encoding does                                        rc=1 (want 1)  FAIL  aig2cnf.py rejects miter.aag: aig2cnf: AND line 53 not canonical/acyclic: 8 107 95
+21/21 cases behaved as expected

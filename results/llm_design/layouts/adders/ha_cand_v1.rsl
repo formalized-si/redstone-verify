@@ -1,0 +1,6 @@
+name: ha_cand_v1
+% probe: XOR only; levers sit on the comparators' dead side cells, 1-wire hops keep side=back=14
+layer
+w    L:a  w    w    .
+w    sE   O:s  sW   w
+.    w    w    L:b  w

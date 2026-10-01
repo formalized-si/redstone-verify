@@ -1,0 +1,1808 @@
+{
+ "layouts": 5451,
+ "inconsistent_orders": [],
+ "per_campaign": {
+  "bench": {
+   "runs": 820,
+   "exact (redpiler order) = vanilla": 715,
+   "exact (vanilla order) = vanilla": 792,
+   "residual: lamp turn-off entry from a non-input block update": 28,
+   "residual with every non-lamp node equal": 28
+  },
+  "bench_single": {
+   "runs": 820,
+   "exact (redpiler order) = vanilla": 710,
+   "exact (vanilla order) = vanilla": 790,
+   "residual: lamp turn-off entry from a non-input block update": 30,
+   "residual with every non-lamp node equal": 30
+  },
+  "pairs": {
+   "runs": 2596,
+   "exact (redpiler order) = vanilla": 2569,
+   "exact (vanilla order) = vanilla": 2596
+  },
+  "pairs_single": {
+   "runs": 636,
+   "exact (redpiler order) = vanilla": 626,
+   "exact (vanilla order) = vanilla": 636
+  },
+  "random": {
+   "runs": 2705,
+   "exact (redpiler order) = vanilla": 2692,
+   "exact (vanilla order) = vanilla": 2694,
+   "residual: lamp turn-off entry from a non-input block update": 11,
+   "residual with every non-lamp node equal": 11
+  },
+  "random_single": {
+   "runs": 2705,
+   "exact (redpiler order) = vanilla": 2701,
+   "exact (vanilla order) = vanilla": 2702,
+   "residual: lamp turn-off entry from a non-input block update": 2,
+   "residual with every non-lamp node equal": 3,
+   "residual: lamp turn-off entry from an input update the model does not see": 1
+  }
+ },
+ "residual_by_layout": {
+  "circuits/add4/seed.rsl": 5,
+  "circuits/c17/cand_comparators.rsl": 4,
+  "circuits/dec2to4/cand_comparators.rsl": 4,
+  "circuits/full_adder/cand_comparators.rsl": 5,
+  "circuits/half_adder/cand_comparators.rsl": 8,
+  "circuits/maj3/cand_comparators.rsl": 2,
+  "circuits/maj3/cand_hillclimb.rsl": 2,
+  "circuits/mul2/seed.rsl": 1,
+  "circuits/mux2/cand_comparators.rsl": 1,
+  "circuits/xnor2/cand_comparators.rsl": 5,
+  "circuits/xnor2/cand_hillclimb.rsl": 5,
+  "circuits/xor2/cand_comparators.rsl": 8,
+  "circuits/xor2/cand_hillclimb.rsl": 8,
+  "random#27": 1,
+  "random#604": 1,
+  "random#775": 1,
+  "random#944": 1,
+  "random#1139": 1,
+  "random#1306": 1,
+  "random#1654": 1,
+  "random#2074": 1,
+  "random#2125": 1,
+  "random#2179": 1,
+  "random#2204": 1,
+  "random_single#237": 1,
+  "random_single#746": 1,
+  "random_single#2107": 1
+ },
+ "residual": [
+  {
+   "campaign": "bench",
+   "case": 0,
+   "layout": "circuits/add4/seed.rsl",
+   "first_diff": [
+    113,
+    5,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     109,
+     36
+    ]
+   ],
+   "lamp": 27
+  },
+  {
+   "campaign": "bench",
+   "case": 6,
+   "layout": "circuits/add4/seed.rsl",
+   "first_diff": [
+    125,
+    5,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     121,
+     36
+    ]
+   ],
+   "lamp": 27
+  },
+  {
+   "campaign": "bench",
+   "case": 7,
+   "layout": "circuits/add4/seed.rsl",
+   "first_diff": [
+    31,
+    5,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     27,
+     36
+    ]
+   ],
+   "lamp": 27
+  },
+  {
+   "campaign": "bench",
+   "case": 9,
+   "layout": "circuits/add4/seed.rsl",
+   "first_diff": [
+    99,
+    5,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     95,
+     36
+    ]
+   ],
+   "lamp": 27
+  },
+  {
+   "campaign": "bench_single",
+   "case": 3,
+   "layout": "circuits/add4/seed.rsl",
+   "first_diff": [
+    31,
+    73,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     27,
+     343
+    ],
+    [
+     27,
+     343
+    ],
+    [
+     27,
+     343
+    ],
+    [
+     27,
+     343
+    ],
+    [
+     27,
+     343
+    ]
+   ],
+   "lamp": 351
+  },
+  {
+   "campaign": "bench",
+   "case": 123,
+   "layout": "circuits/c17/cand_comparators.rsl",
+   "first_diff": [
+    17,
+    2,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     13,
+     7
+    ]
+   ],
+   "lamp": 3
+  },
+  {
+   "campaign": "bench",
+   "case": 125,
+   "layout": "circuits/c17/cand_comparators.rsl",
+   "first_diff": [
+    107,
+    2,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     103,
+     7
+    ]
+   ],
+   "lamp": 3
+  },
+  {
+   "campaign": "bench",
+   "case": 133,
+   "layout": "circuits/c17/cand_comparators.rsl",
+   "first_diff": [
+    23,
+    2,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     19,
+     7
+    ]
+   ],
+   "lamp": 3
+  },
+  {
+   "campaign": "bench",
+   "case": 135,
+   "layout": "circuits/c17/cand_comparators.rsl",
+   "first_diff": [
+    33,
+    2,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     29,
+     7
+    ]
+   ],
+   "lamp": 3
+  },
+  {
+   "campaign": "bench",
+   "case": 172,
+   "layout": "circuits/dec2to4/cand_comparators.rsl",
+   "first_diff": [
+    91,
+    8,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     87,
+     13
+    ]
+   ],
+   "lamp": 11
+  },
+  {
+   "campaign": "bench_single",
+   "case": 161,
+   "layout": "circuits/dec2to4/cand_comparators.rsl",
+   "first_diff": [
+    89,
+    8,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     85,
+     13
+    ]
+   ],
+   "lamp": 11
+  },
+  {
+   "campaign": "bench_single",
+   "case": 163,
+   "layout": "circuits/dec2to4/cand_comparators.rsl",
+   "first_diff": [
+    95,
+    8,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     91,
+     13
+    ]
+   ],
+   "lamp": 11
+  },
+  {
+   "campaign": "bench_single",
+   "case": 171,
+   "layout": "circuits/dec2to4/cand_comparators.rsl",
+   "first_diff": [
+    57,
+    8,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     53,
+     13
+    ]
+   ],
+   "lamp": 11
+  },
+  {
+   "campaign": "bench",
+   "case": 273,
+   "layout": "circuits/full_adder/cand_comparators.rsl",
+   "first_diff": [
+    47,
+    14,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     43,
+     29
+    ]
+   ],
+   "lamp": 27
+  },
+  {
+   "campaign": "bench",
+   "case": 274,
+   "layout": "circuits/full_adder/cand_comparators.rsl",
+   "first_diff": [
+    125,
+    14,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     121,
+     29
+    ]
+   ],
+   "lamp": 27
+  },
+  {
+   "campaign": "bench",
+   "case": 275,
+   "layout": "circuits/full_adder/cand_comparators.rsl",
+   "first_diff": [
+    101,
+    14,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     97,
+     29
+    ]
+   ],
+   "lamp": 27
+  },
+  {
+   "campaign": "bench",
+   "case": 278,
+   "layout": "circuits/full_adder/cand_comparators.rsl",
+   "first_diff": [
+    81,
+    14,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     77,
+     29
+    ]
+   ],
+   "lamp": 27
+  },
+  {
+   "campaign": "bench_single",
+   "case": 277,
+   "layout": "circuits/full_adder/cand_comparators.rsl",
+   "first_diff": [
+    117,
+    14,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     113,
+     29
+    ]
+   ],
+   "lamp": 27
+  },
+  {
+   "campaign": "bench",
+   "case": 315,
+   "layout": "circuits/half_adder/cand_comparators.rsl",
+   "first_diff": [
+    125,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     121,
+     13
+    ]
+   ],
+   "lamp": 5
+  },
+  {
+   "campaign": "bench",
+   "case": 316,
+   "layout": "circuits/half_adder/cand_comparators.rsl",
+   "first_diff": [
+    15,
+    4,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     11,
+     3
+    ]
+   ],
+   "lamp": 6
+  },
+  {
+   "campaign": "bench",
+   "case": 317,
+   "layout": "circuits/half_adder/cand_comparators.rsl",
+   "first_diff": [
+    71,
+    4,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     67,
+     3
+    ]
+   ],
+   "lamp": 6
+  },
+  {
+   "campaign": "bench_single",
+   "case": 303,
+   "layout": "circuits/half_adder/cand_comparators.rsl",
+   "first_diff": [
+    91,
+    4,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     87,
+     3
+    ]
+   ],
+   "lamp": 6
+  },
+  {
+   "campaign": "bench_single",
+   "case": 305,
+   "layout": "circuits/half_adder/cand_comparators.rsl",
+   "first_diff": [
+    79,
+    4,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     75,
+     3
+    ]
+   ],
+   "lamp": 6
+  },
+  {
+   "campaign": "bench_single",
+   "case": 306,
+   "layout": "circuits/half_adder/cand_comparators.rsl",
+   "first_diff": [
+    19,
+    4,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     15,
+     12
+    ]
+   ],
+   "lamp": 6
+  },
+  {
+   "campaign": "bench_single",
+   "case": 310,
+   "layout": "circuits/half_adder/cand_comparators.rsl",
+   "first_diff": [
+    99,
+    4,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     95,
+     12
+    ]
+   ],
+   "lamp": 6
+  },
+  {
+   "campaign": "bench_single",
+   "case": 319,
+   "layout": "circuits/half_adder/cand_comparators.rsl",
+   "first_diff": [
+    61,
+    4,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     57,
+     12
+    ]
+   ],
+   "lamp": 6
+  },
+  {
+   "campaign": "bench",
+   "case": 386,
+   "layout": "circuits/maj3/cand_comparators.rsl",
+   "first_diff": [
+    119,
+    6,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     115,
+     0
+    ],
+    [
+     115,
+     0
+    ],
+    [
+     115,
+     0
+    ],
+    [
+     115,
+     0
+    ],
+    [
+     115,
+     0
+    ],
+    [
+     115,
+     0
+    ],
+    [
+     115,
+     0
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench_single",
+   "case": 391,
+   "layout": "circuits/maj3/cand_comparators.rsl",
+   "first_diff": [
+    81,
+    6,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     77,
+     13
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     77,
+     0
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench",
+   "case": 406,
+   "layout": "circuits/maj3/cand_hillclimb.rsl",
+   "first_diff": [
+    119,
+    6,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     115,
+     0
+    ],
+    [
+     115,
+     0
+    ],
+    [
+     115,
+     0
+    ],
+    [
+     115,
+     0
+    ],
+    [
+     115,
+     0
+    ],
+    [
+     115,
+     0
+    ],
+    [
+     115,
+     0
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench_single",
+   "case": 411,
+   "layout": "circuits/maj3/cand_hillclimb.rsl",
+   "first_diff": [
+    81,
+    6,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     77,
+     13
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     77,
+     0
+    ],
+    [
+     77,
+     0
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench",
+   "case": 457,
+   "layout": "circuits/mul2/seed.rsl",
+   "first_diff": [
+    107,
+    51,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     103,
+     246
+    ],
+    [
+     103,
+     246
+    ],
+    [
+     103,
+     246
+    ],
+    [
+     103,
+     246
+    ],
+    [
+     103,
+     246
+    ]
+   ],
+   "lamp": 254
+  },
+  {
+   "campaign": "bench",
+   "case": 477,
+   "layout": "circuits/mux2/cand_comparators.rsl",
+   "first_diff": [
+    93,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     89,
+     2
+    ]
+   ],
+   "lamp": 4
+  },
+  {
+   "campaign": "bench",
+   "case": 692,
+   "layout": "circuits/xnor2/cand_comparators.rsl",
+   "first_diff": [
+    71,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     67,
+     11
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench",
+   "case": 697,
+   "layout": "circuits/xnor2/cand_comparators.rsl",
+   "first_diff": [
+    93,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     89,
+     11
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench_single",
+   "case": 681,
+   "layout": "circuits/xnor2/cand_comparators.rsl",
+   "first_diff": [
+    23,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     19,
+     11
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench_single",
+   "case": 687,
+   "layout": "circuits/xnor2/cand_comparators.rsl",
+   "first_diff": [
+    31,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     27,
+     11
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench_single",
+   "case": 691,
+   "layout": "circuits/xnor2/cand_comparators.rsl",
+   "first_diff": [
+    125,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     121,
+     5
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench",
+   "case": 712,
+   "layout": "circuits/xnor2/cand_hillclimb.rsl",
+   "first_diff": [
+    71,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     67,
+     9
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "bench",
+   "case": 717,
+   "layout": "circuits/xnor2/cand_hillclimb.rsl",
+   "first_diff": [
+    93,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     89,
+     9
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "bench_single",
+   "case": 701,
+   "layout": "circuits/xnor2/cand_hillclimb.rsl",
+   "first_diff": [
+    23,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     19,
+     9
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "bench_single",
+   "case": 707,
+   "layout": "circuits/xnor2/cand_hillclimb.rsl",
+   "first_diff": [
+    31,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     27,
+     9
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "bench_single",
+   "case": 711,
+   "layout": "circuits/xnor2/cand_hillclimb.rsl",
+   "first_diff": [
+    125,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     121,
+     5
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "bench",
+   "case": 760,
+   "layout": "circuits/xor2/cand_comparators.rsl",
+   "first_diff": [
+    73,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     69,
+     11
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench",
+   "case": 763,
+   "layout": "circuits/xor2/cand_comparators.rsl",
+   "first_diff": [
+    101,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     97,
+     5
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench_single",
+   "case": 768,
+   "layout": "circuits/xor2/cand_comparators.rsl",
+   "first_diff": [
+    53,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     49,
+     11
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench_single",
+   "case": 771,
+   "layout": "circuits/xor2/cand_comparators.rsl",
+   "first_diff": [
+    57,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     53,
+     11
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench_single",
+   "case": 774,
+   "layout": "circuits/xor2/cand_comparators.rsl",
+   "first_diff": [
+    47,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     43,
+     5
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench_single",
+   "case": 776,
+   "layout": "circuits/xor2/cand_comparators.rsl",
+   "first_diff": [
+    91,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     87,
+     11
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench_single",
+   "case": 777,
+   "layout": "circuits/xor2/cand_comparators.rsl",
+   "first_diff": [
+    25,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     21,
+     5
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench_single",
+   "case": 779,
+   "layout": "circuits/xor2/cand_comparators.rsl",
+   "first_diff": [
+    67,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     63,
+     11
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "bench",
+   "case": 780,
+   "layout": "circuits/xor2/cand_hillclimb.rsl",
+   "first_diff": [
+    73,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     69,
+     9
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "bench",
+   "case": 783,
+   "layout": "circuits/xor2/cand_hillclimb.rsl",
+   "first_diff": [
+    101,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     97,
+     5
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "bench_single",
+   "case": 788,
+   "layout": "circuits/xor2/cand_hillclimb.rsl",
+   "first_diff": [
+    53,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     49,
+     9
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "bench_single",
+   "case": 791,
+   "layout": "circuits/xor2/cand_hillclimb.rsl",
+   "first_diff": [
+    57,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     53,
+     9
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "bench_single",
+   "case": 794,
+   "layout": "circuits/xor2/cand_hillclimb.rsl",
+   "first_diff": [
+    47,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     43,
+     5
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "bench_single",
+   "case": 796,
+   "layout": "circuits/xor2/cand_hillclimb.rsl",
+   "first_diff": [
+    91,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     87,
+     9
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "bench_single",
+   "case": 797,
+   "layout": "circuits/xor2/cand_hillclimb.rsl",
+   "first_diff": [
+    25,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     21,
+     5
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "bench_single",
+   "case": 799,
+   "layout": "circuits/xor2/cand_hillclimb.rsl",
+   "first_diff": [
+    67,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     63,
+     9
+    ]
+   ],
+   "lamp": 7
+  },
+  {
+   "campaign": "random",
+   "case": 27,
+   "layout": "random#27",
+   "first_diff": [
+    11,
+    1,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     8,
+     9
+    ]
+   ],
+   "lamp": 3
+  },
+  {
+   "campaign": "random",
+   "case": 604,
+   "layout": "random#604",
+   "first_diff": [
+    69,
+    4,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     65,
+     7
+    ]
+   ],
+   "lamp": 8
+  },
+  {
+   "campaign": "random",
+   "case": 775,
+   "layout": "random#775",
+   "first_diff": [
+    49,
+    2,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     45,
+     2
+    ],
+    [
+     45,
+     2
+    ],
+    [
+     45,
+     2
+    ],
+    [
+     45,
+     2
+    ],
+    [
+     45,
+     2
+    ],
+    [
+     45,
+     2
+    ],
+    [
+     45,
+     2
+    ]
+   ],
+   "lamp": 4
+  },
+  {
+   "campaign": "random",
+   "case": 944,
+   "layout": "random#944",
+   "first_diff": [
+    31,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     28,
+     11
+    ],
+    [
+     28,
+     11
+    ]
+   ],
+   "lamp": 5
+  },
+  {
+   "campaign": "random",
+   "case": 1139,
+   "layout": "random#1139",
+   "first_diff": [
+    63,
+    0,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ],
+    [
+     60,
+     4
+    ]
+   ],
+   "lamp": 1
+  },
+  {
+   "campaign": "random",
+   "case": 1306,
+   "layout": "random#1306",
+   "first_diff": [
+    57,
+    4,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     53,
+     10
+    ]
+   ],
+   "lamp": 5
+  },
+  {
+   "campaign": "random",
+   "case": 1654,
+   "layout": "random#1654",
+   "first_diff": [
+    33,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     30,
+     6
+    ]
+   ],
+   "lamp": 4
+  },
+  {
+   "campaign": "random",
+   "case": 2074,
+   "layout": "random#2074",
+   "first_diff": [
+    25,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     22,
+     1
+    ]
+   ],
+   "lamp": 3
+  },
+  {
+   "campaign": "random",
+   "case": 2125,
+   "layout": "random#2125",
+   "first_diff": [
+    83,
+    4,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     80,
+     1
+    ]
+   ],
+   "lamp": 6
+  },
+  {
+   "campaign": "random",
+   "case": 2179,
+   "layout": "random#2179",
+   "first_diff": [
+    35,
+    12,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     31,
+     12
+    ]
+   ],
+   "lamp": 16
+  },
+  {
+   "campaign": "random",
+   "case": 2204,
+   "layout": "random#2204",
+   "first_diff": [
+    71,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     68,
+     5
+    ]
+   ],
+   "lamp": 4
+  },
+  {
+   "campaign": "random_single",
+   "case": 237,
+   "layout": "random_single#237",
+   "first_diff": [
+    27,
+    3,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     23,
+     5
+    ]
+   ],
+   "lamp": 4
+  },
+  {
+   "campaign": "random_single",
+   "case": 746,
+   "layout": "random_single#746",
+   "first_diff": [
+    71,
+    4,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from a non-input block update",
+   "vanilla_entries": [
+    [
+     67,
+     5
+    ]
+   ],
+   "lamp": 6
+  },
+  {
+   "campaign": "random_single",
+   "case": 2107,
+   "layout": "random_single#2107",
+   "first_diff": [
+    73,
+    6,
+    15,
+    0
+   ],
+   "node_kind": "lamp",
+   "non_lamp_nodes_agree": true,
+   "class": "lamp turn-off entry from an input update the model does not see",
+   "vanilla_entries": [
+    [
+     70,
+     11
+    ]
+   ],
+   "lamp": 14
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+setup OK
+81 frozen source hashes verified
+== circuits/not/seed.rsl
+  [ok] extract  5 graph nodes
+  [ok] subset  combinational, supported components
+  [ok] ports  1 inputs, 1 outputs, all 1-bit
+  [ok] prove  SAT: miter output unreachable for all inputs
+  [ok] certify  LRAT proof checked by rup_check, lrat-check, cake_lpr
+  [ok] lean  PROVED (kernel route; axioms: propext, Quot.sound)
+  [ok] cosim_redstone  2 exhaustive vectors, model==engine; engine vs spec: agree
+  [ok] cosim_redpiler  2 exhaustive vectors, model==engine; engine vs spec: agree
+  metrics: blocks=9, volume=12, bbox=[6, 2, 1], components=1, critical_path_rt={'y': 1}, max_settle_ticks=3, glitches=0
+== ACCEPT: circuits/not/seed.rsl
+certificate /artifact/build/artifact-smoke/not/certificate.json: top not1, 1 inputs, 1 outputs
+  [ok] hashes    10 files match certificate.json
+  [ok] encoding  aig2cnf.py miter.aag == miter.cnf
+  [ok] interface AIG output _rsv_bad; 1 named inputs = spec inputs, 0 free (1 inputs, 84 of 84 ANDs in the output cone); CNF 86 vars, 254 clauses
+  [ok] proof     rup_check: empty clause derived at proof line 205; lrat-check: c VERIFIED; cake_lpr: s VERIFIED UNSAT (3809 bytes of LRAT)
+  [ok] graph     rsv graph input.rsl == graph.json
+  [ok] model     graph2v.py graph.json == impl.v
+  [ok] miter     spec ports (Yosys) == levers/lamps, 1-bit; miter.v regenerated identically
+  [ok] aiger     yosys aiger.ys (unoptimised) == miter.aag
+
+ESTABLISHED
+  (A) miter.aag (sha256 dddaea34fca7e081..) has output _rsv_bad = 0 under all 2^1
+      assignments to its 1 inputs (1 named after the spec inputs, 0 unnamed).
+  (B) Hence, for layout input.rsl (sha256 8dc6dd7e99e3b57c..) and spec input_spec.v
+      (sha256 ef5db215229a3ed3..), top not1: for every lever assignment, and every value of every
+      x in the spec (x constants, undriven nets, out-of-range selects, division by zero), each lamp
+      of the graph2v model of the layout's redpiler graph equals the spec output of the same name.
+      The chain input.rsl -> graph.json -> impl.v -> miter.v -> miter.aag was recomputed here.
+
+TRUSTED for (A): tools/aig2cnf.py (Tseitin encoder); the proof checkers, of which all that ran
+  accepted, so ONE correct checker suffices: rup_check in this file, cake_lpr (verified in CakeML;
+  its C wrapper is trusted; required), lrat-check (drat-trim @ 2e3b2dc0; known unsound, it
+  accepts the proof "k 0 0"); Python (hashlib, file comparison) and this script.
+  NOT trusted: CaDiCaL, and whoever produced DIR (every file is re-hashed or recomputed).
+TRUSTED in addition for (B): rsv + MCHPRS @ a056d7f3 (placement, redpiler extraction),
+  tools/graph2v.py (the semantics), verify.py (port checks, miter text, Yosys script, divzero map),
+  Yosys (Yosys 0.64: read_verilog, hierarchy, proc, flatten, techmap, chtype,
+  setundef, aigmap, check, write_aiger).
+NOT COVERED: timing, glitches and settling; agreement of the model with vanilla Minecraft
+  (only the funnel's cosim, not re-run here, checks the model against the MCHPRS engines);
+  that the spec says what its author meant. See docs/CERTIFICATE.md.
+== circuits/or17/mutants/no_repeater.rsl
+  [ok] extract  37 graph nodes
+  [ok] subset  combinational, supported components
+  [ok] ports  17 inputs, 1 outputs, all 1-bit
+  [FAIL] prove  counterexample: i3=1
+         replay on MCHPRS engine: engine {'y': 0} vs spec {'y': 1}
+  [FAIL] certify  CNF is SAT (not equivalent)
+  [FAIL] lean  NOT PROVED (bv_decide route): cert.lean:102:2: error: The prover found a potentially spurious counterexample:; counterexample: i0=1
+  [FAIL] cosim_redstone  4069 (36 structured + 4033 random) vectors, model==engine; engine vs spec: DIFFER on 4
+  [FAIL] cosim_redpiler  4069 (36 structured + 4033 random) vectors, model==engine; engine vs spec: DIFFER on 4
+  metrics: blocks=73, volume=80, bbox=[20, 2, 2], components=0, critical_path_rt={'y': 0}, max_settle_ticks=0, glitches=0
+== REJECT: circuits/or17/mutants/no_repeater.rsl
+python3 tools/test_bundle.py --bundle results/bundles_example/not__seed
+bundle /artifact/results/bundles_example/not__seed
+cake_lpr /artifact/third_party/cake_lpr/cake_lpr
+  [ok] control: untouched bundle                                      rc=0 (want 0)  RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that cover
+  [ok] control: --encoding on the untouched bundle                    rc=0 (want 0)  RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that cover
+  [ok] one byte flipped in miter.lrat                                 rc=1 (want 1)  FAIL  miter.lrat: sha256 2c664d1c374345a8eb7434d534facd86d6b8b0a3e32f9bda47b0183706c12b36 
+  [ok] one byte flipped in miter.cnf                                  rc=1 (want 1)  FAIL  miter.cnf: sha256 ef33ecebcc94c7844d474cc8bac784c05c717acd954ca5498f878f791da9ee33 d
+  [ok] one hex digit flipped in certificate.json's hash of miter.lrat rc=1 (want 1)  FAIL  miter.lrat: sha256 07bf94f0f18f8af51a6dd194150ec26fbe518188367c8959af44ad09a8c068b8 
+  [ok] one hex digit flipped in certificate.json's hash of miter.cnf  rc=1 (want 1)  FAIL  miter.cnf: sha256 b42ae1a2497cf176366c7b794e16b6d7353f37e667f86754178380a67ded29d4 d
+  [ok] one byte flipped in miter.lrat, CHECKSUMS regenerated          rc=1 (want 1)  FAIL  miter.lrat: sha256 2c664d1c374345a8eb7434d534facd86d6b8b0a3e32f9bda47b0183706c12b36 
+  [ok] one byte flipped in miter.cnf, CHECKSUMS regenerated           rc=1 (want 1)  FAIL  miter.cnf: sha256 ef33ecebcc94c7844d474cc8bac784c05c717acd954ca5498f878f791da9ee33 d
+  [ok] certificate.json hash of miter.lrat flipped, CHECKSUMS regenerated rc=1 (want 1)  FAIL  miter.lrat: sha256 07bf94f0f18f8af51a6dd194150ec26fbe518188367c8959af44ad09a8c068b8 
+  [ok] one byte flipped in miter.lrat, all hashes updated: cake_lpr must reject rc=1 (want 1)  FAIL  cake_lpr did not print 's VERIFIED UNSAT' (rc=0): c Checking failed at line: 110. Re
+  [ok] one byte flipped in miter.cnf, all hashes updated: cake_lpr must reject rc=1 (want 1)  FAIL  cake_lpr did not print 's VERIFIED UNSAT' (rc=0): c Checking failed at line: 76. Rea
+  [ok] proof replaced by the one line 'k 0 0', all hashes updated     rc=1 (want 1)  FAIL  cake_lpr did not print 's VERIFIED UNSAT' (rc=0): c Checking failed at line: 0. Reas
+  [ok] empty proof, all hashes updated                                rc=1 (want 1)  FAIL  cake_lpr did not print 's VERIFIED UNSAT' (rc=0): c empty clause not derived at end 
+  [ok] certificate.json does not bind miter.lrat                      rc=1 (want 1)  FAIL  certificate.json binds other than exactly 10 files
+  [ok] miter.lrat deleted                                             rc=1 (want 1)  FAIL  miter.lrat is missing
+  [ok] CHECKSUMS deleted                                              rc=1 (want 1)  FAIL  CHECKSUMS is missing
+  [ok] README.md changed (CHECKSUMS catches files certificate.json does not bind) rc=1 (want 1)  FAIL  README.md: sha256 85191ddbb51b735f59379d117d8fcff809691c45e56c5428fbe59434b8bad60a d
+  [ok] cake_lpr missing: 'cannot run' (2), never a pass               rc=2 (want 2)  ERROR cake_lpr not found (put it on PATH or set CAKE_LPR=/path/to/cake_lpr)
+  [ok] a 'checker' that prints nothing and exits 0 is not accepted    rc=1 (want 1)  FAIL  cake_lpr did not print 's VERIFIED UNSAT' (rc=0): no output
+  [ok] miter.aag damaged, all hashes updated: plain check.sh does not notice (documented limit) rc=0 (want 0)  RESULT: VERIFIED (layer A: miter.lrat refutes miter.cnf; see README.md for what that cover
+  [ok] ... and --encoding does                                        rc=1 (want 1)  FAIL  aig2cnf.py rejects miter.aag: aig2cnf: AND line 53 not canonical/acyclic: 8 107 95
+21/21 cases behaved as expected
+setup OK
+mkdir -p build/exp-enc-check
+python3 tools/indep_enc/test_reject.py --json build/exp-enc-check/reject.json
+golden 18 (+5 --const-var), reject 46, fuzz 3000 (accepted 129, rejected 2871, crashes 0)
+PASS: test_reject
+python3 tools/indep_enc/test_cnf_equal.py --json build/exp-enc-check/cnf_equal_mutation.json
+kind                mutants  equiv  killed  missed   n/a
+drop_clause             450      0     450       0     0
+flip_sign               450      0     450       0     0
+swap_vars_local         450      0     450       0     0
+swap_vars_global        450     40     410       0     0
+duplicate_clause        450      0     450       0     0
+overwrite_clause        450     24     426       0     0
+change_unit             450      0     450       0     0
+drop_unit               450      0     450       0     0
+extra_literal           376      0     376       0    37
+header_vars             225      0     225       0     0
+header_count            225      0     225       0     0
+shuffle_clauses         225    225       0       0     0
+shuffle_literals        225    225       0       0     0
+identity                225    225       0       0     0
+bug mutants that differ from the base: 4362; killed 4362; missed 0; false alarms 0
+(900 of the kills are visible only at the multiset level, e.g. duplicated clauses: a plain set comparison would have missed them)
+PASS: test_cnf_equal
+python3 tools/indep_enc/test_random.py --n 100 --seed 1 --jobs 1 \
+  --shipped tools/aig2cnf.py --json build/exp-enc-check/random.json
+{
+ "aigs": 100,
+ "seed": 1,
+ "sat_aigs": 83,
+ "unsat_aigs": 17,
+ "inputs_range": [
+  3,
+  12
+ ],
+ "ands_range": [
+  0,
+  60
+ ],
+ "encoders": {
+  "rust": {
+   "aigs_checked": 100,
+   "aigs_failed": 0,
+   "truth_table_checks": 100,
+   "solver_calls": 838
+  },
+  "rust_constvar": {
+   "aigs_checked": 100,
+   "aigs_failed": 0,
+   "truth_table_checks": 100,
+   "solver_calls": 838
+  },
+  "shipped": {
+   "aigs_checked": 100,
+   "aigs_failed": 0,
+   "truth_table_checks": 100,
+   "solver_calls": 838
+  }
+ },
+ "seconds": 7.2,
+ "rust_vs_shipped_verdicts": {
+  "normalized": 100
+ },
+ "rust_vs_shipped_difference_kinds_total": {
+  "header_vars": 100,
+  "header_clauses": 100,
+  "multiplicity": 252,
+  "only_in_a": 642,
+  "only_in_b": 1431,
+  "sign_flip_pairs": 250,
+  "var_substituted_pairs": 67,
+  "missing_a": 325,
+  "extra_b": 1094,
+  "literal_order_clauses": 2
+ },
+ "rust_constvar_vs_shipped_verdicts": {
+  "exact": 100
+ }
+}
+PASS: test_random (100 random AIGs)
+python3 tools/indep_enc/run_all.py --group examples:results/bundles_example --jobs 1 \
+  --out build/exp-enc-check/examples.json --skip-timing
+group examples: 3 cases from results/bundles_example
+  [1/3] examples/and2__seed: normalized UNSAT cake-ok
+  [2/3] examples/not__seed: normalized UNSAT cake-ok
+  [3/3] examples/xor2__seed: normalized UNSAT cake-ok
+3 cases; 0 with an encoding difference or error; 0 with a certificate/model problem
+reda/not ACCEPT
+reda/xor2 REJECT
+redstone-compiler/and2/final REJECT
+redstone-compiler/and2/final/diag_levers_at_ports ACCEPT
+4/4 imported-layout controls passed
+{'NumBoundFiles': '10', 'NumLinesGraphV': 156, 'NumLinesRsv': 916, 'NumLinesMod': 117, 'NumAdvCases': 22, 'NumAdvFalseAccept': 6, 'NumWrongAccepts': 7, 'NumPbtN': '20{,}000', 'NumPbtOk': '16{,}873', 'NumPbtOldMin': 45, 'NumBenchCircuits': 25, 'NumWideEscape': '0 of 34', 'NumLeanProved': 49, 'NumPartMutants': 26, 'NumLeanTheorems': 1976, 'NumTpLayouts': 504, 'NumTpAccepted': 471, 'NumTpComp': 99, 'NumTpCompAcc': 66, 'NumTickRuns': '10{,}282', 'NumLlmEvals': 56, 'NumLlmProbes': 4, 'NumLlmAccepted': 22, 'NumMutants': '3{,}991', 'NumVanillaLayouts': 44, 'NumVanillaVectors': '1{,}108', 'NumVanillaAccepted': 44}
+ARTIFACT SMOKE PASSED: full ACCEPT, proof-based REJECT, certificate rederivation, bundle tamper checks, encoder checks, imported controls, paper data

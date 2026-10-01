@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Generate n-bit equality comparators: circuits/eq<N>/ with spec.v, seed.rsl and mutants/.
+
+  gen_eq.py --spec-only 8 12 16   -> write only circuits/eq<N>/spec.v (never overwrites a spec)
+  gen_eq.py 8 12 16               -> spec.v (if missing), seed.rsl, mutants/*.rsl
+  gen_eq.py --dir /tmp/x 8        -> the same under another directory
+
+spec: module eq<N>(input a0..a{N-1}, input b0..b{N-1}, output eq);
+      assign eq = ({a{N-1}, ..., a0} == {b{N-1}, ..., b0});
+
+Layout: eq = NOT OR_i (a_i XOR b_i).  N abutting 8 x 6 XOR tiles on one layer, bit 0 in the west,
+over a shared OR bus (row z=5) that runs east into a block with a wall torch (NOR) facing the eq lamp.
+Per tile: C1 = a - b (sS at 1,3) with lever a directly behind it, C2 = b - a (sS at 5,3); b stands
+between them and feeds C2's back and, through a repeater (2,3), C1's side; a loops over the top
+(row z=0) into C2's side through a repeater (6,3).  Both comparators drop one wire onto the bus.
+The bus is refreshed by a repeater at the east end of every second tile (13 wires between repeaters,
+so the farthest comparator reaches the next repeater with strength 1).
+Mutants: a bus repeater dropped (differences in the tiles before it no longer reach the lamp), the
+repeater lifting C2's side input dropped (side < back, so a_k = b_k = 1 counts as a difference; placed
+in an odd tile -- in an even tile the leaked strength-10 signal dies on the bus before the next
+repeater and the layout is provably equivalent: verify.py ACCEPTs it, exhaustive cosim agrees on eq8),
+C1 in compare mode (a - b becomes a), the output torch removed (eq stuck at 0).  All of them
+change the output only on rare vectors, which random co-simulation of wide inputs hardly ever draws.
+"""
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+TILE = """
+.    w    w    w    w    w    w    w
+.    w    .    .    .    .    .    w
+.    L:a  .    L:b  w    w    .    w
+.    sS   r1W  w    .    sS   r1W  w
+.    w    .    .    .    w    .    .
+w    w    w    w    w    w    w    B
+"""
+BUS = 5
+W = 8
+
+MUTATIONS = {
+    "no_bus_repeater": "bus repeater replaced by wire: the XOR outputs of the tiles before it die out on the bus",
+    "no_side_repeater": "repeater lifting C2's side input (a) replaced by wire: side 4 < back 14, a_k = b_k = 1 looks unequal",
+    "xor_compare_mode": "C1 in compare mode: a - b becomes a, so a_k = b_k = 1 looks unequal",
+    "no_output_torch": "output torch removed: eq stuck at 0 (wrong only when a == b)",
+}
+
+
+def write(path, text):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    open(path, "w").write(text)
+
+
+def spec(n):
+    ports = [f"input a{i}" for i in range(n)] + [f"input b{i}" for i in range(n)] + ["output eq"]
+    cat = lambda p: "{" + ", ".join(f"{p}{i}" for i in reversed(range(n))) + "}"
+    return f"module eq{n}({', '.join(ports)});\n  assign eq = ({cat('a')} == {cat('b')});\nendmodule\n"
+
+
+def layout(n, mutation=None, k=None):
+    t = [r.split() for r in TILE.strip("\n").splitlines()]
+    H = len(t)
+    assert all(len(r) == W for r in t)
+    grid = [["."] * (W * n + 3) for _ in range(H)]
+    reps = []
+    for i in range(n):
+        for z in range(H):
+            for x in range(W):
+                tok = {"L:a": f"L:a{i}", "L:b": f"L:b{i}"}.get(t[z][x], t[z][x])
+                if tok == "B":  # east end of the tile on the bus: repeater after every second tile
+                    tok = "r1E" if i % 2 == 1 or i == n - 1 else "w"
+                    if tok == "r1E":
+                        reps.append(W * i + x)
+                grid[z][W * i + x] = tok
+    grid[BUS][0] = "."  # the bus starts under tile 0's C1
+    grid[BUS][W * n:] = ["#", "tE", "O:eq"]
+    if mutation == "no_bus_repeater":
+        grid[BUS][reps[k]] = "w"
+    elif mutation == "no_side_repeater":
+        assert grid[3][W * k + 6] == "r1W"
+        grid[3][W * k + 6] = "w"
+    elif mutation == "xor_compare_mode":
+        assert grid[3][W * k + 1] == "sS"
+        grid[3][W * k + 1] = "cS"
+    elif mutation == "no_output_torch":
+        grid[BUS][W * n + 1] = "."
+    return grid, reps
+
+
+def render(name, grid, note):
+    body = "\n".join(" ".join(f"{t:5}" for t in r).rstrip() for r in grid)
+    return f"name: {name}\n% {note}\nlayer\n{body}\n"
+
+
+def main():
+    args = sys.argv[1:]
+    base = os.path.join(ROOT, "circuits")
+    if args[:1] == ["--dir"]:
+        base, args = args[1], args[2:]
+    spec_only = "--spec-only" in args
+    args = [a for a in args if a != "--spec-only"]
+    for n in map(int, args):
+        d = os.path.join(base, f"eq{n}")
+        if not os.path.exists(os.path.join(d, "spec.v")):
+            write(os.path.join(d, "spec.v"), spec(n))
+        if spec_only:
+            continue
+        grid, reps = layout(n)
+        write(os.path.join(d, "seed.rsl"), render(
+            f"eq{n}_xor_bus", grid,
+            f"generated by tools/gen_eq.py: {n} comparator-XOR tiles on an OR bus (repeaters at x={reps}), "
+            f"block + torch = NOR -> eq lamp"))
+        k = n // 2
+        # the side-repeater fault leaks only strength 10 onto the bus: it reaches a bus repeater only from a
+        # tile directly before one (odd tile); in an even tile it decays first and the layout is equivalent
+        muts = {"no_bus_repeater": 0, "no_side_repeater": k | 1, "xor_compare_mode": k, "no_output_torch": None}
+        for name, kk in muts.items():
+            g, _ = layout(n, name, kk)
+            tag = name if kk is None else f"{name}_{kk}"
+            where = {"no_bus_repeater": f" (x={reps[0]})", "no_output_torch": ""}.get(name, f" (tile {kk})")
+            write(os.path.join(d, "mutants", f"{tag}.rsl"), render(f"eq{n}_{tag}", g, f"MUTANT{where}: {MUTATIONS[name]}"))
+
+
+if __name__ == "__main__":
+    main()

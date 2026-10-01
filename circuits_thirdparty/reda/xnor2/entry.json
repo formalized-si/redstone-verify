@@ -1,0 +1,9 @@
+{
+ "tool": "reda",
+ "kind": "compiled",
+ "spec": "circuits/xnor2/spec.v",
+ "top": "xnor2",
+ "circuit": "xnor2",
+ "tool_input": "circuits_thirdparty/reda/xnor2/tool_input.v",
+ "io": "tool pinout"
+}

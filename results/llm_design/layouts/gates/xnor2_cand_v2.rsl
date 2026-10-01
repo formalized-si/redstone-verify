@@ -1,0 +1,15 @@
+name: xnor2_cand
+% y = XOR(a, !b) = (a - !b) | (!b - a): the comparator-XOR with lever b replaced by a torch
+% hanging on the block that lever b stands on
+layer
+.    w    w    w    w    .    .
+.    w    .    .    r1S  .    .
+.    L:a  sE   O:y  sW   tW   #
+.    .    r1N  .    .    w    .
+.    .    w    w    w    w    .
+layer
+.    .    .    .    .    .    .
+.    .    .    .    .    .    .
+.    .    .    .    .    .    L:b
+.    .    .    .    .    .    .
+.    .    .    .    .    .    .
