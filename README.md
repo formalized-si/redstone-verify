@@ -2,7 +2,7 @@
 
 > Formal verification of Minecraft redstone circuits.
 
-**Project page with 3D viewers for every layout: <https://balalaika.ai/projects/redstone-verify/>**
+**Project page with 3D viewers for every layout: <https://formalized.si/projects/redstone-verify/>**
 
 **Certified equivalence checking for Minecraft redstone circuits** (SAT, LRAT proof certificates, Lean 4, Verilog specifications). A gate that accepts a redstone layout only if it comes with a machine-checkable
 argument that it computes its Verilog specification, for every input, not just the ones a test happens to try.
