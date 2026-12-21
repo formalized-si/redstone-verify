@@ -23,6 +23,10 @@ java {
     targetCompatibility = JavaVersion.VERSION_21
 }
 
+jar {
+    from('../../LICENSE') { rename { 'LICENSE_rsshots' } }
+}
+
 loom {
     runs {
         client {

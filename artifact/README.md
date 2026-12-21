@@ -26,7 +26,7 @@ The image does not install the graphical Minecraft client or a TeX toolchain. Th
 the separate JDK/Gradle setup and a graphical session described in the main guide; paper numbers
 regenerate in the image, while PDF compilation uses Tectonic separately.
 
-The root MIT license covers project-owned material, with exceptions in NOTICE. Source history and internal
+The root MITNC-1.0 license covers project-owned material, with exceptions in NOTICE. Source history and internal
 planning documents are not part of the release archive or the Docker build context.
 
 To validate an extracted curated archive and all 62 native bundles with retained logs, run

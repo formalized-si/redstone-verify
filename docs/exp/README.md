@@ -60,6 +60,6 @@ the local integration checks or overwrite the original campaign with an idle-mac
   weak-carry results, three supporting sentences and the F1/path-wording corrections are applied.
   New numerical sentences come from `paper/gen.py`; the GenAI disclosure includes Codex's assistance.
 - `done`: the author confirmed FormaliSE, Maksim's agreement, and Opus 5.5 / Claude Code 2.1 attribution.
-- `done`: MIT applies to project-owned material; the author chose to keep the page local until submission.
+- `done`: The original release used MIT for project-owned material. The author chose to keep the page local until submission.
 - `warn`: external artifact publication still needs its own decision. Local integration does not
   publish the artifact or authorize upstream messages.

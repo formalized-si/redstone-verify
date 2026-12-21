@@ -84,5 +84,6 @@ Preprint of a manuscript under review: [paper/preprint.pdf](paper/preprint.pdf) 
 
 ## License
 
-MIT for project-owned code, data and documentation (see `LICENSE`), copyright GenProof. Third-party material keeps its own terms
-(`artifact/THIRD_PARTY.md`, `NOTICE`). The manuscript in `paper/` is not covered by the MIT license.
+Project-owned code, benchmark data and technical documentation are licensed under [MITNC-1.0](LICENSE).
+The manuscript in `paper/` is excluded. Third-party material retains its own terms.
+See [NOTICE](NOTICE) and [third-party licenses](artifact/THIRD_PARTY.md).

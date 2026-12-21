@@ -9,7 +9,7 @@ agent instructions and git history. Upstream bug reports are listed in docs/DECI
 The release-preparation container is in `artifact/Dockerfile`, with a small end-to-end check in
 `artifact/smoke.sh`. See `artifact/README.md` for build and offline runtime commands. Container
 validation of an earlier commit is in `results/container_validation_cb952bd/`; the native checks below are separate evidence.
-The root MIT license covers project-owned material, subject to NOTICE.
+The root MITNC-1.0 license covers project-owned material, subject to NOTICE.
 
 ## Requirements (tested versions)
 
@@ -157,7 +157,7 @@ come from the current suite.
   `verify.py` writes the Yosys, CaDiCaL and Python versions into `certificate.json` (`tools`) and does not
   compare them with anything; the Icarus and Rust versions are not recorded. Cargo needs only a Rust that
   supports edition 2024.
-- Root LICENSE grants MIT terms for project-owned material; NOTICE records exclusions.
+- The root LICENSE grants MITNC-1.0 terms for project-owned material. NOTICE records exclusions.
   Public distribution is a separate decision from licensing.
 
 ## Data layout
